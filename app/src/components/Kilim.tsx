@@ -1,5 +1,5 @@
 import { memo } from 'react';
-import Svg, { G, Path } from 'react-native-svg';
+import Svg, { Circle, Defs, G, Path, Pattern, RadialGradient, Stop } from 'react-native-svg';
 
 /**
  * Bordura s motivom bosanskog ćilima — mustra koju je dao autor (8.12.2026.):
@@ -68,6 +68,37 @@ export const KilimMotif = memo(function KilimMotif({ size, colors }: { size: num
       <Path d={BODY} fill={colors[1]} />
       <Path d={DIAMOND} fill={colors[2]} />
       <Path d={STAR} fill={colors[3]} />
+    </Svg>
+  );
+});
+
+/**
+ * Krug riječi na stazi kao komad ćilima s mape putovanja (varijanta A): boja predjela regije
+ * i preko nje sitna mustra (smeđa, krem, crvena) na 30 %; nepređena riječ = blijedi papir s mustrom.
+ */
+export const KilimDisc = memo(function KilimDisc({ size, base, pale }: { size: number; base: [string, string]; pale?: boolean }) {
+  const id = `kd${pale ? 'p' : base[0].slice(1) + base[1].slice(1)}`;
+  const tw = 20, s = tw / 1600, th = 1470 * s;
+  const c = pale ? ['#B9A783', '#B9A783', '#E2D5B6', '#B9A783'] : ['#3A2A22', '#2E2222', '#F7EAD3', '#C3102F'];
+  const r = size / 2;
+  return (
+    <Svg width={size} height={size} pointerEvents="none">
+      <Defs>
+        <Pattern id={`${id}m`} patternUnits="userSpaceOnUse" x={(size % tw) / 2 - tw / 2} y={(size % th) / 2 - th / 2} width={tw} height={th}>
+          <G opacity={pale ? 0.3 : 0.32} transform={`scale(${s}) translate(${248 - VB.x},${275 - VB.y})`}>
+            <Path d={HOOKS} fill={c[0]} />
+            <Path d={BODY} fill={c[1]} />
+            <Path d={DIAMOND} fill={c[2]} />
+            <Path d={STAR} fill={c[3]} />
+          </G>
+        </Pattern>
+        <RadialGradient id={`${id}g`} cx="50%" cy="45%" r="60%">
+          <Stop offset="0" stopColor={pale ? '#EADFC6' : base[0]} />
+          <Stop offset="1" stopColor={pale ? '#E2D5B6' : base[1]} />
+        </RadialGradient>
+      </Defs>
+      <Circle cx={r} cy={r} r={r} fill={`url(#${id}g)`} />
+      <Circle cx={r} cy={r} r={r} fill={`url(#${id}m)`} />
     </Svg>
   );
 });

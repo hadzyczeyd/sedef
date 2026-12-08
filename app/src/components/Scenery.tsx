@@ -9,13 +9,12 @@ import { LinearGradient as Gradient } from 'expo-linear-gradient';
 import { useMemo, type ReactNode } from 'react';
 import { StyleSheet, View } from 'react-native';
 import Animated, { interpolate, useAnimatedStyle, type SharedValue } from 'react-native-reanimated';
-import Svg, { Circle, Defs, G, Path, Pattern, Rect } from 'react-native-svg';
+import Svg, { Circle, G, Path, Rect } from 'react-native-svg';
 
 import { tr } from '@/lib/i18n';
 import { C, type Land, type LevelColor } from '@/theme';
 
-import { ART_H, ART_W, artOf } from './EtappeArt';
-import { KILIM_SHAPES } from './Kilim';
+import { ART_H, ART_W, P, artOf } from './EtappeArt';
 
 /** Deterministički "slučajni" brojevi da isti nivo uvijek ima iste vrhove. */
 function rng(seed: number) {
@@ -172,7 +171,7 @@ export function HomeBackdrop({ scrollY, color, width, height }: { scrollY: Share
 }
 
 /** Vijugava staza kroz čvorove (završeni dio u boji nivoa) + ukrasi zone sa strane. */
-export function Trail({ xs, row, cy, width, doneUpTo, color, land, unlocked }: {
+export function Trail({ xs, row, cy, width, doneUpTo, color, unlocked }: {
   xs: number[]; row: number; cy: number; width: number; doneUpTo: number; color: LevelColor; land: Land; unlocked: boolean;
 }) {
   const pts = xs.map((x, i) => [x, i * row + cy] as const);
@@ -187,46 +186,14 @@ export function Trail({ xs, row, cy, width, doneUpTo, color, land, unlocked }: {
   };
   const last = pts.length - 1;
   const done = Math.max(0, Math.min(doneUpTo, last));
-  // staza = ćilim-staza (tepih): tamni rub, osnova i sitni motivi autorovog ćilima.
-  // Pređeni dio je u boji regije, ostatak blijedi tepih. (Alpski ukrasi uz stazu uklonjeni 8.12.2026.)
-  const key = color.main.replace('#', '');
-  const all = seg(0, last), went = seg(0, done);
-  const pale = unlocked ? ['#E9DCC0', '#D9C7A2', '#F4EBD8', '#CDB78E'] : [C.locked, C.lockedDark, C.locked, C.lockedDark];
+  // puteljak između krugova riječi: traka pijeska, preko nje tačkice — pređeni dio u boji etape
+  // (alpski ukrasi uz stazu uklonjeni 8.12.2026.; ćilim-mustra je u krugovima riječi, vidi KilimDisc)
   return (
     <Svg width={width} height={pts.length * row} style={StyleSheet.absoluteFill} pointerEvents="none">
-      <Defs>
-        <KilimPattern id={`kt-${key}`} c={[pale[1], pale[3], pale[2], pale[3]]} />
-        <KilimPattern id={`kd-${key}`} c={['#FDF1DA', color.main, '#FDF1DA', '#C3102F']} />
-      </Defs>
-      {/* cijela staza: blijedi tepih s rubom */}
-      <Path d={all} stroke={pale[1]} strokeWidth={RUG + 6} strokeLinecap="round" fill="none" />
-      <Path d={all} stroke={pale[0]} strokeWidth={RUG} strokeLinecap="round" fill="none" />
-      <Path d={all} stroke={`url(#kt-${key})`} strokeWidth={RUG - 6} strokeLinecap="round" fill="none" />
-      {/* pređeni dio: tepih u boji regije */}
-      {done > 0 && (
-        <G>
-          <Path d={went} stroke={color.dark} strokeWidth={RUG + 6} strokeLinecap="round" fill="none" />
-          <Path d={went} stroke={color.dark} strokeWidth={RUG} strokeLinecap="round" fill="none" />
-          <Path d={went} stroke={`url(#kd-${key})`} strokeWidth={RUG - 6} strokeLinecap="round" fill="none" />        </G>
-      )}
+      <Path d={seg(0, last)} stroke={unlocked ? P.path : C.locked} strokeWidth={22} strokeLinecap="round" fill="none" opacity={0.95} />
+      <Path d={seg(0, last)} stroke={C.lockedDark} strokeWidth={6} strokeDasharray="1 13" strokeLinecap="round" fill="none" />
+      {done > 0 && <Path d={seg(0, done)} stroke={color.main} strokeWidth={6} strokeDasharray="1 13" strokeLinecap="round" fill="none" />}
     </Svg>
-  );
-}
-
-/** širina ćilim-staze */
-const RUG = 34;
-/** pločica sitnog motiva ćilima (≈ 18 px) za stazu */
-function KilimPattern({ id, c }: { id: string; c: [string, string, string, string] }) {
-  const K = KILIM_SHAPES; const w = 18, s = w / 1600, h = 1470 * s;
-  return (
-    <Pattern id={id} patternUnits="userSpaceOnUse" x={0} y={0} width={w} height={h}>
-      <G transform={`scale(${s}) translate(${248 - K.VB.x},${275 - K.VB.y})`}>
-        <Path d={K.HOOKS} fill={c[0]} />
-        <Path d={K.BODY} fill={c[1]} />
-        <Path d={K.DIAMOND} fill={c[2]} />
-        <Path d={K.STAR} fill={c[3]} />
-      </G>
-    </Pattern>
   );
 }
 

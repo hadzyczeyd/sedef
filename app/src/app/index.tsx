@@ -14,7 +14,8 @@ import { Avatar } from '@/components/Avatar';
 import { BootIcon, EtappeIcon, SymbolIcon } from '@/components/EtappeIcon';
 import { EtappeMiniSign, EtappeSign, SIGN_H } from '@/components/EtappeSign';
 import { BrandName, Logo } from '@/components/Logo';
-import { Kilim, KilimDiamond } from '@/components/Kilim';
+import { MAP_REGIONS } from '@/components/BihMap';
+import { Kilim, KilimDisc } from '@/components/Kilim';
 import { Trail } from '@/components/Scenery';
 import { Btn, Chip, ProgressBar } from '@/components/ui';
 import { LESSONS, LEVELS, campById, isCamp, lessonById, levelLemmas, type Level } from '@/content';
@@ -305,7 +306,7 @@ const LevelSection = memo(function LevelSection({ level, width, completed, next,
             <View key={id} style={[s.nodeSlot, { top: i * ROW, left: xs[i] - 50 }]}>
               <PathNode title={rest ? tr(rest.label) : lessonById(id)?.title ?? ''} restSymbol={rest?.symbol}
                 a11y={camp ? `${tr(rest!.label)} ${camp.level}.${camp.k}` : undefined} camp={!!camp}
-                color={color} done={completed.includes(id)} current={id === next}
+                color={color} ground={MAP_REGIONS[Math.min(MAP_REGIONS.length - 1, regionIdx(level.n))].c} done={completed.includes(id)} current={id === next}
                 stars={stars[id] ?? 0} tagLeft={OFFSETS[i % OFFSETS.length] > 0}
                 startTip={!(level.n === 1 && i === 0) && !(level.n === LEVELS.length && i === items.length - 1)} boots={boots}
                 onPress={() => onOpen(id)} />
@@ -334,8 +335,10 @@ function StartTooltip({ color, top }: { color: string; top: number }) {
 }
 
 /** Čvor puta: riječ (planinarska cipela — blijeda dok nije dostignuta) ili odmorište (znak iz liste etapa, međukorak na kraju dionice). */
-function PathNode({ title, a11y, restSymbol, camp, color, done, current, stars, tagLeft, startTip, boots, onPress }: {
+function PathNode({ title, a11y, restSymbol, camp, color, ground, done, current, stars, tagLeft, startTip, boots, onPress }: {
   title: string; a11y?: string; restSymbol?: EtappeSymbol; camp: boolean; color: LevelColor; done: boolean; current: boolean; stars: number; tagLeft: boolean;
+  /** boje predjela regije s mape putovanja (BihMap) */
+  ground: [string, string];
   /** oznaka „START“ iznad trenutnog čvora (ne na prvom čvoru — tamo je već Start-Tafel; ni na Gipfelu — tamo je cilj) */
   startTip: boolean; boots: string; onPress: () => void;
 }) {
@@ -355,10 +358,10 @@ function PathNode({ title, a11y, restSymbol, camp, color, done, current, stars, 
               camp && current && { borderWidth: 4, borderColor: '#fff' }]}>
               {camp && restSymbol
                 ? <SymbolIcon symbol={restSymbol} size={current ? 46 : 42} color={reachable ? '#fff' : C.lockedDark} bg={reachable ? C.gold : C.locked} />
-                // riječ = motiv ćilima u boji regije (blijed dok nije dostignut); biseri su samo nagrada.
-                // Na trenutnoj riječi stoji obuća putnika.
+                // riječ = krug ćilima kao mapa putovanja (boja predjela regije + blijeda mustra);
+                // nepređena riječ je blijedi papir s mustrom. Biseri su samo nagrada. Na trenutnoj riječi stoji obuća.
                 : current ? <BootIcon size={60} color={boots} />
-                  : <KilimDiamond size={40} fill={reachable ? color.main : C.lockedDark} star={reachable ? '#FDF1DA' : C.locked} />}
+                  : <KilimDisc size={size - 7} base={ground} pale={!done} />}
             </View>
           </View>
         )}
