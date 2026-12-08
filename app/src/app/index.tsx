@@ -204,7 +204,7 @@ function CurrentLevelCard({ level }: { level: Level }) {
       {/* smaragd sa zlatom; dolje zlatna traka ćilima */}
       <LinearGradient colors={[PAL.emeraldHi, PAL.emerald, PAL.emeraldDeep]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
       <View style={s.cardKilim} pointerEvents="none">
-        <Kilim width={width} opacity={0.32} colors={[PAL.goldBright, PAL.emeraldDeep, PAL.goldBright]} flip />
+        <Kilim width={width} opacity={0.32} colors={[PAL.goldBright, PAL.goldBright, PAL.emeraldDeep, PAL.goldBright]} />
       </View>
       {/* početak: Bismillah — broj etape već stoji gore u zaglavlju i na tabli staze */}
       {/* ista veličina kao pohvala u lekciji (Al-hamdu lillah, Ma sha’ Allah …) */}

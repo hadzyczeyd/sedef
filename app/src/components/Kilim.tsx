@@ -1,70 +1,60 @@
 import { memo } from 'react';
-import Svg, { G, Path, Rect } from 'react-native-svg';
+import Svg, { G, Path } from 'react-native-svg';
 
 /**
- * Bordura s motivom bosanskog ćilima (vlastita mustra, nacrtana za ovu aplikaciju):
- *   stepenasti romb („đulić“) s okom u sredini, između rombova kukasti krst („kuke“),
- *   gore i dolje nazubljena ivica („zupci“). Raster 2 px, kao tkanje.
+ * Bordura s motivom bosanskog ćilima — mustra koju je dao autor (8.12.2026.):
+ *   četiri kuke na uglovima, nazubljeno tijelo (zvijezda), u sredini krem romb s tamnom nazubljenom zvijezdom.
+ * Precrtano kao vektor (koordinate originalne slike, viewBox 207 233 1518 1387) i ponovljeno u traci.
  * `opacity` cijele trake: na ekranu učenja 0,05–0,08 (samo nagovještaj), na karticama jače.
  */
-const UNIT = 36; // širina jednog motiva
-const H = 22; // visina trake
+const VB = { x: 207, y: 233, w: 1518, h: 1387 };
 
-/** stepenasti romb oko (cx, cy): poluprečnik r, korak s */
-function stepDiamond(cx: number, cy: number, r: number, s = 2) {
-  // red po red (kao tkanje): najuži red gore i dolje, najširi u sredini
-  const n = Math.max(1, Math.round(r / s));
-  let d = '';
-  for (let j = -n; j < n; j++) {
-    const hw = (n - Math.abs(j + 0.5) + 0.5) * s;
-    d += `M${cx - hw},${cy + j * s} h${2 * hw} v${s} h${-2 * hw} Z `;
-  }
-  return d;
-}
+const poly = (pts: number[][]) => `M${pts.map(([x, y]) => `${x},${y}`).join(' L')} Z`;
+/** ogledalo lijevo-desno i gore-dolje oko središta motiva */
+const mx = (pts: number[][]) => pts.map(([x, y]) => [1932 - x, y]);
+const my = (pts: number[][]) => pts.map(([x, y]) => [x, 1853 - y]);
 
-/** kukasti krst: mali krst s kukama na krajevima */
-function hookCross(cx: number, cy: number) {
-  return [
-    `M${cx - 1},${cy - 6} h2 v12 h-2 Z`, `M${cx - 6},${cy - 1} h12 v2 h-12 Z`,
-    `M${cx + 1},${cy - 6} h2 v2 h-2 Z`, `M${cx - 3},${cy + 4} h2 v2 h-2 Z`,
-    `M${cx + 4},${cy + 1} h2 v2 h-2 Z`, `M${cx - 6},${cy - 3} h2 v2 h-2 Z`,
-  ].join(' ');
-}
+// kuka gore lijevo; ostale tri su njena ogledala
+const HOOK = [[492, 233], [665, 378], [665, 432], [490, 548], [489, 397], [337, 503], [337, 610], [590, 787], [590, 926], [490, 926], [207, 700], [207, 437]];
+const HOOKS = [HOOK, mx(HOOK), my(HOOK), mx(my(HOOK))].map(poly).join(' ');
 
-/** nazubljena ivica (trouglovi) na visini y, prema dolje (dir 1) ili gore (dir -1) */
-function teeth(width: number, y: number, dir: 1 | -1) {
-  let d = '';
-  for (let x = 0; x < width; x += 6) d += `M${x},${y} l3,${3 * dir} l3,${-3 * dir} Z `;
-  return d;
-}
+// tijelo: gornja ivica s lijeva na desno, donja je ista okrenuta za 180°
+const TOP = [[573, 775], [578, 547], [737, 651], [742, 440], [886, 549], [913, 275], [1020, 325], [1048, 549], [1192, 440], [1197, 653], [1358, 547], [1361, 776]];
+const BODY = poly([[490, 926], ...TOP, [1442, 926], ...TOP.map(([x, y]) => [1932 - x, 1853 - y])]);
 
-export const Kilim = memo(function Kilim({ width, opacity = 0.07, flip, colors }: {
-  width: number; opacity?: number;
-  /** okreni zupce (za donju ivicu ekrana) */
+const DIAMOND = poly([[536, 926], [966, 610], [1396, 926], [966, 1243]]);
+const STAR = poly([
+  [680, 882], [742, 906], [746, 838], [828, 885], [836, 775], [912, 836], [969, 718], [1026, 840], [1102, 779], [1106, 887], [1191, 838], [1192, 904],
+  [1257, 882], [1258, 983], [1193, 955], [1189, 1020], [1106, 968], [1103, 1070], [1020, 1010], [968, 1140], [919, 1010], [836, 1073], [834, 971],
+  [749, 1024], [746, 957], [680, 987],
+]);
+
+const H = 24; // visina trake
+const GAP = 8; // razmak između motiva
+
+export const Kilim = memo(function Kilim({ width, opacity = 0.07, colors, height = H }: {
+  width: number; opacity?: number; height?: number;
+  /** [kuke, tijelo, romb, zvijezda]; standardno boje s uzorka (bordo, krem, tamnosmeđa) */
+  colors?: [string, string, string, string];
+  /** (zadržano radi kompatibilnosti; motiv je simetričan) */
   flip?: boolean;
-  /** [osnova romba, oko, krst i zupci]; standardno: crvena, zlatna, smaragdna (boje ćilima) */
-  colors?: [string, string, string];
 }) {
-  const [red, gold, green] = colors ?? ['#8E2A22', '#C89D46', '#165B43'];
+  const [hook, body, diamond, star] = colors ?? ['#7C5353', '#723F3F', '#FDF1DA', '#4A3632'];
   const w = Math.max(1, Math.ceil(width));
-  const units = Math.ceil(w / UNIT) + 1;
-  const cy = H / 2;
+  const s = height / VB.h;
+  const unit = VB.w * s + GAP;
+  const n = Math.ceil(w / unit) + 1;
+  const offset = (w - n * unit + GAP) / 2; // centrirano
   return (
-    <Svg width={w} height={H} opacity={opacity} pointerEvents="none" style={flip ? { transform: [{ scaleY: -1 }] } : undefined}>
-      <Rect x={0} y={0} width={w} height={1.5} fill={green} />
-      <Path d={teeth(w, 1.5, 1)} fill={green} />
-      <Rect x={0} y={H - 1.5} width={w} height={1.5} fill={green} />
-      {Array.from({ length: units }, (_, i) => {
-        const x = i * UNIT + UNIT / 2;
-        return (
-          <G key={i}>
-            <Path d={stepDiamond(x, cy + 1, 6)} fill={red} />
-            <Path d={stepDiamond(x, cy + 1, 3)} fill={gold} />
-            <Rect x={x - 1} y={cy} width={2} height={2} fill={red} />
-            <Path d={hookCross(x + UNIT / 2, cy + 1)} fill={green} />
-          </G>
-        );
-      })}
+    <Svg width={w} height={height} opacity={opacity} pointerEvents="none">
+      {Array.from({ length: n }, (_, i) => (
+        <G key={i} transform={`translate(${offset + i * unit},0) scale(${s}) translate(${-VB.x},${-VB.y})`}>
+          <Path d={HOOKS} fill={hook} />
+          <Path d={BODY} fill={body} />
+          <Path d={DIAMOND} fill={diamond} />
+          <Path d={STAR} fill={star} />
+        </G>
+      ))}
     </Svg>
   );
 });
