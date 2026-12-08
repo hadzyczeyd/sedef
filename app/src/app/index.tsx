@@ -24,7 +24,7 @@ import { go } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
 import { Pearl } from '@/components/Pearl';
 import { bootName, prizeBoots, regionOf } from '@/lib/rewards';
-import { C, F, NERETVA_REGION, PAL, etappeOf, groundOf, journeyLabel, levelColor, regionIdx, restOf, restOfCamp, stageJourneyLabel, type EtappeSymbol, type LevelColor } from '@/theme';
+import { C, F, NERETVA_REGION, NIGHT, PAL, etappeOf, groundOf, journeyLabel, levelColor, regionIdx, restOf, restOfCamp, stageJourneyLabel, type EtappeSymbol, type LevelColor } from '@/theme';
 
 // Staza: svaki čvor ima red fiksne visine; pomak lijevo-desno daje vijugavu stazu.
 const OFFSETS = [0, 56, 88, 56, 0, -56, -88, -56];
@@ -418,10 +418,10 @@ const s = StyleSheet.create({
   nodeSlot: { position: 'absolute', width: 100, height: ROW },
   band: { position: 'absolute', top: 0, bottom: 0, left: 0, right: 0 },
   node: { alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
-  tooltip: { position: 'absolute', alignSelf: 'center', backgroundColor: '#fff', borderWidth: 2, borderRadius: 12, paddingHorizontal: 12, paddingVertical: 4 },
+  tooltip: { position: 'absolute', alignSelf: 'center', backgroundColor: C.card, borderWidth: 2, borderRadius: 12, paddingHorizontal: 12, paddingVertical: 4 },
   tooltipText: { fontFamily: F.bold, fontSize: 13, letterSpacing: 1 },
   stars: { position: 'absolute', alignSelf: 'center', flexDirection: 'row', gap: 2 },
-  wordTag: { position: 'absolute', backgroundColor: 'rgba(255,255,255,0.95)', borderWidth: 2, borderRadius: 14, paddingHorizontal: 10, minWidth: 54, alignItems: 'center' },
+  wordTag: { position: 'absolute', backgroundColor: NIGHT ? C.card : 'rgba(255,255,255,0.95)', borderWidth: 2, borderRadius: 14, paddingHorizontal: 10, minWidth: 54, alignItems: 'center' },
   campTag: { position: 'absolute', minWidth: 84, maxWidth: 136, alignItems: 'center', backgroundColor: C.goldSoft, borderWidth: 2, borderColor: C.gold, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 3 },
   campTagText: { fontFamily: F.bold, fontSize: 13, color: C.goldDark },
   summit: { paddingTop: 6, paddingBottom: 18 },

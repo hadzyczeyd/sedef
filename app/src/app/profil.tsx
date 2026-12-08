@@ -142,7 +142,7 @@ const s = StyleSheet.create({
   statL: { fontFamily: F.text, fontSize: 12, color: C.inkSoft },
   note: { fontFamily: F.text, fontSize: 13, color: C.inkSoft, textAlign: 'center' },
   pack: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  packItem: { flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: '#FFF7EA', borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4 },
+  packItem: { flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: C.goldSoft, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4 },
   packEmoji: { fontSize: 22 },
   packN: { fontFamily: F.bold, fontSize: 14, color: C.ink },
   badges: { flexDirection: 'row', flexWrap: 'wrap', rowGap: 10 },

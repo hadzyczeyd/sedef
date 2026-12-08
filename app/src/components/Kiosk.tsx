@@ -6,7 +6,7 @@ import { buzz } from '@/lib/feedback';
 import { tr } from '@/lib/i18n';
 import { useProgress } from '@/lib/progress';
 import { kioskOffer, type KioskItem } from '@/lib/rewards';
-import { C, F } from '@/theme';
+import { C, F, NIGHT, PAL } from '@/theme';
 
 import { Pearl } from './Pearl';
 
@@ -54,13 +54,13 @@ export function Kiosk({ camp }: { camp: string }) {
 
 const s = StyleSheet.create({
   // pješčana kartica odmorišta (#EFE6D5)
-  box: { backgroundColor: '#EFE6D5', borderRadius: 18, padding: 12, gap: 8, borderWidth: 2, borderColor: '#DCC9A3' },
+  box: { backgroundColor: PAL.sand, borderRadius: 18, padding: 12, gap: 8, borderWidth: 2, borderColor: NIGHT ? C.lineDark : '#DCC9A3' },
   head: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   title: { fontFamily: F.bold, fontSize: 17, color: C.ink },
-  balance: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: '#fff', borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4 },
+  balance: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: C.card, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4 },
   balanceN: { fontFamily: F.bold, fontSize: 15, color: C.ink },
   lead: { fontFamily: F.text, fontSize: 13, color: C.inkSoft },
-  item: { flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: '#fff', borderRadius: 14, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, paddingVertical: 8, paddingHorizontal: 10 },
+  item: { flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: C.card, borderRadius: 14, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, paddingVertical: 8, paddingHorizontal: 10 },
   itemOff: { opacity: 0.5 },
   itemOn: { borderColor: C.ok, backgroundColor: C.okSoft },
   emoji: { fontSize: 26 },

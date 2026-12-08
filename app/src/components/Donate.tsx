@@ -37,7 +37,7 @@ export function DonateReminder() {
 
 const s = StyleSheet.create({
   card: {
-    flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: '#fff', borderRadius: 18,
+    flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: C.card, borderRadius: 18,
     borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, paddingVertical: 12, paddingHorizontal: 14,
   },
   title: { fontFamily: F.bold, fontSize: 16, color: C.ink },

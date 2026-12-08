@@ -8,7 +8,8 @@ import { TextSizePicker } from '@/components/TextSizePicker';
 import { Body, Btn, Card, Label } from '@/components/ui';
 import { tr } from '@/lib/i18n';
 import { go, goBack } from '@/lib/nav';
-import { C, F } from '@/theme';
+import { canReload, reloadApp, writeNight } from '@/lib/nightPref';
+import { C, F, NIGHT } from '@/theme';
 
 // Izvori (već na bosanskom, ne prolaze kroz tr)
 const SOURCES = [
@@ -51,6 +52,7 @@ export default function Settings() {
     <Screen footer={<Btn kind="secondary" title={tr('Back')} icon="arrow-back" onPress={goBack} />}>
       <Text style={s.h1}>{tr('Settings')}</Text>
       <TextSizePicker />
+      <NightCard />
       {/* jedini način podrške: ekran „Wertschätzung zeigen“ (Google Play) */}
       <Card style={{ gap: 8 }}>
         <Label>{tr('Donate')}</Label>
@@ -83,6 +85,29 @@ export default function Settings() {
   );
 }
 
+/**
+ * Noćni režim: tamnozelena pozadina i krem slova u cijeloj aplikaciji. Paleta se bira pri pokretanju
+ * (NIGHT u theme.ts), pa na telefonu promjena vrijedi kad se aplikacija ponovo otvori; web se odmah učita ponovo.
+ */
+function NightCard() {
+  const [want, setWant] = useState(NIGHT);
+  const pick = (on: boolean) => {
+    setWant(on); writeNight(on);
+    if (canReload && on !== NIGHT) reloadApp();
+  };
+  return (
+    <Card style={{ gap: 10 }}>
+      <Label>{tr('Night mode')}</Label>
+      <Text style={s.src}>{tr('Dark green background with light letters – easier on the eyes in the evening.')}</Text>
+      <View style={s.nightRow}>
+        <Btn kind={want ? 'secondary' : 'primary'} small icon="sunny" title={tr('Day')} onPress={() => pick(false)} />
+        <Btn kind={want ? 'primary' : 'secondary'} small icon="moon" title={tr('Night')} onPress={() => pick(true)} />
+      </View>
+      {want !== NIGHT && !canReload ? <Text style={[s.src, { color: C.goldDark }]}>{tr('Close the app and open it again – then the change applies.')}</Text> : null}
+    </Card>
+  );
+}
+
 /** Sklopiva sekcija: naslov s strelicom, sadržaj tek na dodir. */
 function Section({ title, children, last }: { title: string; children: ReactNode; last?: boolean }) {
   const [open, setOpen] = useState(false);
@@ -98,6 +123,7 @@ function Section({ title, children, last }: { title: string; children: ReactNode
 }
 
 const s = StyleSheet.create({
+  nightRow: { flexDirection: 'row', gap: 10, flexWrap: 'wrap' },
   section: {},
   sectionLine: { borderBottomWidth: 1, borderBottomColor: C.line },
   sectionHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 14 },

@@ -104,7 +104,7 @@ const s = StyleSheet.create({
   card: { gap: 8, padding: 12, backgroundColor: C.bg, borderColor: C.gold },
   small: { fontFamily: F.text, fontSize: 13, color: C.inkSoft, lineHeight: 18 },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  boot: { width: '31%', flexGrow: 1, backgroundColor: '#fff', borderRadius: 14, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, alignItems: 'center', paddingVertical: 8, paddingHorizontal: 4, gap: 2 },
+  boot: { width: '31%', flexGrow: 1, backgroundColor: C.card, borderRadius: 14, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, alignItems: 'center', paddingVertical: 8, paddingHorizontal: 4, gap: 2 },
   bootOn: { borderColor: C.ok, backgroundColor: C.okSoft },
   locked: { opacity: 0.5 },
   lock: { width: 50, height: 50, alignItems: 'center', justifyContent: 'center' },

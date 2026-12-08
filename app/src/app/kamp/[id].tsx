@@ -237,7 +237,7 @@ const s = StyleSheet.create({
   stationKicker: { fontFamily: F.bold, fontSize: 13, color: '#E9D9A8', textTransform: 'uppercase', letterSpacing: 0.6 },
   stationPlace: { fontFamily: F.bold, fontSize: 23, lineHeight: 29, color: '#FAF6EE' },
   popBack: { flex: 1, backgroundColor: 'rgba(11,42,143,0.45)', alignItems: 'center', justifyContent: 'center', padding: 20 },
-  pop: { width: '100%', maxWidth: 440, backgroundColor: '#FFFDF7', borderRadius: 24, padding: 20, gap: 12, borderWidth: 3, borderColor: '#E8B526' },
+  pop: { width: '100%', maxWidth: 440, backgroundColor: C.card, borderRadius: 24, padding: 20, gap: 12, borderWidth: 3, borderColor: '#E8B526' },
   popPrize: { fontFamily: F.bold, fontSize: 18, color: '#0B2A8F', textAlign: 'center', lineHeight: 24 },
   popText: { fontFamily: F.medium, fontSize: 16, color: C.ink, lineHeight: 24, textAlign: 'center' },
   rain: { fontFamily: F.bold, fontSize: 17, textAlign: 'center', lineHeight: 23 },

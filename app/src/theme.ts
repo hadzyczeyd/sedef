@@ -1,4 +1,8 @@
 import { LEVELS } from '@/content';
+import { readNightSync } from '@/lib/nightPref';
+
+/** Noćni režim (Postavke): bira se jednom pri pokretanju, jer se stilovi prave pri učitavanju modula. */
+export const NIGHT = readNightSync();
 
 /**
  * Bosanska paleta (web boje, zadao autor):
@@ -6,7 +10,7 @@ import { LEVELS } from '@/content';
  *   pješčana (kartice odmorišta) #EFE6D5 · tamni orah (tekst) #231F1D.
  * `pri*` = smaragd; `ok*` = svjetlija zelena samo za tačne odgovore.
  */
-export const C = {
+const DAY = {
   bg: '#FAF6EE',
   card: '#FFFDF8',
   ink: '#231F1D',
@@ -29,21 +33,49 @@ export const C = {
   redSoft: '#F8E2DA',
   locked: '#EDE6D9',
   lockedDark: '#D0C4AF',
-} as const;
+};
+
+/** Noć: duboka zelena (#0E241C) i krem-zlatna slova; akcenti svjetliji da se vide na tamnom. */
+const NIGHT_C: typeof DAY = {
+  bg: '#0E241C',
+  card: '#163429',
+  ink: '#F3EBD8',
+  inkSoft: '#B9AF98',
+  line: '#2A4A3D',
+  lineDark: '#3B5E50',
+  pri: '#2F8F68',
+  priDark: '#1E6A4B',
+  priSoft: '#1A3D31',
+  priHi: '#24503F',
+  ok: '#3DB874',
+  okDark: '#2A9A5C',
+  okSoft: '#173D2B',
+  okHi: '#1F5238',
+  gold: '#D4AF37',
+  goldDark: '#C89D46',
+  goldSoft: '#2C2A18',
+  red: '#E0715A',
+  redDark: '#C9573F',
+  redSoft: '#3D211B',
+  locked: '#1F3A30',
+  lockedDark: '#3A5A4C',
+};
+
+export const C: typeof DAY = NIGHT ? NIGHT_C : DAY;
 
 /** Posebne površine (zadao autor). */
 export const PAL = {
-  /** ekran učenja: pergament i tamnozelena slova (dan) */
-  read: '#FAF6EE', readInk: '#1B3B2B',
+  /** ekran učenja: pergament i tamnozelena slova (dan); noću duboka zelena i krem slova */
+  read: NIGHT ? '#0E241C' : '#FAF6EE', readInk: NIGHT ? '#F3EBD8' : '#1B3B2B',
   /** noćni režim za čitanje: duboka zelena i krem-zlatna slova */
   night: '#0E241C', nightInk: '#F3EBD8', nightSoft: '#B9AF98', nightCard: '#163429', nightLine: '#2A4A3D',
   /** početna i „Moja sehara“: tamni smaragd sa zlatom */
   emerald: '#134E3A', emeraldDeep: '#0D3A2B', emeraldHi: '#1C634A', goldBright: '#D4AF37',
   /** kartice odmorišta */
-  sand: '#EFE6D5',
+  sand: NIGHT ? '#1D3A2F' : '#EFE6D5',
   /** konjički drvorez (sehara) */
   wood: '#3B2618', woodDark: '#24160D', woodHi: '#6B4A2E',
-} as const;
+};
 
 export interface LevelColor { main: string; dark: string; soft: string; sky: string }
 

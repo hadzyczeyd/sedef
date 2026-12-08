@@ -55,7 +55,7 @@ const s = StyleSheet.create({
   root: { flex: 1, backgroundColor: C.bg },
   list: { padding: 16, gap: 8 },
   h1: { fontFamily: F.bold, fontSize: 22, color: C.ink },
-  item: { backgroundColor: '#fff', borderRadius: 14, borderWidth: 1, borderColor: C.line, overflow: 'hidden' },
+  item: { backgroundColor: C.card, borderRadius: 14, borderWidth: 1, borderColor: C.line, overflow: 'hidden' },
   row: { flexDirection: 'row', alignItems: 'center', gap: 8, padding: 12 },
   name: { fontFamily: F.bold, fontSize: 15, color: C.ink },
   small: { fontFamily: F.text, fontSize: 13, color: C.inkSoft, lineHeight: 19 },
