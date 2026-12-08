@@ -69,7 +69,8 @@ for (const f of files) {
   if (f.endsWith('.tsx')) {
     for (const m of src.matchAll(/>([^<>{}\n]*[A-Za-z]{2,}[^<>{}\n]*)<\//g)) {
       const t = m[1].trim();
-      if (!t || /^(Quran|ALP)$/.test(t) || /=>|&&|\|\||\(\)/.test(t)) continue;
+      // namjerno bez prijevoda: ime aplikacije, arapske pohvale i selam (ostaju takvi u bosanskom)
+      if (!t || /^(Quran|ALP|riječ po riječ|Elhamdulillah|Es-Selamu alejkum!)$/.test(t) || /=>|&&|\|\||\(\)/.test(t)) continue;
       jsxWarnings.push(`${rel}:${lineOf(m.index)} "${t}"`);
     }
   }

@@ -28,22 +28,30 @@ export const regionOf = (level: number) => goalOf(level)?.region ?? '';
 
 export type KioskKind = 'salty' | 'drink' | 'sweet';
 export interface KioskItem { id: string; emoji: string; name: string; price: number; kind: KioskKind }
-const SLOTS: { kind: KioskKind; emoji: string; price: number }[] = [
-  { kind: 'salty', emoji: '🍲', price: 6 },
-  { kind: 'drink', emoji: '☕', price: 3 },
-  { kind: 'sweet', emoji: '🍯', price: 4 },
+/**
+ * Cijene u KM (konvertibilna marka; 1 biser = 1 KM), kao u pravom halal kiosku (odluka autora 8.12.2026.):
+ * slano jelo 10–12 KM, piće 3–5 KM, desert 5–7 KM. Cijena je stalna za svaku stanicu (izvedena iz broja riječi).
+ */
+const SLOTS: { kind: KioskKind; emoji: string; min: number; max: number }[] = [
+  { kind: 'salty', emoji: '🍲', min: 10, max: 12 },
+  { kind: 'drink', emoji: '☕', min: 3, max: 5 },
+  { kind: 'sweet', emoji: '🍯', min: 5, max: 7 },
 ];
-/** okrijepa jedne stanice: slano, piće i slatko (id = „riječ-mjesto“, npr. „10-0“) */
+const item = (word: number, i: number, name: string): KioskItem => {
+  const { kind, emoji, min, max } = SLOTS[i];
+  return { id: `${word}-${i}`, name, kind, emoji, price: min + (Math.floor(word / 10) * 7 + i * 3) % (max - min + 1) };
+};
+/** halal kiosk jedne stanice: slano, piće i slatko (id = „riječ-mjesto“, npr. „10-0“) */
 export function kioskOffer(campId: string): KioskItem[] {
   const st = stationOf(campId);
-  return (st?.food ?? []).map((name, i) => ({ id: `${st!.word}-${i}`, name, ...SLOTS[i] }));
+  return (st?.food ?? []).map((name, i) => item(st!.word, i, name));
 }
 /** stvar iz ruksaka po id-u (za „Moj ruksak“) */
 export function kioskItem(id: string): KioskItem | undefined {
   const [w, i] = id.split('-').map(Number);
   const st = STATIONS.find((x) => x.word === w);
   const name = st?.food[i];
-  return st && name ? { id, name, ...SLOTS[i] } : undefined;
+  return st && name && SLOTS[i] ? item(w, i, name) : undefined;
 }
 
 export interface BootColor {

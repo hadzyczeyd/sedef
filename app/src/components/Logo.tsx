@@ -18,10 +18,10 @@ export function Logo({ size = 120 }: { size?: number }) {
 }
 
 /** Ime aplikacije tekstom, u bojama logotipa: „Kuran“ tamnoplavo, „riječ po riječ“ zlatno. */
-export function BrandName({ size = 30, style }: { size?: number; style?: object }) {
+export function BrandName({ size = 30, style, light }: { size?: number; style?: object; /** na tamnoj (smaragdnoj) podlozi */ light?: boolean }) {
   return (
-    <Text style={[s.name, { fontSize: size }, style]} accessibilityRole="header" numberOfLines={1}>
-      Kuran <Text style={{ color: BRAND.gold }}>riječ po riječ</Text>
+    <Text style={[s.name, { fontSize: size }, light && { color: '#FAF6EE' }, style]} accessibilityRole="header" numberOfLines={1}>
+      Kuran <Text style={{ color: light ? '#D4AF37' : BRAND.gold }}>riječ po riječ</Text>
     </Text>
   );
 }

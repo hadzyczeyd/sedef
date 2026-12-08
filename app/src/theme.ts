@@ -1,50 +1,55 @@
 import { LEVELS } from '@/content';
 
 /**
- * "Ledena" tema: hladni plavo-bijeli tonovi, visok kontrast.
- * `pri*` = primarna (ledeno plava) boja; `ok*` = zelena samo za tačne odgovore.
+ * Bosanska paleta (web boje, zadao autor):
+ *   pergament za čitanje #FAF6EE · noćno #0E241C · smaragd (brend) #165B43 · staro zlato #C89D46 ·
+ *   pješčana (kartice odmorišta) #EFE6D5 · tamni orah (tekst) #231F1D.
+ * `pri*` = smaragd; `ok*` = svjetlija zelena samo za tačne odgovore.
  */
 export const C = {
-  bg: '#EEF4FA',
-  card: '#FFFFFF',
-  ink: '#0F2236',
-  inkSoft: '#4A6075',
-  line: '#D5E2EE',
-  lineDark: '#B7CADC',
-  pri: '#1F6FB2',
-  priDark: '#134E82',
-  priSoft: '#E2EEF9',
-  priHi: '#C8DFF4',
-  ok: '#1C9466',
-  okDark: '#136C4A',
-  okSoft: '#DCF3E8',
-  okHi: '#C2E9D6',
-  gold: '#C98A1B',
-  goldDark: '#9A6912',
-  goldSoft: '#FBEFD6',
-  red: '#C0442F',
-  redDark: '#8F3222',
-  redSoft: '#FBE3DE',
-  locked: '#E3EAF1',
-  lockedDark: '#C3D0DC',
+  bg: '#FAF6EE',
+  card: '#FFFDF8',
+  ink: '#231F1D',
+  inkSoft: '#62584F',
+  line: '#E8DECB',
+  lineDark: '#D2C4AA',
+  pri: '#165B43',
+  priDark: '#0E4231',
+  priSoft: '#E4EEE6',
+  priHi: '#CBE0D2',
+  ok: '#2A9A5C',
+  okDark: '#1D7444',
+  okSoft: '#E0F2E3',
+  okHi: '#C6E7CF',
+  gold: '#C89D46',
+  goldDark: '#97732C',
+  goldSoft: '#F6ECD6',
+  red: '#B9442F',
+  redDark: '#8A3121',
+  redSoft: '#F8E2DA',
+  locked: '#EDE6D9',
+  lockedDark: '#D0C4AF',
+} as const;
+
+/** Posebne površine (zadao autor). */
+export const PAL = {
+  /** ekran učenja: pergament i tamnozelena slova (dan) */
+  read: '#FAF6EE', readInk: '#1B3B2B',
+  /** noćni režim za čitanje: duboka zelena i krem-zlatna slova */
+  night: '#0E241C', nightInk: '#F3EBD8', nightSoft: '#B9AF98', nightCard: '#163429', nightLine: '#2A4A3D',
+  /** početna i „Moja sehara“: tamni smaragd sa zlatom */
+  emerald: '#134E3A', emeraldDeep: '#0D3A2B', emeraldHi: '#1C634A', goldBright: '#D4AF37',
+  /** kartice odmorišta */
+  sand: '#EFE6D5',
+  /** konjički drvorez (sehara) */
+  wood: '#3B2618', woodDark: '#24160D', woodHi: '#6B4A2E',
 } as const;
 
 export interface LevelColor { main: string; dark: string; soft: string; sky: string }
 
-/** HSL -> hex */
-function hsl(h: number, s: number, l: number) {
-  const a = s * Math.min(l, 1 - l);
-  const f = (n: number) => {
-    const k = (n + h / 30) % 12;
-    const c = l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1));
-    return Math.round(255 * c).toString(16).padStart(2, '0');
-  };
-  return `#${f(0)}${f(8)}${f(4)}`;
-}
-
 /** Predio etape — određuje pejzaž scene i ukrase uz stazu. */
 export type Land = 'tal' | 'wiese' | 'wald' | 'lichtung' | 'alm' | 'hang' | 'fels' | 'hoch' | 'gipfel';
-export type EtappeSymbol = 'pin' | 'grass' | 'trees2' | 'trees3' | 'hut' | 'sun' | 'flower' | 'slope' | 'binoculars' | 'rocks' | 'peaks' | 'path' | 'hiker' | 'flag' | 'bench' | 'edelweiss';
+export type EtappeSymbol = 'pin' | 'grass' | 'trees2' | 'trees3' | 'hut' | 'sun' | 'flower' | 'slope' | 'binoculars' | 'rocks' | 'peaks' | 'path' | 'hiker' | 'flag' | 'bench' | 'edelweiss' | 'mushaf';
 export type RestKind = keyof typeof REST;
 
 /**
@@ -96,18 +101,45 @@ const ETAPPEN: { land: Land; symbol: EtappeSymbol; rest: RestKind; h: number; s:
 
 export const etappeOf = (n: number) => ETAPPEN[Math.min(ETAPPEN.length, Math.max(1, n)) - 1];
 
-/** Boja nivoa (etape) iz tabele iznad. */
+/**
+ * Regije puta (ruta.csv) kao na starinskoj karti: boja etape i boja „zemlje“ na mapi.
+ * `ground` = dva tona papira-karte u toj regiji (etape se smjenjuju), `main` nosi bijeli tekst.
+ */
+const REGIONS: (LevelColor & { ground: [string, string] })[] = [
+  // Sjeveroistočna i Sjeverna Bosna, Posavina: zlatno-žuta i svijetlozelena
+  { main: '#4E7A26', dark: '#365718', soft: '#F3F0D0', sky: '#EDE6B2', ground: ['#F2E5AE', '#E1EBBF'] },
+  // Bosanska Krajina: smaragdna
+  { main: '#165B43', dark: '#0E4231', soft: '#E2EEE6', sky: '#CFE3D6', ground: ['#D8E8D8', '#CCE1D0'] },
+  // Centralna i Jugozapadna Bosna: tamnozelena
+  { main: '#24502F', dark: '#17381F', soft: '#E2EBDF', sky: '#C9DAC6', ground: ['#CFDCC8', '#C4D4BE'] },
+  // Hercegovina: svijetlosiva i topla oker (uz tirkiznu Neretvu na mapi)
+  { main: '#88591A', dark: '#623F10', soft: '#F4ECDD', sky: '#E6E3DC', ground: ['#E6E3DD', '#ECD9B0'] },
+  // Istočna Bosna – Podrinje: zelena Drina
+  { main: '#1D6A64', dark: '#124A46', soft: '#E0EFEC', sky: '#C8E2DE', ground: ['#D3E6E0', '#DCE8D7'] },
+  // Sarajevska regija – Veliko finale: staro zlato
+  { main: '#86601E', dark: '#5E4311', soft: '#F6ECD6', sky: '#EBDDBD', ground: ['#EEDFC0', '#F3E8CF'] },
+];
+/** redni broj regije (0–5) etape `n` */
+export const regionIdx = (n: number) => [...REGION_END].filter((e) => e < n).length;
+/** Hercegovina (na mapi teče Neretva) */
+export const NERETVA_REGION = 3;
+/** prva etapa regije etape `n` */
+const regionStart = (n: number) => { const r = regionIdx(n); return r === 0 ? 1 : [...REGION_END].sort((a, b) => a - b)[r - 1] + 1; };
+
+/** Boja nivoa (etape) = boja njegove regije. */
 export function levelColor(n: number): LevelColor {
-  const { h, s } = etappeOf(n);
-  return { main: hsl(h, s, 0.36), dark: hsl(h, s + 0.04, 0.25), soft: hsl(h, s, 0.93), sky: hsl(h, s + 0.1, 0.86) };
+  const { main, dark, soft, sky } = REGIONS[Math.min(REGIONS.length - 1, regionIdx(n))];
+  return { main, dark, soft, sky };
 }
 
-/** Boja tla uz stazu po predjelu (nježni tonovi): dolina i livada zelenkasto, šuma tamnije, stijene sivo, vrh ledeno. */
-const GROUND: Record<Land, string> = {
-  tal: '#E6F2D9', wiese: '#EDF5D5', wald: '#DCEDDB', lichtung: '#F0F5D6', alm: '#EBF4D3',
-  hang: '#E1EEDC', fels: '#E8ECEE', hoch: '#ECF2F7', gipfel: '#F1F5FA',
+/** papir karte za još neotključanu etapu (regija se „otkriva“ kad se stigne) */
+export const MAP_LOCKED = '#EAE2D0';
+/** Boja „zemlje“ na mapi za etapu `n` (dva tona regije naizmjenično); zaključana etapa je neobojen papir. */
+export const groundOf = (n: number, unlocked = true) => {
+  if (!unlocked) return MAP_LOCKED;
+  const r = REGIONS[Math.min(REGIONS.length - 1, regionIdx(n))];
+  return r.ground[(n - regionStart(n)) % 2];
 };
-export const groundOf = (n: number) => GROUND[etappeOf(n).land];
 
 /** Stanica na kraju dionice etape `n`: odmorište, a zadnja u etapi je cilj etape / kraj regije / veliko finale. */
 export function restOf(n: number, last = false) {

@@ -1,9 +1,10 @@
 import { Ionicons } from '@expo/vector-icons';
 import { useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 
 import { BootIcon } from '@/components/EtappeIcon';
 import { Screen } from '@/components/Screen';
+import { WoodBackdrop } from '@/components/Wood';
 import { Btn, Card, Label } from '@/components/ui';
 import { buzz } from '@/lib/feedback';
 import { MAX_FONT_MULT } from '@/lib/fit';
@@ -11,7 +12,7 @@ import { tr } from '@/lib/i18n';
 import { goBack } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
 import { BOOTS, STATIONS, bootName, kioskItem } from '@/lib/rewards';
-import { C, F } from '@/theme';
+import { C, F, PAL } from '@/theme';
 
 /**
  * „Moja sehara“: etapne nagrade (21, s cilja svake etape) i trofeji obuće (kraj regija i finale), s mjestom
@@ -24,12 +25,19 @@ export default function Sehara() {
   const goals = STATIONS.filter((st) => st.prize);
   const won = new Set(p.sehara);
   const pack = Object.keys(p.rucksack).map((id) => kioskItem(id)).filter((x) => !!x);
+  const { width, height } = useWindowDimensions();
   return (
-    <Screen tint="#EEF1FA" footer={<Btn kind="secondary" title={tr('Back')} icon="arrow-back" onPress={goBack} />}>
+    <Screen bg={<WoodBackdrop width={width} height={height} lightY={0.16} />}
+      footer={<Btn kind="secondary" title={tr('Back')} icon="arrow-back" onPress={goBack} />}>
       <Text style={s.h1} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('My sehara')}</Text>
+      {/* trofej (obuća koju nosiš) u svjetlu na sredini rezbarene sehare */}
+      <View style={s.trophy} accessible accessibilityLabel={bootName(BOOTS.find((b) => b.id === p.boots) ?? BOOTS[0], tr)}>
+        <View style={s.trophyRing}><BootIcon size={84} color={p.boots} /></View>
+        <Text style={s.trophyName} maxFontSizeMultiplier={MAX_FONT_MULT}>{bootName(BOOTS.find((b) => b.id === p.boots) ?? BOOTS[0], tr)}</Text>
+      </View>
       <Text style={s.lead} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Gifts from the goal of every stage. {a} of {b} collected.', { a: won.size, b: goals.length })}</Text>
 
-      <Card style={{ gap: 8, padding: 12 }}>
+      <Card style={s.card}>
         <Label>{tr('Footwear')}</Label>
         <Text style={s.small} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('New footwear: you wear it from the next stage.')}</Text>
         <View style={s.grid}>
@@ -54,7 +62,7 @@ export default function Sehara() {
         {msg ? <Text style={s.msg} maxFontSizeMultiplier={MAX_FONT_MULT}>{msg}</Text> : null}
       </Card>
 
-      <Card style={{ gap: 8, padding: 12 }}>
+      <Card style={s.card}>
         <Label>{tr('Gifts')}</Label>
         {goals.map((st) => {
           const has = won.has(st.level);
@@ -72,7 +80,7 @@ export default function Sehara() {
         })}
       </Card>
 
-      <Card style={{ gap: 8, padding: 12 }}>
+      <Card style={s.card}>
         <Label>{tr('My rucksack')}</Label>
         {pack.length ? pack.map((it) => (
           <View key={it.id} style={s.packRow}>
@@ -87,8 +95,13 @@ export default function Sehara() {
 }
 
 const s = StyleSheet.create({
-  h1: { fontFamily: F.bold, fontSize: 24, color: C.ink },
-  lead: { fontFamily: F.text, fontSize: 15, color: C.inkSoft, lineHeight: 21 },
+  // na tamnom drvetu: zlatni naslov, krem tekst; kartice su pergament sa zlatnim rubom
+  h1: { fontFamily: F.bold, fontSize: 24, color: PAL.goldBright, textAlign: 'center' },
+  lead: { fontFamily: F.medium, fontSize: 15, color: '#F3EBD8', lineHeight: 21, textAlign: 'center' },
+  trophy: { alignItems: 'center', gap: 6, marginVertical: 4 },
+  trophyRing: { width: 118, height: 118, borderRadius: 59, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: PAL.goldBright, backgroundColor: 'rgba(250,246,238,0.12)' },
+  trophyName: { fontFamily: F.bold, fontSize: 16, color: '#F3EBD8', textAlign: 'center' },
+  card: { gap: 8, padding: 12, backgroundColor: C.bg, borderColor: C.gold },
   small: { fontFamily: F.text, fontSize: 13, color: C.inkSoft, lineHeight: 18 },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   boot: { width: '31%', flexGrow: 1, backgroundColor: '#fff', borderRadius: 14, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, alignItems: 'center', paddingVertical: 8, paddingHorizontal: 4, gap: 2 },

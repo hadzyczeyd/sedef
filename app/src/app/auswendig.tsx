@@ -122,7 +122,7 @@ function MemoScreen({ campId }: { campId: string | null }) {
       );
 
   return (
-    <Screen header={header} footer={footer} tint={color.soft} etappe={camp?.level} scrollKey={`${i}-${stage}`}>
+    <Screen reading header={header} footer={footer} scrollKey={`${i}-${stage}`}>
       <Label>📌 {tr('Memorise')} · {i + 1} / {items.length}</Label>
       <Text style={[s.stage, { color: color.dark }]}>{stage + 1}. {tr(STAGES[stage])}</Text>
       <Body style={{ color: C.inkSoft }}>

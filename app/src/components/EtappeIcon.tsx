@@ -132,7 +132,22 @@ function Glyph({ symbol, fg, bg }: { symbol: EtappeSymbol; fg: string; bg: strin
           <Path d="M24,80 L34,80 M66,80 L76,80" {...line} strokeWidth={4} />
         </G>
       );
-    case 'edelweiss': // naučena riječ: runolist
+    case 'mushaf': // naučena riječ: otvoreni mushaf na rahli (bosanska verzija umjesto runolista)
+      return (
+        <G>
+          {/* dvije stranice */}
+          <Path d="M50,34 C42,28 30,27 20,30 L20,62 C30,59 42,60 50,66 Z" fill={fg} />
+          <Path d="M50,34 C58,28 70,27 80,30 L80,62 C70,59 58,60 50,66 Z" fill={fg} />
+          {/* redovi teksta (svijetli) */}
+          <Path d="M26,38 C33,36 40,37 45,40 M26,45 C33,43 40,44 45,47 M26,52 C33,50 40,51 45,54 M55,40 C60,37 67,36 74,38 M55,47 C60,44 67,43 74,45 M55,54 C60,51 67,50 74,52"
+            stroke={bg} strokeWidth={2.2} strokeLinecap="round" fill="none" />
+          {/* rahla (prekrštene daske) */}
+          <Path d="M30,62 L68,84 M70,62 L32,84" {...line} strokeWidth={6} />
+          {/* zlatni ukras na hrptu */}
+          <Circle cx={50} cy={30} r={3.4} fill="#E3BE6A" />
+        </G>
+      );
+    case 'edelweiss': // runolist (njemačka verzija)
       return (
         <G>
           <Path d="M50,62 L50,86" {...line} strokeWidth={4} />

@@ -36,12 +36,12 @@ export function Kiosk({ camp }: { camp: string }) {
           const isBought = bought.includes(it.id);
           return (
             <Pressable key={it.id} disabled={!afford || isBought} onPress={() => take([it])} accessibilityRole="button"
-              accessibilityLabel={`${it.name}, ${it.price}`}
+              accessibilityLabel={`${it.name}, ${it.price} KM`}
               style={({ pressed }) => [s.item, !afford && !isBought && s.itemOff, isBought && s.itemOn, pressed && { transform: [{ translateY: 2 }] }]}>
               <Text style={s.emoji}>{it.emoji}</Text>
               <Text style={s.name} maxFontSizeMultiplier={1.2}>{it.name}</Text>
               {isBought ? <Ionicons name="checkmark-circle" size={20} color={C.ok} /> : (
-                <View style={s.price}><Pearl size={13} pale={!afford} /><Text style={[s.priceN, !afford && { color: C.inkSoft }]}>{it.price}</Text></View>
+                <View style={s.price}><Pearl size={13} pale={!afford} /><Text style={[s.priceN, !afford && { color: C.inkSoft }]}>{it.price} KM</Text></View>
               )}
             </Pressable>
           );
@@ -53,7 +53,8 @@ export function Kiosk({ camp }: { camp: string }) {
 }
 
 const s = StyleSheet.create({
-  box: { backgroundColor: '#FFF7EA', borderRadius: 18, padding: 12, gap: 8, borderWidth: 2, borderColor: '#F1DDB8' },
+  // pješčana kartica odmorišta (#EFE6D5)
+  box: { backgroundColor: '#EFE6D5', borderRadius: 18, padding: 12, gap: 8, borderWidth: 2, borderColor: '#DCC9A3' },
   head: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   title: { fontFamily: F.bold, fontSize: 17, color: C.ink },
   balance: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: '#fff', borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4 },

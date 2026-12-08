@@ -8,8 +8,8 @@ import { ArabicText } from '@/components/ArabicText';
 import { PearlRain } from '@/components/PearlRain';
 import { DonateReminder } from '@/components/Donate';
 import { BootIcon, HikeBadge } from '@/components/EtappeIcon';
-import { Burst } from '@/components/Exercises';
 import { Kiosk } from '@/components/Kiosk';
+import { StationArt } from '@/components/StationArt';
 import { ReviewSession } from '@/components/ReviewSession';
 import { Screen } from '@/components/Screen';
 import { Body, Btn } from '@/components/ui';
@@ -20,7 +20,7 @@ import { tr } from '@/lib/i18n';
 import { memoItems } from '@/lib/memo';
 import { go, goBack, goReplace } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
-import { GEMS, bootName, prizeBoots, stationOf } from '@/lib/rewards';
+import { GEMS, bootName, prizeBoots, regionOf, stationOf } from '@/lib/rewards';
 import { campPairs } from '@/lib/quiz';
 import { C, F, etappeOf, levelColor, restOfCamp } from '@/theme';
 
@@ -74,17 +74,20 @@ function CampScreen({ id }: { id: string }) {
     // redni brojevi koraka (izračunati unaprijed — React Compiler ne garantuje redoslijed izraza u JSX-u)
     const stepReview = food ? 2 : 1;
     return (
-      <Screen tint={color.soft} etappe={camp.level}
+      <Screen
         header={(
           <Pressable onPress={goBack} accessibilityRole="button" accessibilityLabel={tr('Close')} hitSlop={12} style={s.close}>
             <Ionicons name="close" size={28} color={C.inkSoft} />
           </Pressable>
         )}
         footer={<Btn title={`🔁 ${tr('Review words')}`} color={color} onPress={() => setPhase('review')} />}>
-        <Burst symbol={rest.symbol} color={color.main} size={72} />
-        {/* dolazak: vrsta stanice i njeno mjesto (ruta.csv) — nagrada i poruka dolaze na kraju, poslije ponavljanja */}
-        <Text style={[s.kicker, { color: color.dark }]} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr(rest.done)}</Text>
-        {station ? <Text style={[s.h1, { color: color.main }]} maxFontSizeMultiplier={MAX_FONT_MULT}>{station.place}</Text> : null}
+        {/* dolazak: kartica stanice — mekana ilustracija mjesta s tamnim prelivom 60 %, preko nje vrsta stanice i mjesto (ruta.csv);
+            nagrada i poruka dolaze na kraju, poslije ponavljanja */}
+        <View style={s.stationCard}>
+          <StationArt place={station?.place ?? ''} />
+          <Text style={s.stationKicker} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr(rest.done)} · {regionOf(camp.level)}</Text>
+          {station ? <Text style={s.stationPlace} maxFontSizeMultiplier={MAX_FONT_MULT}>{station.place}</Text> : null}
+        </View>
         {/* kraj regije i finale: odmah ispod naslova (na telefonu se vidi bez skrolanja) */}
         {prize && !p.ownedBoots.includes(prize.id) ? (
           <View style={s.boots}>
@@ -230,8 +233,9 @@ const shareApp = () => {
 const s = StyleSheet.create({
   hamd: { fontFamily: F.medium, fontSize: 14, color: C.inkSoft, marginTop: -4 },
   close: { width: 40, height: 40, alignItems: 'center', justifyContent: 'center' },
-  h1: { fontFamily: F.bold, fontSize: 24, textAlign: 'center', lineHeight: 30 },
-  kicker: { fontFamily: F.bold, fontSize: 15, textAlign: 'center', textTransform: 'uppercase', letterSpacing: 0.6, marginBottom: -8 },
+  stationCard: { minHeight: 150, borderRadius: 22, overflow: 'hidden', justifyContent: 'flex-end', padding: 16, gap: 4, borderWidth: 1.5, borderColor: C.gold },
+  stationKicker: { fontFamily: F.bold, fontSize: 13, color: '#E9D9A8', textTransform: 'uppercase', letterSpacing: 0.6 },
+  stationPlace: { fontFamily: F.bold, fontSize: 23, lineHeight: 29, color: '#FAF6EE' },
   popBack: { flex: 1, backgroundColor: 'rgba(11,42,143,0.45)', alignItems: 'center', justifyContent: 'center', padding: 20 },
   pop: { width: '100%', maxWidth: 440, backgroundColor: '#FFFDF7', borderRadius: 24, padding: 20, gap: 12, borderWidth: 3, borderColor: '#E8B526' },
   popPrize: { fontFamily: F.bold, fontSize: 18, color: '#0B2A8F', textAlign: 'center', lineHeight: 24 },

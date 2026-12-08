@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Platform, StyleSheet, Text, type StyleProp, type TextStyle } from 'react-native';
 
-import { C, F } from '@/theme';
+import { F, PAL } from '@/theme';
 
 /**
  * Arapski tekst s dovoljno prostora iznad i ispod reda.
@@ -47,5 +47,5 @@ export function ArabicText({ size, children, style, center = true, tight }: {
 }
 
 const s = StyleSheet.create({
-  ar: { fontFamily: F.arabic, color: C.ink, writingDirection: 'rtl' },
+  ar: { fontFamily: F.arabic, color: PAL.readInk, writingDirection: 'rtl' },
 });

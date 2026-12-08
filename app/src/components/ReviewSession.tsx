@@ -85,7 +85,7 @@ export function ReviewSession({ items, label, color, tint, etappe, onFinish, don
   }
   const it = items[i];
   return (
-    <Screen header={header} tint={tint} etappe={etappe} scrollKey={i}>
+    <Screen reading header={header} scrollKey={i}>
       <Label>{label} · {i + 1} / {items.length}</Label>
       <ExerciseView key={i} ex={it.ex} scale={scale} onDone={(r) => {
         for (const x of r) for (const k of x.lemmas) answers.current.push({ lemma: k, kind: it.kind, correct: x.correct });

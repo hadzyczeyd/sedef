@@ -14,7 +14,8 @@ import { Avatar } from '@/components/Avatar';
 import { BootIcon, EtappeIcon, SymbolIcon } from '@/components/EtappeIcon';
 import { EtappeMiniSign, EtappeSign, SIGN_H } from '@/components/EtappeSign';
 import { BrandName, Logo } from '@/components/Logo';
-import { HomeBackdrop, LevelScene, Trail } from '@/components/Scenery';
+import { Kilim } from '@/components/Kilim';
+import { LevelScene, Trail } from '@/components/Scenery';
 import { Btn, Chip, ProgressBar } from '@/components/ui';
 import { LESSONS, LEVELS, campById, isCamp, lessonById, levelLemmas, type Level } from '@/content';
 import { MAX_FONT_MULT, fitLine, shown } from '@/lib/fit';
@@ -23,8 +24,7 @@ import { go } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
 import { Pearl } from '@/components/Pearl';
 import { bootName, prizeBoots, regionOf } from '@/lib/rewards';
-import { BRAND } from '@/components/Logo';
-import { C, F, etappeOf, groundOf, journeyLabel, levelColor, restOf, restOfCamp, stageJourneyLabel, type EtappeSymbol, type LevelColor } from '@/theme';
+import { C, F, NERETVA_REGION, PAL, etappeOf, groundOf, journeyLabel, levelColor, regionIdx, restOf, restOfCamp, stageJourneyLabel, type EtappeSymbol, type LevelColor } from '@/theme';
 
 // Staza: svaki čvor ima red fiksne visine; pomak lijevo-desno daje vijugavu stazu.
 const OFFSETS = [0, 56, 88, 56, 0, -56, -88, -56];
@@ -55,10 +55,8 @@ export default function Home() {
   const onScroll = useAnimatedScrollHandler((e) => { scrollY.set(e.contentOffset.y); });
   const [headerH, setHeaderH] = useState(0);
 
-  // Lekcija se otvara odmah; "trenutnu lekciju" upisuje sam ekran lekcije (bez osvježavanja staze prije prelaza).
-  const open = goItem;
+  // Lekcija se otvara odmah (goItem); "trenutnu lekciju" upisuje sam ekran lekcije (bez osvježavanja staze prije prelaza).
   const currentLevel = LEVELS.find((lv) => ITEMS[lv.n - 1].includes(p.nextLesson ?? '')) ?? LEVELS[LEVELS.length - 1];
-  const sky = levelColor(currentLevel.n);
   const contentW = Math.min(vw, 560) - 32;
 
   // Automatski skrol do sljedeće lekcije (jednom, kad je poznata visina zaglavlja).
@@ -74,25 +72,22 @@ export default function Home() {
 
   return (
     <SafeAreaView style={s.safe} edges={['top']}>
-      <LinearGradient colors={[sky.sky, C.bg, '#FFFFFF']} locations={[0, 0.5, 1]} style={StyleSheet.absoluteFill} />
-      <HomeBackdrop scrollY={scrollY} color={sky} width={vw} height={vh} />
-
-      {/* Gornja traka: profil, niz dana, dragulji, dnevni cilj */}
+      {/* Gornja traka (smaragd sa zlatom): profil, ime, etapa, biseri */}
       <View style={s.topBar}>
         <Pressable onPress={() => go('/profil')} accessibilityRole="button" accessibilityLabel={tr('Open profile')} hitSlop={6}
           style={({ pressed }) => ({ transform: [{ scale: pressed ? 0.94 : 1 }] })}>
-          {p.profile && <Avatar icon={p.profile.avatar} color={p.profile.color} size={42} ring="#fff" />}
+          {p.profile && <Avatar icon={p.profile.avatar} color={p.profile.color} size={42} ring={PAL.goldBright} />}
         </Pressable>
         <View style={{ flex: 1, gap: 4 }}>
           <View style={s.brandRow}>
             <View style={s.logoBadge}><Logo size={44} /></View>
-            <BrandName size={20} />
+            <BrandName size={20} light />
           </View>
           <View style={s.chips}>
             {/* mala tabla etape = trenutna etapa (1–20) */}
             <EtappeMiniSign n={currentLevel.n} label={tr('Level {n}', { n: currentLevel.n })} />
             <Pressable onPress={() => go('/regeln')} accessibilityRole="button" accessibilityLabel={tr('{n} gems, open shop', { n: p.gems })}>
-              <Chip glyph={<Pearl size={18} />} text={p.gems} color={BRAND.navy} bg="#EEF1FA" />
+              <Chip glyph={<Pearl size={18} />} text={p.gems} color={PAL.goldBright} bg={PAL.emeraldDeep} />
             </Pressable>
           </View>
         </View>
@@ -102,6 +97,9 @@ export default function Home() {
         </Pressable>
       </View>
 
+      <View style={{ flex: 1 }}>
+      {/* mapa putovanja: topli papir starinske karte (regije se boje tek kad se do njih stigne) */}
+      <LinearGradient colors={[C.bg, '#F3EAD6']} style={StyleSheet.absoluteFill} />
       <Animated.FlatList
         ref={list}
         data={LEVELS}
@@ -130,15 +128,21 @@ export default function Home() {
             ) : null}
           </View>
         }
-        renderItem={({ item: lv, index }) => (
+        renderItem={({ item: lv, index }) => {
+          // mapa: boja regije ove etape prelazi u boju sljedeće; neotključane etape su neobojen papir
+          const open = (n: number) => n <= LEVELS.length && ITEMS[n - 1].some((id) => p.completed.includes(id) || id === p.nextLesson);
+          const g0 = groundOf(lv.n, open(lv.n)); const g1 = groundOf(Math.min(lv.n + 1, LEVELS.length), open(lv.n + 1) || (lv.n === LEVELS.length && open(lv.n)));
+          return (
           <View style={[s.inner, { height: levelHeight(lv), paddingBottom: SEP }]}>
-            {/* pozadina staze prati predio: boja tla ove etape prelazi u boju sljedeće, od starta do cilja */}
-            <LinearGradient colors={lv.n === 1 ? [`${groundOf(1)}00`, groundOf(1), groundOf(2)] : [groundOf(lv.n), groundOf(lv.n + 1)]}
+            <LinearGradient colors={lv.n === 1 ? [`${g0}00`, g0, g1] : [g0, g1]}
               locations={lv.n === 1 ? [0, 60 / levelHeight(lv), 1] : undefined} style={s.band} pointerEvents="none" />
+            {/* Hercegovina: tirkizna linija Neretve uz rub mape */}
+            {regionIdx(lv.n) === NERETVA_REGION ? <Neretva width={contentW + 32} height={levelHeight(lv)} seed={lv.n} faded={!open(lv.n)} /> : null}
             <LevelSection level={lv} width={contentW} vh={vh} scrollY={scrollY} baseY={PAD + headerH + OFFSETS_Y[index]}
-              completed={p.completed} next={p.nextLesson} stars={p.stars} boots={p.bootsOf(lv.n)} onOpen={open} />
+              completed={p.completed} next={p.nextLesson} stars={p.stars} boots={p.bootsOf(lv.n)} onOpen={goItem} />
           </View>
-        )}
+          );
+        }}
         ListFooterComponent={
         <View style={s.inner}>
           <LinearGradient colors={[groundOf(LEVELS.length), `${groundOf(LEVELS.length)}00`]} style={s.band} pointerEvents="none" />
@@ -155,7 +159,24 @@ export default function Home() {
         </View>
         }
       />
+      </View>
     </SafeAreaView>
+  );
+}
+
+/** Neretva na mapi Hercegovine: tirkizna vijugava linija uz desni rub (iza staze). */
+function Neretva({ width, height, seed, faded }: { width: number; height: number; seed: number; faded: boolean }) {
+  const x0 = width - 16;
+  let d = `M${x0},0`;
+  for (let y = 0, i = seed; y < height; y += 120, i++) {
+    const dx = i % 2 ? 9 : -9;
+    d += ` C${x0 + dx},${y + 40} ${x0 - dx},${y + 80} ${x0},${y + 120}`;
+  }
+  return (
+    <Svg width={width} height={height} style={s.band} pointerEvents="none">
+      <Path d={d} stroke="#2BAFA5" strokeWidth={7} strokeLinecap="round" fill="none" opacity={faded ? 0.25 : 0.6} />
+      <Path d={d} stroke="#BFEDE7" strokeWidth={2} strokeLinecap="round" fill="none" opacity={faded ? 0.2 : 0.7} />
+    </Svg>
   );
 }
 
@@ -167,7 +188,6 @@ function goItem(id: string) {
 /** Kartica "gdje sam sada": nivo, napredak u nivou i veliko dugme. */
 function CurrentLevelCard({ level }: { level: Level }) {
   const p = useProgress();
-  const color = levelColor(level.n);
   const lemmas = levelLemmas(level);
   const learned = lemmas.filter((k) => p.lemmas[k]).length;
   const next = p.nextLesson;
@@ -181,11 +201,11 @@ function CurrentLevelCard({ level }: { level: Level }) {
   const titleSize = Math.min(...LEVELS.map((lv) => fitLine(lv.name, nameW, 26 * mult, true))) / mult;
   return (
     <View style={s.levelCard}>
-      <LinearGradient colors={[color.main, color.dark]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
-      <Svg width="100%" height={90} style={s.cardMountains} pointerEvents="none">
-        <Path d="M0,90 L60,40 L95,62 L150,18 L205,58 L250,34 L320,80 L360,52 L420,90 Z" fill="rgba(255,255,255,0.10)" />
-        <Path d="M140,30 L150,18 L160,30 L153,27 L150,32 Z" fill="rgba(255,255,255,0.45)" />
-      </Svg>
+      {/* smaragd sa zlatom; dolje zlatna traka ćilima */}
+      <LinearGradient colors={[PAL.emeraldHi, PAL.emerald, PAL.emeraldDeep]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
+      <View style={s.cardKilim} pointerEvents="none">
+        <Kilim width={width} opacity={0.32} colors={[PAL.goldBright, PAL.emeraldDeep, PAL.goldBright]} flip />
+      </View>
       {/* početak: Bismillah — broj etape već stoji gore u zaglavlju i na tabli staze */}
       {/* ista veličina kao pohvala u lekciji (Al-hamdu lillah, Ma sha’ Allah …) */}
       <View style={s.bismillahRow} accessible accessibilityLabel="Bismillāhi">
@@ -200,7 +220,7 @@ function CurrentLevelCard({ level }: { level: Level }) {
         {/* naziv etape: ista veličina u svih 20 etapa (koliko stane najduži naziv), uvijek cijela riječ u jednom redu */}
         <Text style={[s.levelTitle, { fontSize: titleSize, flex: 1 }]} numberOfLines={1} maxFontSizeMultiplier={MAX_FONT_MULT}>{level.name}</Text>
       </View>
-      <ProgressBar value={lemmas.length ? learned / lemmas.length : 0} color="#fff" track="rgba(255,255,255,0.28)" />
+      <ProgressBar value={lemmas.length ? learned / lemmas.length : 0} color={PAL.goldBright} track="rgba(255,255,255,0.22)" />
       {/* riječi u etapi, pa pređeni put kroz Bosnu („650 od 1.050 riječi · 62 % puta“) */}
       <Text style={s.levelMeta} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('{a} of {b} words in this level', { a: learned, b: lemmas.length })}</Text>
       <View style={s.altitude}>
@@ -209,7 +229,7 @@ function CurrentLevelCard({ level }: { level: Level }) {
       </View>
       {next && (
         <Btn big title={nextRest ? tr('Take a break') : started ? tr('Continue learning') : tr('Start learning')} icon="play" symbol={nextRest?.symbol}
-          color={{ main: '#FFFFFF', dark: 'rgba(255,255,255,0.35)', fg: color.dark }} style={{ marginTop: 4 }}
+          color={{ main: PAL.goldBright, dark: '#9C7E1E', fg: PAL.emeraldDeep }} style={{ marginTop: 4, marginBottom: 10 }}
           onPress={() => goItem(next)} />
       )}
     </View>
@@ -365,10 +385,11 @@ const s = StyleSheet.create({
   bootsGlow: { backgroundColor: C.goldSoft },
   bootsTitle: { fontFamily: F.bold, fontSize: 15, color: C.ink },
   bootsText: { fontFamily: F.text, fontSize: 13, color: C.inkSoft, lineHeight: 18, marginTop: 2 },
-  safe: { flex: 1, backgroundColor: C.bg },
+  // gore (ispod statusne trake) smaragd kao gornja traka
+  safe: { flex: 1, backgroundColor: PAL.emerald },
   topBar: {
     paddingHorizontal: 16, paddingTop: 6, paddingBottom: 10, gap: 12, flexDirection: 'row', alignItems: 'center',
-    borderBottomWidth: 1, borderBottomColor: 'rgba(255,255,255,0.9)', backgroundColor: 'rgba(255,255,255,0.6)',
+    borderBottomWidth: 2, borderBottomColor: PAL.goldBright, backgroundColor: PAL.emerald,
   },
   brandRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   // originalni logo ima bijelu pozadinu: mala bijela pločica, da se ne vidi ivica slike
@@ -383,9 +404,10 @@ const s = StyleSheet.create({
   // bez tamne donje ivice: meka sjenka u boji nivoa
   levelCard: {
     borderRadius: 24, padding: 18, gap: 10, overflow: 'hidden', marginBottom: 4,
-    boxShadow: '0 6px 18px rgba(15, 34, 54, 0.22)', borderCurve: 'continuous',
+    borderWidth: 1.5, borderColor: PAL.goldBright,
+    boxShadow: '0 6px 18px rgba(13, 58, 43, 0.28)', borderCurve: 'continuous',
   },
-  cardMountains: { position: 'absolute', left: 0, right: 0, bottom: 0 },
+  cardKilim: { position: 'absolute', left: 0, right: 0, bottom: 0 },
   levelCardHead: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   levelKicker: { fontFamily: F.bold, fontSize: 16, color: 'rgba(255,255,255,0.9)' },
   bismillahRow: { alignItems: 'center', marginTop: -6, marginBottom: -12 },

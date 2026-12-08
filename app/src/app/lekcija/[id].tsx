@@ -208,10 +208,10 @@ function LessonScreen({ id }: { id: string }) {
             })}
           </Card>
         </Animated.View>
-        {/* sažetak: runolist (Edelweiss) + arapska pohvala + koliko riječi Kur'ana sada prepoznaješ */}
+        {/* sažetak: mushaf + arapska pohvala + koliko riječi Kur'ana sada prepoznaješ */}
         <Animated.View entering={FadeInDown.delay(250)} style={{ gap: 4, alignItems: 'center' }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-            <Burst symbol="edelweiss" color={color.main} size={48} />
+            <Burst symbol="mushaf" color={color.main} size={48} />
             <ArabicText size={26} tight style={{ color: color.dark, flexShrink: 1 }}>{praise}</ArabicText>
           </View>
           <Text style={s.known} maxFontSizeMultiplier={MAX_FONT_MULT}>
@@ -250,7 +250,7 @@ function LessonScreen({ id }: { id: string }) {
   }
 
   // svaki novi korak i svaka nova vježba počinje od vrha ekrana
-  return <Screen header={header} footer={footer} tint={color.soft} etappe={lesson.level} scrollKey={`${step}-${exIdx}`}>{body}</Screen>;
+  return <Screen reading header={header} footer={footer} scrollKey={`${step}-${exIdx}`}>{body}</Screen>;
 }
 
 
