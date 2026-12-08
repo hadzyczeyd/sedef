@@ -23,9 +23,9 @@ export function Loading({ hide, onDone }: { hide: boolean; onDone: () => void })
   return (
     <Animated.View style={[StyleSheet.absoluteFill, s.wrap, { opacity: fade }]} pointerEvents={hide ? 'none' : 'auto'}>
       <Image source={SPLASH} style={{ width: SPLASH_W, height: SPLASH_W }} resizeMode="contain"
-        accessibilityLabel={`QuranALP – ${tr('Discover the most frequent words of the Qur’an in the context of the verses').replace('\n', ' ')}`} />
+        accessibilityLabel={`Riječ po riječ kroz Kuran – ${tr('Discover the most frequent words of the Qur’an in the context of the verses').replace('\n', ' ')}`} />
       {/* tačke ispod slike, a slika ostaje tačno u sredini kao na splash ekranu */}
-      <View style={[s.dots, { top: '50%', marginTop: SPLASH_W * 0.37 }]}>{[0, 1, 2].map((i) => <Dot key={i} i={i} />)}</View>
+      <View style={[s.dots, { top: '50%', marginTop: SPLASH_W * 0.5 }]}>{[0, 1, 2].map((i) => <Dot key={i} i={i} />)}</View>
     </Animated.View>
   );
 }
@@ -53,5 +53,6 @@ function Dot({ i }: { i: number }) {
 const s = StyleSheet.create({
   wrap: { alignItems: 'center', justifyContent: 'center', zIndex: 100, backgroundColor: '#FFFFFF' },
   dots: { position: 'absolute', flexDirection: 'row', gap: 8, height: 24, alignItems: 'flex-end' },
-  dot: { width: 10, height: 10, borderRadius: 5, backgroundColor: BRAND.green },
+  // tri bisera
+  dot: { width: 12, height: 12, borderRadius: 6, backgroundColor: BRAND.pearl, borderWidth: 1.5, borderColor: BRAND.navy },
 });

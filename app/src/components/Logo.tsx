@@ -3,37 +3,37 @@ import { Image, StyleSheet, Text } from 'react-native';
 import { F } from '@/theme';
 
 /**
- * Logo QuranALP — ORIGINALNA slika korisnika (assets/images/logo-original.png), bez izmjena,
- * samo izrezana (content/icon.mjs): `logo-mark.png` = znak, `logo-lockup.png` = znak + natpis.
- * Boje iz logotipa se koriste za natpise u aplikaciji.
+ * Logo „Riječ po riječ kroz Kuran“ — korisnikova slika (karta BiH s biserima), bez izmjena crteža;
+ * `content/bs/icon-bs.mjs` ukloni bijelu pozadinu: `logo-mark.png` = karta bez teksta, `logo-lockup.png` = s tekstom „KURAN riječ po riječ“.
+ * Boje iz logotipa se koriste za natpise.
  */
-export const BRAND = { green: '#0F4A24', gold: '#B98A26', teal: '#5E8C86', path: '#F3D99B' };
+export const BRAND = { navy: '#0B2A8F', gold: '#E8B526', pearl: '#F4F2EE' };
 
 const MARK = require('../../assets/images/logo-mark.png');
 const LOCKUP = require('../../assets/images/logo-lockup.png');
 
-/** Samo znak (planine, staza, knjiga); `size` = širina. */
+/** Samo karta s biserima (bez teksta); `size` = širina (slika je kvadratna). */
 export function Logo({ size = 120 }: { size?: number }) {
-  return <Image source={MARK} style={{ width: size, height: size * (500 / 1056) }} resizeMode="contain" accessibilityIgnoresInvertColors />;
+  return <Image source={MARK} style={{ width: size, height: size }} resizeMode="contain" accessibilityIgnoresInvertColors />;
 }
 
-/** Ime aplikacije tekstom, u bojama logotipa: „Quran“ tamnozeleno, „ALP“ zlatno. */
+/** Ime aplikacije tekstom, u bojama logotipa: „Kuran“ tamnoplavo, „riječ po riječ“ zlatno. */
 export function BrandName({ size = 30, style }: { size?: number; style?: object }) {
   return (
     <Text style={[s.name, { fontSize: size }, style]} accessibilityRole="header" numberOfLines={1}>
-      Quran<Text style={{ color: BRAND.gold }}>ALP</Text>
+      Kuran <Text style={{ color: BRAND.gold }}>riječ po riječ</Text>
     </Text>
   );
 }
 
-/** Cijeli originalni logo (znak + natpis QuranALP); `size` = širina. */
+/** Cijeli logo (karta + „KURAN riječ po riječ“); `size` = širina. */
 export function BrandLockup({ size = 200 }: { size?: number }) {
   return (
-    <Image source={LOCKUP} style={{ width: size, height: size * (726 / 1056) }} resizeMode="contain"
-      accessibilityRole="image" accessibilityLabel="QuranALP" accessibilityIgnoresInvertColors />
+    <Image source={LOCKUP} style={{ width: size, height: size }} resizeMode="contain"
+      accessibilityRole="image" accessibilityLabel="Riječ po riječ kroz Kuran" accessibilityIgnoresInvertColors />
   );
 }
 
 const s = StyleSheet.create({
-  name: { fontFamily: F.bold, color: BRAND.green, letterSpacing: 0.2 },
+  name: { fontFamily: F.bold, color: BRAND.navy, letterSpacing: 0.2 },
 });
