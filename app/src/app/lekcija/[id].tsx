@@ -154,7 +154,7 @@ function LessonScreen({ id }: { id: string }) {
             </> : null}
           </View>
         </View>
-        {/* riječ i ajeti na jednom ekranu — nalog „Tippe das Wort …“ stoji samo na zelenom dugmetu dolje */}
+        {/* riječ i ajeti na jednom ekranu — nalog „Dodirni riječ …“ stoji samo na zelenom dugmetu dolje */}
         {/* 📌 se ne objašnjava u svakoj lekciji: dovoljan je znak kod ajeta (objašnjenje: Info i „Gespeicherte Verse“) */}
         {contextExamples.map((e, i) => (
           <ContextCard key={e.ref} example={e} index={i} color={color} scale={scale} known={knownBefore} lemma={lesson.lemma}
@@ -186,7 +186,7 @@ function LessonScreen({ id }: { id: string }) {
     body = (
       <View style={{ gap: 12 }}>
         {/* redoslijed (želja autorice): 1. naučena riječ i njena značenja u ajetima (gore),
-            2. pohvala i sažetak (koliko riječi naučeno, % Qur'ana), 3. Fähnchen = Bergkristalle.
+            2. pohvala i sažetak (koliko riječi naučeno, % Qur'ana), 3. osvojeni biseri (1–3).
             I zadnja riječ etape završava ovako: „Etappe geschafft“ dolazi tek na odmorištu, POSLIJE ponavljanja cijele etape. */}
         <Animated.View entering={FadeInDown.delay(150)}>
           {/* kompaktno: značenje sitnije, manji razmaci (manje skrolanja) */}

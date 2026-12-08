@@ -12,7 +12,7 @@ import { goBack } from '@/lib/nav';
 import { C, F } from '@/theme';
 
 /**
- * „Wertschätzung zeigen“: freiwillige Projektunterstützung über Google Play, jeder Betrag mit einem kleinen, lustigen Satz
+ * „Pokaži zahvalnost“: dobrovoljna podrška projektu preko Google Playa, svaki iznos s kratkom, veselom rečenicom
  * (1, 10, 25 € · „Anderer Betrag“: 50, 100 €). Schaltet nichts frei, keine Zakat/Sadaqa.
  * Google Play erlaubt keinen frei eingegebenen Betrag.
  */
@@ -60,7 +60,7 @@ export default function Donate() {
 const s = StyleSheet.create({
   head: { alignItems: 'center', gap: 6, marginTop: 8 },
   h1: { fontFamily: F.bold, fontSize: 26, color: C.ink, textAlign: 'center' },
-  // eine Zeile pro Betrag: links der Betrag, rechts der lustige Satz
+  // jedan red po iznosu: lijevo iznos, desno vesela rečenica
   amount: { flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 62, borderRadius: 16, borderWidth: 2, borderBottomWidth: 4, borderColor: C.pri, backgroundColor: C.card, paddingHorizontal: 16, paddingVertical: 10 },
   amountOff: { borderColor: C.line },
   amountText: { fontFamily: F.bold, fontSize: 22, color: C.pri, minWidth: 70 },

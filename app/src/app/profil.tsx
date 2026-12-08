@@ -15,7 +15,7 @@ import { useProgress } from '@/lib/progress';
 import { kioskItem } from '@/lib/rewards';
 import { C, F, PAL, fmtNum, monthYearSince } from '@/theme';
 
-/** Profil: jednostavne brojke, Textgröße, meni, Meine Erfrischungen (kiosk) i Wanderabzeichen (etape). */
+/** Profil: jednostavne brojke, veličina teksta, meni, Moje bisage (kiosk) i značke etapa. */
 export default function ProfileScreen() {
   const p = useProgress();
   const { width, fontScale } = useWindowDimensions();
@@ -71,7 +71,7 @@ export default function ProfileScreen() {
         {menu.map(([icon, title, href], i, all) => (
           <Pressable key={href} onPress={() => go(href)} accessibilityRole="button"
             style={({ pressed }) => [s.menuRow, i < all.length - 1 && s.menuLine, pressed && { opacity: 0.6 }]}>
-            {/* Meine Wanderschuhe: cipela iz aplikacije u boji koju učenik nosi */}
+            {/* Moja sehara: obuća koju učenik nosi */}
             {href === '/trgovina' ? <BootIcon size={22} color={p.boots} /> : <Ionicons name={icon} size={20} color={C.pri} />}
             <Text style={[s.menuText, { fontSize: menuSize }]} numberOfLines={1} maxFontSizeMultiplier={MAX_FONT_MULT}>{title}</Text>
             <Ionicons name="chevron-forward" size={18} color={C.inkSoft} />
@@ -94,7 +94,7 @@ export default function ProfileScreen() {
         ) : <Text style={s.note}>{tr('Still empty – at the rest stops you can treat yourself with pearls.')}</Text>}
       </Card>
 
-      {/* Wanderabzeichen: jedna značka po etapi */}
+      {/* značke etapa: jedna po etapi (znamenitost cilja) */}
       <Card style={{ gap: 8, padding: 12 }}>
         <Label>{tr('Hiking badges')} · {stagesDone.length} / {LEVELS.length}</Label>
         <View style={s.badges}>

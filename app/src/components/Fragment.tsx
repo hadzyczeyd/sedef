@@ -11,7 +11,7 @@ export type WordMark = 'active' | 'focus' | 'correct' | 'wrong' | 'known' | 'pla
 
 /**
  * Arabic verse, word by word. A word is always one unit (never split) and is tapped as a whole.
- * Right-to-left: row-reverse + wrap. `glosses` shows the German meaning under those words (only the target word has one);
+ * Right-to-left: row-reverse + wrap. `glosses` prikazuje bosansko značenje ispod tih riječi (ima ga samo ciljna riječ);
  * `blank` hides one word (fill-in-the-blank exercise).
  */
 export function ArabicLine({ words, marks = {}, onPress, scale = 1, blank, blankFill, glosses, glossOf = (w) => w.gloss }: {
@@ -44,9 +44,9 @@ export function ArabicLine({ words, marks = {}, onPress, scale = 1, blank, blank
             accessibilityLabel={w.ar}
             style={({ pressed }) => [s.word, m && s[m], pressed && { opacity: 0.7, transform: [{ scale: 0.97 }] }]}>
             <ArabicText size={size} tight>{w.ar}</ArabicText>
-            {/* njemački paket ima značenje samo za ciljnu riječ; ostale riječi se samo čuju */}
+            {/* značenje ima samo ciljna riječ; ostale riječi se samo čuju */}
             {glosses?.has(w.loc) && glossOf(w) ? (() => {
-              // nikad usred riječi („Diejen|igen“): pločica najviše ~3 arapske riječi široka; ako najduža njemačka riječ
+              // nikad usred riječi („pokorav|aju“): pločica najviše ~3 arapske riječi široka; ako najduža bosanska riječ
               // ni tada ne stane, slova se smanje (riječ je ionako i dolje u prijevodu ajeta). +14 px rezerve za Android.
               const g = glossOf(w);
               const mult = shown(1, fontScale);
@@ -82,7 +82,7 @@ export function findWhole(ctx: string, target: string, occ = 1): number {
 
 /**
  * Rečenica podijeljena na dijelove: `on` = dio značenja ciljne riječi. Značenje može imati više dijelova odvojenih
- * s „ … “ (npr. „erklärten … für Lüge“ u „Und sie erklärten Unsere Zeichen gänzlich für Lüge.“): prvi dio je
+ * s „ … “ (npr. „smatrali … lažnim“ u „I smatrali su Naše znakove lažnim.“): prvi dio je
  * `occ`-to pojavljivanje, svaki sljedeći prvo pojavljivanje iza prethodnog. null ako se neki dio ne nađe.
  */
 export function targetSegments(ctx: string, target: string | undefined, occ = 1): { t: string; on: boolean }[] | null {

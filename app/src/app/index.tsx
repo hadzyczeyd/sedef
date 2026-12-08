@@ -25,7 +25,7 @@ import { go } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
 import { Pearl } from '@/components/Pearl';
 import { bootName, prizeBoots, regionOf } from '@/lib/rewards';
-import { C, F, NERETVA_REGION, NIGHT, PAL, etappeOf, groundOf, journeyLabel, levelColor, regionIdx, restOf, restOfCamp, stageJourneyLabel, type EtappeSymbol, type LevelColor } from '@/theme';
+import { C, F, NERETVA_REGION, NIGHT, PAL, groundOf, journeyLabel, levelColor, regionIdx, restOf, restOfCamp, stageJourneyLabel, type EtappeSymbol, type LevelColor } from '@/theme';
 
 // Staza: svaki čvor ima red fiksne visine; pomak lijevo-desno daje vijugavu stazu.
 const OFFSETS = [0, 56, 88, 56, 0, -56, -88, -56];
@@ -35,7 +35,7 @@ const PAD = 16; // gornji padding sadržaja skrola
 
 // Visina jednog nivoa u listi je poznata unaprijed (scena + razmak + redovi + razmak do sljedećeg),
 // pa lista može iscrtavati samo nivoe blizu ekrana — telefon tako ne crta svih 20 scena i ~1.070 čvorova odjednom.
-// alpska scena (njemačka verzija) uklonjena 8.12.2026.: etapa počinje odmah tablom na mapi
+// etapa počinje odmah tablom na mapi (bez ilustracije iznad)
 const SCENE = 0;
 const SIGN_GAP = 10; // razmak iznad table
 const GAP = 44; // razmak da oznaka "START" ne dira tablu
@@ -243,7 +243,7 @@ function CurrentLevelCard({ level }: { level: Level }) {
 }
 
 /**
- * Poslije etape 5/10/15/20 (nova etapa još nije počela): treptava kartica „Neue Wanderschuhe gewonnen: Lila!“
+ * Poslije etape 5/10/15/20 (nova etapa još nije počela): treptava kartica s novom obućom
  * → Ausrüstung. Nestane kad se obuku ili čim etapa počne.
  */
 function BootsReminder({ level }: { level: Level }) {
@@ -277,7 +277,7 @@ function BootsReminder({ level }: { level: Level }) {
 const LevelSection = memo(function LevelSection({ level, width, completed, next, boots, onOpen }: {
   level: Level; width: number; vh: number; scrollY: SharedValue<number>; baseY: number;
   completed: string[]; next: string | null;
-  /** boja Wanderschuhe (Ausrüstung) */
+  /** obuća koju učenik nosi (id iz lib/rewards BOOTS) */
   boots: string;
   onOpen: (id: string) => void;
 }) {
@@ -297,8 +297,7 @@ const LevelSection = memo(function LevelSection({ level, width, completed, next,
           a11y={`${tr('Level {n}', { n: level.n })} · ${level.name}. ${level.subtitle}. ${stageJourneyLabel(level.n)}${ribbon ? `. ${ribbon}` : ''}${unlocked ? '' : `, ${tr('locked')}`}`} />
       </View>
       <View style={{ height: items.length * ROW, marginTop: GAP }}>
-        <Trail xs={xs} row={ROW} cy={CY} width={width} doneUpTo={Math.max(lastDone + 1, currentIdx)} color={color}
-          land={etappeOf(level.n).land} unlocked={unlocked} />
+        <Trail xs={xs} row={ROW} cy={CY} width={width} doneUpTo={Math.max(lastDone + 1, currentIdx)} color={color} unlocked={unlocked} />
         {items.map((id, i) => {
           const camp = campById(id);
           const rest = camp ? restOf(level.n, i === items.length - 1) : null;
@@ -339,7 +338,7 @@ function PathNode({ title, a11y, restSymbol, camp, color, ground, done, current,
   title: string; a11y?: string; restSymbol?: EtappeSymbol; camp: boolean; color: LevelColor; done: boolean; current: boolean; tagLeft: boolean;
   /** boje predjela regije s mape putovanja (BihMap) */
   ground: [string, string];
-  /** oznaka „START“ iznad trenutnog čvora (ne na prvom čvoru — tamo je već Start-Tafel; ni na Gipfelu — tamo je cilj) */
+  /** oznaka „START“ iznad trenutnog čvora (ne na prvom čvoru — tamo je već tabla START; ni na posljednjoj stanici — tamo je cilj) */
   startTip: boolean; boots: string; onPress: () => void;
 }) {
   const reachable = done || current;

@@ -102,7 +102,7 @@ export interface ReviewItem { ex: Exercise; kind: 'choice' | 'recognize' }
 export function reviewItems(keys: string[], max: number, opts: { match?: boolean } = {}): ReviewItem[] {
   const chosen = keys.filter((k) => LEMMA_CONTEXT[k]).slice(0, max);
   const out: ReviewItem[] = [];
-  // „Finde die Paare“ na početku ponavljanja (odmorište ima svoje parove: campPairs)
+  // „Spoji parove“ na početku ponavljanja (odmorište ima svoje parove: campPairs)
   if (opts.match !== false && chosen.length >= 3) {
     const pairs = shuffle(chosen).slice(0, 4).map((k) => LEMMA_CONTEXT[k].word)
       .filter((w, i, a) => w.gloss && a.findIndex((x) => x.gloss === w.gloss) === i)
@@ -123,7 +123,7 @@ export function reviewItems(keys: string[], max: number, opts: { match?: boolean
 }
 
 /**
- * Odmorište (Rastplatz/Hütte): samo „Finde die Paare“ — 10 riječi na 2 ekrana (po 5 parova).
+ * Odmorište: samo „Spoji parove“ — 10 riječi na 2 ekrana (po 5 parova).
  * Mix: riječi ove dionice (najviše 6) + ranije naučene riječi iz prošlih lekcija, pomiješano.
  */
 export function campPairs(sectionKeys: string[], learnedKeys: string[], total = 10, perScreen = 5): ReviewItem[] {

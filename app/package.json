@@ -52,7 +52,6 @@
     "start": "expo start",
     "phone": "expo start --tunnel ngrok --no-dev --minify",
     "phone-dev": "expo start --tunnel ngrok",
-    "reset-project": "node ./scripts/reset-project.js",
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",

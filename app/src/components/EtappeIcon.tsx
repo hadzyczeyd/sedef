@@ -1,10 +1,10 @@
 /**
- * Simbol etape (lista „20 Etappen – Quran-Wortwanderung“): bijeli znak na tamnozelenom krugu,
- * minimalistički prirodni stil iz priloženih ikona, nacrtan kao vektor da je oštar u svakoj veličini.
+ * Znak etape: znamenitost cilja (kula, most, džamija …) kao bijeli znak na tamnozelenom krugu,
+ * nacrtan kao vektor da je oštar u svakoj veličini.
  * `SymbolIcon` je isti znak bez kruga (za dugmad, čvorove odmorišta i značke).
  */
 import { memo } from 'react';
-import Svg, { Circle, Ellipse, G, Path, Rect } from 'react-native-svg';
+import Svg, { Circle, G, Path, Rect } from 'react-native-svg';
 
 import { bootColor } from '@/lib/rewards';
 import { etappeOf, type EtappeSymbol } from '@/theme';
@@ -12,9 +12,6 @@ import { etappeOf, type EtappeSymbol } from '@/theme';
 const GREEN = '#2F5E3E';
 const CREAM = '#FBF7EE';
 const LOCKED = '#CDBFA5'; // topli papir (ranije alpsko sivo-plavo)
-
-const pine = (x: number, y: number, s: number) =>
-  `M${x},${y - 36 * s} L${x + 11 * s},${y - 21 * s} L${x + 6 * s},${y - 21 * s} L${x + 14 * s},${y - 8 * s} L${x - 14 * s},${y - 8 * s} L${x - 6 * s},${y - 21 * s} L${x - 11 * s},${y - 21 * s} Z M${x - 2.5 * s},${y - 8 * s} L${x + 2.5 * s},${y - 8 * s} L${x + 2.5 * s},${y} L${x - 2.5 * s},${y} Z`;
 
 /** Znak u koordinatama 0–100; `fg` boja znaka, `bg` boja podloge (za izreze: vrata, sočiva, pukotine). */
 function Glyph({ symbol, fg, bg }: { symbol: EtappeSymbol; fg: string; bg: string }) {
@@ -27,98 +24,11 @@ function Glyph({ symbol, fg, bg }: { symbol: EtappeSymbol; fg: string; bg: strin
           <Circle cx={50} cy={40} r={7.5} fill={bg} />
         </G>
       );
-    case 'grass':
-      return (
-        <G fill={fg}>
-          <Path d="M36,76 C36,61 32,49 23,38 C36,45 42,59 43,76 Z" />
-          <Path d="M46,76 C46,58 48,41 52,25 C57,42 57,59 55,76 Z" />
-          <Path d="M58,76 C60,61 66,48 78,40 C70,52 66,64 65,76 Z" />
-        </G>
-      );
-    case 'trees2':
-      return <Path d={`${pine(37, 80, 1.3)} ${pine(63, 80, 1.3)}`} fill={fg} />;
-    case 'trees3':
-      return <Path d={`${pine(27, 77, 1)} ${pine(73, 77, 1)} ${pine(50, 81, 1.3)}`} fill={fg} />;
-    case 'hut':
-      return (
-        <G>
-          <Path d="M22,50 L50,27 L78,50" {...line} strokeWidth={7} />
-          <Path d="M32,48 L50,34 L68,48 L68,75 L32,75 Z" fill={fg} />
-          <Rect x={44} y={58} width={12} height={17} rx={1.5} fill={bg} />
-        </G>
-      );
-    case 'sun':
-      return (
-        <G>
-          <Circle cx={50} cy={50} r={12} fill={fg} />
-          {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => {
-            const r = (a * Math.PI) / 180;
-            return <Path key={a} d={`M${50 + Math.cos(r) * 19},${50 + Math.sin(r) * 19} L${50 + Math.cos(r) * 27},${50 + Math.sin(r) * 27}`} {...line} strokeWidth={5} />;
-          })}
-        </G>
-      );
-    case 'flower':
-      return (
-        <G>
-          <Path d="M50,52 L50,78" {...line} strokeWidth={4.5} />
-          <Ellipse cx={45} cy={73} rx={8} ry={3.5} fill={fg} />
-          {[0, 72, 144, 216, 288].map((a) => {
-            const r = ((a - 90) * Math.PI) / 180;
-            return <Circle key={a} cx={50 + Math.cos(r) * 11} cy={40 + Math.sin(r) * 11} r={8.5} fill={fg} />;
-          })}
-          <Circle cx={50} cy={40} r={5.5} fill="#E3BE6A" />
-        </G>
-      );
-    case 'slope':
-      return (
-        <G>
-          <Path d="M18,74 L40,46 L50,58 L63,40 L82,74 Z" fill={fg} />
-          <Path d="M63,40 L63,25" {...line} strokeWidth={3} />
-          <Path d="M64,25 L73,29 L64,33 Z" fill={fg} />
-        </G>
-      );
-    case 'binoculars':
-      return (
-        <G fill={fg}>
-          <Rect x={27} y={33} width={17} height={22} rx={5} />
-          <Rect x={56} y={33} width={17} height={22} rx={5} />
-          <Rect x={42} y={40} width={16} height={9} rx={2} />
-          <Circle cx={34} cy={61} r={13} />
-          <Circle cx={66} cy={61} r={13} />
-          <Circle cx={34} cy={61} r={6.5} fill={bg} />
-          <Circle cx={66} cy={61} r={6.5} fill={bg} />
-        </G>
-      );
-    case 'rocks':
-      return (
-        <G>
-          <Path d="M34,74 L31,57 L43,40 L61,35 L75,48 L80,74 Z" fill={fg} strokeLinejoin="round" />
-          <Path d="M17,76 L21,63 L32,58 L43,65 L45,76 Z" fill={fg} />
-          <Path d="M54,40 L57,52 L52,60 M66,56 L71,63" stroke={bg} strokeWidth={3} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          <Path d="M14,78 L86,78" {...line} strokeWidth={3} />
-        </G>
-      );
     case 'peaks':
       return (
         <G>
           <Path d="M14,74 L37,40 L49,57 L62,33 L86,74 Z" fill={fg} />
           <Path d="M30,51 L35,55 L39,50 L44,54 M55,46 L60,50 L64,45 L70,50" stroke={bg} strokeWidth={3} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-        </G>
-      );
-    case 'path':
-      return (
-        <G>
-          <Path d="M30,80 C58,76 70,66 52,59 C34,52 38,41 58,37 C68,35 70,28 62,22" {...line} strokeWidth={11} />
-          <Path d="M30,80 C58,76 70,66 52,59 C34,52 38,41 58,37 C68,35 70,28 62,22" stroke={bg} strokeWidth={2.5} strokeDasharray="4 5" strokeLinecap="round" fill="none" />
-        </G>
-      );
-    case 'hiker':
-      return (
-        <G>
-          <Circle cx={51} cy={24} r={6.5} fill={fg} />
-          <Rect x={36} y={35} width={10} height={17} rx={3} fill={fg} />
-          <Path d="M50,35 L46,54 M46,54 L40,77 M46,54 L56,64 L54,77 M50,39 L58,49" {...line} strokeWidth={6.5} />
-          <Path d="M62,44 L66,79" {...line} strokeWidth={3} />
         </G>
       );
     case 'bench': // Rastplatz: sitzbank
@@ -145,20 +55,6 @@ function Glyph({ symbol, fg, bg }: { symbol: EtappeSymbol; fg: string; bg: strin
           <Path d="M30,62 L68,84 M70,62 L32,84" {...line} strokeWidth={6} />
           {/* zlatni ukras na hrptu */}
           <Circle cx={50} cy={30} r={3.4} fill="#E3BE6A" />
-        </G>
-      );
-    case 'edelweiss': // runolist (njemačka verzija)
-      return (
-        <G>
-          <Path d="M50,62 L50,86" {...line} strokeWidth={4} />
-          <Path d="M50,76 Q40,72 36,64 Q46,66 50,74 M50,80 Q60,76 64,68 Q54,70 50,78" fill={fg} />
-          {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
-            <Path key={a} d="M50,44 Q57,31 50,16 Q43,31 50,44 Z" fill={fg} transform={`rotate(${a + 22} 50 44)`} />
-          ))}
-          <Circle cx={50} cy={44} r={8.5} fill={fg} />
-          {[[50, 40], [46, 46], [54, 46], [50, 49], [45, 41], [55, 41]].map(([x, y], i) => (
-            <Circle key={i} cx={x} cy={y} r={2.6} fill="#E3BE6A" />
-          ))}
         </G>
       );
     // ---- znakovi ciljeva etapa (bosanska verzija, 8.12.2026.) ----
@@ -288,13 +184,6 @@ function Glyph({ symbol, fg, bg }: { symbol: EtappeSymbol; fg: string; bg: strin
           <Rect x={22} y={74} width={56} height={7} rx={2} fill={fg} />
         </G>
       );
-    case 'flag':
-      return (
-        <G fill={fg}>
-          <Rect x={31} y={21} width={5.5} height={58} rx={2.5} />
-          <Path d="M36,25 L72,25 L63,38 L72,51 L36,51 Z" />
-        </G>
-      );
   }
 }
 
@@ -397,7 +286,7 @@ function Boot({ c }: { c: (typeof BOOT)['strong'] }) {
 }
 
 /**
- * Wanderabzeichen (umjesto pehara na kraju etape): okrugla planinarska značka s dvije trake,
+ * Značka etape (na kraju etape): okrugla značka s dvije trake,
  * u sredini znak etape.
  */
 export const HikeBadge = memo(function HikeBadge({ symbol, size = 120, color = '#C98A1B', dark = '#9A6912' }: { symbol: EtappeSymbol; size?: number; color?: string; dark?: string }) {

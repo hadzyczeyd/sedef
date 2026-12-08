@@ -26,9 +26,9 @@ import { C, F, etappeOf, levelColor, restOfCamp } from '@/theme';
 
 /**
  * Odmorište na kraju dionice (10 riječi): odmori se, pa ponovi.
- *  1. dolazak: „Rastplatz erreicht!“ — Erfrischung u Halal-Kiosku PO IZBORU, „Wörter wiederholen“ OBAVEZNO;
- *  2. ponavljanje („Finde die Paare“); tek tada se odmorište računa kao pređeno;
- *  3. „Wanderung fortsetzen“ → sljedeća riječ (prije ponavljanja sljedeća dionica ostaje zaključana).
+ *  1. dolazak: „Odmorište je dostignuto!“ — okrijepa u Halal kiosku PO IZBORU, „Ponovi riječi“ OBAVEZNO;
+ *  2. ponavljanje („Spoji parove“); tek tada se odmorište računa kao pređeno;
+ *  3. „Nastavi put“ → sljedeća riječ (prije ponavljanja sljedeća dionica ostaje zaključana).
  */
 export default function CampRoute() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -40,11 +40,11 @@ function CampScreen({ id }: { id: string }) {
   const p = useProgress();
   const keys = (camp?.lessons ?? []).map((l) => lessonById(l)?.lemma).filter((k): k is string => !!k);
   // zadnje odmorište etape: ponavljanje riječi CIJELE etape (15 riječi na 3 ekrana); poslije etapa 5/10/15/20 nove
-  // Wanderschuhe kao nagrada, a na Gipfelu (etapa 21) ostatak Bergkristalle pada kao kiša
+  // obuća kao nagrada na kraju regije, a na finalu (etapa 21) biseri padaju kao kiša
   const level = camp ? LEVELS[camp.level - 1] : undefined;
   const stageEnd = !!camp && isStageEndCamp(camp.id);
   const stageKeys = (level?.lessons ?? []).map((l) => lessonById(l)?.lemma).filter((k): k is string => !!k);
-  // ponavljanje: „Finde die Paare“ — 10 riječi (ova dionica + ranije naučene) na 2 ekrana
+  // ponavljanje: „Spoji parove“ — 10 riječi (ova dionica + ranije naučene) na 2 ekrana
   const [items] = useState(() => (stageEnd ? campPairs(stageKeys, [], 15) : campPairs(keys, Object.keys(p.lemmas))));
   const [phase, setPhase] = useState<'rest' | 'review'>('rest');
   if (!camp) {
@@ -64,8 +64,8 @@ function CampScreen({ id }: { id: string }) {
   const upTo = new Set(LEVELS.slice(0, camp.level).flatMap((lv) => lv.lessons).filter((id) => p.completed.includes(id)));
   const words = upTo.size;
   const coverage = tr('That is {p}% of the Qur’an text.', { p: quranCoverage(stageEnd ? upTo : p.completed) });
-  // kraj etape (poslije ponavljanja): „Die erste Etappe geschafft – 89 Bergkristalle gewonnen“
-  // = Fähnchen iz lekcija etape + ponavljanja na njenim odmorištima (+2, a na kraju etape +5)
+  // kraj etape (poslije ponavljanja): naslov s brojem osvojenih bisera
+  // = biseri iz lekcija etape + ponavljanja na njenim odmorištima (+2, a na kraju etape +5)
   const stageGems = level ? level.lessons.reduce((n, x) => n + (p.stars[x] ?? 0), 0)
     + p.completed.filter((x) => x.startsWith(`camp-${level.n}-`)).reduce((n, x) => n + (isStageEndCamp(x) ? GEMS.stageReview : GEMS.camp), 0) : 0;
 
@@ -146,7 +146,7 @@ function CampScreen({ id }: { id: string }) {
               <Ionicons name="chevron-forward" size={20} color={C.inkSoft} />
             </Pressable>
           ) : null}
-          {/* Gipfel: preporuči aplikaciju — dijeljenje linka (Play Store) preko telefona */}
+          {/* finale: preporuči aplikaciju — dijeljenje linka (Play Store) preko telefona */}
           {summit ? (
             <Pressable onPress={shareApp} accessibilityRole="button" style={({ pressed }) => [s.tip, pressed && { opacity: 0.8 }]}>
               <Ionicons name="share-social" size={26} color={C.pri} />

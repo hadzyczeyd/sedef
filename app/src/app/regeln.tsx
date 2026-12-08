@@ -54,7 +54,7 @@ function Section({ title, rows }: { title: string; rows: Row[] }) {
       <Label>{title}</Label>
       {rows.map(([icon, name, text]) => (
         <View key={name} style={s.row}>
-          {/* „boot“ = Wanderschuhe iz aplikacije (u boji koju učenik nosi), ne emoji */}
+          {/* „boot“ = obuća iz aplikacije (ona koju učenik nosi), ne emoji */}
           {icon === 'boot'
             ? <View style={s.iconBox}><BootIcon size={32} color={p.boots} /></View>
             : <Text style={s.icon}>{icon}</Text>}

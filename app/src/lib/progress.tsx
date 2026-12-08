@@ -11,8 +11,8 @@ import { loadItem, removeItem, saveItem } from './storage';
  * Napredak se čuva lokalno na telefonu, posebno za svaki PROFIL (više ljudi može učiti na istom telefonu).
  * Tokom lekcije se ništa ne upisuje (staza ispod se ne iscrtava ponovo) — sve se upiše odjednom na kraju.
  *
- * Nagrade (jednostavno, vidi lib/rewards.ts): Fähnchen (1–3) po lekciji = isto toliko Bergkristalle;
- * kristali se troše u Halal-Kiosku na odmorištu; Wanderschuhe se osvajaju (vidi BOOTS).
+ * Nagrade (jednostavno, vidi lib/rewards.ts): 1–3 bisera po lekciji;
+ * biseri se troše u Halal kiosku na odmorištu; obuća se osvaja na kraju regije (vidi BOOTS).
  * (Stara polja xp/xpByDay/shields/shieldDays/boost/badges/reviews/days i postavke showTranslation/dailyGoal
  * se pri učitavanju brišu iz zapisa — 29.11.2026.)
  */
@@ -24,7 +24,7 @@ interface Saved {
   current: string | null;
   lemmas: Record<string, LemmaState>;
   settings: Settings;
-  /** najbolji rezultat po lekciji: 1–3 Fähnchen */
+  /** najbolji rezultat po lekciji: 1–3 (= biseri) */
   stars: Record<string, number>;
   /** verzija redoslijeda lekcija; kad se promijeni, napredak se prevodi preko lema */
   contentVersion?: number;
@@ -38,7 +38,7 @@ interface Saved {
   /** obuća na stazi i osvojena obuća (jednostavna + trofeji regija, vidi BOOTS) */
   boots: string;
   ownedBoots: string[];
-  /** ostalo iz QuranALP (izbor početnih cipela); ovdje uvijek true — nema izbora na početku */
+  /** izbor početne obuće; ovdje uvijek true — nema izbora na početku */
   bootsChosen: boolean;
   /** „Moja sehara“: etape čija je nagrada osvojena (ostaje i kad se put krene ispočetka) */
   sehara: number[];
@@ -60,8 +60,8 @@ const EMPTY: Saved = {
 };
 
 export interface Answer { lemma: string; kind: AnswerKind; correct: boolean }
-/** nagrada na kraju lekcije, ponavljanja, odmorišta ili učenja napamet: samo Bergkristalle */
-export interface Reward { gems: number; /** nove Wanderschuhe osvojene na kraju etape */ boots?: string }
+/** nagrada na kraju lekcije, ponavljanja, odmorišta ili učenja napamet: samo biseri */
+export interface Reward { gems: number; /** nova obuća osvojena na kraju regije */ boots?: string }
 
 interface Ctx extends Saved {
   ready: boolean;
@@ -73,16 +73,16 @@ interface Ctx extends Saved {
   /** slabe riječi (nisu na redu, ali su često pogrešne ili tek pogrešno odgovorene) — najslabije prve */
   weakLemmas: string[];
   startLesson: (id: string) => void;
-  /** kraj lekcije: Fähnchen (1–3) = isto toliko Bergkristalle */
+  /** kraj lekcije: rezultat 1–3 = isto toliko bisera */
   finishLesson: (id: string, lemmaKey: string, r: { stars: number }, answers: Answer[]) => Reward;
   finishReview: (answers: Answer[]) => Reward;
   /** kamp (odmorište) na kraju dionice: kratko igranje s njenim riječima; kristali se troše u kiosku */
   finishCamp: (id: string, answers: Answer[]) => Reward;
-  /** Halal-Kiosk: zamijeni Bergkristalle za hranu/piće (false = nema dovoljno) */
+  /** Halal kiosk: zamijeni bisere za hranu/piće (false = nema dovoljno) */
   buyKiosk: (items: KioskItem[]) => boolean;
   /** boja cipela na stazi za etapu n (završene etape zadržavaju svoju boju) */
   bootsOf: (level: number) => string;
-  /** Wanderschuhe obuti (samo dostupne boje); prvi izbor prije 1. etape označi `bootsChosen` */
+  /** obuću obuti (samo osvojenu); prvi izbor prije 1. etape označi `bootsChosen` */
   wearBoots: (id: string) => boolean;
   setSettings: (s: Partial<Settings>) => void;
   /** 📌 spremi / ukloni dio ajeta (ID primjera) */
@@ -95,7 +95,7 @@ interface Ctx extends Saved {
   updateProfile: (p: Partial<Omit<Profile, 'id' | 'createdAt'>>) => void;
   switchProfile: (id: string) => Promise<void>;
   deleteProfile: (id: string) => Promise<void>;
-  /** put ispočetka (npr. poslije pauze): riječi, etape i Fähnchen se brišu; kristali, Erfrischungen, cipele, 📌 i postavke ostaju */
+  /** put ispočetka (npr. poslije pauze): riječi, etape i rezultati lekcija se brišu; biseri, bisage, obuća, 📌 i postavke ostaju */
   restartPath: () => void;
 }
 const ProgressContext = createContext<Ctx | null>(null);
@@ -111,7 +111,7 @@ function parse(raw: string | null): Saved {
   try {
     const rawSaved = JSON.parse(raw) as Partial<Saved>;
     const saved = { ...EMPTY, ...rawSaved };
-    // stara polja (XP, Regenjacken, Rückenwind, Wandernadeln, niz dana) se više ne čuvaju
+    // stara polja (bodovi, kabanice, vjetar u leđa, igle, niz dana) se više ne čuvaju
     for (const k of ['xp', 'xpByDay', 'shields', 'shieldDays', 'boost', 'badges', 'reviews', 'days']) delete (saved as Record<string, unknown>)[k];
     const fs = saved.settings?.fontScale;
     saved.settings = { fontScale: fs === 'm' || fs === 'l' || fs === 'xl' ? fs : 'm' };
@@ -152,7 +152,7 @@ function parse(raw: string | null): Saved {
   } catch { return EMPTY; }
 }
 
-/** Zajednički kraj lekcije, ponavljanja, odmorišta i učenja napamet: Bergkristalle. */
+/** Zajednički kraj lekcije, ponavljanja, odmorišta i učenja napamet: biseri. */
 function award(s: Saved, gems: number): { next: Saved; reward: Reward } {
   return { next: { ...s, gems: s.gems + gems }, reward: { gems } };
 }
@@ -217,7 +217,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       current: null,
       stars: { ...s.stars, [id]: Math.max(s.stars[id] ?? 0, r.stars) },
     };
-    // 1 Fähnchen = 1 Bergkristall
+    // rezultat 1–3 = isto toliko bisera
     const { next, reward } = award(base, Math.max(1, Math.min(3, r.stars)));
     setState(next);
     return reward;

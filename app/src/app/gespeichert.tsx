@@ -1,6 +1,6 @@
 /**
  * 📌 Gespeicherte Verse: dijelovi ajeta koje je korisnik spremio u lekciji („📌 Speichern“),
- * za učenje napamet — arapski tekst, njemački prijevod dijela i izvor (sura:ajet).
+ * za učenje napamet — arapski tekst, bosanski prijevod dijela i izvor (sura:ajet).
  * „Als PDF teilen“ napravi PDF na telefonu (bez interneta) i otvori dijeljenje,
  * pa ga korisnik može npr. poslati sebi na mail.
  */

@@ -5,12 +5,12 @@
  * 20 nivoa (grupe G01–G20), svaki podijeljen na dionice od 10 oblika s kampom (međukorakom) iza svake.
  * Uz oblik idu ajeti u kojima se javlja: El-Fatiha, zatim od sure 114 unazad.
  *
- * Tekstovi (značenja, rečenice primjera, prijevod cijelog ajeta, nazivi nivoa) su u text/de.json;
+ * Tekstovi (značenja, rečenice primjera, prijevod cijelog ajeta, nazivi etapa) su u text/bs.json;
  * `setLanguage('de')` ih upiše u objekte lekcija pri pokretanju.
  *
  * Izvori: Tanzil (arapski), Quranic Arabic Corpus (oblici, raspored riječi),
- * paket korisnika QAC-Wortformen DE (značenja i rečenice),
- * Rowwad Translation Center (cijeli ajet, QuranEnc.com german_rwwad, bez izmjena teksta).
+ * autorski bosanski tekst (content/bs/authored: značenja i rečenice),
+ * Rowwad Translation Center (cijeli ajet, QuranEnc.com bosnian_rwwad, bez izmjena teksta).
  * Njemački paket daje značenje samo ciljnoj riječi; ostale riječi ajeta nemaju glosu.
  */
 import lessonsJson from './lessons.json';
@@ -47,7 +47,7 @@ export interface Fragment {
   ctx?: string;
   target?: string;
   occ?: number;
-  /** rečenica primjera je radni prijevod "nach Rowwad formuliert", nije doslovni Rowwad tekst */
+  /** rečenica primjera je radni prijevod „formulisan po Rowwadu“, nije doslovni Rowwad tekst */
   arbeits?: boolean;
 }
 /** Primjer za oblik; `focus` je mjesto ciljne riječi. */
@@ -113,7 +113,7 @@ export const CAMPS: Camp[] = LEVELS.flatMap((lv) => lv.sections.map((ls, k) => (
 const CAMP_BY_ID = new Map(CAMPS.map((c) => [c.id, c]));
 export const campById = (id: string) => CAMP_BY_ID.get(id);
 export const isCamp = (id: string) => id.startsWith('camp-');
-/** zadnje odmorište etape (ponavljanje cijele etape, ponuda novih Wanderschuhe) */
+/** zadnje odmorište etape (ponavljanje cijele etape, nagrada za seharu) */
 export const isStageEndCamp = (id: string) => { const c = CAMP_BY_ID.get(id); return !!c && c.k === LEVELS[c.level - 1]?.sections.length; };
 /** Cijeli put redom: oblici dionice, pa njen kamp, pa sljedeća dionica… */
 export const PATH: string[] = LEVELS.flatMap((lv) => lv.sections.flatMap((ls, k) => [...ls, `camp-${lv.n}-${k + 1}`]));
@@ -144,7 +144,7 @@ export function setLanguage(next: Lang) {
       e.target = target;
       e.occ = occ || 1;
       e.arbeits = arbeits === 1;
-      // samo ciljna riječ ima značenje (njemački paket nema glose ostalih riječi)
+      // samo ciljna riječ ima značenje (ostale riječi nemaju značenje)
       for (const w of e.words) w.gloss = w.loc === e.focus ? gloss || target : '';
     }
     const f = T.forms[l.lemma];

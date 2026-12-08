@@ -38,20 +38,20 @@ for (const { name, version, path: p } of seen.values()) {
     license = typeof pj.license === 'string' ? pj.license : pj.license?.type ?? (pj.licenses?.map?.((l) => l.type ?? l).join(' OR ') || '');
   } catch { /* */ }
   const text = findLicense(dir);
-  pkgs.push({ n: name, v: version, l: license || 'siehe Text', t: text || `${name} ${version} – Lizenz: ${license || 'unbekannt'}` });
+  pkgs.push({ n: name, v: version, l: license || 'vidi tekst', t: text || `${name} ${version} – licenca: ${license || 'nepoznata'}` });
 }
 pkgs.sort((a, b) => a.n.localeCompare(b.n));
 
 const APACHE = fs.readFileSync(path.join(ROOT, 'content', 'licenses', 'apache-2.0.txt'), 'utf8').trim();
 // izvori sadržaja (tekst napomene kako ga traže izvori)
 const content = [
-  { n: 'Tanzil Quran Text (Uthmani)', l: 'Creative Commons Attribution 3.0 + Tanzil-Nutzungsbedingungen', t: fs.readFileSync(path.join(ROOT, 'content', 'licenses', 'tanzil.txt'), 'utf8').trim() },
-  { n: 'Quranic Arabic Corpus (Wortformen, Wortfolge)', l: 'GNU GPL', t: fs.readFileSync(path.join(ROOT, 'content', 'licenses', 'qac.txt'), 'utf8').trim() },
+  { n: 'Tanzil Quran Text (Uthmani)', l: 'Creative Commons Attribution 3.0 + Tanzil uslovi korištenja', t: fs.readFileSync(path.join(ROOT, 'content', 'licenses', 'tanzil.txt'), 'utf8').trim() },
+  { n: 'Quranic Arabic Corpus (oblici riječi, redoslijed riječi)', l: 'GNU GPL', t: fs.readFileSync(path.join(ROOT, 'content', 'licenses', 'qac.txt'), 'utf8').trim() },
   { n: 'Quranic-Word-By-Word-Audio-Data („muallim“), zaibihassan, Hugging Face', l: 'Apache-2.0', t: APACHE },
 ];
 
 const out = { content, packages: pkgs };
 fs.writeFileSync(path.join(APP, 'src', 'content', 'licenses.json'), JSON.stringify(out));
 const kb = Math.round(fs.statSync(path.join(APP, 'src', 'content', 'licenses.json')).size / 1024);
-const noText = pkgs.filter((x) => x.t.startsWith(`${x.n} ${x.v} – Lizenz:`));
-console.log(`Pakete: ${pkgs.length}, ohne Lizenzdatei: ${noText.length} (${noText.slice(0, 8).map((x) => x.n).join(', ')}); licenses.json: ${kb} KB`);
+const noText = pkgs.filter((x) => x.t.startsWith(`${x.n} ${x.v} – licenca:`));
+console.log(`Paketa: ${pkgs.length}, bez fajla licence: ${noText.length} (${noText.slice(0, 8).map((x) => x.n).join(', ')}); licenses.json: ${kb} KB`);

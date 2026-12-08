@@ -29,9 +29,9 @@ export function ReviewSession({ items, label, color, tint, etappe, onFinish, don
   etappe?: number;
   onFinish: (answers: Answer[]) => Reward; doneTitle: string; doneIcon?: 'ribbon' | 'trophy'; doneSymbol?: EtappeSymbol;
   empty?: ReactNode; extraFooter?: ReactNode;
-  /** preko cijelog završnog ekrana, ne prima dodire (Gipfel: kiša kristala) */
+  /** preko cijelog završnog ekrana, ne prima dodire (finale: kiša bisera) */
   doneOverlay?: ReactNode;
-  /** umjesto znaka odmorišta na završnom ekranu (kraj etape: Wanderabzeichen) */
+  /** umjesto znaka odmorišta na završnom ekranu (kraj etape: značka etape) */
   doneHero?: ReactNode;
   /** umjesto „Richtig: x von y · +n“ samo napomena o ponavljanju (kraj etape) */
   reviewHint?: boolean;
@@ -68,7 +68,7 @@ export function ReviewSession({ items, label, color, tint, etappe, onFinish, don
         <Text style={[s.h1, { color, textAlign: 'center' }]}>{items.length ? doneTitle : tr('All caught up')}</Text>
         {items.length && doneText ? <Text style={[s.cheer, { color }]}>{doneText}</Text> : null}
         {items.length && doneNote ? <Body style={{ textAlign: 'center', fontFamily: F.medium, fontSize: 16, lineHeight: 22 }}>{doneNote}</Body> : null}
-        {/* kraj etape: kristali su već u naslovu („… 163 Bergkristalle gewonnen“) — umjesto „Richtig: 3 von 15 · +5“
+        {/* kraj etape: biseri su već u naslovu — umjesto „Tačno: 3 od 15 · +5“
             samo sitna, ohrabrujuća napomena šta slijedi s pogrešnim riječima */}
         {items.length && reviewHint ? (
           <Text style={s.hint}>{total - ok > 0 ? tr('🔁 {n} words come back for review soon.', { n: total - ok }) : tr('All pairs correct!')}</Text>

@@ -1,5 +1,5 @@
 /**
- * Hinweistafel: drvena tabla na početku svake etape — znak pejzaža, „Etappe 18 · Gipfelpfad“,
+ * Tabla etape: drvena tabla na početku svake etape — znak cilja, „Etapa 18 · Knežina“,
  * broj novih riječi i visina etape (sve na jednom mjestu, bez posebne bijele kartice na slici).
  * Posebne trake: „START“ (Tal), „50 % ERREICHT“ (Aussichtspunkt), „ZIEL“ (na vrhu, kraj igre).
  * Visina je stalna (SIGN_H), jer lista na početnom ekranu unaprijed računa visinu svake etape.
