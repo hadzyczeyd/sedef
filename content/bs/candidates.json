@@ -31139,15 +31139,15 @@
    },
    {
     "id": "F0656-S01",
-    "ref": "6:152",
-    "start_word": 21,
-    "end_word": 27,
-    "target": 26,
-    "ar": "1:وَلَا 2:تَقْرَبُوا۟ 3:مَالَ 4:ٱلْيَتِيمِ 5:إِلَّا 6:بِٱلَّتِى 7:هِىَ 8:أَحْسَنُ 9:حَتَّىٰ 10:يَبْلُغَ 11:أَشُدَّهُۥ 12:وَأَوْفُوا۟ 13:ٱلْكَيْلَ 14:وَٱلْمِيزَانَ 15:بِٱلْقِسْطِ 16:لَا 17:نُكَلِّفُ 18:نَفْسًا 19:إِلَّا 20:وُسْعَهَا 21:وَإِذَا 22:قُلْتُمْ 23:فَٱعْدِلُوا۟ 24:وَلَوْ 25:كَانَ 26:ذَا 27:قُرْبَىٰ 28:وَبِعَهْدِ 29:ٱللَّهِ 30:أَوْفُوا۟ 31:ذَٰلِكُمْ 32:وَصَّىٰكُم 33:بِهِۦ 34:لَعَلَّكُمْ 35:تَذَكَّرُونَ",
-    "de_context": "Und wenn ihr euer Wort gebt, dann seid gerecht, auch wenn es um einen Verwandten geht.",
-    "de_target": "einen Verwandten",
-    "en_target": "(one of)",
-    "bs_verse": "I ne približavajte se imetku siročeta, osim na najljepši način, sve dok punoljetno ne postane, i mjericu i vagu pravično napunite. Mi nikoga preko njegove mogućnosti ne zadužujemo; i kad govorite, po pravdi govorite, pa makar se ticalo i srodnika, i obaveze prema Allahu ispunjavajte, eto, to vam On zapovijeda da biste se prisjetili i pouku primili.\n \n ovdje nije pisan zarez ispred namjerne rečenice (da biste se prisjetili)i to je tačno, ovo samo da razumijete što sam prethodno sugerisala, ista je vrsta rečenica"
+    "ref": "73:13",
+    "start_word": 1,
+    "end_word": 5,
+    "target": 2,
+    "ar": "1:وَطَعَامًا 2:ذَا 3:غُصَّةٍ 4:وَعَذَابًا 5:أَلِيمًا",
+    "de_context": "und Speise, die im Hals Würgen hervorruft, und schmerzhafte Strafe",
+    "de_target": "",
+    "en_target": "",
+    "bs_verse": "i jela koje u grlu zastaje, i patnje nesnosne,"
    }
   ]
  },
@@ -40859,15 +40859,15 @@
   "examples": [
    {
     "id": "F0864-E03",
-    "ref": "68:34",
+    "ref": "38:50",
     "start_word": 1,
-    "end_word": 6,
-    "target": 5,
-    "ar": "1:إِنَّ 2:لِلْمُتَّقِينَ 3:عِندَ 4:رَبِّهِمْ 5:جَنَّٰتِ 6:ٱلنَّعِيمِ",
-    "de_context": "Wahrlich, für die (Allah-)Fürchtenden wird es bei ihrem Herrn die Gärten der Wonne geben.",
-    "de_target": "Gärten",
-    "en_target": "(are) Gardens",
-    "bs_verse": "Za one koji se budu bojali Allaha bit će, zaista, dženneti uživanja u Gospodara njihova,\n malim slovom je pisano i u štampama"
+    "end_word": 5,
+    "target": 1,
+    "ar": "1:جَنَّٰتِ 2:عَدْنٍ 3:مُّفَتَّحَةً 4:لَّهُمُ 5:ٱلْأَبْوَٰبُ",
+    "de_context": "die Gärten Edens, deren Tore ihnen geöffnet stehen,",
+    "de_target": "",
+    "en_target": "",
+    "bs_verse": "edenski vrtovi, čije će kapije biti za njih otvorene,"
    },
    {
     "id": "F0864-E02",

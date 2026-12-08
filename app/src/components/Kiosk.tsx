@@ -26,7 +26,7 @@ export function Kiosk({ camp }: { camp: string }) {
   return (
     <View style={s.box}>
       <View style={s.head}>
-        <Text style={s.title}>🫖 {tr('Refreshment')}</Text>
+        <Text style={s.title}>🫖 {tr('Hut kiosk')}</Text>
         <View style={s.balance}><Pearl size={15} /><Text style={s.balanceN}>{p.gems}</Text></View>
       </View>
       <Text style={s.lead} maxFontSizeMultiplier={1.2}>{tr('Treat yourself to something – or save your pearls for later.')}</Text>

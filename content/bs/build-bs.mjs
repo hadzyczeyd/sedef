@@ -50,10 +50,17 @@ for (let lv = 1; lv <= 21; lv++) {
   for (const o of JSON.parse(fs.readFileSync(f, 'utf8'))) authored.set(o.key, o);
 }
 
+const NOTE_REFS = new Set(['6:148', '6:152', '68:34', '48:4']);
 const forms = {}; const ex = {}; const verses = {}; let missing = 0;
 for (const l of lessons) {
   const o = authored.get(l.key);
-  for (const e of l.examples) verses[e.ref] = bs[e.ref] ?? stop(`nema bosanskog Rowwada ${e.ref}`);
+  for (const e of l.examples) {
+    const v = bs[e.ref] ?? stop(`nema bosanskog Rowwada ${e.ref}`);
+    // ajeti s bilješkom lektora (docs/greske-u-prijevodu-bs.md) ne smiju biti u aplikaciji — zamjena: content/bs/swap-bs.mjs
+    if (NOTE_REFS.has(e.ref)) stop(`${e.id}: ajet ${e.ref} ima bilješku lektora u Rowwadu`);
+    // prelom reda usred rečenice (CSV) se samo za prikaz pretvara u razmak; riječi ostaju iste
+    verses[e.ref] = v.replace(/[ \t]*\r?\n[ \t]*/g, ' ');
+  }
   if (!o) { missing++; continue; }
   const short = o.meaning_bs.split(';')[0].trim();
   forms[l.key] = { meaning: o.meaning_bs, short, pos: o.pos_bs, grammar: o.grammar_bs };

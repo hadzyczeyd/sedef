@@ -36,6 +36,8 @@ const md = [
   'Izvor: `bosnian_rwwad v2.0.4-csv.1` (QuranEnc.com). Tekst prijevoda u aplikaciji se **ne mijenja** bez tvog odobrenja.',
   'U CSV-u su na nekoliko mjesta ostale bilješke lektora (nisu dio prijevoda), dupli tekst ili prelom reda usred rečenice.',
   'Kolona „u aplikaciji“ kaže da li se taj ajet vidi u nekom primjeru.',
+  'Primjeri iz 6:152 i 68:34 (bilješke lektora) zamijenjeni su ajetima 73:13 i 38:50 (`content/bs/swap-bs.mjs`).',
+  'Prelom reda (npr. 33:50) aplikacija prikazuje kao običan razmak; riječi se ne mijenjaju.',
   '',
   '| Ajet | Šta | u aplikaciji | Sada (dio) | Prijedlog |',
   '|---|---|---|---|---|',
