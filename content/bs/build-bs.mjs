@@ -17,6 +17,18 @@ const stop = (m) => { console.error('STOP:', m); process.exit(1); };
 const lessons = JSON.parse(fs.readFileSync(path.join(C, 'lessons.json'), 'utf8'));
 const levels = JSON.parse(fs.readFileSync(path.join(C, 'levels.json'), 'utf8'));
 const bs = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'sources', 'bs', 'rowwad-bs-2.0.4.json'), 'utf8')).verses;
+
+// Ispravke iz docs/greske-u-prijevodu-bs.md (odobrio autor 8.12.2026.). Izvorni JSON/CSV ostaje netaknut;
+// riječi prijevoda se ne mijenjaju — briše se samo ono što nije dio prijevoda.
+// 1) bilješke lektora i ponovljeni kraj ajeta: sve od prvog preloma reda pa do kraja
+const CUT_AFTER_BREAK = ['6:148', '6:152', '68:34', '48:4'];
+for (const r of CUT_AFTER_BREAK) {
+  const i = bs[r]?.indexOf('\n') ?? -1;
+  if (i < 0) stop(`ispravka ${r}: nema preloma reda s bilješkom (izvor promijenjen?)`);
+  bs[r] = bs[r].slice(0, i).trimEnd();
+}
+// 2) prelom reda usred rečenice (3:36, 7:152, 7:169, 14:10, 33:50, 34:33, 60:4, 60:13, 71:28 i svi ostali) → jedan razmak
+for (const r of Object.keys(bs)) bs[r] = bs[r].replace(/[ \t]*\r?\n[ \t]*/g, ' ');
 const names = JSON.parse(fs.readFileSync(path.join(D, 'surah-names-bs.json'), 'utf8')).names;
 if (names.length !== 114) stop(`surah-names-bs.json: ${names.length} imena`);
 
@@ -56,10 +68,9 @@ for (const l of lessons) {
   const o = authored.get(l.key);
   for (const e of l.examples) {
     const v = bs[e.ref] ?? stop(`nema bosanskog Rowwada ${e.ref}`);
-    // ajeti s bilješkom lektora (docs/greske-u-prijevodu-bs.md) ne smiju biti u aplikaciji — zamjena: content/bs/swap-bs.mjs
-    if (NOTE_REFS.has(e.ref)) stop(`${e.id}: ajet ${e.ref} ima bilješku lektora u Rowwadu`);
-    // prelom reda usred rečenice (CSV) se samo za prikaz pretvara u razmak; riječi ostaju iste
-    verses[e.ref] = v.replace(/[ \t]*\r?\n[ \t]*/g, ' ');
+    // ajeti koji su imali bilješku lektora ostaju zamijenjeni drugim primjerima (content/bs/swap-bs.mjs)
+    if (NOTE_REFS.has(e.ref)) stop(`${e.id}: ajet ${e.ref} je imao bilješku lektora u Rowwadu`);
+    verses[e.ref] = v;
   }
   if (!o) { missing++; continue; }
   const short = o.meaning_bs.split(';')[0].trim();

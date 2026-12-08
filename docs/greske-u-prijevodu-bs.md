@@ -1,4 +1,7 @@
-# Bosanski Rowwad: mjesta za provjeru (čekaju tvoje odobrenje)
+# Bosanski Rowwad: ispravljena mjesta
+
+**Odobreno 8.12.2026. — sve ispravke primijenjene** u `content/bs/build-bs.mjs` (bilješke lektora i ponovljeni kraj ajeta
+obrisani, prelomi reda zamijenjeni razmakom). Izvorni fajl `data/sources/bs/rowwad-bs-2.0.4.json` ostaje netaknut.
 
 Izvor: `bosnian_rwwad v2.0.4-csv.1` (QuranEnc.com). Tekst prijevoda u aplikaciji se **ne mijenja** bez tvog odobrenja.
 U CSV-u su na nekoliko mjesta ostale bilješke lektora (nisu dio prijevoda), dupli tekst ili prelom reda usred rečenice.
@@ -22,4 +25,5 @@ Prelom reda (npr. 33:50) aplikacija prikazuje kao običan razmak; riječi se ne 
 | 60:13 | prelom reda usred rečenice | ne | su\n nevjernici | su nevjernici |
 | 71:28 | prelom reda usred rečenice | ne | samo\n propast | samo propast |
 
-Kad odobriš, ispravke se primijene pri izgradnji sadržaja (`content/bs/build-bs.mjs`), a izvorni CSV ostaje netaknut.
+Ispravke se primjenjuju pri svakoj izgradnji sadržaja (`node content/bs/build-bs.mjs`); ako se izvor promijeni
+pa bilješka više nije tamo gdje je bila, izgradnja stane (STOP) umjesto da odreže pogrešan tekst.
