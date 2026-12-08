@@ -219,12 +219,8 @@ function LessonScreen({ id }: { id: string }) {
             <Text style={{ color: color.dark, fontSize: 14 }}>{'\n'}{tr('{p}% of the Qur’an text', { p: quranCoverage([...completedBefore, lesson.id]) })}</Text>
           </Text>
         </Animated.View>
-        {/* nagrada: Fähnchen (ocjena) = isto toliko Bergkristalle — vidljiva veza */}
+        {/* nagrada: 1–3 bisera (ocjena lekcije se računa u pozadini, bez zastavica) */}
         <Animated.View entering={FadeInDown.delay(300)} style={s.rewardLine}>
-          <View style={s.rewardVal}>
-            {[1, 2, 3].map((i) => <Ionicons key={i} name="flag" size={22} color={i <= (reward?.stars ?? 0) ? C.gold : C.lockedDark} />)}
-          </View>
-          <Text style={s.rewardEq}>=</Text>
           <View style={s.rewardVal}>
             <Pearl size={22} />
             <Text style={[s.rewardNum, { color: BRAND.navy }]}>+{reward?.gems ?? 0}</Text>
@@ -317,7 +313,6 @@ const s = StyleSheet.create({
   grammar: { fontFamily: F.text, fontSize: 13, color: C.inkSoft, textAlign: 'center' },
   known: { fontFamily: F.bold, fontSize: 16, color: C.ink, textAlign: 'center', lineHeight: 22 },
   rewardLine: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 14, alignSelf: 'center', backgroundColor: C.card, borderRadius: 16, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, paddingVertical: 8, paddingHorizontal: 18 },
-  rewardEq: { fontFamily: F.bold, fontSize: 20, color: C.inkSoft },
   rewardHint: { fontFamily: F.text, fontSize: 12, color: C.inkSoft, textAlign: 'center', marginTop: -6 },
   reviewHint: { fontFamily: F.text, fontSize: 13, color: C.inkSoft, textAlign: 'center' },
   rewardVal: { flexDirection: 'row', alignItems: 'center', gap: 3 },
