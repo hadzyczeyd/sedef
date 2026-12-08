@@ -174,7 +174,7 @@ Svaki red CSV-a je jedna stanica na stazi, s pravim imenom (`Lokacija`).
 
 - **„Moja sehara“** je novi ekran (umjesto „Mein Rucksack“ i izbora cipela). Tu su sve osvojene etapne nagrade i trofeji obuće, s imenom mjesta gdje su osvojeni. Još neosvojeni predmeti su sivi, s lokotom.
 - Ruksak s okrijepama ostaje i prikazuje se u seharu ili pored nje.
-- **Obuća na stazi:** na početku nema izbora cipela. Jednostavna obuća je prikazana dok se ne osvoji prvi trofej (mestve, nakon etape 3). Zatim se na stazi prikazuje zadnji osvojeni trofej obuće, a korisnik u sehari može izabrati i raniji.
+- **Obuća na stazi:** na početku nema izbora cipela. Sportske patike su prikazane dok se ne osvoji prvi trofej (mestve, nakon etape 3). Zatim se na stazi prikazuje zadnji osvojeni trofej obuće, a korisnik u sehari može izabrati i raniji.
 - `ownedBoots`, `bootsChosen` i `stageBoots` iz QuranALP prilagodi ovome. Stari ekran „Wanderschuhe wählen“ prije prve etape se izbacuje.
 
 ### 5.4 Izgled

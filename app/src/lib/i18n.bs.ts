@@ -159,7 +159,7 @@ export const BS: Record<string, string> = {
   'Still empty – treat yourself to something at the hut kiosk at the next rest stop.': 'Još je prazan – na sljedećem odmorištu čeka te Halal kiosk.',
   'Hiking badges': 'Značke etapa',
   // obuća: jednostavna na početku, trofeji regija (etape 3, 7, 10, 14, 18) i glavni trofej na finalu
-  'Simple shoes': 'Jednostavna obuća', 'Footwear': 'Obuća',
+  'Simple shoes': 'Sportske patike', 'Footwear': 'Obuća',
   'New footwear: you wear it from the next stage.': 'Novu obuću nosiš od sljedeće etape. Ranije osvojenu možeš obuti i ovdje.',
   'after stage {n}': 'nakon etape {n}',
   'Regional trophy: {x}': 'Trofej regije: {x}', 'You wear it from stage {n}.': 'Nosiš ga od etape {n}.',
