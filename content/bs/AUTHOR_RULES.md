@@ -31,6 +31,7 @@ Svaki oblik ima:
 - **`pos_bs`**: tačno jedno od: imenica, glagol, pridjev, zamjenica, prijedlog, veznik, čestica, prilog, broj, uzvik, vlastito ime. Kad je `pos_de` složeno (npr. „Partikel + Pronomen“), prevedi ga isto tako: „čestica + zamjenica“.
 - **`grammar_bs`**: prijevod `grammar_de` istim redom i školskim izrazima. Arapski dijelovi ostaju kakvi jesu.
   - Dozvoljeni izrazi: muški rod, ženski rod, jednina, množina, dvojina, zapovijed, trpno, prošlo vrijeme, sadašnje vrijeme, određeno, neodređeno, korijen.
+  - Padež, kad ga `grammar_de` navodi: Nominativ = „prvi padež“, Genitiv = „drugi padež“, Akkusativ = „četvrti padež“. „mit Artikel al-“ = „određeno (s al-)“.
   - **Nikad** latinski izrazi: maskulinum, feminin, singular, plural, dual, imperativ, pasiv, perfekt, imperfekt, jusiv, genitiv i slično.
 
 ## Šta praviš za svaki primjer (isti `id`, isti redoslijed)
