@@ -15,7 +15,7 @@ import { BootIcon, EtappeIcon, SymbolIcon } from '@/components/EtappeIcon';
 import { EtappeMiniSign, EtappeSign, SIGN_H } from '@/components/EtappeSign';
 import { BrandName, Logo } from '@/components/Logo';
 import { Kilim } from '@/components/Kilim';
-import { LevelScene, Trail } from '@/components/Scenery';
+import { Trail } from '@/components/Scenery';
 import { Btn, Chip, ProgressBar } from '@/components/ui';
 import { LESSONS, LEVELS, campById, isCamp, lessonById, levelLemmas, type Level } from '@/content';
 import { MAX_FONT_MULT, fitLine, shown } from '@/lib/fit';
@@ -34,8 +34,9 @@ const PAD = 16; // gornji padding sadržaja skrola
 
 // Visina jednog nivoa u listi je poznata unaprijed (scena + razmak + redovi + razmak do sljedećeg),
 // pa lista može iscrtavati samo nivoe blizu ekrana — telefon tako ne crta svih 20 scena i ~1.070 čvorova odjednom.
-const SCENE = 170;
-const SIGN_GAP = 10; // scena → Hinweistafel
+// alpska scena (njemačka verzija) uklonjena 8.12.2026.: etapa počinje odmah tablom na mapi
+const SCENE = 0;
+const SIGN_GAP = 10; // razmak iznad table
 const GAP = 44; // razmak da oznaka "START" ne dira tablu
 const SEP = 22;
 /** Visina od vrha etape do prvog reda staze: scena, tabla, razmak. */
@@ -272,7 +273,7 @@ function BootsReminder({ level }: { level: Level }) {
 }
 
 /** Jedan nivo: ilustrovana scena (parallax) + vijugava staza s čvorovima. */
-const LevelSection = memo(function LevelSection({ level, width, vh, scrollY, baseY: baseYProp, completed, next, stars, boots, onOpen }: {
+const LevelSection = memo(function LevelSection({ level, width, completed, next, stars, boots, onOpen }: {
   level: Level; width: number; vh: number; scrollY: SharedValue<number>; baseY: number;
   completed: string[]; next: string | null; stars: Record<string, number>;
   /** boja Wanderschuhe (Ausrüstung) */
@@ -282,8 +283,6 @@ const LevelSection = memo(function LevelSection({ level, width, vh, scrollY, bas
   const color = levelColor(level.n);
   const items = ITEMS[level.n - 1];
   const unlocked = items.some((id) => completed.includes(id) || id === next);
-  const baseY = useSharedValue(baseYProp);
-  useEffect(() => { baseY.set(baseYProp); }, [baseYProp, baseY]);
   const currentIdx = items.indexOf(next ?? '');
   const lastDone = items.reduce((acc, id, i) => (completed.includes(id) ? i : acc), -1);
   const xs = items.map((_, i) => width / 2 + OFFSETS[i % OFFSETS.length]);
@@ -291,8 +290,6 @@ const LevelSection = memo(function LevelSection({ level, width, vh, scrollY, bas
   const ribbon = level.n === 1 ? tr('START') : undefined;
   return (
     <View>
-      <LevelScene n={level.n} name={level.name}
-        unlocked={unlocked} scrollY={scrollY} baseY={baseY} vh={vh} width={width} />
       <View style={{ marginTop: SIGN_GAP }}>
         <EtappeSign n={level.n} title={`${tr('Level {n}', { n: level.n })} · ${level.name}`} subtitle={level.subtitle}
           alt={stageJourneyLabel(level.n)} ribbon={ribbon} locked={!unlocked}

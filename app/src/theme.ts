@@ -39,8 +39,9 @@ const DAY = {
 const NIGHT_C: typeof DAY = {
   bg: '#0E241C',
   card: '#163429',
-  ink: '#F3EBD8',
-  inkSoft: '#B9AF98',
+  // čisto bijela slova (zahtjev autora 8.12.2026.: krem se na tamnozelenoj slabo vidi)
+  ink: '#FFFFFF',
+  inkSoft: '#E6E1D6',
   line: '#2A4A3D',
   lineDark: '#3B5E50',
   pri: '#2F8F68',
@@ -51,8 +52,8 @@ const NIGHT_C: typeof DAY = {
   okDark: '#2A9A5C',
   okSoft: '#173D2B',
   okHi: '#1F5238',
-  gold: '#D4AF37',
-  goldDark: '#C89D46',
+  gold: '#E6C65A',
+  goldDark: '#D4AF37',
   goldSoft: '#2C2A18',
   red: '#E0715A',
   redDark: '#C9573F',
@@ -66,7 +67,7 @@ export const C: typeof DAY = NIGHT ? NIGHT_C : DAY;
 /** Posebne površine (zadao autor). */
 export const PAL = {
   /** ekran učenja: pergament i tamnozelena slova (dan); noću duboka zelena i krem slova */
-  read: NIGHT ? '#0E241C' : '#FAF6EE', readInk: NIGHT ? '#F3EBD8' : '#1B3B2B',
+  read: NIGHT ? '#0E241C' : '#FAF6EE', readInk: NIGHT ? '#FFFFFF' : '#1B3B2B',
   /** noćni režim za čitanje: duboka zelena i krem-zlatna slova */
   night: '#0E241C', nightInk: '#F3EBD8', nightSoft: '#B9AF98', nightCard: '#163429', nightLine: '#2A4A3D',
   /** početna i „Moja sehara“: tamni smaragd sa zlatom */

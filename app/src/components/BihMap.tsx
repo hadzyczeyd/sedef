@@ -44,7 +44,7 @@ const PAPER = NIGHT ? '#22301F' : '#F1E5C8';
 const LOCKED = NIGHT ? '#33402C' : '#E2D5B6';
 const LOCKED_PAT = NIGHT ? '#4A563F' : '#B9A783';
 const EDGE = NIGHT ? '#C9A866' : '#6B5434';
-const INK = NIGHT ? '#F3EBD8' : '#231F1D';
+const INK = NIGHT ? '#FFFFFF' : '#231F1D';
 
 function KilimTile({ id, c, op }: { id: string; c: [string, string, string, string]; op: number }) {
   return (

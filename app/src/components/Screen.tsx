@@ -6,7 +6,6 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { C, PAL } from '@/theme';
 
 import { Kilim } from './Kilim';
-import { EtappeBackdrop } from './Scenery';
 
 /**
  * Screen frame: safe area, scroll, limited width on large screens, fixed footer.
@@ -35,7 +34,6 @@ export function Screen({ children, footer, header, tint, etappe, scrollKey, read
     <SafeAreaView style={[s.safe, reading && { backgroundColor: PAL.read }]} edges={['top', 'bottom']}>
       {bg}
       {tint && !reading && !bg ? <LinearGradient colors={[tint, C.bg, C.bg]} locations={[0, 0.5, 1]} style={StyleSheet.absoluteFill} /> : null}
-      {etappe && !reading && !bg ? <EtappeBackdrop n={etappe} width={width} /> : null}
       {reading ? <View style={s.kilim} pointerEvents="none"><Kilim width={width} opacity={0.07} /></View> : null}
       {header && <View style={[s.inner, s.header]}>{header}</View>}
       <ScrollView ref={scroll} contentContainerStyle={s.scroll} keyboardShouldPersistTaps="handled">
