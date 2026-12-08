@@ -91,6 +91,10 @@ export default function Home() {
             </Pressable>
           </View>
         </View>
+        {/* mapa putovanja: karta BiH s ćilimom */}
+        <Pressable onPress={() => go('/mapa')} accessibilityRole="button" accessibilityLabel={tr('Journey map')} hitSlop={8} style={s.helpBtn}>
+          <View style={s.helpDot}><Ionicons name="map" size={16} color="#FBF7EE" /></View>
+        </Pressable>
         {/* „So funktioniert's“: kratko objašnjenje nagrada */}
         <Pressable onPress={() => go('/regeln')} accessibilityRole="button" accessibilityLabel={tr('How it works')} hitSlop={8} style={s.helpBtn}>
           <View style={s.helpDot}><Text style={s.helpI}>i</Text></View>
@@ -99,7 +103,7 @@ export default function Home() {
 
       <View style={{ flex: 1 }}>
       {/* mapa putovanja: topli papir starinske karte (regije se boje tek kad se do njih stigne) */}
-      <LinearGradient colors={[C.bg, '#F3EAD6']} style={StyleSheet.absoluteFill} />
+      <LinearGradient colors={[C.bg, NIGHT ? '#16261F' : '#F3EAD6']} style={StyleSheet.absoluteFill} />
       <Animated.FlatList
         ref={list}
         data={LEVELS}

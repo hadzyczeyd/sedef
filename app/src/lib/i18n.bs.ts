@@ -27,6 +27,7 @@ export const BS: Record<string, string> = {
   'You have saved {n} parts of verses. Save them as a PDF and learn them by heart – also without the app.': 'Spremljenih dijelova ajeta: {n} – kao PDF za učenje napamet.',
   'Save parts of verses with 📌 – then you can keep them as a PDF and learn them by heart.': 'Spremi dijelove ajeta sa 📌 – kasnije kao PDF.',
   'Imprint': 'Podaci o izdavaču (impresum)', 'Copyright': 'Autorska prava',
+  'Journey map': 'Mapa putovanja', 'Bosnia and Herzegovina': 'Bosna i Hercegovina', 'Step by step through Bosnia': 'Korak po korak kroz Bosnu', '{a} of {b} regions': '{a} od {b} regija',
   'Night mode': 'Noćni režim', 'Day': 'Dan', 'Night': 'Noć',
   'Dark green background with light letters – easier on the eyes in the evening.': 'Tamnozelena pozadina i svijetla slova – ugodnije za oči uvečer.',
   'Close the app and open it again – then the change applies.': 'Zatvori aplikaciju i ponovo je otvori – tada promjena vrijedi.',

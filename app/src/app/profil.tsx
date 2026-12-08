@@ -27,6 +27,7 @@ export default function ProfileScreen() {
   const pack = Object.keys(p.rucksack).map((id) => kioskItem(id)).filter((k) => !!k);
   const narrow = width < 380;
   const menu = [
+    ['map', tr('Journey map'), '/mapa'],
     ['list', tr('My words'), '/napredak'],
     ['bag-handle', tr('My sehara'), '/trgovina'],
     ['bookmark', `${tr('Saved verses')} (${p.saved.length})`, '/gespeichert'],

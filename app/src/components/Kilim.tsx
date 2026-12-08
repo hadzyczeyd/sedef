@@ -60,3 +60,5 @@ export const Kilim = memo(function Kilim({ width, opacity = 0.07, colors, height
 });
 
 export const KILIM_H = H;
+/** oblici motiva (za pločicu mustre na mapi putovanja) */
+export const KILIM_SHAPES = { VB, HOOKS, BODY, DIAMOND, STAR };

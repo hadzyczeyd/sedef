@@ -165,12 +165,19 @@ export function levelColor(n: number): LevelColor {
 }
 
 /** papir karte za još neotključanu etapu (regija se „otkriva“ kad se stigne) */
-export const MAP_LOCKED = '#EAE2D0';
+export const MAP_LOCKED = NIGHT ? '#22301F' : '#EAE2D0';
+/** noću se boja zemlje utopi u tamnozelenu (55 % prema #0E241C), da staza ne bliješti */
+const dusk = (hex: string) => {
+  if (!NIGHT) return hex;
+  const v = (i: number) => parseInt(hex.slice(i, i + 2), 16);
+  const m = (c: number, t: number) => Math.round(c * 0.45 + t * 0.55).toString(16).padStart(2, '0');
+  return `#${m(v(1), 0x0e)}${m(v(3), 0x24)}${m(v(5), 0x1c)}`;
+};
 /** Boja „zemlje“ na mapi za etapu `n` (dva tona regije naizmjenično); zaključana etapa je neobojen papir. */
 export const groundOf = (n: number, unlocked = true) => {
   if (!unlocked) return MAP_LOCKED;
   const r = REGIONS[Math.min(REGIONS.length - 1, regionIdx(n))];
-  return r.ground[(n - regionStart(n)) % 2];
+  return dusk(r.ground[(n - regionStart(n)) % 2]);
 };
 
 /** Stanica na kraju dionice etape `n`: odmorište, a zadnja u etapi je cilj etape / kraj regije / veliko finale. */
