@@ -39,7 +39,7 @@ export default function Rules() {
       {/* cilj: zašto ove riječi */}
       <Card style={{ gap: 6, padding: 14 }}>
         <Label>{tr('Goal')}</Label>
-        <Text style={s.goal}>{tr('You learn {n} important words of the Qur’an – each one in real verses. Together they make up about {p}% of the Qur’an text.', { n: LESSONS.length.toLocaleString('de'), p: all })}</Text>
+        <Text style={s.goal}>{tr('You learn {n} important words of the Qur’an – each one in real verses. Together they make up about {p}% of the Qur’an text.', { n: LESSONS.length.toLocaleString('bs'), p: all })}</Text>
       </Card>
       <Section title={tr('How you learn')} rows={LEARN} />
       <Section title={tr('Rewards')} rows={REWARDS} />

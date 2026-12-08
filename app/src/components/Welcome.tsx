@@ -32,7 +32,7 @@ export function Welcome() {
             <Text style={s.tagline}>{tr('Discover the most frequent words of the Qur’an in the context of the verses')}</Text>
             <Text style={s.h1}>As-Salamu alaykum!</Text>
             {/* najvažnije odmah: šta se uči, pa PDF lista i „Meine Wörter“ */}
-            <Text style={s.goal}>{tr('Learn {n} of the most frequent words of the Qur’an in their context.', { n: LESSONS.length.toLocaleString('de') })}</Text>
+            <Text style={s.goal}>{tr('Learn {n} of the most frequent words of the Qur’an in their context.', { n: LESSONS.length.toLocaleString('bs') })}</Text>
             <Text style={s.hint}>{tr('Put the ayah you want to learn by heart on your PDF list. You find the vocabulary list to listen to in “My words”.')}</Text>
             <Text style={s.sub}>{tr('“Allah will raise those who have believed among you and those who were given knowledge, by degrees.” (58:11)')}</Text>
           </View>

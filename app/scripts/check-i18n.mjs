@@ -1,4 +1,4 @@
-// Provjera njemačkog sučelja: svaki tekst koji ide na ekran mora imati prijevod u src/lib/i18n.de.ts.
+// Provjera bosanskog sučelja: svaki tekst koji ide na ekran mora imati prijevod u src/lib/i18n.bs.ts.
 //
 // Skuplja ključeve iz:
 //   - tr('…') i tn(n, '…', '…') (doslovni argumenti)
@@ -15,7 +15,7 @@ const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(APP, 'src');
 
 // ---------- rječnik ----------
-const deSrc = fs.readFileSync(path.join(SRC, 'lib', 'i18n.de.ts'), 'utf8');
+const deSrc = fs.readFileSync(path.join(SRC, 'lib', 'i18n.bs.ts'), 'utf8');
 const objText = deSrc.slice(deSrc.indexOf('= {') + 2, deSrc.lastIndexOf('}') + 1);
 const DE = new Function(`return ${objText}`)();
 
@@ -91,5 +91,5 @@ if (missing.length) {
   for (const [k, w] of missing) console.log(`  "${k}"  ← ${[...w].join(', ')}`);
 }
 const ok = !missing.length && !badVars.length && !jsxWarnings.length;
-console.log(ok ? '\nOK: nijedan engleski tekst ne nedostaje.' : '\nSTOP: ima teksta bez njemačkog prijevoda.');
+console.log(ok ? '\nOK: nijedan engleski tekst ne nedostaje.' : '\nSTOP: ima teksta bez bosanskog prijevoda.');
 process.exit(ok ? 0 : 1);

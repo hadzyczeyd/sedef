@@ -46,7 +46,7 @@ function pdfHtml(items: Example[], title: string, source: string) {
     .ref { color: #5B6B7D; font-size: 12px; font-weight: 700; }
     .ar { font-family: 'Amiri Quran', 'Amiri', 'Noto Naskh Arabic', 'Scheherazade New', 'Traditional Arabic', serif; font-size: 26px; line-height: 1.9; text-align: right; margin: 6px 0; }
     .de { font-size: 15px; line-height: 1.35; } .de b { color: #0F4A24; } .foot { color: #8A97A6; font-size: 10px; margin-top: 18px; }
-  </style></head><body><h1>${esc(title)}</h1><div class="sub">QuranALP · ${new Date().toLocaleDateString('de')}</div>${rows}<div class="foot">${esc(source)}</div></body></html>`;
+  </style></head><body><h1>${esc(title)}</h1><div class="sub">Riječ po riječ kroz Kuran · ${new Date().toLocaleDateString('bs')}</div>${rows}<div class="foot">${esc(source)}</div></body></html>`;
 }
 
 export default function Saved() {
