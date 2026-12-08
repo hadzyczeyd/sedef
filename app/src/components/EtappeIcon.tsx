@@ -320,42 +320,59 @@ const BOOT = {
 export const BootIcon = memo(function BootIcon({ size = 40, pale, color }: { size?: number; pale?: boolean; /** id boje iz Ausrüstung (lib/rewards BOOTS) */ color?: string }) {
   const b = bootColor(color);
   const c = pale ? BOOT.pale : { ...BOOT.strong, upper: b.upper, shade: b.shade, heel: b.heel };
-  // početna obuća: visoke platnene patike (kao „starke“), plave kao zastava BiH, sa žutom zvijezdom
-  const sneaker = color === 'obicna' && !pale;
+  // početna obuća: jedna niska platnena patika, plava kao zastava BiH, sa žutom zvijezdom, nagnuta kao u koraku
+  if (color === 'obicna' && !pale) {
+    return (
+      <Svg width={size} height={size} viewBox="0 0 100 100">
+        <G transform="rotate(24,50,50) translate(50,50) scale(1.1) translate(-52,-53)"><LowSneaker /></G>
+      </Svg>
+    );
+  }
   return (
     <Svg width={size} height={size} viewBox="0 0 100 100">
-      <G transform="translate(-12,2) scale(0.7)">{sneaker ? <Sneaker c={c} /> : <Boot c={c} />}</G>
-      <G transform="translate(26,36) scale(0.7)">{sneaker ? <Sneaker c={c} /> : <Boot c={c} />}</G>
+      <G transform="translate(-12,2) scale(0.7)"><Boot c={c} /></G>
+      <G transform="translate(26,36) scale(0.7)"><Boot c={c} /></G>
     </Svg>
   );
 });
 
-const FLAG_BLUE = '#002395';
-const FLAG_YELLOW = '#FECB00';
-/** visoka platnena patika: bijeli gumeni đon i kapica, plavo platno, bijele pertle, okrugla zakrpa sa žutom zvijezdom */
-function Sneaker({ c }: { c: (typeof BOOT)['strong'] }) {
-  const line = { stroke: c.line, strokeWidth: 4, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };
+/** niska platnena patika (pogled sa strane, prsti desno): plavo platno, bijeli đon s crtom, bijela kapica, bijele pertle, žuta zvijezda */
+function LowSneaker() {
+  const ink = '#0B1A3F';
+  const line = { stroke: ink, strokeWidth: 2.6, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };
   const star = Array.from({ length: 10 }, (_, i) => {
-    const a = -Math.PI / 2 + (i * Math.PI) / 5; const r = i % 2 ? 3.2 : 7.5;
-    return `${34 + Math.cos(a) * r},${30 + Math.sin(a) * r}`;
+    const a = -Math.PI / 2 + (i * Math.PI) / 5; const r = i % 2 ? 4.2 : 10;
+    return `${26 + Math.cos(a) * r},${54 + Math.sin(a) * r}`;
   }).join(' ');
+  // tačke pertli od jezika prema prstima
+  const eyes = [0, 1, 2, 3, 4].map((k) => [47 + k * 6.4, 40.5 + k * 3.1]);
   return (
     <G>
       {/* platno */}
-      <Path d="M22,68 L24,14 Q24,8 30,8 L56,8 Q60,8 60,14 L62,30 Q70,44 88,51 Q99,55 98,68 Z" fill={FLAG_BLUE} {...line} />
-      {/* gumena kapica na prstima */}
-      <Path d="M76,68 Q77,55 87,51 Q99,55 98,68 Z" fill="#FFFFFF" {...line} strokeWidth={3} />
-      {/* đon: bijeli s plavom crtom */}
-      <Path d="M18,68 L99,68 Q101,77 93,79 L23,79 Q15,79 18,68 Z" fill="#FFFFFF" {...line} />
-      <Path d="M22,73.5 L94,73.5" stroke={FLAG_BLUE} strokeWidth={2.4} />
+      <Path d="M8,64 L8.5,46 Q9,38.5 16,38.5 Q27,39.5 37,45 L43,35 Q47,31.5 51,35.5 L78,52 Q91,54.5 97,64 Z" fill={FLAG_BLUE} {...line} />
+      {/* unutrašnjost oko gležnja i jezik */}
+      <Path d="M16,38.5 Q27,39.5 37,45 Q28,42.5 17,42 Z" fill="#E9E2CC" />
+      <Path d="M43,35 Q47,31.5 51,35.5 L49,39 Q46,36 43,37.5 Z" fill="#E9E2CC" stroke={ink} strokeWidth={1.4} />
+      {/* bijela gumena kapica na prstima */}
+      <Path d="M79,64 Q80,54 89,54.5 Q95,57.5 97.5,64 Z" fill="#FFFFFF" {...line} strokeWidth={2.2} />
+      {/* đon: bijeli, s tankom plavom crtom */}
+      <Path d="M5,64 L99,64 Q101.5,71 95,73.5 L11,73.5 Q4,73 5,64 Z" fill="#FFFFFF" {...line} />
+      <Path d="M9,68.6 L96,68.6" stroke={FLAG_BLUE} strokeWidth={1.8} />
       {/* pertle */}
-      <Path d="M56,16 L64,13 M58,24 L67,21 M61,32 L70,29 M66,40 L75,38" stroke="#FFFFFF" strokeWidth={3.2} strokeLinecap="round" />
-      {/* zakrpa na gležnju sa žutom zvijezdom */}
-      <Circle cx={34} cy={30} r={10} fill="#FFFFFF" {...line} strokeWidth={2.6} />
-      <Path d={`M${star} Z`} fill={FLAG_YELLOW} />
+      {eyes.map(([x, y], k) => (
+        <G key={k}>
+          <Path d={`M${x - 3.2},${y + 4.2} L${x + 3.6},${y - 1.6}`} stroke="#FFFFFF" strokeWidth={2.8} strokeLinecap="round" />
+          <Circle cx={x - 3.4} cy={y + 4.4} r={1.1} fill="#C9CED8" />
+        </G>
+      ))}
+      {/* žuta zvijezda na boku */}
+      <Path d={`M${star} Z`} fill={FLAG_YELLOW} stroke={ink} strokeWidth={0.8} strokeLinejoin="round" />
     </G>
   );
 }
+
+const FLAG_BLUE = '#002395';
+const FLAG_YELLOW = '#FECB00';
 
 function Boot({ c }: { c: (typeof BOOT)['strong'] }) {
   const line = { stroke: c.line, strokeWidth: 4.4, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };

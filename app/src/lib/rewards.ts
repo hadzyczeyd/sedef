@@ -73,7 +73,7 @@ const SHOE_COLORS: Record<number, Omit<BootColor, 'id' | 'name' | 'prize'>> = {
   21: { upper: '#C0392B', shade: '#E8B526', heel: '#9A6912' },  // jemenije: crvene sa srmom
 };
 export const BOOTS: BootColor[] = [
-  // početna obuća: sportske patike (visoke platnene, plave kao zastava BiH, žuta zvijezda — crtež Sneaker u EtappeIcon)
+  // početna obuća: niska platnena patika (plava kao zastava BiH, žuta zvijezda — crtež LowSneaker u EtappeIcon)
   { id: 'obicna', name: 'Simple shoes', upper: '#002395', shade: '#001A70', heel: '#FECB00' },
   ...STATIONS.filter((st) => st.trophy).map((st) => ({ id: `trofej-${st.level}`, name: st.trophy!, prize: st.level, ...SHOE_COLORS[st.level] })),
 ];

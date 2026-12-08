@@ -145,7 +145,7 @@ export default function Home() {
             {/* Hercegovina: tirkizna linija Neretve uz rub mape */}
             {regionIdx(lv.n) === NERETVA_REGION ? <Neretva width={contentW + 32} height={levelHeight(lv)} seed={lv.n} faded={!open(lv.n)} /> : null}
             <LevelSection level={lv} width={contentW} vh={vh} scrollY={scrollY} baseY={PAD + headerH + OFFSETS_Y[index]}
-              completed={p.completed} next={p.nextLesson} stars={p.stars} boots={p.bootsOf(lv.n)} onOpen={goItem} />
+              completed={p.completed} next={p.nextLesson} boots={p.bootsOf(lv.n)} onOpen={goItem} />
           </View>
           );
         }}
@@ -274,9 +274,9 @@ function BootsReminder({ level }: { level: Level }) {
 }
 
 /** Jedan nivo: ilustrovana scena (parallax) + vijugava staza s čvorovima. */
-const LevelSection = memo(function LevelSection({ level, width, completed, next, stars, boots, onOpen }: {
+const LevelSection = memo(function LevelSection({ level, width, completed, next, boots, onOpen }: {
   level: Level; width: number; vh: number; scrollY: SharedValue<number>; baseY: number;
-  completed: string[]; next: string | null; stars: Record<string, number>;
+  completed: string[]; next: string | null;
   /** boja Wanderschuhe (Ausrüstung) */
   boots: string;
   onOpen: (id: string) => void;
@@ -307,7 +307,7 @@ const LevelSection = memo(function LevelSection({ level, width, completed, next,
               <PathNode title={rest ? tr(rest.label) : lessonById(id)?.title ?? ''} restSymbol={rest?.symbol}
                 a11y={camp ? `${tr(rest!.label)} ${camp.level}.${camp.k}` : undefined} camp={!!camp}
                 color={color} ground={MAP_REGIONS[Math.min(MAP_REGIONS.length - 1, regionIdx(level.n))].c} done={completed.includes(id)} current={id === next}
-                stars={stars[id] ?? 0} tagLeft={OFFSETS[i % OFFSETS.length] > 0}
+                tagLeft={OFFSETS[i % OFFSETS.length] > 0}
                 startTip={!(level.n === 1 && i === 0) && !(level.n === LEVELS.length && i === items.length - 1)} boots={boots}
                 onPress={() => onOpen(id)} />
             </View>
@@ -335,8 +335,8 @@ function StartTooltip({ color, top }: { color: string; top: number }) {
 }
 
 /** Čvor puta: riječ (planinarska cipela — blijeda dok nije dostignuta) ili odmorište (znak iz liste etapa, međukorak na kraju dionice). */
-function PathNode({ title, a11y, restSymbol, camp, color, ground, done, current, stars, tagLeft, startTip, boots, onPress }: {
-  title: string; a11y?: string; restSymbol?: EtappeSymbol; camp: boolean; color: LevelColor; done: boolean; current: boolean; stars: number; tagLeft: boolean;
+function PathNode({ title, a11y, restSymbol, camp, color, ground, done, current, tagLeft, startTip, boots, onPress }: {
+  title: string; a11y?: string; restSymbol?: EtappeSymbol; camp: boolean; color: LevelColor; done: boolean; current: boolean; tagLeft: boolean;
   /** boje predjela regije s mape putovanja (BihMap) */
   ground: [string, string];
   /** oznaka „START“ iznad trenutnog čvora (ne na prvom čvoru — tamo je već Start-Tafel; ni na Gipfelu — tamo je cilj) */
@@ -366,11 +366,6 @@ function PathNode({ title, a11y, restSymbol, camp, color, ground, done, current,
           </View>
         )}
       </Pressable>
-      {done && !camp && (
-        <View style={[s.stars, { top: CY + size / 2 + 6 }]}>
-          {[1, 2, 3].map((i) => <Ionicons key={i} name="flag" size={13} color={i <= stars ? C.gold : C.lockedDark} />)}
-        </View>
-      )}
       {reachable && !camp && (
         <View style={[s.wordTag, { borderColor: color.soft, top: CY - 22 }, tagLeft ? { right: 50 + size / 2 + 8 } : { left: 50 + size / 2 + 8 }]}>
           <ArabicText size={18} style={{ color: done ? color.dark : C.ink, marginVertical: -8 }}>{title}</ArabicText>
@@ -426,7 +421,6 @@ const s = StyleSheet.create({
   node: { alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
   tooltip: { position: 'absolute', alignSelf: 'center', backgroundColor: C.card, borderWidth: 2, borderRadius: 12, paddingHorizontal: 12, paddingVertical: 4 },
   tooltipText: { fontFamily: F.bold, fontSize: 13, letterSpacing: 1 },
-  stars: { position: 'absolute', alignSelf: 'center', flexDirection: 'row', gap: 2 },
   wordTag: { position: 'absolute', backgroundColor: NIGHT ? C.card : 'rgba(255,255,255,0.95)', borderWidth: 2, borderRadius: 14, paddingHorizontal: 10, minWidth: 54, alignItems: 'center' },
   campTag: { position: 'absolute', minWidth: 84, maxWidth: 136, alignItems: 'center', backgroundColor: C.goldSoft, borderWidth: 2, borderColor: C.gold, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 3 },
   campTagText: { fontFamily: F.bold, fontSize: 13, color: C.goldDark },
