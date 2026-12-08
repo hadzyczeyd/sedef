@@ -72,6 +72,16 @@ export const KilimMotif = memo(function KilimMotif({ size, colors }: { size: num
   );
 });
 
+/** Samo romb sa zvijezdom iz sredine ćilima (čvor riječi na stazi). */
+export const KilimDiamond = memo(function KilimDiamond({ size, fill, star }: { size: number; fill: string; star: string }) {
+  return (
+    <Svg width={size} height={size} viewBox="516 590 900 673" pointerEvents="none">
+      <Path d={DIAMOND} fill={fill} />
+      <Path d={STAR} fill={star} />
+    </Svg>
+  );
+});
+
 export const KILIM_H = H;
 /** oblici motiva (za pločicu mustre na mapi putovanja) */
 export const KILIM_SHAPES = { VB, HOOKS, BODY, DIAMOND, STAR };

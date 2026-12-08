@@ -14,7 +14,7 @@ import { Avatar } from '@/components/Avatar';
 import { BootIcon, EtappeIcon, SymbolIcon } from '@/components/EtappeIcon';
 import { EtappeMiniSign, EtappeSign, SIGN_H } from '@/components/EtappeSign';
 import { BrandName, Logo } from '@/components/Logo';
-import { Kilim, KilimMotif } from '@/components/Kilim';
+import { Kilim, KilimDiamond } from '@/components/Kilim';
 import { Trail } from '@/components/Scenery';
 import { Btn, Chip, ProgressBar } from '@/components/ui';
 import { LESSONS, LEVELS, campById, isCamp, lessonById, levelLemmas, type Level } from '@/content';
@@ -358,7 +358,7 @@ function PathNode({ title, a11y, restSymbol, camp, color, done, current, stars, 
                 // riječ = motiv ćilima u boji regije (blijed dok nije dostignut); biseri su samo nagrada.
                 // Na trenutnoj riječi stoji obuća putnika.
                 : current ? <BootIcon size={60} color={boots} />
-                  : <KilimMotif size={46} colors={reachable ? [color.dark, color.main, '#FDF1DA', '#C3102F'] : [C.lockedDark, C.lockedDark, C.locked, C.lockedDark]} />}
+                  : <KilimDiamond size={40} fill={reachable ? color.main : C.lockedDark} star={reachable ? '#FDF1DA' : C.locked} />}
             </View>
           </View>
         )}

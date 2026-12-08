@@ -9,12 +9,13 @@ import { LinearGradient as Gradient } from 'expo-linear-gradient';
 import { useMemo, type ReactNode } from 'react';
 import { StyleSheet, View } from 'react-native';
 import Animated, { interpolate, useAnimatedStyle, type SharedValue } from 'react-native-reanimated';
-import Svg, { Circle, G, Path, Rect } from 'react-native-svg';
+import Svg, { Circle, Defs, G, Path, Pattern, Rect } from 'react-native-svg';
 
 import { tr } from '@/lib/i18n';
 import { C, type Land, type LevelColor } from '@/theme';
 
-import { ART_H, ART_W, Bush, P, Pine, Rock, Tree, artOf } from './EtappeArt';
+import { ART_H, ART_W, artOf } from './EtappeArt';
+import { KILIM_SHAPES } from './Kilim';
 
 /** Deterministički "slučajni" brojevi da isti nivo uvijek ima iste vrhove. */
 function rng(seed: number) {
@@ -186,65 +187,47 @@ export function Trail({ xs, row, cy, width, doneUpTo, color, land, unlocked }: {
   };
   const last = pts.length - 1;
   const done = Math.max(0, Math.min(doneUpTo, last));
-  // jasna staza: traka pijeska (u snijegu svijetla), preko nje tačkice — pređeni dio u boji etape
-  const way = land === 'hoch' || land === 'gipfel' ? '#F7F4EE' : land === 'fels' ? '#ECE5D6' : P.path;
+  // staza = ćilim-staza (tepih): tamni rub, osnova i sitni motivi autorovog ćilima.
+  // Pređeni dio je u boji regije, ostatak blijedi tepih. (Alpski ukrasi uz stazu uklonjeni 8.12.2026.)
+  const key = color.main.replace('#', '');
+  const all = seg(0, last), went = seg(0, done);
+  const pale = unlocked ? ['#E9DCC0', '#D9C7A2', '#F4EBD8', '#CDB78E'] : [C.locked, C.lockedDark, C.locked, C.lockedDark];
   return (
     <Svg width={width} height={pts.length * row} style={StyleSheet.absoluteFill} pointerEvents="none">
-      {pts.map(([x, y], i) => {
-        // ukras uz svaki čvor, na strani suprotnoj od čvora (srednji čvorovi naizmjenično)
-        const left = x > width / 2 + 10 || (Math.abs(x - width / 2) <= 10 && i % 4 === 0);
-        return <Deco key={`d${i}`} land={land} x={left ? 22 : width - 22} y={y + 30} i={i} />;
-      })}
-      <Path d={seg(0, last)} stroke={unlocked ? way : '#E7ECF0'} strokeWidth={22} strokeLinecap="round" fill="none" opacity={0.95} />
-      <Path d={seg(0, last)} stroke={C.lockedDark} strokeWidth={6} strokeDasharray="1 13" strokeLinecap="round" fill="none" />
-      {done > 0 && <Path d={seg(0, done)} stroke={color.main} strokeWidth={6} strokeDasharray="1 13" strokeLinecap="round" fill="none" />}
+      <Defs>
+        <KilimPattern id={`kt-${key}`} c={[pale[1], pale[3], pale[2], pale[3]]} />
+        <KilimPattern id={`kd-${key}`} c={['#FDF1DA', color.main, '#FDF1DA', '#C3102F']} />
+      </Defs>
+      {/* cijela staza: blijedi tepih s rubom */}
+      <Path d={all} stroke={pale[1]} strokeWidth={RUG + 6} strokeLinecap="round" fill="none" />
+      <Path d={all} stroke={pale[0]} strokeWidth={RUG} strokeLinecap="round" fill="none" />
+      <Path d={all} stroke={`url(#kt-${key})`} strokeWidth={RUG - 6} strokeLinecap="round" fill="none" />
+      {/* pređeni dio: tepih u boji regije */}
+      {done > 0 && (
+        <G>
+          <Path d={went} stroke={color.dark} strokeWidth={RUG + 6} strokeLinecap="round" fill="none" />
+          <Path d={went} stroke={color.dark} strokeWidth={RUG} strokeLinecap="round" fill="none" />
+          <Path d={went} stroke={`url(#kd-${key})`} strokeWidth={RUG - 6} strokeLinecap="round" fill="none" />        </G>
+      )}
     </Svg>
   );
 }
 
-/** Ukras uz stazu prema predjelu (na rubu, daleko od čvorova). */
-function Deco({ land, x, y, i }: { land: Land; x: number; y: number; i: number }) {
-  const alt = i % 4 === 1;
-  switch (land) {
-    case 'tal':
-      return alt ? <Pine x={x} y={y} s={0.75} c={P.pineLight} /> : <Bush x={x} y={y} s={0.75} c={P.leaf} />;
-    case 'wiese':
-    case 'alm':
-      return (
-        <G>
-          <Path d={`M${x - 8},${y} Q${x - 9},${y - 10} ${x - 13},${y - 15} M${x},${y} Q${x},${y - 12} ${x + 1},${y - 18} M${x + 8},${y} Q${x + 9},${y - 10} ${x + 13},${y - 14}`} stroke={P.leafDark} strokeWidth={2.2} strokeLinecap="round" fill="none" opacity={0.7} />
-          <Circle cx={x - 13} cy={y - 16} r={3} fill={P.flowerW} />
-          <Circle cx={x + 1} cy={y - 19} r={3} fill={alt ? P.flowerP : P.flowerY} />
-          <Circle cx={x + 13} cy={y - 15} r={3} fill={P.flowerW} />
-        </G>
-      );
-    case 'wald':
-      return (
-        <G>
-          <Pine x={x - 6} y={y} s={0.85} c={P.pine} />
-          <Pine x={x + 8} y={y + 4} s={0.6} c={P.pineDark} />
-        </G>
-      );
-    case 'lichtung':
-      return alt ? <Tree x={x} y={y} s={0.6} /> : (
-        <G>
-          <Circle cx={x - 8} cy={y - 4} r={3} fill={P.flowerY} />
-          <Circle cx={x + 4} cy={y - 8} r={3} fill={P.flowerW} />
-          <Circle cx={x + 10} cy={y - 2} r={3} fill={P.flowerY} />
-        </G>
-      );
-    case 'hang':
-      return alt ? <Pine x={x} y={y} s={0.75} c={P.pine} /> : <Rock x={x} y={y} s={0.7} />;
-    case 'fels':
-      return <Rock x={x} y={y} s={alt ? 0.9 : 0.65} />;
-    default: // hoch, gipfel: kamen sa snijegom
-      return (
-        <G>
-          <Rock x={x} y={y} s={alt ? 0.85 : 0.65} />
-          <Path d={`M${x - 6},${y - (alt ? 13 : 10)} L${x - 2},${y - (alt ? 15 : 11)} L${x + 8},${y - (alt ? 10 : 8)} L${x + 2},${y - (alt ? 8 : 6)} Z`} fill="#FFFFFF" />
-        </G>
-      );
-  }
+/** širina ćilim-staze */
+const RUG = 34;
+/** pločica sitnog motiva ćilima (≈ 18 px) za stazu */
+function KilimPattern({ id, c }: { id: string; c: [string, string, string, string] }) {
+  const K = KILIM_SHAPES; const w = 18, s = w / 1600, h = 1470 * s;
+  return (
+    <Pattern id={id} patternUnits="userSpaceOnUse" x={0} y={0} width={w} height={h}>
+      <G transform={`scale(${s}) translate(${248 - K.VB.x},${275 - K.VB.y})`}>
+        <Path d={K.HOOKS} fill={c[0]} />
+        <Path d={K.BODY} fill={c[1]} />
+        <Path d={K.DIAMOND} fill={c[2]} />
+        <Path d={K.STAR} fill={c[3]} />
+      </G>
+    </Pattern>
+  );
 }
 
 const s = StyleSheet.create({
