@@ -92,7 +92,7 @@ export type EtappeSymbol = 'pin' | 'grass' | 'trees2' | 'trees3' | 'hut' | 'sun'
 const GOAL_SYMBOLS: EtappeSymbol[] = [
   'kula', // 1 Gradačac – Kula Husein-kapetana
   'tvrdjava', // 2 Srebrenik – starogradska tvrđava
-  'sahat', // 3 Tešanj – sahat-kula i Gradina
+  'dzamija', // 3 Tešanj – Gazi Ferhad-begova džamija (sahat-kula s šiljatim krovom podsjećala je na zvonik)
   'dzamija', // 4 Banja Luka – Ferhadija
   'tvrdjava', // 5 Velika Kladuša – stari grad
   'dvorac', // 6 Ostrožac na Uni
@@ -107,7 +107,7 @@ const GOAL_SYMBOLS: EtappeSymbol[] = [
   'peaks', // 15 Sutjeska i Zelengora – vrhovi
   'dzamija', // 16 Foča – Aladža
   'cuprija', // 17 Višegrad – Ćuprija na Drini
-  'fenjer', // 18 Knežina – kovani fenjer
+  'dzamija', // 18 Knežina – Sultan Selimova (Careva) džamija (fenjer je samo nagrada)
   'izvor', // 19 Vrelo Bosne
   'tabija', // 20 Bijela tabija
   'sebilj', // 21 Baščaršija – Sebilj

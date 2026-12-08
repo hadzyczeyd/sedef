@@ -194,7 +194,10 @@ function Glyph({ symbol, fg, bg }: { symbol: EtappeSymbol; fg: string; bg: strin
       return (
         <G>
           <Path d="M20,80 L20,58 L24,58 Q24,38 42,36 Q60,38 60,58 L64,58 L64,80 Z" fill={fg} />
-          <Path d="M42,36 L42,29" stroke={fg} strokeWidth={2.5} strokeLinecap="round" />
+          {/* alem s polumjesecom na kubetu (jasno: džamija) */}
+          <Path d="M42,36 L42,30" stroke={fg} strokeWidth={2.5} strokeLinecap="round" />
+          <Circle cx={42} cy={24} r={5} fill={fg} />
+          <Circle cx={44.4} cy={22.6} r={4.2} fill={bg} />
           <Path d="M70,80 L70,34 L68,34 L73,16 L78,34 L76,34 L76,80 Z" fill={fg} />
           <Rect x={66.5} y={42} width={13} height={3.5} rx={1.5} fill={fg} />
           <Path d="M34,80 L34,68 Q42,59 50,68 L50,80 Z" fill={bg} />
