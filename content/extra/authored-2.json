@@ -1,0 +1,142 @@
+[
+  {"lem":"m~aAta","form":"مَاتُوا۟","meaning_de":"sie starben","examples":[
+    {"ref":"22:58","start_word":1,"end_word":9,"target":9,"context_de":"Und denjenigen, die auf dem Weg Allahs ausgewandert sind, hierauf getötet wurden oder starben,","target_de":"starben"},
+    {"ref":"47:34","start_word":1,"end_word":11,"target":9,"context_de":"Wahrlich, diejenigen, die ungläubig sind und vom Weg Allahs abhalten und hierauf als Ungläubige sterben,","target_de":"sterben","gloss_de":"sie starben"},
+    {"ref":"3:156","start_word":17,"end_word":23,"target":21,"context_de":"„Wären sie bei uns gewesen, wären sie nicht gestorben und nicht getötet worden.“","target_de":"gestorben","gloss_de":"sie wären gestorben"}
+  ]},
+  {"lem":"r~aDiYa","form":"رَضُوا۟","meaning_de":"sie waren zufrieden","examples":[
+    {"ref":"9:87","start_word":1,"end_word":5,"target":1,"context_de":"Sie waren damit zufrieden, (zusammen) mit den Zurückgebliebenen zu sein,","target_de":"waren … zufrieden","gloss_de":"sie waren zufrieden"},
+    {"ref":"9:58","start_word":6,"end_word":9,"target":9,"context_de":"Wenn ihnen nun davon gegeben wird, sind sie zufrieden.","target_de":"sind sie zufrieden"},
+    {"ref":"9:93","start_word":8,"end_word":12,"target":8,"context_de":"Sie waren damit zufrieden, (zusammen) mit den Zurückgebliebenen zu sein.","target_de":"waren … zufrieden","gloss_de":"sie waren zufrieden"}
+  ]},
+  {"lem":"*anb","form":"بِذُنُوبِهِمْ","meaning_de":"für ihre Sünden","examples":[
+    {"ref":"3:11","start_word":7,"end_word":11,"target":11,"context_de":"Sie erklärten Unsere Zeichen für Lüge, und da ergriff sie Allah für ihre Sünden.","target_de":"für ihre Sünden"},
+    {"ref":"8:52","start_word":7,"end_word":12,"target":12,"context_de":"Sie verleugneten die Zeichen Allahs, und da ergriff Allah sie für ihre Sünden.","target_de":"für ihre Sünden"},
+    {"ref":"8:54","start_word":7,"end_word":11,"target":11,"context_de":"Sie erklärten die Zeichen ihres Herrn für Lüge, und da vernichteten Wir sie für ihre Sünden,","target_de":"für ihre Sünden"}
+  ]},
+  {"lem":"Ha$ara","form":"تُحْشَرُونَ","meaning_de":"ihr werdet versammelt werden","examples":[
+    {"ref":"23:79","start_word":1,"end_word":7,"target":7,"context_de":"Und Er ist es, Der euch auf der Erde erschaffen (und verbreitet) hat, und zu Ihm werdet ihr versammelt werden.","target_de":"werdet ihr versammelt werden"},
+    {"ref":"3:158","start_word":1,"end_word":7,"target":7,"context_de":"Und wenn ihr sterbt oder getötet werdet, so werdet ihr gewiss zu Allah versammelt werden.","target_de":"werdet ihr … versammelt werden"},
+    {"ref":"67:24","start_word":1,"end_word":8,"target":8,"context_de":"Sag: „Er ist es, Der euch auf der Erde hat verstreuen lassen, und zu Ihm werdet ihr versammelt werden.“","target_de":"werdet ihr versammelt werden"}
+  ]},
+  {"lem":"Sad~a","form":"يَصُدُّونَ","meaning_de":"sie halten ab; sie wenden sich ab","examples":[
+    {"ref":"7:45","start_word":1,"end_word":10,"target":2,"context_de":"die vom Weg Allahs abhalten und danach trachten, ihn krumm zu machen, und die das Jenseits verleugnen.“","target_de":"abhalten","gloss_de":"sie halten ab"},
+    {"ref":"8:34","start_word":1,"end_word":10,"target":7,"context_de":"Und warum sollte Allah sie nicht strafen, wo sie (euch) von der geschützten (Haram-)Gebetsstätte abhalten?","target_de":"abhalten","gloss_de":"sie halten ab"},
+    {"ref":"63:5","start_word":11,"end_word":14,"target":12,"context_de":"und du siehst sie sich hochmütig abwenden.","target_de":"sich … abwenden","gloss_de":"sie wenden sich ab"}
+  ]},
+  {"lem":"rad~a","form":"يُرَدُّ","meaning_de":"er wird zurückgebracht; wird abgewandt","examples":[
+    {"ref":"18:87","start_word":1,"end_word":13,"target":8,"context_de":"Er sagte: „Was nun denjenigen angeht, der Unrecht tut, so werden wir ihn strafen; hierauf wird er zu seinem Herrn zurückgebracht, und Er straft ihn dann mit entsetzlicher Strafe.","target_de":"wird … zurückgebracht","gloss_de":"er wird zurückgebracht"},
+    {"ref":"16:70","start_word":5,"end_word":10,"target":7,"context_de":"Und manch einer von euch wird in das niedrigste (Greisen)alter zurückgebracht,","target_de":"wird … zurückgebracht","gloss_de":"er wird zurückgebracht"},
+    {"ref":"6:147","start_word":8,"end_word":13,"target":9,"context_de":"aber vom verbrecherischen Volk wird Seine Gewalt nicht abgewandt.","target_de":"wird … abgewandt","gloss_de":"sie wird abgewandt"}
+  ]},
+  {"lem":"*ahaba","form":"ٱذْهَبْ","meaning_de":"geh! (Befehl, Einzahl)","examples":[
+    {"ref":"79:17","start_word":1,"end_word":5,"target":1,"context_de":"„Geh zu Fir'aun, denn er hat fürwahr das Maß (an Frevel) überschritten.“","target_de":"Geh","gloss_de":"geh!"},
+    {"ref":"20:42","start_word":1,"end_word":8,"target":1,"context_de":"Geh, du und dein Bruder, mit Meinen Zeichen, und lasst nicht nach in Meinem Gedenken.","target_de":"Geh","gloss_de":"geh!"},
+    {"ref":"17:63","start_word":1,"end_word":10,"target":2,"context_de":"Er sagte: „Geh (fort)! Wenn dir nun einer von ihnen folgt, so ist die Hölle gewiss euer Lohn, ein reichlicher Lohn.","target_de":"Geh","gloss_de":"geh!"}
+  ]},
+  {"lem":"sajada","form":"ٱسْجُدُوا۟","meaning_de":"werft euch nieder! (Befehl, Mehrzahl)","examples":[
+    {"ref":"2:34","start_word":1,"end_word":5,"target":4,"context_de":"Und als Wir zu den Engeln sagten: „Werft euch vor Adam nieder!“","target_de":"Werft euch … nieder","gloss_de":"werft euch nieder!"},
+    {"ref":"25:60","start_word":1,"end_word":13,"target":4,"context_de":"Und wenn zu ihnen gesagt wird: „Werft euch vor dem Allerbarmer nieder“, sagen sie: „Was ist denn der Allerbarmer? Sollen wir uns (einfach) vor dem niederwerfen, was du uns anordnest?“ Und das mehrt ihnen (nur noch mehr) Abneigung.","target_de":"Werft euch … nieder","gloss_de":"werft euch nieder!"},
+    {"ref":"20:116","start_word":1,"end_word":5,"target":4,"context_de":"Und (gedenke) als Wir zu den Engeln sagten: „Werft euch vor Adam nieder.“","target_de":"Werft euch … nieder","gloss_de":"werft euch nieder!"}
+  ]},
+  {"lem":"nasiYa","form":"نَسُوا۟","meaning_de":"sie vergaßen","examples":[
+    {"ref":"59:19","start_word":1,"end_word":7,"target":4,"context_de":"Und seid nicht wie diejenigen, die Allah vergessen haben und die Er dann sich selbst hat vergessen lassen.","target_de":"vergessen haben","gloss_de":"sie vergaßen"},
+    {"ref":"9:67","start_word":13,"end_word":15,"target":13,"context_de":"Sie haben Allah vergessen, und so hat Er sie vergessen.","target_de":"haben … vergessen","gloss_de":"sie vergaßen"},
+    {"ref":"6:44","start_word":1,"end_word":20,"target":2,"context_de":"Als sie dann vergaßen, womit sie ermahnt worden waren, öffneten Wir ihnen die Tore zu allen Dingen. Als sie sich dann freuten über das, was ihnen gegeben worden war, ergriffen Wir sie plötzlich. Da waren sie sogleich verzweifelt.","target_de":"vergaßen","gloss_de":"sie vergaßen"}
+  ]},
+  {"lem":"qaAma","form":"تَقُومُ","meaning_de":"du stehst (auf); sie erhebt sich","examples":[
+    {"ref":"26:218","start_word":1,"end_word":4,"target":4,"context_de":"Der dich sieht, wenn du aufrecht stehst,","target_de":"aufrecht stehst","gloss_de":"du stehst aufrecht"},
+    {"ref":"52:48","start_word":6,"end_word":10,"target":10,"context_de":"Und preise den Lob deines Herrn, wenn du aufstehst,","target_de":"aufstehst","gloss_de":"du stehst auf"},
+    {"ref":"30:12","start_word":1,"end_word":5,"target":2,"context_de":"Und am Tag, da sich die Stunde erhebt, werden die Übeltäter ganz verzweifelt sein.","target_de":"sich … erhebt","gloss_de":"sie erhebt sich"}
+  ]},
+  {"lem":"nafaEa","form":"يَنفَعُ","meaning_de":"es nützt, er nützt","examples":[
+    {"ref":"26:88","start_word":1,"end_word":6,"target":3,"context_de":"an dem Tag, da weder Besitz noch Söhne (jemandem) nützen,","target_de":"nützen","gloss_de":"es nützt"},
+    {"ref":"40:52","start_word":1,"end_word":10,"target":3,"context_de":"am Tag, da den Ungerechten ihre Entschuldigung nicht nützt und es für sie den Fluch geben und es für sie die schlimme Wohnstätte geben wird.","target_de":"nützt","gloss_de":"es nützt"},
+    {"ref":"32:29","start_word":1,"end_word":8,"target":5,"context_de":"Sag: „Am Tag der Entscheidung (also der Auferstehung) wird denjenigen, die ungläubig waren, ihr Glaube nicht (mehr) nützen,","target_de":"nützen","gloss_de":"es nützt"}
+  ]},
+  {"lem":"$ar~","form":"شَرٌّ","meaning_de":"schlecht; schlimmer","examples":[
+    {"ref":"2:216","start_word":14,"end_word":20,"target":19,"context_de":"und vielleicht ist euch etwas lieb, während es schlecht für euch ist.","target_de":"schlecht"},
+    {"ref":"3:180","start_word":13,"end_word":16,"target":15,"context_de":"Nein! Vielmehr ist es schlecht für sie.","target_de":"schlecht"},
+    {"ref":"25:34","start_word":1,"end_word":11,"target":8,"context_de":"Diejenigen, die auf ihren Gesichtern zur Hölle versammelt werden, jene sind in der schlechtesten Lage und sind am weitesten vom (rechten) Weg abgeirrt.","target_de":"schlechtesten","gloss_de":"am schlechtesten"}
+  ]},
+  {"lem":"labiva","form":"لَّبِثْتُمْ","meaning_de":"ihr habt verweilt","examples":[
+    {"ref":"20:103","start_word":1,"end_word":6,"target":4,"context_de":"Sie flüstern einander zu: „Ihr habt (im Diesseits) nur zehn (Nächte) verweilt.“","target_de":"habt … verweilt","gloss_de":"ihr habt verweilt"},
+    {"ref":"23:114","start_word":1,"end_word":9,"target":3,"context_de":"Er wird sagen: „Ihr habt nur ein wenig verweilt, wenn ihr doch nur wüsstet!","target_de":"habt … verweilt","gloss_de":"ihr habt verweilt"},
+    {"ref":"20:104","start_word":9,"end_word":12,"target":10,"context_de":"„Ihr habt nur einen Tag verweilt.“","target_de":"habt … verweilt","gloss_de":"ihr habt verweilt"}
+  ]},
+  {"lem":"riyH","form":"ٱلرِّيَٰحَ","meaning_de":"die Winde","examples":[
+    {"ref":"15:22","start_word":1,"end_word":3,"target":2,"context_de":"Und Wir haben die Winde zur Befruchtung gesandt.","target_de":"die Winde"},
+    {"ref":"35:9","start_word":1,"end_word":6,"target":4,"context_de":"Und Allah ist es, Der die Winde sendet, und da wühlen sie die Wolken auf.","target_de":"die Winde"},
+    {"ref":"30:48","start_word":1,"end_word":6,"target":4,"context_de":"Allah ist es, Der die Winde schickt, und da wühlen sie die Wolken auf.","target_de":"die Winde"}
+  ]},
+  {"lem":"Eahod","form":"بِعَهْدِ","meaning_de":"den Bund (von …)","examples":[
+    {"ref":"13:20","start_word":1,"end_word":7,"target":3,"context_de":"Diejenigen, die am Bund Allahs halten und das Abkommen nicht brechen,","target_de":"am Bund","gloss_de":"den Bund (von …)"},
+    {"ref":"16:95","start_word":1,"end_word":6,"target":3,"context_de":"Und verkauft den Bund Allahs nicht für einen geringen Preis.","target_de":"den Bund","gloss_de":"den Bund (von …)"},
+    {"ref":"16:91","start_word":1,"end_word":5,"target":2,"context_de":"Und haltet den Bund Allahs, wenn ihr einen Bund geschlossen habt,","target_de":"den Bund","gloss_de":"den Bund (von …)"}
+  ]},
+  {"lem":"rajul","form":"رَجُلٌ","meaning_de":"ein Mann","examples":[
+    {"ref":"36:20","start_word":1,"end_word":6,"target":5,"context_de":"Und es kam vom äußersten Ende der Stadt ein Mann eilend gelaufen.","target_de":"ein Mann"},
+    {"ref":"23:38","start_word":1,"end_word":8,"target":4,"context_de":"Er ist ja nur ein Mann, der gegen Allah eine Lüge ersonnen hat;","target_de":"ein Mann"},
+    {"ref":"28:20","start_word":1,"end_word":6,"target":2,"context_de":"Und es kam ein Mann vom äußersten Ende der Stadt gelaufen.","target_de":"ein Mann"}
+  ]},
+  {"lem":"kalimap","form":"كَلِمَةٌ","meaning_de":"ein Wort","examples":[
+    {"ref":"20:129","start_word":1,"end_word":9,"target":2,"context_de":"Und gäbe es nicht schon ein vorausgegangenes Wort von deinem Herrn und eine festgesetzte Frist, wäre (die sofortige Strafe) gewiss unabwendbar.","target_de":"Wort","gloss_de":"ein Wort"},
+    {"ref":"23:100","start_word":6,"end_word":10,"target":8,"context_de":"Keineswegs! Es ist nur ein Wort, das er (so) sagt;","target_de":"ein Wort"},
+    {"ref":"10:19","start_word":1,"end_word":17,"target":9,"context_de":"Und die Menschen waren nur eine einzige Gemeinschaft. Dann wurden sie uneinig. Und wenn es nicht ein früher ergangenes Wort von deinem Herrn gäbe, so wäre fürwahr zwischen ihnen entschieden worden über das, worüber sie uneinig sind.","target_de":"Wort","gloss_de":"ein Wort"}
+  ]},
+  {"lem":"Hasanap","form":"حَسَنَةً","meaning_de":"Gutes, eine gute Tat","examples":[
+    {"ref":"16:122","start_word":1,"end_word":9,"target":4,"context_de":"Und Wir haben ihm im Diesseits Gutes gegeben, und im Jenseits gehört er ja gewiss zu den Rechtschaffenen.","target_de":"Gutes"},
+    {"ref":"2:201","start_word":4,"end_word":8,"target":8,"context_de":"„Unser Herr, gib uns im Diesseits Gutes","target_de":"Gutes"},
+    {"ref":"4:40","start_word":7,"end_word":10,"target":9,"context_de":"Und wenn es eine gute Tat ist, vervielfacht Er sie","target_de":"eine gute Tat"}
+  ]},
+  {"lem":"Hadiyv","form":"ٱلْحَدِيثِ","meaning_de":"die Aussage, die Botschaft","examples":[
+    {"ref":"56:81","start_word":1,"end_word":4,"target":2,"context_de":"Wollt ihr denn diese Aussage der Lüge bezichtigen","target_de":"Aussage","gloss_de":"die Aussage"},
+    {"ref":"53:59","start_word":1,"end_word":4,"target":3,"context_de":"Wundert ihr euch denn über diese Aussage","target_de":"Aussage","gloss_de":"die Aussage"},
+    {"ref":"18:6","start_word":1,"end_word":11,"target":10,"context_de":"So magst du vielleicht nach ihrer Abwendung noch dich selbst umbringen, wenn sie nicht an diese Botschaft glauben, und dies aus Bedauern.","target_de":"Botschaft","gloss_de":"die Botschaft"}
+  ]},
+  {"lem":"*ur~iy~ap","form":"ذُرِّيَّةً","meaning_de":"(eine) Nachkommenschaft","examples":[
+    {"ref":"7:173","start_word":1,"end_word":15,"target":9,"context_de":"oder (auch) nicht sagt: „Wahrlich, unsere Väter haben ja zuvor (Allah) Teilhaber beigesellt, und wir waren ja (nur) eine Nachkommenschaft nach ihnen. Vernichtest Du uns denn für das, was diejenigen getan haben, die Nichtiges tun?“","target_de":"eine Nachkommenschaft"},
+    {"ref":"4:9","start_word":1,"end_word":10,"target":7,"context_de":"Und diejenigen sollen sich fürchten, die, wenn sie schwache Nachkommenschaft hinterließen, um sie bangen würden;","target_de":"Nachkommenschaft"},
+    {"ref":"3:38","start_word":6,"end_word":12,"target":11,"context_de":"„(Mein) Herr, schenke mir von Dir aus gute Nachkommenschaft!","target_de":"Nachkommenschaft"}
+  ]},
+  {"lem":"r~aHima","form":"تُرْحَمُونَ","meaning_de":"ihr findet Erbarmen","examples":[
+    {"ref":"3:132","start_word":1,"end_word":5,"target":5,"context_de":"Und gehorcht Allah und dem Gesandten, auf dass ihr Barmherzigkeit (vor)finden möget!","target_de":"Barmherzigkeit (vor)finden möget","gloss_de":"ihr findet Erbarmen"},
+    {"ref":"24:56","start_word":1,"end_word":8,"target":8,"context_de":"Und verrichtet das Gebet und entrichtet die Pflichtabgabe und gehorcht dem Gesandten, auf dass ihr Erbarmen finden möget!","target_de":"Erbarmen finden möget","gloss_de":"ihr findet Erbarmen"},
+    {"ref":"7:204","start_word":1,"end_word":8,"target":8,"context_de":"Und wenn der Quran vorgetragen wird, dann hört ihm zu und horcht hin, auf dass ihr Barmherzigkeit (vor)finden möget!","target_de":"Barmherzigkeit (vor)finden möget","gloss_de":"ihr findet Erbarmen"}
+  ]},
+  {"lem":">aSolaHa","form":"أَصْلَحَ","meaning_de":"er bessert (sich); er schlichtet","examples":[
+    {"ref":"5:39","start_word":1,"end_word":14,"target":6,"context_de":"Wer aber nach seinem Unrecht bereut und Besserung zeigt, dessen Reue nimmt Allah gewiss an. Wahrlich, Allah ist allvergebend und barmherzig.","target_de":"Besserung zeigt","gloss_de":"er bessert sich"},
+    {"ref":"42:40","start_word":1,"end_word":14,"target":7,"context_de":"Die Vergeltung für eine schlechte Tat ist etwas gleich Schlechtes. Wer aber verzeiht und Besserung bringt, dessen Lohn obliegt Allah. Wahrlich, Er liebt nicht die Ungerechten.","target_de":"Besserung bringt","gloss_de":"er bringt Besserung"},
+    {"ref":"2:182","start_word":1,"end_word":16,"target":8,"context_de":"Wer aber von Seiten eines Erblassers (eine) Abweichung oder Sünde befürchtet und dann zwischen ihnen schlichtet, den trifft keine Sünde. Wahrlich, Allah ist allvergebend und barmherzig.","target_de":"schlichtet","gloss_de":"er schlichtet"}
+  ],"note":"Die Form kommt in allen Kandidaten nur mit و/ف-Vorsilbe vor."},
+  {"lem":"{sotajaAba","form":"يَسْتَجِيبُوا۟","meaning_de":"(dass) sie antworten, sie erhören","examples":[
+    {"ref":"28:64","start_word":4,"end_word":7,"target":6,"context_de":"Sie werden sie anrufen, aber sie werden ihnen nicht antworten.","target_de":"antworten","gloss_de":"sie antworten"},
+    {"ref":"18:52","start_word":7,"end_word":10,"target":9,"context_de":"Sie rufen sie dann an, doch werden sie ihnen nicht antworten.","target_de":"antworten","gloss_de":"sie antworten"},
+    {"ref":"11:14","start_word":1,"end_word":3,"target":2,"context_de":"Sollten sie euch nun nicht erhören,","target_de":"erhören","gloss_de":"sie erhören"}
+  ]},
+  {"lem":"baAb","form":"ٱلْبَابَ","meaning_de":"das Tor, die Tür","examples":[
+    {"ref":"4:154","start_word":5,"end_word":9,"target":8,"context_de":"Und Wir sagten zu ihnen: „Tretet durch das Tor ein, (und hierbei) euch niederwerfend!“.","target_de":"das Tor"},
+    {"ref":"5:23","start_word":9,"end_word":11,"target":11,"context_de":"„Tretet gegen sie durch das Tor ein;","target_de":"das Tor"},
+    {"ref":"12:25","start_word":1,"end_word":2,"target":2,"context_de":"Und sie beide eilten zur Tür","target_de":"Tür","gloss_de":"die Tür"}
+  ]},
+  {"lem":"EafaA","form":"عَفَا","meaning_de":"er verzieh, er vergab","examples":[
+    {"ref":"9:43","start_word":1,"end_word":3,"target":1,"context_de":"Allah verzeihe dir!","target_de":"verzeihe","gloss_de":"möge er verzeihen"},
+    {"ref":"42:40","start_word":1,"end_word":14,"target":6,"context_de":"Die Vergeltung für eine schlechte Tat ist etwas gleich Schlechtes. Wer aber verzeiht und Besserung bringt, dessen Lohn obliegt Allah. Wahrlich, Er liebt nicht die Ungerechten.","target_de":"verzeiht","gloss_de":"er verzeiht"},
+    {"ref":"3:155","start_word":14,"end_word":17,"target":15,"context_de":"Aber nun hat Allah ihnen verziehen.","target_de":"hat … verziehen","gloss_de":"er hat verziehen"}
+  ]},
+  {"lem":"qariyb","form":"قَرِيبًا","meaning_de":"nahe; bald","examples":[
+    {"ref":"70:7","start_word":1,"end_word":2,"target":2,"context_de":"Wir aber sehen sie nahe.","target_de":"nahe"},
+    {"ref":"78:40","start_word":1,"end_word":4,"target":4,"context_de":"Wahrlich, Wir haben euch vor einer nahen Strafe gewarnt,","target_de":"nahen","gloss_de":"nahe"},
+    {"ref":"33:63","start_word":10,"end_word":15,"target":15,"context_de":"Was lässt dich wissen, vielleicht ist die Stunde ja nahe?","target_de":"nahe"}
+  ]},
+  {"lem":"ba`Til","form":"بِٱلْبَٰطِلِ","meaning_de":"mit dem Falschen; auf nichtige Weise","examples":[
+    {"ref":"2:42","start_word":1,"end_word":4,"target":4,"context_de":"Und vertuscht nicht das Wahre mit dem Falschen,","target_de":"mit dem Falschen"},
+    {"ref":"3:71","start_word":1,"end_word":10,"target":6,"context_de":"O Leute der Schrift, warum verdeckt ihr die Wahrheit mit der Falschheit und verbergt die Wahrheit, wo ihr (es) wisst?","target_de":"mit der Falschheit"},
+    {"ref":"2:188","start_word":1,"end_word":5,"target":5,"context_de":"Und zehrt nicht euren Besitz untereinander auf nichtige Weise auf","target_de":"auf nichtige Weise"}
+  ]},
+  {"lem":"m~iyva`q","form":"مِيثَٰقَ","meaning_de":"das Abkommen (von …)","examples":[
+    {"ref":"5:70","start_word":1,"end_word":5,"target":3,"context_de":"Wir haben bereits mit den Kindern Israils ein Abkommen getroffen","target_de":"ein Abkommen","gloss_de":"das Abkommen (von …)"},
+    {"ref":"2:83","start_word":1,"end_word":5,"target":3,"context_de":"Und (gedenkt,) als Wir mit den Kindern Israils ein Abkommen trafen:","target_de":"ein Abkommen","gloss_de":"das Abkommen (von …)"},
+    {"ref":"3:187","start_word":1,"end_word":7,"target":4,"context_de":"Und (gedenke,) als Allah mit denjenigen, denen die Schrift gegeben worden war, ein Abkommen traf:","target_de":"ein Abkommen","gloss_de":"das Abkommen (von …)"}
+  ]}
+]

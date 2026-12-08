@@ -1,0 +1,109 @@
+{
+  "_": "Ispravke reda „Grammatik“ (Grundform, Stamm, Genus, Kasus) i vrste riječi nach Prüfung des Inhalts (2026-11-21).",
+  "F0178": {
+    "grammar": "Verb جَرَىٰ, Imperfekt, Stamm I, 3. Person feminin Singular"
+  },
+  "F0188": {
+    "grammar": "Fragepartikel a- + Konjunktion fa- + Negationspartikel لَا"
+  },
+  "F0217": {
+    "grammar": "Verb أَحَبَّ, Imperfekt, Stamm IV, 3. Person maskulin Singular"
+  },
+  "F0251": {
+    "grammar": "Fragepartikel a- + Konjunktion wa- + Negationspartikel لَم"
+  },
+  "F0272": {
+    "grammar": "Nomen ٱبْن, maskulin Plural, Akkusativ"
+  },
+  "F0413": {
+    "grammar": "Relativpronomen ٱلَّذِى, maskulin Plural",
+    "pos": "Relativpronomen"
+  },
+  "F0590": {
+    "grammar": "Verb ظَلَمَ, Imperfekt, Passiv, Stamm I, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0505": {
+    "grammar": "Antwortpartikel إِذًا"
+  },
+  "F0361": {
+    "grammar": "Verb عَقَلَ, Imperfekt, Stamm I, 2. Person maskulin Plural + Subjektpronomen (2. Person maskulin Plural)"
+  },
+  "F0405": {
+    "grammar": "Verb عَقَلَ, Imperfekt, Stamm I, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0407": {
+    "grammar": "Verb ذَاقَ, Imperativ, Stamm I, 2. Person maskulin Plural + Subjektpronomen (2. Person maskulin Plural)"
+  },
+  "F0635": {
+    "grammar": "Verb بَيَّنَ, Imperfekt, Stamm II, 3. Person maskulin Singular"
+  },
+  "F0345": {
+    "grammar": "Verb نَظَرَ, Imperativ, Stamm I, 2. Person maskulin Singular"
+  },
+  "F0466": {
+    "grammar": "Verb نَظَرَ, Imperfekt, Stamm I, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0411": {
+    "grammar": "Verb شَعَرَ, Imperfekt, Stamm I, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0598": {
+    "grammar": "Verb مَلَكَ, Perfekt, Stamm I, 3. Person feminin Singular"
+  },
+  "F0591": {
+    "grammar": "Nomen نَعَم, maskulin Plural, Genitiv, bestimmt (al-)"
+  },
+  "F0658": {
+    "grammar": "Verb ٱسْتَهْزَأَ, Imperfekt, Stamm X, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0674": {
+    "grammar": "Verb بَشَّرَ, Imperativ, Stamm II, 2. Person maskulin Singular"
+  },
+  "F0678": {
+    "grammar": "Verb حَزِنَ, Imperfekt, Stamm I, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0711": {
+    "grammar": "Verb أَعْتَدَ, Perfekt, Stamm IV, 1. Person Plural + Subjektpronomen (1. Person Plural)"
+  },
+  "F0714": {
+    "grammar": "Verb فَقِهَ, Imperfekt, Stamm I, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0764": {
+    "grammar": "Verb رَجَا, Imperfekt, Stamm I, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0809": {
+    "grammar": "Verb أَيْقَنَ, Imperfekt, Stamm IV, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0813": {
+    "grammar": "Partizip Aktiv خَاسِر, maskulin Plural, Nominativ, bestimmt (al-)"
+  },
+  "F0815": {
+    "grammar": "Vokativpartikel yā + Nomen ٱبْن, maskulin Plural, Akkusativ"
+  },
+  "F0856": {
+    "grammar": "Verb تَفَكَّرَ, Imperfekt, Stamm V, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0871": {
+    "grammar": "Partizip Aktiv مُسْلِم, Stamm IV, maskulin Plural, Genitiv, bestimmt (al-)"
+  },
+  "F0878": {
+    "grammar": "beiordnende Konjunktion أَم + Fragepronomen مَن"
+  },
+  "F0897": {
+    "grammar": "Verb هَادَ, Perfekt, Stamm I, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  },
+  "F0954": {
+    "grammar": "Nomen مَرَّة, feminin, unbestimmt, Genitiv"
+  },
+  "F0958": {
+    "grammar": "Verb أَغْنَىٰ, Perfekt, Stamm IV, 3. Person maskulin Singular"
+  },
+  "F0960": {
+    "grammar": "Nomen ذُو, feminin Singular, Genitiv"
+  },
+  "F0966": {
+    "grammar": "Verb أَغْنَىٰ, Imperfekt, Stamm IV, 3. Person maskulin Singular"
+  },
+  "F0969": {
+    "grammar": "Verb مَلَكَ, Imperfekt, Stamm I, 3. Person maskulin Plural + Subjektpronomen (3. Person maskulin Plural)"
+  }
+}

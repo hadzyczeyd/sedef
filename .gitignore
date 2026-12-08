@@ -1,0 +1,16 @@
+# sirovi izvori se ne commituju (preuzimaju se ponovo; vidi docs/ARHITEKTURA.md)
+data/sources/
+
+# keš podataka iz quran-wbw baze (izvodi se ponovo)
+content/cache/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.env*.local
+
+# Office privremeni fajlovi
+~$*

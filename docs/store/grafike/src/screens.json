@@ -1,0 +1,13 @@
+[
+  { "file": "screen-1-start.png", "path": "/", "wait": 3000, "steps": [
+    { "js": "document.querySelectorAll('div').forEach(d => { if (d.scrollHeight > d.clientHeight + 50 && getComputedStyle(d).overflowY !== 'visible') d.scrollTop = 0; })", "wait": 2500 },
+    { "js": "document.querySelectorAll('div').forEach(d => { if (d.scrollHeight > d.clientHeight + 50 && getComputedStyle(d).overflowY !== 'visible') d.scrollTop = 0; })", "wait": 1500 }
+  ] },
+  { "file": "screen-2-neues-wort.png", "path": "/lekcija/f-118" },
+  { "file": "screen-3-wort-im-vers.png", "path": "/lekcija/f-118", "steps": [
+    { "at": [300, 347], "wait": 2000 }
+  ] },
+  { "file": "screen-4-rastplatz.png", "path": "/kamp/camp-3-2" },
+  { "file": "screen-5-meine-woerter.png", "path": "/napredak" },
+  { "file": "screen-6-profil.png", "path": "/profil" }
+]

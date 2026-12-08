@@ -1,0 +1,34 @@
+{
+  "_": "Korrekturen am deutschen Text (21.11.2026). QuranEnc erlaubt keine Änderung der Übersetzung: Korrekturen am Rowwad-Text stehen deshalb nur in „rowwad_pending“ und werden NICHT angewendet, bis QuranEnc zustimmt (dann nach „text“ verschieben). Angewendet werden nur Korrekturen an eigenen Arbeitsübersetzungen (field „ctx“ = nur Beispielsatz) und an Auszügen.",
+  "text": [
+    { "ref": "2:104", "field": "ctx", "from": "Ra'ina\"", "to": "Ra'ina“" },
+    { "ref": "2:104", "field": "ctx", "from": "Unzurna\"", "to": "Unzurna“" }
+  ],
+  "rowwad_pending": [
+    { "ref": "2:8", "from": "Und Unter den", "to": "Und unter den" },
+    { "ref": "*", "from": "lsma'il", "to": "Isma'il" },
+    { "ref": "3:3", "from": "offenbart hinabgesandt", "to": "hinabgesandt" },
+    { "ref": "3:89", "from": "Ausgenommen sind denjenigen", "to": "Ausgenommen sind diejenigen" },
+    { "ref": "6:48", "from": "(sich) bessert),", "to": "(sich) bessert," },
+    { "ref": "12:94", "from": "Geruch war.", "to": "Geruch wahr." },
+    { "ref": "14:39", "from": "Der Lob gebührt", "to": "Das Lob gebührt" },
+    { "ref": "*", "from": "lshaq", "to": "Ishaq" },
+    { "ref": "26:16", "from": "sagt: ,Wir", "to": "sagt: ‚Wir" },
+    { "ref": "41:33", "from": "Muslimen?“", "to": "Muslimen“?" },
+    { "ref": "*", "from": "lsrail", "to": "Israil" },
+    { "ref": "50:1", "from": "Qaf. [1] Bei", "to": "Qaf. Bei" },
+    { "ref": "50:33", "from": "im verborgenen", "to": "im Verborgenen" },
+    { "ref": "67:13", "from": "äußert ihn laut", "to": "äußert es laut" },
+    { "ref": "79:11", "from": "verwesenen", "to": "verwesten" },
+    { "ref": "15:98", "from": "preise den Lob deines Herrn", "to": "preise mit Lob deinen Herrn" },
+    { "ref": "40:55", "from": "preise den Lob deines Herrn", "to": "preise mit Lob deinen Herrn" },
+    { "ref": "52:48", "from": "preise den Lob deines Herrn", "to": "preise mit Lob deinen Herrn" }
+  ],
+  "excerpts": {
+    "F0155-E02": { "end": 1 },
+    "F0677-E03": { "start": -1 }
+  },
+  "examples": {
+    "F0083-E04": { "ctx": "und andere, die sich spalten, sodass Wasser aus ihnen herausfließt" }
+  }
+}

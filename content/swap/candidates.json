@@ -1,0 +1,2851 @@
+[
+ {
+  "form": "F0014",
+  "ar": "أَن",
+  "meaning": "dass, zu (mit einem Verb)",
+  "keep": [
+   {
+    "id": "F0014-E03",
+    "ref": "36:82",
+    "ctx": "Sein Befehl, wenn Er etwas will, ist, dazu nur zu sagen: „Sei!“, und so ist es.",
+    "target_de": "zu"
+   },
+   {
+    "id": "F0014-E04",
+    "ref": "24:22",
+    "ctx": "Liebt ihr es (selbst) nicht, dass Allah euch vergibt?",
+    "target_de": "dass"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0014-E02",
+    "ref": "4:28",
+    "ctx": "Allah will es euch leicht machen.",
+    "gloss": "dass / zu"
+   },
+   {
+    "id": "F0014-E01",
+    "ref": "2:216",
+    "ctx": "Aber vielleicht ist euch etwas zuwider, während es gut für euch ist.",
+    "gloss": "dass"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "96:7",
+    "target": 1,
+    "ar": "1:أَن 2:رَّءَاهُ 3:ٱسْتَغْنَىٰٓ",
+    "de": "dass er von sich meint, unbedürftig zu sein.",
+    "en": "That"
+   },
+   {
+    "ref": "80:2",
+    "target": 1,
+    "ar": "1:أَن 2:جَآءَهُ 3:ٱلْأَعْمَىٰ",
+    "de": "weil der Blinde zu ihm kam.",
+    "en": "Because"
+   },
+   {
+    "ref": "37:104",
+    "target": 2,
+    "ar": "1:وَنَٰدَيْنَٰهُ 2:أَن 3:يَٰٓإِبْرَٰهِيمُ",
+    "de": "riefen Wir ihm zu: „O Ibrahim,",
+    "en": "that"
+   },
+   {
+    "ref": "74:15",
+    "target": 3,
+    "ar": "1:ثُمَّ 2:يَطْمَعُ 3:أَنْ 4:أَزِيدَ",
+    "de": "hierauf begehrt er dennoch, dass Ich (ihm) noch mehr gebe.",
+    "en": "that"
+   },
+   {
+    "ref": "19:91",
+    "target": 1,
+    "ar": "1:أَن 2:دَعَوْا۟ 3:لِلرَّحْمَٰنِ 4:وَلَدًا",
+    "de": "dass sie dem Allerbarmer ein Kind zuschreiben.",
+    "en": "That"
+   },
+   {
+    "ref": "90:7",
+    "target": 2,
+    "ar": "1:أَيَحْسَبُ 2:أَن 3:لَّمْ 4:يَرَهُۥٓ 5:أَحَدٌ",
+    "de": "Denkt er etwa, dass niemand ihn gesehen hat?",
+    "en": "that"
+   },
+   {
+    "ref": "84:14",
+    "target": 3,
+    "ar": "1:إِنَّهُۥ 2:ظَنَّ 3:أَن 4:لَّن 5:يَحُورَ",
+    "de": "Er dachte ja, dass er (nach dem Tod) nicht zurückkehren würde.",
+    "en": "that"
+   },
+   {
+    "ref": "81:28",
+    "target": 4,
+    "ar": "1:لِمَن 2:شَآءَ 3:مِنكُمْ 4:أَن 5:يَسْتَقِيمَ",
+    "de": "für jemanden von euch, der sich recht verhalten will.",
+    "en": "to"
+   },
+   {
+    "ref": "75:25",
+    "target": 2,
+    "ar": "1:تَظُنُّ 2:أَن 3:يُفْعَلَ 4:بِهَا 5:فَاقِرَةٌ",
+    "de": "die (mit Gewissheit) denken, es werde ihnen das Rückgrat brechen.",
+    "en": "that"
+   },
+   {
+    "ref": "75:36",
+    "target": 3,
+    "ar": "1:أَيَحْسَبُ 2:ٱلْإِنسَٰنُ 3:أَن 4:يُتْرَكَ 5:سُدًى",
+    "de": "Denkt der Mensch (etwa), dass er einfach so ungebunden gelassen wird?",
+    "en": "that"
+   },
+   {
+    "ref": "71:3",
+    "target": 1,
+    "ar": "1:أَنِ 2:ٱعْبُدُوا۟ 3:ٱللَّهَ 4:وَٱتَّقُوهُ 5:وَأَطِيعُونِ",
+    "de": "dass ihr Allah dienen sollt und Ihn fürchtet und mir gehorcht.",
+    "en": "That"
+   },
+   {
+    "ref": "68:14",
+    "target": 1,
+    "ar": "1:أَن 2:كَانَ 3:ذَا 4:مَالٍ 5:وَبَنِينَ",
+    "de": "(nur deshalb), weil er über Besitz und Söhne verfügt.",
+    "en": "Because"
+   },
+   {
+    "ref": "26:17",
+    "target": 1,
+    "ar": "1:أَنْ 2:أَرْسِلْ 3:مَعَنَا 4:بَنِىٓ 5:إِسْرَٰٓءِيلَ",
+    "de": "Schicke die Kinder Israils mit uns.’“",
+    "en": "[That]"
+   },
+   {
+    "ref": "23:98",
+    "target": 4,
+    "ar": "1:وَأَعُوذُ 2:بِكَ 3:رَبِّ 4:أَن 5:يَحْضُرُونِ",
+    "de": "Und ich nehme Zuflucht bei Dir davor, mein Herr, dass sie mich (bei meinen Angelegenheiten) aufsuchen.“",
+    "en": "Lest"
+   }
+  ]
+ },
+ {
+  "form": "F0021",
+  "ar": "كَانَ",
+  "meaning": "er war; er ist (Vergangenheitsform, oft zeitlos)",
+  "keep": [
+   {
+    "id": "F0021-E04",
+    "ref": "33:21",
+    "ctx": "Ihr habt ja im Gesandten Allahs ein schönes Vorbild.",
+    "target_de": "habt"
+   },
+   {
+    "id": "F0021-E02",
+    "ref": "17:32",
+    "ctx": "Und nähert euch nicht der Unzucht. Sie ist fürwahr etwas Abscheuliches - und welch ein schlechter Weg!",
+    "target_de": "ist"
+   },
+   {
+    "id": "F0021-E03",
+    "ref": "17:81",
+    "ctx": "Und sag: „Die Wahrheit ist gekommen, und die Falschheit geht dahin. Wahrlich, die Falschheit ist ja dazu bestimmt, dahinzugehen.“",
+    "target_de": "ist"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0021-E01",
+    "ref": "4:1",
+    "ctx": "Wahrlich, Allah wacht über euch.",
+    "gloss": "ist (war)"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "54:16",
+    "target": 2,
+    "ar": "1:فَكَيْفَ 2:كَانَ 3:عَذَابِى 4:وَنُذُرِ",
+    "de": "Wie waren denn da Meine Strafe und Meine Warnungen!",
+    "en": "was"
+   },
+   {
+    "ref": "54:21",
+    "target": 2,
+    "ar": "1:فَكَيْفَ 2:كَانَ 3:عَذَابِى 4:وَنُذُرِ",
+    "de": "Wie waren denn da Meine Strafe und Meine Warnungen!",
+    "en": "was"
+   },
+   {
+    "ref": "54:30",
+    "target": 2,
+    "ar": "1:فَكَيْفَ 2:كَانَ 3:عَذَابِى 4:وَنُذُرِ",
+    "de": "Wie waren denn da Meine Strafe und Meine Warnungen!",
+    "en": "was"
+   },
+   {
+    "ref": "96:11",
+    "target": 3,
+    "ar": "1:أَرَءَيْتَ 2:إِن 3:كَانَ 4:عَلَى 5:ٱلْهُدَىٰٓ",
+    "de": "Hast du gesehen du! Obwohl er nach der Rechtleitung verfährt,",
+    "en": "he is"
+   },
+   {
+    "ref": "84:13",
+    "target": 2,
+    "ar": "1:إِنَّهُۥ 2:كَانَ 3:فِىٓ 4:أَهْلِهِۦ 5:مَسْرُورًا",
+    "de": "Wahrlich, er war (einst) froh inmitten seiner Angehörigen.",
+    "en": "had been"
+   },
+   {
+    "ref": "78:17",
+    "target": 4,
+    "ar": "1:إِنَّ 2:يَوْمَ 3:ٱلْفَصْلِ 4:كَانَ 5:مِيقَٰتًا",
+    "de": "Wahrlich, der Tag der Entscheidung ist ein festgelegter Zeitpunkt;",
+    "en": "is"
+   },
+   {
+    "ref": "77:39",
+    "target": 2,
+    "ar": "1:فَإِن 2:كَانَ 3:لَكُمْ 4:كَيْدٌ 5:فَكِيدُونِ",
+    "de": "Wenn ihr demnach eine List habt, so führt sie (doch) gegen Mich aus.",
+    "en": "is"
+   },
+   {
+    "ref": "75:38",
+    "target": 2,
+    "ar": "1:ثُمَّ 2:كَانَ 3:عَلَقَةً 4:فَخَلَقَ 5:فَسَوَّىٰ",
+    "de": "(und) hierauf ein Anhängsel gewesen? Da hat Er (ihn) erschaffen und zurechtgeformt",
+    "en": "he was"
+   },
+   {
+    "ref": "74:16",
+    "target": 3,
+    "ar": "1:كَلَّآ 2:إِنَّهُۥ 3:كَانَ 4:لِـَٔايَٰتِنَا 5:عَنِيدًا",
+    "de": "Keineswegs! Er ist gegen Unsere Zeichen (stetig) widerspenstig gewesen.",
+    "en": "has been"
+   },
+   {
+    "ref": "68:14",
+    "target": 2,
+    "ar": "1:أَن 2:كَانَ 3:ذَا 4:مَالٍ 5:وَبَنِينَ",
+    "de": "(nur deshalb), weil er über Besitz und Söhne verfügt.",
+    "en": "(he) is"
+   },
+   {
+    "ref": "56:88",
+    "target": 3,
+    "ar": "1:فَأَمَّآ 2:إِن 3:كَانَ 4:مِنَ 5:ٱلْمُقَرَّبِينَ",
+    "de": "Wenn er nun zu den (Allah) Nahegestellten gehört,",
+    "en": "he was"
+   },
+   {
+    "ref": "37:73",
+    "target": 3,
+    "ar": "1:فَٱنظُرْ 2:كَيْفَ 3:كَانَ 4:عَٰقِبَةُ 5:ٱلْمُنذَرِينَ",
+    "de": "So schau, wie das Ende der Gewarnten war,",
+    "en": "was"
+   },
+   {
+    "ref": "37:143",
+    "target": 3,
+    "ar": "1:فَلَوْلَآ 2:أَنَّهُۥ 3:كَانَ 4:مِنَ 5:ٱلْمُسَبِّحِينَ",
+    "de": "Und hätte er nicht zu den (Allahs) Preisenden gehört,",
+    "en": "was"
+   },
+   {
+    "ref": "15:78",
+    "target": 2,
+    "ar": "1:وَإِن 2:كَانَ 3:أَصْحَٰبُ 4:ٱلْأَيْكَةِ 5:لَظَٰلِمِينَ",
+    "de": "Und die Bewohner des Dickichts (, die zum Volk Schu'aybs zählten,) waren fürwahr Ungerechte.",
+    "en": "were"
+   }
+  ]
+ },
+ {
+  "form": "F0034",
+  "ar": "كَانُوا۟",
+  "meaning": "sie waren; sie pflegten (zu tun)",
+  "keep": [
+   {
+    "id": "F0034-E02",
+    "ref": "51:17",
+    "ctx": "Sie pflegten nur ein wenig in der Nacht zu schlafen,",
+    "target_de": "pflegten"
+   },
+   {
+    "id": "F0034-E04",
+    "ref": "16:97",
+    "ctx": "Und Wir werden ihnen ganz gewiss mit ihrem Lohn das Beste von dem vergelten, was sie zu tun pflegten.",
+    "target_de": "pflegten"
+   },
+   {
+    "id": "F0034-E01",
+    "ref": "2:10",
+    "ctx": "Und für sie wird es schmerzhafte Strafe dafür geben, dass sie zu lügen pflegten.",
+    "target_de": "pflegten"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0034-E03",
+    "ref": "2:57",
+    "ctx": "Und sie fügten nicht Uns Unrecht zu, sondern sich selbst fügten sie Unrecht zu.",
+    "gloss": "sie waren"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "37:167",
+    "target": 2,
+    "ar": "1:وَإِن 2:كَانُوا۟ 3:لَيَقُولُونَ",
+    "de": "Und sie (also die Bewohner Makkahs) pflegten zu sagen:",
+    "en": "they used to"
+   },
+   {
+    "ref": "15:93",
+    "target": 2,
+    "ar": "1:عَمَّا 2:كَانُوا۟ 3:يَعْمَلُونَ",
+    "de": "über das, was sie zu tun pflegten.",
+    "en": "they used (to)"
+   },
+   {
+    "ref": "56:24",
+    "target": 3,
+    "ar": "1:جَزَآءًۢ 2:بِمَا 3:كَانُوا۟ 4:يَعْمَلُونَ",
+    "de": "(All dies) als Lohn für das, was sie zu tun pflegten.",
+    "en": "they used (to)"
+   },
+   {
+    "ref": "44:27",
+    "target": 2,
+    "ar": "1:وَنَعْمَةٍ 2:كَانُوا۟ 3:فِيهَا 4:فَٰكِهِينَ",
+    "de": "und ein angenehmes Leben, in dem sie vergnügt waren!",
+    "en": "they used to"
+   },
+   {
+    "ref": "78:27",
+    "target": 2,
+    "ar": "1:إِنَّهُمْ 2:كَانُوا۟ 3:لَا 4:يَرْجُونَ 5:حِسَابًا",
+    "de": "Sie hatten ja nicht mit einer Abrechnung gerechnet (und dies befürchtet).",
+    "en": "were"
+   },
+   {
+    "ref": "56:45",
+    "target": 2,
+    "ar": "1:إِنَّهُمْ 2:كَانُوا۟ 3:قَبْلَ 4:ذَٰلِكَ 5:مُتْرَفِينَ",
+    "de": "Sie pflegten ja zuvor üppig zu leben",
+    "en": "were"
+   },
+   {
+    "ref": "26:206",
+    "target": 4,
+    "ar": "1:ثُمَّ 2:جَآءَهُم 3:مَّا 4:كَانُوا۟ 5:يُوعَدُونَ",
+    "de": "Hierauf kommt über sie, was ihnen stets angedroht wurde.",
+    "en": "they were"
+   },
+   {
+    "ref": "83:36",
+    "target": 5,
+    "ar": "1:هَلْ 2:ثُوِّبَ 3:ٱلْكُفَّارُ 4:مَا 5:كَانُوا۟ 6:يَفْعَلُونَ",
+    "de": "Wird den Ungläubigen nicht doch vergolten für das, was sie zu tun pflegten?",
+    "en": "they used to"
+   },
+   {
+    "ref": "52:34",
+    "target": 5,
+    "ar": "1:فَلْيَأْتُوا۟ 2:بِحَدِيثٍ 3:مِّثْلِهِۦٓ 4:إِن 5:كَانُوا۟ 6:صَٰدِقِينَ",
+    "de": "So sollen sie doch eine Erzählung gleicher Art herbeibringen, wenn sie Wahrhaftige sind.",
+    "en": "they are"
+   },
+   {
+    "ref": "43:76",
+    "target": 4,
+    "ar": "1:وَمَا 2:ظَلَمْنَٰهُمْ 3:وَلَٰكِن 4:كَانُوا۟ 5:هُمُ 6:ٱلظَّٰلِمِينَ",
+    "de": "Nicht Wir haben ihnen Unrecht getan, sondern sie (selbst) waren die Ungerechten.",
+    "en": "they were"
+   },
+   {
+    "ref": "26:112",
+    "target": 5,
+    "ar": "1:قَالَ 2:وَمَا 3:عِلْمِى 4:بِمَا 5:كَانُوا۟ 6:يَعْمَلُونَ",
+    "de": "Er sagte: „Welches Wissen sollte ich darüber haben, was sie zu tun pflegten?",
+    "en": "they used"
+   },
+   {
+    "ref": "26:199",
+    "target": 4,
+    "ar": "1:فَقَرَأَهُۥ 2:عَلَيْهِم 3:مَّا 4:كَانُوا۟ 5:بِهِۦ 6:مُؤْمِنِينَ",
+    "de": "und er ihn ihnen vorgelesen hätte, hätten sie nicht daran geglaubt.",
+    "en": "they would"
+   },
+   {
+    "ref": "26:207",
+    "target": 5,
+    "ar": "1:مَآ 2:أَغْنَىٰ 3:عَنْهُم 4:مَّا 5:كَانُوا۟ 6:يُمَتَّعُونَ",
+    "de": "Es wird ihnen (dann) nicht nützen, was ihnen an Nießbrauch gewährt wurde.",
+    "en": "were"
+   },
+   {
+    "ref": "15:84",
+    "target": 5,
+    "ar": "1:فَمَآ 2:أَغْنَىٰ 3:عَنْهُم 4:مَّا 5:كَانُوا۟ 6:يَكْسِبُونَ",
+    "de": "So nützte ihnen nicht, was sie erworben hatten.",
+    "en": "they used (to)"
+   }
+  ]
+ },
+ {
+  "form": "F0039",
+  "ar": "عَن",
+  "meaning": "von; über",
+  "keep": [
+   {
+    "id": "F0039-E02",
+    "ref": "29:45",
+    "ctx": "Wahrlich, das Gebet hält davon ab, das Schändliche und das Verwerfliche (zu tun).",
+    "target_de": "davon"
+   },
+   {
+    "id": "F0039-E04",
+    "ref": "2:222",
+    "ctx": "Und sie fragen dich nach der Menstruation. Sag: „Sie ist ein Leiden.“",
+    "target_de": "nach"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0039-E01",
+    "ref": "3:104",
+    "ctx": "Und es soll aus euch eine Gemeinschaft entstehen, die zum Guten aufruft, das Rechte gebietet und das Verwerfliche verbietet.",
+    "gloss": "von"
+   },
+   {
+    "id": "F0039-E03",
+    "ref": "3:134",
+    "ctx": "und ihren Grimm zurückhalten und den Menschen verzeihen. Und Allah liebt die Gutes Tuenden.",
+    "gloss": "von"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "74:41",
+    "target": 1,
+    "ar": "1:عَنِ 2:ٱلْمُجْرِمِينَ",
+    "de": "nach den Übeltätern:",
+    "en": "About"
+   },
+   {
+    "ref": "78:2",
+    "target": 1,
+    "ar": "1:عَنِ 2:ٱلنَّبَإِ 3:ٱلْعَظِيمِ",
+    "de": "Nach der gewaltigen Kunde,",
+    "en": "About"
+   },
+   {
+    "ref": "84:19",
+    "target": 3,
+    "ar": "1:لَتَرْكَبُنَّ 2:طَبَقًا 3:عَن 4:طَبَقٍ",
+    "de": "Ihr werdet ganz gewiss eine Schicht nach der anderen besteigen.",
+    "en": "from"
+   },
+   {
+    "ref": "53:3",
+    "target": 3,
+    "ar": "1:وَمَا 2:يَنطِقُ 3:عَنِ 4:ٱلْهَوَىٰٓ",
+    "de": "und er redet nicht aus (eigener) Neigung.",
+    "en": "from"
+   },
+   {
+    "ref": "26:212",
+    "target": 2,
+    "ar": "1:إِنَّهُمْ 2:عَنِ 3:ٱلسَّمْعِ 4:لَمَعْزُولُونَ",
+    "de": "Sie sind ja fürwahr vom Hören ausgeschlossen.",
+    "en": "from"
+   },
+   {
+    "ref": "15:51",
+    "target": 2,
+    "ar": "1:وَنَبِّئْهُمْ 2:عَن 3:ضَيْفِ 4:إِبْرَٰهِيمَ",
+    "de": "Und gib ihnen Kunde über die Gäste Ibrahims.",
+    "en": "about"
+   },
+   {
+    "ref": "107:5",
+    "target": 3,
+    "ar": "1:ٱلَّذِينَ 2:هُمْ 3:عَن 4:صَلَاتِهِمْ 5:سَاهُونَ",
+    "de": "denjenigen, die in Bezug auf ihre Gebete unachtsam sind,",
+    "en": "about"
+   },
+   {
+    "ref": "102:8",
+    "target": 4,
+    "ar": "1:ثُمَّ 2:لَتُسْـَٔلُنَّ 3:يَوْمَئِذٍ 4:عَنِ 5:ٱلنَّعِيمِ",
+    "de": "Hierauf werdet ihr an jenem Tag ganz gewiss nach der Wonne gefragt werden.",
+    "en": "about"
+   },
+   {
+    "ref": "79:42",
+    "target": 2,
+    "ar": "1:يَسْـَٔلُونَكَ 2:عَنِ 3:ٱلسَّاعَةِ 4:أَيَّانَ 5:مُرْسَىٰهَا",
+    "de": "Sie fragen dich nach der Stunde, wann sie wohl erscheinen wird.",
+    "en": "about"
+   },
+   {
+    "ref": "74:49",
+    "target": 3,
+    "ar": "1:فَمَا 2:لَهُمْ 3:عَنِ 4:ٱلتَّذْكِرَةِ 5:مُعْرِضِينَ",
+    "de": "Was ist denn mit ihnen, dass sie sich von der Ermahnung abwenden,",
+    "en": "(that) from"
+   },
+   {
+    "ref": "70:37",
+    "target": 1,
+    "ar": "1:عَنِ 2:ٱلْيَمِينِ 3:وَعَنِ 4:ٱلشِّمَالِ 5:عِزِينَ",
+    "de": "(von) rechts und links, in Gruppen aufgeteilt?",
+    "en": "On"
+   },
+   {
+    "ref": "23:3",
+    "target": 3,
+    "ar": "1:وَٱلَّذِينَ 2:هُمْ 3:عَنِ 4:ٱللَّغْوِ 5:مُعْرِضُونَ",
+    "de": "und denjenigen, die sich von unbedachter Rede abwenden,",
+    "en": "from"
+   },
+   {
+    "ref": "20:83",
+    "target": 3,
+    "ar": "1:وَمَآ 2:أَعْجَلَكَ 3:عَن 4:قَوْمِكَ 5:يَٰمُوسَىٰ",
+    "de": "(Allah sagte:) „Und was hat dich veranlasst, von deinem Volk fortzueilen, o Musa?“",
+    "en": "from"
+   },
+   {
+    "ref": "15:70",
+    "target": 4,
+    "ar": "1:قَالُوٓا۟ 2:أَوَلَمْ 3:نَنْهَكَ 4:عَنِ 5:ٱلْعَٰلَمِينَ",
+    "de": "Sie sagten: „Haben wir dir denn nicht untersagt, die Weltenbewohner (als Gäste aufzunehmen)?“",
+    "en": "from"
+   }
+  ]
+ },
+ {
+  "form": "F0042",
+  "ar": "عَلَيْهِمْ",
+  "meaning": "auf ihnen, über sie; ihnen",
+  "keep": [
+   {
+    "id": "F0042-E03",
+    "ref": "41:30",
+    "ctx": "Wahrlich, diejenigen, die sagen: „Unser Herr ist Allah“, und sich hierauf recht verhalten, auf sie kommen die Engel herab.",
+    "target_de": "auf sie"
+   },
+   {
+    "id": "F0042-E01",
+    "ref": "10:62",
+    "ctx": "Sicherlich, über die Gefolgsleute Allahs soll keine Furcht kommen, noch sollen sie traurig sein.",
+    "target_de": "über"
+   },
+   {
+    "id": "F0042-E02",
+    "ref": "8:2",
+    "ctx": "und die, wenn ihnen Seine Zeichen verlesen werden, es ihren Glauben mehrt",
+    "target_de": "ihnen"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0042-E04",
+    "ref": "2:6",
+    "ctx": "Wahrlich, denjenigen, die ungläubig sind, ist es gleich, ob du sie gewarnt hast oder nicht warnst; sie glauben nicht.",
+    "gloss": "für sie"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "104:8",
+    "target": 2,
+    "ar": "1:إِنَّهَا 2:عَلَيْهِم 3:مُّؤْصَدَةٌ",
+    "de": "Wahrlich, es wird sie einschließen",
+    "en": "(will be) upon them"
+   },
+   {
+    "ref": "90:20",
+    "target": 1,
+    "ar": "1:عَلَيْهِمْ 2:نَارٌ 3:مُّؤْصَدَةٌۢ",
+    "de": "Über ihnen liegt ein (sie) umschließendes Feuer.",
+    "en": "Over them"
+   },
+   {
+    "ref": "88:22",
+    "target": 2,
+    "ar": "1:لَّسْتَ 2:عَلَيْهِم 3:بِمُصَيْطِرٍ",
+    "de": "Du bist nicht ein (beherrschender) Wächter über sie.",
+    "en": "over them"
+   },
+   {
+    "ref": "105:3",
+    "target": 2,
+    "ar": "1:وَأَرْسَلَ 2:عَلَيْهِمْ 3:طَيْرًا 4:أَبَابِيلَ",
+    "de": "Und sandte Er nicht gegen sie Vögel in aufeinanderfolgenden Schwärmen,",
+    "en": "against them"
+   },
+   {
+    "ref": "83:33",
+    "target": 3,
+    "ar": "1:وَمَآ 2:أُرْسِلُوا۟ 3:عَلَيْهِمْ 4:حَٰفِظِينَ",
+    "de": "Dabei waren sie doch nicht als Hüter über sie gesandt worden.",
+    "en": "over them"
+   },
+   {
+    "ref": "56:17",
+    "target": 2,
+    "ar": "1:يَطُوفُ 2:عَلَيْهِمْ 3:وِلْدَٰنٌ 4:مُّخَلَّدُونَ",
+    "de": "Unter ihnen gehen ewig junge Knaben umher",
+    "en": "among them"
+   },
+   {
+    "ref": "37:93",
+    "target": 2,
+    "ar": "1:فَرَاغَ 2:عَلَيْهِمْ 3:ضَرْبًۢا 4:بِٱلْيَمِينِ",
+    "de": "So wandte er sich gegen sie und schlug auf sie mit der Rechten ein.",
+    "en": "upon them"
+   },
+   {
+    "ref": "37:137",
+    "target": 3,
+    "ar": "1:وَإِنَّكُمْ 2:لَتَمُرُّونَ 3:عَلَيْهِم 4:مُّصْبِحِينَ",
+    "de": "Und ihr kommt ja an ihnen vorbei, bei Tagesanbruch",
+    "en": "by them"
+   },
+   {
+    "ref": "26:69",
+    "target": 2,
+    "ar": "1:وَٱتْلُ 2:عَلَيْهِمْ 3:نَبَأَ 4:إِبْرَٰهِيمَ",
+    "de": "Und verlies ihnen die Kunde von Ibrahim.",
+    "en": "to them"
+   },
+   {
+    "ref": "89:13",
+    "target": 2,
+    "ar": "1:فَصَبَّ 2:عَلَيْهِمْ 3:رَبُّكَ 4:سَوْطَ 5:عَذَابٍ",
+    "de": "Da schüttete dein Herr auf sie eine (qualvolle) Peitsche der Strafe aus.",
+    "en": "on them"
+   },
+   {
+    "ref": "51:33",
+    "target": 2,
+    "ar": "1:لِنُرْسِلَ 2:عَلَيْهِمْ 3:حِجَارَةً 4:مِّن 5:طِينٍ",
+    "de": "um über sie Steine aus Lehm niederkommen zu lassen,",
+    "en": "upon them"
+   },
+   {
+    "ref": "37:45",
+    "target": 2,
+    "ar": "1:يُطَافُ 2:عَلَيْهِم 3:بِكَأْسٍ 4:مِّن 5:مَّعِينٍۭ",
+    "de": "wobei ihnen ein Becher aus einem Quell herumgereicht wird,",
+    "en": "among them"
+   },
+   {
+    "ref": "12:71",
+    "target": 3,
+    "ar": "1:قَالُوا۟ 2:وَأَقْبَلُوا۟ 3:عَلَيْهِم 4:مَّاذَا 5:تَفْقِدُونَ",
+    "de": "Sie sagten, indem sie sich ihnen zuwandten: „Was habt ihr verloren?“",
+    "en": "them"
+   },
+   {
+    "ref": "84:21",
+    "target": 3,
+    "ar": "1:وَإِذَا 2:قُرِئَ 3:عَلَيْهِمُ 4:ٱلْقُرْءَانُ 5:لَا 6:يَسْجُدُونَ",
+    "de": "und, wenn ihnen der Quran vorgelesen wird, sich nicht niederwerfen?",
+    "en": "to them"
+   }
+  ]
+ },
+ {
+  "form": "F0052",
+  "ar": "شَىْءٍ",
+  "meaning": "Sache, etwas; irgendetwas",
+  "keep": [
+   {
+    "id": "F0052-E03",
+    "ref": "4:59",
+    "ctx": "Wenn ihr nun miteinander über etwas streitet, dann bringt es vor Allah und den Gesandten.",
+    "target_de": "etwas"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0052-E04",
+    "ref": "65:3",
+    "ctx": "Allah hat ja bereits für alles ein Maß festgelegt.",
+    "gloss": "Ding, Sache"
+   },
+   {
+    "id": "F0052-E02",
+    "ref": "3:92",
+    "ctx": "Und was immer ihr ausgebt, so weiß Allah ja darüber Bescheid.",
+    "gloss": "etwas"
+   },
+   {
+    "id": "F0052-E01",
+    "ref": "2:106",
+    "ctx": "Weißt du denn nicht, dass Allah zu allem die Macht hat?",
+    "gloss": "Ding, Sache"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "80:18",
+    "target": 3,
+    "ar": "1:مِنْ 2:أَىِّ 3:شَىْءٍ 4:خَلَقَهُۥ",
+    "de": "Woraus hat Er ihn erschaffen?",
+    "en": "thing"
+   },
+   {
+    "ref": "78:29",
+    "target": 2,
+    "ar": "1:وَكُلَّ 2:شَىْءٍ 3:أَحْصَيْنَٰهُ 4:كِتَٰبًا",
+    "de": "Und alle Dinge haben Wir schriftlich (in einem Buch) erfasst.",
+    "en": "thing"
+   },
+   {
+    "ref": "54:49",
+    "target": 3,
+    "ar": "1:إِنَّا 2:كُلَّ 3:شَىْءٍ 4:خَلَقْنَٰهُ 5:بِقَدَرٍ",
+    "de": "Wahrlich, Wir haben alles in (bestimmtem) Maß erschaffen.",
+    "en": "thing"
+   },
+   {
+    "ref": "54:52",
+    "target": 2,
+    "ar": "1:وَكُلُّ 2:شَىْءٍ 3:فَعَلُوهُ 4:فِى 5:ٱلزُّبُرِ",
+    "de": "Und alles, was sie getan haben, (steht) in den Schriften.",
+    "en": "thing"
+   },
+   {
+    "ref": "51:49",
+    "target": 3,
+    "ar": "1:وَمِن 2:كُلِّ 3:شَىْءٍ 4:خَلَقْنَا 5:زَوْجَيْنِ 6:لَعَلَّكُمْ 7:تَذَكَّرُونَ",
+    "de": "Und von allem haben Wir ein Paar erschaffen, auf dass ihr bedenken möget.",
+    "en": "thing"
+   },
+   {
+    "ref": "54:6",
+    "target": 7,
+    "ar": "1:فَتَوَلَّ 2:عَنْهُمْ 3:يَوْمَ 4:يَدْعُ 5:ٱلدَّاعِ 6:إِلَىٰ 7:شَىْءٍ 8:نُّكُرٍ",
+    "de": "So kehre dich von ihnen ab. Am Tag, an dem der Rufer zu einer missbilligenden Sache ruft,",
+    "en": "a thing"
+   },
+   {
+    "ref": "52:35",
+    "target": 5,
+    "ar": "1:أَمْ 2:خُلِقُوا۟ 3:مِنْ 4:غَيْرِ 5:شَىْءٍ 6:أَمْ 7:هُمُ 8:ٱلْخَٰلِقُونَ",
+    "de": "Oder sind sie etwa aus dem Nichts erschaffen worden, oder sind sie (gar) selbst die Schöpfer?",
+    "en": "thing"
+   },
+   {
+    "ref": "36:83",
+    "target": 6,
+    "ar": "1:فَسُبْحَٰنَ 2:ٱلَّذِى 3:بِيَدِهِۦ 4:مَلَكُوتُ 5:كُلِّ 6:شَىْءٍ 7:وَإِلَيْهِ 8:تُرْجَعُونَ",
+    "de": "So sei Derjenige gepriesen, in Dessen Hand die Herrschaftsgewalt über alles ist und zu Dem ihr zurückgebracht werdet!",
+    "en": "things"
+   },
+   {
+    "ref": "11:4",
+    "target": 7,
+    "ar": "1:إِلَى 2:ٱللَّهِ 3:مَرْجِعُكُمْ 4:وَهُوَ 5:عَلَىٰ 6:كُلِّ 7:شَىْءٍ 8:قَدِيرٌ",
+    "de": "Zu Allah ist eure Rückkehr, und Er hat zu allem die Macht.",
+    "en": "thing"
+   },
+   {
+    "ref": "67:1",
+    "target": 8,
+    "ar": "1:تَبَٰرَكَ 2:ٱلَّذِى 3:بِيَدِهِ 4:ٱلْمُلْكُ 5:وَهُوَ 6:عَلَىٰ 7:كُلِّ 8:شَىْءٍ 9:قَدِيرٌ",
+    "de": "Segensreich ist Derjenige, in Dessen Hand die Herrschaft ist, und Er hat zu allem die Macht.",
+    "en": "thing"
+   },
+   {
+    "ref": "57:3",
+    "target": 8,
+    "ar": "1:هُوَ 2:ٱلْأَوَّلُ 3:وَٱلْـَٔاخِرُ 4:وَٱلظَّٰهِرُ 5:وَٱلْبَاطِنُ 6:وَهُوَ 7:بِكُلِّ 8:شَىْءٍ 9:عَلِيمٌ",
+    "de": "Er ist der Erste und der Letzte, der Hohe (und Höchste) und der Allumfassende (mit Seinem Wissen). Und Er weiß über alles Bescheid.",
+    "en": "thing"
+   },
+   {
+    "ref": "51:42",
+    "target": 4,
+    "ar": "1:مَا 2:تَذَرُ 3:مِن 4:شَىْءٍ 5:أَتَتْ 6:عَلَيْهِ 7:إِلَّا 8:جَعَلَتْهُ 9:كَٱلرَّمِيمِ",
+    "de": "Er (also dieser Wind) ließ nichts von (all) dem zurück, außer dass er es wie Zerfallenes werden ließ.",
+    "en": "thing"
+   },
+   {
+    "ref": "39:62",
+    "target": 4,
+    "ar": "1:ٱللَّهُ 2:خَٰلِقُ 3:كُلِّ 4:شَىْءٍ 5:وَهُوَ 6:عَلَىٰ 7:كُلِّ 8:شَىْءٍ 9:وَكِيلٌ",
+    "de": "Allah ist der Schöpfer von allem, und Er ist Sachwalter über alles.",
+    "en": "things"
+   },
+   {
+    "ref": "20:50",
+    "target": 6,
+    "ar": "1:قَالَ 2:رَبُّنَا 3:ٱلَّذِىٓ 4:أَعْطَىٰ 5:كُلَّ 6:شَىْءٍ 7:خَلْقَهُۥ 8:ثُمَّ 9:هَدَىٰ",
+    "de": "Er (also Musa) sagte: „Unser Herr ist Derjenige, Der allem seine Natur gegeben und (es) hierauf rechtgeleitet hat.“",
+    "en": "thing"
+   }
+  ]
+ },
+ {
+  "form": "F0074",
+  "ar": "إِنْ",
+  "meaning": "nicht (mit „außer“ zusammen: nur)",
+  "keep": [
+   {
+    "id": "F0074-E01",
+    "ref": "35:23",
+    "ctx": "Du bist nur ein Warner.",
+    "target_de": "nur"
+   },
+   {
+    "id": "F0074-E03",
+    "ref": "12:31",
+    "ctx": "„Das ist kein Mensch, das ist nur ein edler Engel.“",
+    "target_de": "nur"
+   },
+   {
+    "id": "F0074-E04",
+    "ref": "12:67",
+    "ctx": "Das Urteil ist allein Allahs.",
+    "target_de": "allein"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0074-E02",
+    "ref": "53:4",
+    "ctx": "Vielmehr ist es eine Offenbarung, die (ihm) eingegeben wird.",
+    "gloss": "nicht (… außer)"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "96:13",
+    "target": 2,
+    "ar": "1:أَرَءَيْتَ 2:إِن 3:كَذَّبَ 4:وَتَوَلَّىٰٓ",
+    "de": "Hast du gesehen! Wie (wäre es) wenn er (die Botschaft) für Lüge erklärt und sich abkehrt?",
+    "en": "if"
+   },
+   {
+    "ref": "87:9",
+    "target": 2,
+    "ar": "1:فَذَكِّرْ 2:إِن 3:نَّفَعَتِ 4:ٱلذِّكْرَىٰ",
+    "de": "So ermahne, wenn die Ermahnung nützt.",
+    "en": "if"
+   },
+   {
+    "ref": "56:87",
+    "target": 2,
+    "ar": "1:تَرْجِعُونَهَآ 2:إِن 3:كُنتُمْ 4:صَٰدِقِينَ",
+    "de": "sie zurückbringen, wenn ihr (wirklich) Wahrhaftige seid?",
+    "en": "if"
+   },
+   {
+    "ref": "26:205",
+    "target": 2,
+    "ar": "1:أَفَرَءَيْتَ 2:إِن 3:مَّتَّعْنَٰهُمْ 4:سِنِينَ",
+    "de": "Was meinst du wohl, wenn Wir sie über Jahre hinweg genießen lassen?",
+    "en": "if"
+   },
+   {
+    "ref": "96:11",
+    "target": 2,
+    "ar": "1:أَرَءَيْتَ 2:إِن 3:كَانَ 4:عَلَى 5:ٱلْهُدَىٰٓ",
+    "de": "Hast du gesehen du! Obwohl er nach der Rechtleitung verfährt,",
+    "en": "if"
+   },
+   {
+    "ref": "81:27",
+    "target": 1,
+    "ar": "1:إِنْ 2:هُوَ 3:إِلَّا 4:ذِكْرٌ 5:لِّلْعَٰلَمِينَ",
+    "de": "Er ist ja nur eine Ermahnung für die Weltenbewohner,",
+    "en": "Not"
+   },
+   {
+    "ref": "74:25",
+    "target": 1,
+    "ar": "1:إِنْ 2:هَٰذَآ 3:إِلَّا 4:قَوْلُ 5:ٱلْبَشَرِ",
+    "de": "Das sind sicherlich nur die Worte von Menschenwesen.“",
+    "en": "Not"
+   },
+   {
+    "ref": "56:86",
+    "target": 2,
+    "ar": "1:فَلَوْلَآ 2:إِن 3:كُنتُمْ 4:غَيْرَ 5:مَدِينِينَ",
+    "de": "könntet ihr dann, wenn ihr doch nicht zur Rechenschaft gezogen werden sollt (, wie ihr behauptet),",
+    "en": "if"
+   },
+   {
+    "ref": "56:88",
+    "target": 2,
+    "ar": "1:فَأَمَّآ 2:إِن 3:كَانَ 4:مِنَ 5:ٱلْمُقَرَّبِينَ",
+    "de": "Wenn er nun zu den (Allah) Nahegestellten gehört,",
+    "en": "if"
+   },
+   {
+    "ref": "44:36",
+    "target": 3,
+    "ar": "1:فَأْتُوا۟ 2:بِـَٔابَآئِنَآ 3:إِن 4:كُنتُمْ 5:صَٰدِقِينَ",
+    "de": "So bringt doch unsere Väter zurück, wenn ihr wahrhaftig seid.“",
+    "en": "if"
+   },
+   {
+    "ref": "38:87",
+    "target": 1,
+    "ar": "1:إِنْ 2:هُوَ 3:إِلَّا 4:ذِكْرٌ 5:لِّلْعَٰلَمِينَ",
+    "de": "Er (also der Quran) ist ja nur eine Ermahnung für die Weltenbewohner,",
+    "en": "Not"
+   },
+   {
+    "ref": "37:56",
+    "target": 3,
+    "ar": "1:قَالَ 2:تَٱللَّهِ 3:إِن 4:كِدتَّ 5:لَتُرْدِينِ",
+    "de": "Er sagt: „Bei Allah, beinahe hättest du mich ja ins Verderben gestürzt.",
+    "en": "verily"
+   },
+   {
+    "ref": "37:157",
+    "target": 3,
+    "ar": "1:فَأْتُوا۟ 2:بِكِتَٰبِكُمْ 3:إِن 4:كُنتُمْ 5:صَٰدِقِينَ",
+    "de": "Bringt doch eure Schrift bei, wenn ihr Wahrhaftige seid.",
+    "en": "if"
+   },
+   {
+    "ref": "26:115",
+    "target": 1,
+    "ar": "1:إِنْ 2:أَنَا۠ 3:إِلَّا 4:نَذِيرٌ 5:مُّبِينٌ",
+    "de": "Ich bin nur ein deutlicher Warner.“",
+    "en": "Not"
+   }
+  ]
+ },
+ {
+  "form": "F0077",
+  "ar": "لَن",
+  "meaning": "niemals, nicht (Verneinung der Zukunft: „wird nie …“)",
+  "keep": [
+   {
+    "id": "F0077-E03",
+    "ref": "22:73",
+    "ctx": "Wahrlich, diejenigen, die ihr anstatt Allahs anruft, werden nicht (einmal) eine Fliege erschaffen (können).",
+    "target_de": "werden nicht"
+   },
+   {
+    "id": "F0077-E04",
+    "ref": "18:67",
+    "ctx": "Er (also Al-Khadir) sagte: „Du wirst (es) fürwahr bei mir nicht mit Geduld aushalten können.",
+    "target_de": "nicht"
+   },
+   {
+    "id": "F0077-E01",
+    "ref": "3:92",
+    "ctx": "Ihr werdet die Güte nicht erreichen, bis ihr von dem ausgebt, was euch lieb ist.",
+    "target_de": "nicht"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0077-E02",
+    "ref": "9:51",
+    "ctx": "Sag: „Uns wird nur das treffen, was Allah für uns geschrieben hat.“",
+    "gloss": "niemals"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "84:14",
+    "target": 4,
+    "ar": "1:إِنَّهُۥ 2:ظَنَّ 3:أَن 4:لَّن 5:يَحُورَ",
+    "de": "Er dachte ja, dass er (nach dem Tod) nicht zurückkehren würde.",
+    "en": "never"
+   },
+   {
+    "ref": "90:5",
+    "target": 3,
+    "ar": "1:أَيَحْسَبُ 2:أَن 3:لَّن 4:يَقْدِرَ 5:عَلَيْهِ 6:أَحَدٌ",
+    "de": "Denkt er etwa, dass überhaupt niemand Macht über ihn hat?",
+    "en": "not"
+   },
+   {
+    "ref": "18:72",
+    "target": 5,
+    "ar": "1:قَالَ 2:أَلَمْ 3:أَقُلْ 4:إِنَّكَ 5:لَن 6:تَسْتَطِيعَ 7:مَعِىَ 8:صَبْرًا",
+    "de": "Er sagte: „Habe ich dir nicht gesagt, dass du (es) ja bei mir nicht mit Geduld aushalten kannst?\"",
+    "en": "never"
+   },
+   {
+    "ref": "72:7",
+    "target": 6,
+    "ar": "1:وَأَنَّهُمْ 2:ظَنُّوا۟ 3:كَمَا 4:ظَنَنتُمْ 5:أَن 6:لَّن 7:يَبْعَثَ 8:ٱللَّهُ 9:أَحَدًا",
+    "de": "Und sie dachten - wie ihr (auch) dachtet -, dass Allah niemanden mehr (als Propheten) schicken würde.",
+    "en": "never"
+   },
+   {
+    "ref": "20:91",
+    "target": 2,
+    "ar": "1:قَالُوا۟ 2:لَن 3:نَّبْرَحَ 4:عَلَيْهِ 5:عَٰكِفِينَ 6:حَتَّىٰ 7:يَرْجِعَ 8:إِلَيْنَا 9:مُوسَىٰ",
+    "de": "Sie sagten: „Wir werden nicht davon ablassen, uns seiner Andacht hinzugeben, bis Musa zu uns zurückkehrt.“",
+    "en": "\"Never"
+   },
+   {
+    "ref": "18:75",
+    "target": 6,
+    "ar": "1:قَالَ 2:أَلَمْ 3:أَقُل 4:لَّكَ 5:إِنَّكَ 6:لَن 7:تَسْتَطِيعَ 8:مَعِىَ 9:صَبْرًا",
+    "de": "Er sagte: „Habe ich dir nicht gesagt, dass du (es) ja bei mir nicht mit Geduld aushalten kannst?\"",
+    "en": "never"
+   },
+   {
+    "ref": "72:5",
+    "target": 4,
+    "ar": "1:وَأَنَّا 2:ظَنَنَّآ 3:أَن 4:لَّن 5:تَقُولَ 6:ٱلْإِنسُ 7:وَٱلْجِنُّ 8:عَلَى 9:ٱللَّهِ 10:كَذِبًا",
+    "de": "Und wir dachten (wirklich), dass weder die Menschen noch die Jinn jemals eine Lüge gegen Allah sagen würden.",
+    "en": "never"
+   },
+   {
+    "ref": "17:90",
+    "target": 2,
+    "ar": "1:وَقَالُوا۟ 2:لَن 3:نُّؤْمِنَ 4:لَكَ 5:حَتَّىٰ 6:تَفْجُرَ 7:لَنَا 8:مِنَ 9:ٱلْأَرْضِ 10:يَنۢبُوعًا",
+    "de": "Und sie sagen: „Wir werden dir nicht glauben, bis du uns aus der Erde eine Quelle hervorbrechen lässt",
+    "en": "\"Never"
+   },
+   {
+    "ref": "72:12",
+    "target": 4,
+    "ar": "1:وَأَنَّا 2:ظَنَنَّآ 3:أَن 4:لَّن 5:نُّعْجِزَ 6:ٱللَّهَ 7:فِى 8:ٱلْأَرْضِ 9:وَلَن 10:نُّعْجِزَهُۥ 11:هَرَبًا",
+    "de": "Und wir dachten (mit Gewissheit), dass wir uns auf der Erde Allah niemals entziehen können und dass wir uns Ihm (auch) niemals durch Flucht entziehen können.",
+    "en": "never"
+   },
+   {
+    "ref": "47:29",
+    "target": 8,
+    "ar": "1:أَمْ 2:حَسِبَ 3:ٱلَّذِينَ 4:فِى 5:قُلُوبِهِم 6:مَّرَضٌ 7:أَن 8:لَّن 9:يُخْرِجَ 10:ٱللَّهُ 11:أَضْغَٰنَهُمْ",
+    "de": "Oder meinen diejenigen, in deren Herzen Krankheit ist, dass Allah ihren Groll nicht zum Vorschein bringen würde?",
+    "en": "never"
+   },
+   {
+    "ref": "3:111",
+    "target": 1,
+    "ar": "1:لَن 2:يَضُرُّوكُمْ 3:إِلَّآ 4:أَذًى 5:وَإِن 6:يُقَٰتِلُوكُمْ 7:يُوَلُّوكُمُ 8:ٱلْأَدْبَارَ 9:ثُمَّ 10:لَا 11:يُنصَرُونَ",
+    "de": "Sie werden euch keinen Schaden zufügen, außer Beleidigungen. Und wenn sie gegen euch kämpfen, werden sie euch den Rücken kehren, und hierauf werden sie nicht unterstützt.",
+    "en": "Never"
+   },
+   {
+    "ref": "72:22",
+    "target": 3,
+    "ar": "1:قُلْ 2:إِنِّى 3:لَن 4:يُجِيرَنِى 5:مِنَ 6:ٱللَّهِ 7:أَحَدٌ 8:وَلَنْ 9:أَجِدَ 10:مِن 11:دُونِهِۦ 12:مُلْتَحَدًا",
+    "de": "Sag: „Niemand kann mir ja Schutz gegen Allah gewähren, und ich werde außer (bei) Ihm keinen Ort der Zuflucht finden.",
+    "en": "never"
+   },
+   {
+    "ref": "9:53",
+    "target": 6,
+    "ar": "1:قُلْ 2:أَنفِقُوا۟ 3:طَوْعًا 4:أَوْ 5:كَرْهًا 6:لَّن 7:يُتَقَبَّلَ 8:مِنكُمْ 9:إِنَّكُمْ 10:كُنتُمْ 11:قَوْمًا 12:فَٰسِقِينَ",
+    "de": "Sag: „Gebt freiwillig oder widerwillig aus, es wird von euch (ohnehin) nicht angenommen werden! Ihr seid ja frevlerische Leute.“",
+    "en": "never"
+   },
+   {
+    "ref": "3:177",
+    "target": 6,
+    "ar": "1:إِنَّ 2:ٱلَّذِينَ 3:ٱشْتَرَوُا۟ 4:ٱلْكُفْرَ 5:بِٱلْإِيمَٰنِ 6:لَن 7:يَضُرُّوا۟ 8:ٱللَّهَ 9:شَيْـًٔا 10:وَلَهُمْ 11:عَذَابٌ 12:أَلِيمٌ",
+    "de": "Diejenigen, die den Unglauben für den Glauben erkauft haben, werden Allah keinerlei Schaden zufügen, und für sie wird es schmerzhafte Strafe geben.",
+    "en": "never"
+   }
+  ]
+ },
+ {
+  "form": "F0083",
+  "ar": "مِنْهَا",
+  "meaning": "von ihr, davon (weiblich); als sie",
+  "keep": [
+   {
+    "id": "F0083-E02",
+    "ref": "4:1",
+    "ctx": "Der euch aus einem einzigen Wesen erschuf, und aus ihm erschuf Er seine Gattin.",
+    "target_de": "aus ihm"
+   },
+   {
+    "id": "F0083-E04",
+    "ref": "2:74",
+    "ctx": "und andere, die sich spalten, sodass Wasser aus ihnen herausfließt",
+    "target_de": "andere"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0083-E01",
+    "ref": "4:86",
+    "ctx": "Und wenn ihr gegrüßt werdet, dann grüßt mit einem schöneren (zurück) oder erwidert ihn.",
+    "gloss": "als sie"
+   },
+   {
+    "id": "F0083-E03",
+    "ref": "2:106",
+    "ctx": "Was Wir an Versen aufheben oder in Vergessenheit geraten lassen - Wir bringen einen besseren oder gleichwertigen (Vers) dafür.",
+    "gloss": "als sie"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "56:53",
+    "target": 2,
+    "ar": "1:فَمَالِـُٔونَ 2:مِنْهَا 3:ٱلْبُطُونَ",
+    "de": "und euch dann davon die Bäuche füllen",
+    "en": "with it"
+   },
+   {
+    "ref": "79:31",
+    "target": 2,
+    "ar": "1:أَخْرَجَ 2:مِنْهَا 3:مَآءَهَا 4:وَمَرْعَىٰهَا",
+    "de": "Er hat aus ihr ihr Wasser und ihre Weide hervorkommen lassen.",
+    "en": "from it"
+   },
+   {
+    "ref": "71:20",
+    "target": 2,
+    "ar": "1:لِّتَسْلُكُوا۟ 2:مِنْهَا 3:سُبُلًا 4:فِجَاجًا",
+    "de": "sodass ihr auf ihr dahinziehen könnt – auf Wegen als breiten Durchgängen.‘“",
+    "en": "therein"
+   },
+   {
+    "ref": "38:77",
+    "target": 3,
+    "ar": "1:قَالَ 2:فَٱخْرُجْ 3:مِنْهَا 4:فَإِنَّكَ 5:رَجِيمٌ",
+    "de": "Er sagte: „So geh aus ihm (dem Paradies) hinaus, denn du bist fürwahr der Steinigung würdig.",
+    "en": "of it"
+   },
+   {
+    "ref": "15:34",
+    "target": 3,
+    "ar": "1:قَالَ 2:فَٱخْرُجْ 3:مِنْهَا 4:فَإِنَّكَ 5:رَجِيمٌ",
+    "de": "Er (also Allah) sagte: „Dann geh aus ihm hinaus, denn du bist fürwahr (würdig) gesteinigt (zu werden).",
+    "en": "of it"
+   },
+   {
+    "ref": "43:73",
+    "target": 5,
+    "ar": "1:لَكُمْ 2:فِيهَا 3:فَٰكِهَةٌ 4:كَثِيرَةٌ 5:مِّنْهَا 6:تَأْكُلُونَ",
+    "de": "Darin habt ihr vielerlei Früchte, von denen ihr esst.“",
+    "en": "from it"
+   },
+   {
+    "ref": "37:66",
+    "target": 3,
+    "ar": "1:فَإِنَّهُمْ 2:لَـَٔاكِلُونَ 3:مِنْهَا 4:فَمَالِـُٔونَ 5:مِنْهَا 6:ٱلْبُطُونَ",
+    "de": "Sie werden ja fürwahr davon essen und werden (sich) so davon die Bäuche füllen.",
+    "en": "from it"
+   },
+   {
+    "ref": "43:47",
+    "target": 6,
+    "ar": "1:فَلَمَّا 2:جَآءَهُم 3:بِـَٔايَٰتِنَآ 4:إِذَا 5:هُم 6:مِّنْهَا 7:يَضْحَكُونَ",
+    "de": "Als er nun zu ihnen mit Unseren Zeichen kam, lachten sie sogleich über sie.",
+    "en": "at them"
+   },
+   {
+    "ref": "29:35",
+    "target": 3,
+    "ar": "1:وَلَقَد 2:تَّرَكْنَا 3:مِنْهَآ 4:ءَايَةًۢ 5:بَيِّنَةً 6:لِّقَوْمٍ 7:يَعْقِلُونَ",
+    "de": "Und Wir ließen ja bereits von ihr (also von dieser Ortschaft) ein klares Zeichen zurück für Leute, die begreifen.",
+    "en": "about it"
+   },
+   {
+    "ref": "23:107",
+    "target": 3,
+    "ar": "1:رَبَّنَآ 2:أَخْرِجْنَا 3:مِنْهَا 4:فَإِنْ 5:عُدْنَا 6:فَإِنَّا 7:ظَٰلِمُونَ",
+    "de": "Unser Herr, bringe uns aus ihr heraus. Wenn wir nun rückfällig werden, dann sind wir wahrlich Ungerechte.“",
+    "en": "from it"
+   },
+   {
+    "ref": "21:12",
+    "target": 6,
+    "ar": "1:فَلَمَّآ 2:أَحَسُّوا۟ 3:بَأْسَنَآ 4:إِذَا 5:هُم 6:مِّنْهَا 7:يَرْكُضُونَ",
+    "de": "Als sie dann Unsere (strafende) Gewalt spürten, liefen sie sogleich davor weg.",
+    "en": "from it"
+   },
+   {
+    "ref": "20:55",
+    "target": 1,
+    "ar": "1:مِنْهَا 2:خَلَقْنَٰكُمْ 3:وَفِيهَا 4:نُعِيدُكُمْ 5:وَمِنْهَا 6:نُخْرِجُكُمْ 7:تَارَةً 8:أُخْرَىٰ",
+    "de": "Aus ihr haben Wir euch erschaffen, und in sie bringen Wir euch zurück, und aus ihr bringen Wir euch ein anderes Mal hervor.",
+    "en": "From it"
+   },
+   {
+    "ref": "15:48",
+    "target": 7,
+    "ar": "1:لَا 2:يَمَسُّهُمْ 3:فِيهَا 4:نَصَبٌ 5:وَمَا 6:هُم 7:مِّنْهَا 8:بِمُخْرَجِينَ",
+    "de": "Darin trifft sie weder Beschwernis, noch werden sie daraus vertrieben.",
+    "en": "from it"
+   },
+   {
+    "ref": "40:79",
+    "target": 7,
+    "ar": "1:ٱللَّهُ 2:ٱلَّذِى 3:جَعَلَ 4:لَكُمُ 5:ٱلْأَنْعَٰمَ 6:لِتَرْكَبُوا۟ 7:مِنْهَا 8:وَمِنْهَا 9:تَأْكُلُونَ",
+    "de": "Allah ist es, Der für euch das Vieh gemacht hat, damit ihr (teils) auf ihm reiten könnt; und ihr könnt (teils) von ihm essen.",
+    "en": "some of them"
+   }
+  ]
+ },
+ {
+  "form": "F0137",
+  "ar": "هِىَ",
+  "meaning": "sie, es; sie (nichtmenschlicher Mehrzahl)",
+  "keep": [
+   {
+    "id": "F0137-E03",
+    "ref": "2:74",
+    "ctx": "Danach verhärteten sich dann (nach alledem) eure Herzen, so dass sie wie Steine waren oder noch härter.",
+    "target_de": "sie"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0137-E01",
+    "ref": "17:9",
+    "ctx": "Wahrlich, dieser Quran leitet zu dem, was richtiger ist.",
+    "gloss": "sie (es)"
+   },
+   {
+    "id": "F0137-E02",
+    "ref": "9:40",
+    "ctx": "während Allahs Wort (doch) das hohe ist",
+    "gloss": "sie (es)"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "79:13",
+    "target": 2,
+    "ar": "1:فَإِنَّمَا 2:هِىَ 3:زَجْرَةٌ 4:وَٰحِدَةٌ",
+    "de": "So wird es ja nur ein einziger erschreckender Schrei (eines Engels) sein,",
+    "en": "it"
+   },
+   {
+    "ref": "79:39",
+    "target": 3,
+    "ar": "1:فَإِنَّ 2:ٱلْجَحِيمَ 3:هِىَ 4:ٱلْمَأْوَىٰ",
+    "de": "so wird wahrlich der Höllenbrand (ihm) Zufluchtsort sein.",
+    "en": "it"
+   },
+   {
+    "ref": "79:41",
+    "target": 3,
+    "ar": "1:فَإِنَّ 2:ٱلْجَنَّةَ 3:هِىَ 4:ٱلْمَأْوَىٰ",
+    "de": "so wird wahrlich der (Paradies)garten (ihm) Zufluchtsort sein.",
+    "en": "it (is)"
+   },
+   {
+    "ref": "97:5",
+    "target": 2,
+    "ar": "1:سَلَٰمٌ 2:هِىَ 3:حَتَّىٰ 4:مَطْلَعِ 5:ٱلْفَجْرِ",
+    "de": "Frieden ist sie bis zum Anbruch der Morgendämmerung.",
+    "en": "it (is)"
+   },
+   {
+    "ref": "20:20",
+    "target": 3,
+    "ar": "1:فَأَلْقَىٰهَا 2:فَإِذَا 3:هِىَ 4:حَيَّةٌ 5:تَسْعَىٰ",
+    "de": "Da warf er ihn hin, und sogleich war er eine Schlange, die sich rasch bewegte.",
+    "en": "It"
+   },
+   {
+    "ref": "26:32",
+    "target": 4,
+    "ar": "1:فَأَلْقَىٰ 2:عَصَاهُ 3:فَإِذَا 4:هِىَ 5:ثُعْبَانٌ 6:مُّبِينٌ",
+    "de": "Da warf er seinen Stock hin, und sogleich war er eine deutliche Schlange.",
+    "en": "It"
+   },
+   {
+    "ref": "26:33",
+    "target": 4,
+    "ar": "1:وَنَزَعَ 2:يَدَهُۥ 3:فَإِذَا 4:هِىَ 5:بَيْضَآءُ 6:لِلنَّٰظِرِينَ",
+    "de": "Und er zog seine Hand (aus seinem Brustschlitz) heraus, da war sie weiß für die Betrachter.",
+    "en": "It"
+   },
+   {
+    "ref": "7:107",
+    "target": 4,
+    "ar": "1:فَأَلْقَىٰ 2:عَصَاهُ 3:فَإِذَا 4:هِىَ 5:ثُعْبَانٌ 6:مُّبِينٌ",
+    "de": "Da warf er seinen Stock hin, und so wurde er zu einer deutlichen Schlange.",
+    "en": "it"
+   },
+   {
+    "ref": "7:108",
+    "target": 4,
+    "ar": "1:وَنَزَعَ 2:يَدَهُۥ 3:فَإِذَا 4:هِىَ 5:بَيْضَآءُ 6:لِلنَّٰظِرِينَ",
+    "de": "Und er zog seine Hand heraus, da war sie plötzlich weiß für die Betrachter.",
+    "en": "it"
+   },
+   {
+    "ref": "37:19",
+    "target": 2,
+    "ar": "1:فَإِنَّمَا 2:هِىَ 3:زَجْرَةٌ 4:وَٰحِدَةٌ 5:فَإِذَا 6:هُمْ 7:يَنظُرُونَ",
+    "de": "So wird es nur ein einziger erschreckender Schrei sein, da schauen sie sogleich hin.",
+    "en": "it"
+   },
+   {
+    "ref": "73:6",
+    "target": 4,
+    "ar": "1:إِنَّ 2:نَاشِئَةَ 3:ٱلَّيْلِ 4:هِىَ 5:أَشَدُّ 6:وَطْـًٔا 7:وَأَقْوَمُ 8:قِيلًا",
+    "de": "Das (stundenlange) Aufstehen in der Nacht hat gewiss stärkeren Einfluss (auf die Seele) und bringt eher aufklärende Worte (während dem Lesen des Qurans).",
+    "en": "it"
+   },
+   {
+    "ref": "44:35",
+    "target": 2,
+    "ar": "1:إِنْ 2:هِىَ 3:إِلَّا 4:مَوْتَتُنَا 5:ٱلْأُولَىٰ 6:وَمَا 7:نَحْنُ 8:بِمُنشَرِينَ",
+    "de": "„Es ist nur (hier) dieser unser erster Tod, und wir werden nicht auferstehen.",
+    "en": "it"
+   },
+   {
+    "ref": "26:45",
+    "target": 5,
+    "ar": "1:فَأَلْقَىٰ 2:مُوسَىٰ 3:عَصَاهُ 4:فَإِذَا 5:هِىَ 6:تَلْقَفُ 7:مَا 8:يَأْفِكُونَ",
+    "de": "So warf Musa seinen Stock hin, und da verschlang er sogleich, was sie vortäuschten.",
+    "en": "It"
+   },
+   {
+    "ref": "11:83",
+    "target": 5,
+    "ar": "1:مُّسَوَّمَةً 2:عِندَ 3:رَبِّكَ 4:وَمَا 5:هِىَ 6:مِنَ 7:ٱلظَّٰلِمِينَ 8:بِبَعِيدٍ",
+    "de": "bei deinem Herrn gekennzeichnete (Steine). Und sie (also diese Steine) sind von den Ungerechten nicht fern.",
+    "en": "it"
+   }
+  ]
+ },
+ {
+  "form": "F0166",
+  "ar": "كُلَّ",
+  "meaning": "jeder, alle",
+  "keep": [
+   {
+    "id": "F0166-E03",
+    "ref": "78:29",
+    "ctx": "Und alle Dinge haben Wir schriftlich (in einem Buch) erfasst.",
+    "target_de": "alle"
+   },
+   {
+    "id": "F0166-E02",
+    "ref": "54:49",
+    "ctx": "Wahrlich, Wir haben alles in (bestimmtem) Maß erschaffen.",
+    "target_de": "alles"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0166-E01",
+    "ref": "31:18",
+    "ctx": "Wahrlich, Allah liebt niemanden, der eingebildet und prahlerisch ist.",
+    "gloss": "jeden"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "38:37",
+    "target": 2,
+    "ar": "1:وَٱلشَّيَٰطِينَ 2:كُلَّ 3:بَنَّآءٍ 4:وَغَوَّاصٍ",
+    "de": "und auch die Satane, jeden Bauarbeiter und Taucher,",
+    "en": "every"
+   },
+   {
+    "ref": "68:10",
+    "target": 3,
+    "ar": "1:وَلَا 2:تُطِعْ 3:كُلَّ 4:حَلَّافٍ 5:مَّهِينٍ",
+    "de": "Und gehorche keinem verächtlichen Schwörer,",
+    "en": "every"
+   },
+   {
+    "ref": "50:24",
+    "target": 4,
+    "ar": "1:أَلْقِيَا 2:فِى 3:جَهَنَّمَ 4:كُلَّ 5:كَفَّارٍ 6:عَنِيدٍ",
+    "de": "(Allah sagt dann zu den beiden Engeln:) „Werft, ihr beide, in die Hölle jeden beharrlichen, widerspenstigen Ungläubigen,",
+    "en": "every"
+   },
+   {
+    "ref": "20:50",
+    "target": 5,
+    "ar": "1:قَالَ 2:رَبُّنَا 3:ٱلَّذِىٓ 4:أَعْطَىٰ 5:كُلَّ 6:شَىْءٍ 7:خَلْقَهُۥ 8:ثُمَّ 9:هَدَىٰ",
+    "de": "Er (also Musa) sagte: „Unser Herr ist Derjenige, Der allem seine Natur gegeben und (es) hierauf rechtgeleitet hat.“",
+    "en": "(to) every"
+   },
+   {
+    "ref": "55:29",
+    "target": 6,
+    "ar": "1:يَسْـَٔلُهُۥ 2:مَن 3:فِى 4:ٱلسَّمَٰوَٰتِ 5:وَٱلْأَرْضِ 6:كُلَّ 7:يَوْمٍ 8:هُوَ 9:فِى 10:شَأْنٍ",
+    "de": "Ihn fragt, wer in den Himmeln und auf der Erde ist. Jeden Tag befasst Er sich mit einer Angelegenheit.",
+    "en": "Every"
+   },
+   {
+    "ref": "32:7",
+    "target": 3,
+    "ar": "1:ٱلَّذِىٓ 2:أَحْسَنَ 3:كُلَّ 4:شَىْءٍ 5:خَلَقَهُۥ 6:وَبَدَأَ 7:خَلْقَ 8:ٱلْإِنسَٰنِ 9:مِن 10:طِينٍ",
+    "de": "Der alles gut macht, was Er erschafft. Und Er machte die Schöpfung des Menschen am Anfang aus Lehm.",
+    "en": "every"
+   },
+   {
+    "ref": "14:51",
+    "target": 3,
+    "ar": "1:لِيَجْزِىَ 2:ٱللَّهُ 3:كُلَّ 4:نَفْسٍ 5:مَّا 6:كَسَبَتْ 7:إِنَّ 8:ٱللَّهَ 9:سَرِيعُ 10:ٱلْحِسَابِ",
+    "de": "(Dies,) damit Allah jeder Seele vergelte, was sie erworben hat. Wahrlich, Allah ist schnell im Abrechnen.",
+    "en": "each"
+   },
+   {
+    "ref": "2:276",
+    "target": 9,
+    "ar": "1:يَمْحَقُ 2:ٱللَّهُ 3:ٱلرِّبَوٰا۟ 4:وَيُرْبِى 5:ٱلصَّدَقَٰتِ 6:وَٱللَّهُ 7:لَا 8:يُحِبُّ 9:كُلَّ 10:كَفَّارٍ 11:أَثِيمٍ",
+    "de": "Allah lässt den Zins dahinschwinden und Er vermehrt die Almosen. Und Allah liebt keinen, der ein beharrlicher Ungläubiger und Sünder ist.",
+    "en": "every"
+   },
+   {
+    "ref": "22:3",
+    "target": 10,
+    "ar": "1:وَمِنَ 2:ٱلنَّاسِ 3:مَن 4:يُجَٰدِلُ 5:فِى 6:ٱللَّهِ 7:بِغَيْرِ 8:عِلْمٍ 9:وَيَتَّبِعُ 10:كُلَّ 11:شَيْطَٰنٍ 12:مَّرِيدٍ",
+    "de": "Und unter den Menschen gibt es manch einen, der über Allah ohne Wissen streitet und jedem rebellischen Satan folgt.",
+    "en": "every"
+   },
+   {
+    "ref": "20:98",
+    "target": 10,
+    "ar": "1:إِنَّمَآ 2:إِلَٰهُكُمُ 3:ٱللَّهُ 4:ٱلَّذِى 5:لَآ 6:إِلَٰهَ 7:إِلَّا 8:هُوَ 9:وَسِعَ 10:كُلَّ 11:شَىْءٍ 12:عِلْمًا",
+    "de": "Wahrlich, euer Anbetungswürdiger ist nur Allah, außer Dem es keinen (anderen) Anbetungswürdigen gibt. Er umfasst alles mit (Seinem) Wissen.“",
+    "en": "all"
+   },
+   {
+    "ref": "14:25",
+    "target": 3,
+    "ar": "1:تُؤْتِىٓ 2:أُكُلَهَا 3:كُلَّ 4:حِينٍۭ 5:بِإِذْنِ 6:رَبِّهَا 7:وَيَضْرِبُ 8:ٱللَّهُ 9:ٱلْأَمْثَالَ 10:لِلنَّاسِ 11:لَعَلَّهُمْ 12:يَتَذَكَّرُونَ",
+    "de": "Er (also dieser Baum) bringt seinen Ernteertrag zu jeder Zeit (hervor) - mit der Erlaubnis seines Herrn. Und Allah führt für die Menschen Gleichnisse an, auf dass sie bedenken mögen.",
+    "en": "all"
+   },
+   {
+    "ref": "72:28",
+    "target": 11,
+    "ar": "1:لِّيَعْلَمَ 2:أَن 3:قَدْ 4:أَبْلَغُوا۟ 5:رِسَٰلَٰتِ 6:رَبِّهِمْ 7:وَأَحَاطَ 8:بِمَا 9:لَدَيْهِمْ 10:وَأَحْصَىٰ 11:كُلَّ 12:شَىْءٍ 13:عَدَدًۢا",
+    "de": "damit er weiß, ob sie (also seine Gesandten) wohl die Botschaften ihres Herrn verkündet haben, und dass Er das, was bei ihnen ist, umfasst, und Er die Zahl von allem erfasst.",
+    "en": "(of) all"
+   },
+   {
+    "ref": "22:38",
+    "target": 11,
+    "ar": "1:إِنَّ 2:ٱللَّهَ 3:يُدَٰفِعُ 4:عَنِ 5:ٱلَّذِينَ 6:ءَامَنُوٓا۟ 7:إِنَّ 8:ٱللَّهَ 9:لَا 10:يُحِبُّ 11:كُلَّ 12:خَوَّانٍ 13:كَفُورٍ",
+    "de": "Wahrlich, Allah verteidigt diejenigen, die glauben. Allah liebt fürwahr keinen undankbaren Verräter.",
+    "en": "every"
+   },
+   {
+    "ref": "17:29",
+    "target": 9,
+    "ar": "1:وَلَا 2:تَجْعَلْ 3:يَدَكَ 4:مَغْلُولَةً 5:إِلَىٰ 6:عُنُقِكَ 7:وَلَا 8:تَبْسُطْهَا 9:كُلَّ 10:ٱلْبَسْطِ 11:فَتَقْعُدَ 12:مَلُومًا 13:مَّحْسُورًا",
+    "de": "Und lasse deine Hand nicht an deinem Hals gefesselt sein, strecke sie aber auch nicht vollständig aus, sonst würdest du getadelt und (vom Ausgeben der Spende) abgetrennt dasitzen.",
+    "en": "(to its) utmost"
+   }
+  ]
+ },
+ {
+  "form": "F0184",
+  "ar": "حَتَّىٰٓ",
+  "meaning": "bis (vor einem Verb oder Satz)",
+  "keep": [
+   {
+    "id": "F0184-E02",
+    "ref": "102:2",
+    "ctx": "bis ihr die Friedhöfe besucht.",
+    "target_de": "bis"
+   },
+   {
+    "id": "F0184-E01",
+    "ref": "74:47",
+    "ctx": "bis die Gewissheit (also der Tod) zu uns kam.",
+    "target_de": "bis"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0184-E03",
+    "ref": "23:64",
+    "ctx": "Wenn Wir dann die Üppiglebenden unter ihnen mit der Strafe ergreifen, flehen sie sogleich laut um Hilfe.",
+    "gloss": "bis"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "37:174",
+    "target": 3,
+    "ar": "1:فَتَوَلَّ 2:عَنْهُمْ 3:حَتَّىٰ 4:حِينٍ",
+    "de": "So kehre dich für eine gewisse Zeit von ihnen ab",
+    "en": "until"
+   },
+   {
+    "ref": "37:178",
+    "target": 3,
+    "ar": "1:وَتَوَلَّ 2:عَنْهُمْ 3:حَتَّىٰ 4:حِينٍ",
+    "de": "Kehre dich nun für eine gewisse Zeit von ihnen ab",
+    "en": "for"
+   },
+   {
+    "ref": "97:5",
+    "target": 3,
+    "ar": "1:سَلَٰمٌ 2:هِىَ 3:حَتَّىٰ 4:مَطْلَعِ 5:ٱلْفَجْرِ",
+    "de": "Frieden ist sie bis zum Anbruch der Morgendämmerung.",
+    "en": "until"
+   },
+   {
+    "ref": "23:54",
+    "target": 4,
+    "ar": "1:فَذَرْهُمْ 2:فِى 3:غَمْرَتِهِمْ 4:حَتَّىٰ 5:حِينٍ",
+    "de": "So lasse sie in ihrer Verwirrung für eine gewisse Zeit.",
+    "en": "until"
+   },
+   {
+    "ref": "15:99",
+    "target": 3,
+    "ar": "1:وَٱعْبُدْ 2:رَبَّكَ 3:حَتَّىٰ 4:يَأْتِيَكَ 5:ٱلْيَقِينُ",
+    "de": "Und diene deinem Herrn, bis die Gewissheit zu dir kommt.",
+    "en": "until"
+   },
+   {
+    "ref": "52:45",
+    "target": 2,
+    "ar": "1:فَذَرْهُمْ 2:حَتَّىٰ 3:يُلَٰقُوا۟ 4:يَوْمَهُمُ 5:ٱلَّذِى 6:فِيهِ 7:يُصْعَقُونَ",
+    "de": "So lasse sie, bis sie ihrem Tag begegnen, an dem sie (wie vom Donnerschlag getroffen) zusammenbrechen werden,",
+    "en": "until"
+   },
+   {
+    "ref": "36:39",
+    "target": 4,
+    "ar": "1:وَٱلْقَمَرَ 2:قَدَّرْنَٰهُ 3:مَنَازِلَ 4:حَتَّىٰ 5:عَادَ 6:كَٱلْعُرْجُونِ 7:ٱلْقَدِيمِ",
+    "de": "Und dem Mond haben Wir das rechte Maß in Himmelspunkten festgesetzt, bis er wieder wie ein alter Rispenstiel (einer Palme) wird.",
+    "en": "until"
+   },
+   {
+    "ref": "26:201",
+    "target": 4,
+    "ar": "1:لَا 2:يُؤْمِنُونَ 3:بِهِۦ 4:حَتَّىٰ 5:يَرَوُا۟ 6:ٱلْعَذَابَ 7:ٱلْأَلِيمَ",
+    "de": "Sie glauben nicht eher daran, bis sie die schmerzhafte Strafe sehen.",
+    "en": "until"
+   },
+   {
+    "ref": "70:42",
+    "target": 4,
+    "ar": "1:فَذَرْهُمْ 2:يَخُوضُوا۟ 3:وَيَلْعَبُوا۟ 4:حَتَّىٰ 5:يُلَٰقُوا۟ 6:يَوْمَهُمُ 7:ٱلَّذِى 8:يُوعَدُونَ",
+    "de": "So lasse sie nur schweifende Gespräche führen und ihr Spiel treiben, bis sie ihrem Tag begegnen, der ihnen angedroht ist.",
+    "en": "until"
+   },
+   {
+    "ref": "51:43",
+    "target": 7,
+    "ar": "1:وَفِى 2:ثَمُودَ 3:إِذْ 4:قِيلَ 5:لَهُمْ 6:تَمَتَّعُوا۟ 7:حَتَّىٰ 8:حِينٍ",
+    "de": "Und in den Thamud (ist auch ein Zeichen), als zu ihnen gesagt wurde: „Genießt noch für eine gewisse Zeit.“",
+    "en": "for"
+   },
+   {
+    "ref": "47:31",
+    "target": 2,
+    "ar": "1:وَلَنَبْلُوَنَّكُمْ 2:حَتَّىٰ 3:نَعْلَمَ 4:ٱلْمُجَٰهِدِينَ 5:مِنكُمْ 6:وَٱلصَّٰبِرِينَ 7:وَنَبْلُوَا۟ 8:أَخْبَارَكُمْ",
+    "de": "Und Wir werden euch ganz gewiss prüfen, bis Wir feststellen, welche die Sichabmühenden (arab. „Mujahidin“) von euch und welche die Geduldigen sind, und bis Wir eure Werke prüfen.",
+    "en": "until"
+   },
+   {
+    "ref": "43:83",
+    "target": 4,
+    "ar": "1:فَذَرْهُمْ 2:يَخُوضُوا۟ 3:وَيَلْعَبُوا۟ 4:حَتَّىٰ 5:يُلَٰقُوا۟ 6:يَوْمَهُمُ 7:ٱلَّذِى 8:يُوعَدُونَ",
+    "de": "So lasse sie nur schweifende Gespräche führen und ihr Spiel treiben, bis sie ihrem Tag begegnen, der ihnen angedroht ist.",
+    "en": "until"
+   },
+   {
+    "ref": "23:99",
+    "target": 1,
+    "ar": "1:حَتَّىٰٓ 2:إِذَا 3:جَآءَ 4:أَحَدَهُمُ 5:ٱلْمَوْتُ 6:قَالَ 7:رَبِّ 8:ٱرْجِعُونِ",
+    "de": "Wenn dann der Tod zu einem von ihnen kommt, sagt er: „Mein Herr, bring mich zurück,",
+    "en": "Until"
+   },
+   {
+    "ref": "23:110",
+    "target": 3,
+    "ar": "1:فَٱتَّخَذْتُمُوهُمْ 2:سِخْرِيًّا 3:حَتَّىٰٓ 4:أَنسَوْكُمْ 5:ذِكْرِى 6:وَكُنتُم 7:مِّنْهُمْ 8:تَضْحَكُونَ",
+    "de": "Da habt ihr sie zum Gegenstand des Spottes genommen, bis ihr ihretwegen Meine Ermahnung vergaßt, und ihr pflegtet über sie zu lachen.",
+    "en": "until"
+   }
+  ]
+ },
+ {
+  "form": "F0204",
+  "ar": "أَنِ",
+  "meaning": "dass, nämlich",
+  "keep": [
+   {
+    "id": "F0204-E03",
+    "ref": "36:61",
+    "ctx": "und dass ihr Mir dienen sollt? - Das ist ein gerader Weg!",
+    "target_de": "dass"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0204-E01",
+    "ref": "37:104",
+    "ctx": "riefen Wir ihm zu: „O Ibrahim,",
+    "gloss": "dass"
+   },
+   {
+    "id": "F0204-E02",
+    "ref": "26:17",
+    "ctx": "Schicke die Kinder Israils mit uns.’“",
+    "gloss": "dass"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "96:7",
+    "target": 1,
+    "ar": "1:أَن 2:رَّءَاهُ 3:ٱسْتَغْنَىٰٓ",
+    "de": "dass er von sich meint, unbedürftig zu sein.",
+    "en": "That"
+   },
+   {
+    "ref": "80:2",
+    "target": 1,
+    "ar": "1:أَن 2:جَآءَهُ 3:ٱلْأَعْمَىٰ",
+    "de": "weil der Blinde zu ihm kam.",
+    "en": "Because"
+   },
+   {
+    "ref": "74:15",
+    "target": 3,
+    "ar": "1:ثُمَّ 2:يَطْمَعُ 3:أَنْ 4:أَزِيدَ",
+    "de": "hierauf begehrt er dennoch, dass Ich (ihm) noch mehr gebe.",
+    "en": "that"
+   },
+   {
+    "ref": "19:91",
+    "target": 1,
+    "ar": "1:أَن 2:دَعَوْا۟ 3:لِلرَّحْمَٰنِ 4:وَلَدًا",
+    "de": "dass sie dem Allerbarmer ein Kind zuschreiben.",
+    "en": "That"
+   },
+   {
+    "ref": "90:7",
+    "target": 2,
+    "ar": "1:أَيَحْسَبُ 2:أَن 3:لَّمْ 4:يَرَهُۥٓ 5:أَحَدٌ",
+    "de": "Denkt er etwa, dass niemand ihn gesehen hat?",
+    "en": "that"
+   },
+   {
+    "ref": "84:14",
+    "target": 3,
+    "ar": "1:إِنَّهُۥ 2:ظَنَّ 3:أَن 4:لَّن 5:يَحُورَ",
+    "de": "Er dachte ja, dass er (nach dem Tod) nicht zurückkehren würde.",
+    "en": "that"
+   },
+   {
+    "ref": "81:28",
+    "target": 4,
+    "ar": "1:لِمَن 2:شَآءَ 3:مِنكُمْ 4:أَن 5:يَسْتَقِيمَ",
+    "de": "für jemanden von euch, der sich recht verhalten will.",
+    "en": "to"
+   },
+   {
+    "ref": "75:25",
+    "target": 2,
+    "ar": "1:تَظُنُّ 2:أَن 3:يُفْعَلَ 4:بِهَا 5:فَاقِرَةٌ",
+    "de": "die (mit Gewissheit) denken, es werde ihnen das Rückgrat brechen.",
+    "en": "that"
+   },
+   {
+    "ref": "75:36",
+    "target": 3,
+    "ar": "1:أَيَحْسَبُ 2:ٱلْإِنسَٰنُ 3:أَن 4:يُتْرَكَ 5:سُدًى",
+    "de": "Denkt der Mensch (etwa), dass er einfach so ungebunden gelassen wird?",
+    "en": "that"
+   },
+   {
+    "ref": "71:3",
+    "target": 1,
+    "ar": "1:أَنِ 2:ٱعْبُدُوا۟ 3:ٱللَّهَ 4:وَٱتَّقُوهُ 5:وَأَطِيعُونِ",
+    "de": "dass ihr Allah dienen sollt und Ihn fürchtet und mir gehorcht.",
+    "en": "That"
+   },
+   {
+    "ref": "68:14",
+    "target": 1,
+    "ar": "1:أَن 2:كَانَ 3:ذَا 4:مَالٍ 5:وَبَنِينَ",
+    "de": "(nur deshalb), weil er über Besitz und Söhne verfügt.",
+    "en": "Because"
+   },
+   {
+    "ref": "23:98",
+    "target": 4,
+    "ar": "1:وَأَعُوذُ 2:بِكَ 3:رَبِّ 4:أَن 5:يَحْضُرُونِ",
+    "de": "Und ich nehme Zuflucht bei Dir davor, mein Herr, dass sie mich (bei meinen Angelegenheiten) aufsuchen.“",
+    "en": "Lest"
+   },
+   {
+    "ref": "90:5",
+    "target": 2,
+    "ar": "1:أَيَحْسَبُ 2:أَن 3:لَّن 4:يَقْدِرَ 5:عَلَيْهِ 6:أَحَدٌ",
+    "de": "Denkt er etwa, dass überhaupt niemand Macht über ihn hat?",
+    "en": "that"
+   },
+   {
+    "ref": "79:18",
+    "target": 5,
+    "ar": "1:فَقُلْ 2:هَل 3:لَّكَ 4:إِلَىٰٓ 5:أَن 6:تَزَكَّىٰ",
+    "de": "So sag (zu ihm): „Bist du (nicht) darauf aus, dich zu läutern,",
+    "en": "[that]"
+   }
+  ]
+ },
+ {
+  "form": "F0245",
+  "ar": "تَحْتِهَا",
+  "meaning": "darunter, unter ihnen (z. B. den Gärten)",
+  "keep": [
+   {
+    "id": "F0245-E03",
+    "ref": "9:89",
+    "ctx": "Allah hat für sie Gärten bereitet, unter denen Bäche fließen, ewig darin zu verweilen; dies ist der gewaltige Erfolg.",
+    "target_de": "unter denen"
+   },
+   {
+    "id": "F0245-E02",
+    "ref": "2:25",
+    "ctx": "Dass ihnen Gärten zuteil werden, unter denen Bäche fließen.",
+    "target_de": "unter denen"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0245-E01",
+    "ref": "4:13",
+    "ctx": "Den wird Er in Gärten eingehen lassen, durcheilt von Bächen.",
+    "gloss": "unter ihnen"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "19:24",
+    "target": 3,
+    "ar": "1:فَنَادَىٰهَا 2:مِن 3:تَحْتِهَآ 4:أَلَّا 5:تَحْزَنِى 6:قَدْ 7:جَعَلَ 8:رَبُّكِ 9:تَحْتَكِ 10:سَرِيًّا",
+    "de": "Da rief er (also 'Isa) ihr von unten her zu: „Sei nicht traurig; dein Herr hat ja bereits unter dir ein Bächlein geschaffen.",
+    "en": "beneath her"
+   },
+   {
+    "ref": "20:76",
+    "target": 5,
+    "ar": "1:جَنَّٰتُ 2:عَدْنٍ 3:تَجْرِى 4:مِن 5:تَحْتِهَا 6:ٱلْأَنْهَٰرُ 7:خَٰلِدِينَ 8:فِيهَا 9:وَذَٰلِكَ 10:جَزَآءُ 11:مَن 12:تَزَكَّىٰ",
+    "de": "(nämlich) die Gärten Edens, durcheilt von Bächen; ewig werden sie darin verweilen. Und dies ist der Lohn desjenigen, der sich läutert.",
+    "en": "underneath them"
+   },
+   {
+    "ref": "85:11",
+    "target": 10,
+    "ar": "1:إِنَّ 2:ٱلَّذِينَ 3:ءَامَنُوا۟ 4:وَعَمِلُوا۟ 5:ٱلصَّٰلِحَٰتِ 6:لَهُمْ 7:جَنَّٰتٌ 8:تَجْرِى 9:مِن 10:تَحْتِهَا 11:ٱلْأَنْهَٰرُ 12:ذَٰلِكَ 13:ٱلْفَوْزُ 14:ٱلْكَبِيرُ",
+    "de": "Wahrlich, diejenigen, die glauben und rechtschaffene Taten verrichten, für sie wird es Gärten geben, unter denen Bäche fließen; dies ist der gewaltige Erfolg.",
+    "en": "underneath it"
+   },
+   {
+    "ref": "5:85",
+    "target": 8,
+    "ar": "1:فَأَثَٰبَهُمُ 2:ٱللَّهُ 3:بِمَا 4:قَالُوا۟ 5:جَنَّٰتٍ 6:تَجْرِى 7:مِن 8:تَحْتِهَا 9:ٱلْأَنْهَٰرُ 10:خَٰلِدِينَ 11:فِيهَا 12:وَذَٰلِكَ 13:جَزَآءُ 14:ٱلْمُحْسِنِينَ",
+    "de": "So wird Allah sie für das, was sie gesagt haben, mit Gärten belohnen, durcheilt von Bächen, ewig verweilen sie darin. Und das ist der Lohn der Gutes Tuenden.",
+    "en": "underneath them"
+   },
+   {
+    "ref": "16:31",
+    "target": 6,
+    "ar": "1:جَنَّٰتُ 2:عَدْنٍ 3:يَدْخُلُونَهَا 4:تَجْرِى 5:مِن 6:تَحْتِهَا 7:ٱلْأَنْهَٰرُ 8:لَهُمْ 9:فِيهَا 10:مَا 11:يَشَآءُونَ 12:كَذَٰلِكَ 13:يَجْزِى 14:ٱللَّهُ 15:ٱلْمُتَّقِينَ",
+    "de": "Die Gärten Edens, in die sie eingehen, unter denen Bäche fließen, und in denen sie (alles) haben, was sie wollen. Auf diese Weise entlohnt Allah die (Allah-)Fürchtenden,",
+    "en": "underneath them"
+   },
+   {
+    "ref": "3:136",
+    "target": 9,
+    "ar": "1:أُو۟لَٰٓئِكَ 2:جَزَآؤُهُم 3:مَّغْفِرَةٌ 4:مِّن 5:رَّبِّهِمْ 6:وَجَنَّٰتٌ 7:تَجْرِى 8:مِن 9:تَحْتِهَا 10:ٱلْأَنْهَٰرُ 11:خَٰلِدِينَ 12:فِيهَا 13:وَنِعْمَ 14:أَجْرُ 15:ٱلْعَٰمِلِينَ",
+    "de": "Der Lohn jener ist Vergebung von ihrem Herrn und Gärten, unter denen Bäche fließen. Sie werden ewig darin verweilen. Und wie trefflich ist (doch) der Lohn der (gut) Handelnden.",
+    "en": "underneath it"
+   },
+   {
+    "ref": "61:12",
+    "target": 8,
+    "ar": "1:يَغْفِرْ 2:لَكُمْ 3:ذُنُوبَكُمْ 4:وَيُدْخِلْكُمْ 5:جَنَّٰتٍ 6:تَجْرِى 7:مِن 8:تَحْتِهَا 9:ٱلْأَنْهَٰرُ 10:وَمَسَٰكِنَ 11:طَيِّبَةً 12:فِى 13:جَنَّٰتِ 14:عَدْنٍ 15:ذَٰلِكَ 16:ٱلْفَوْزُ 17:ٱلْعَظِيمُ",
+    "de": "dann wird Er euch eure Sünden vergeben und euch eingehen lassen in Gärten, unter denen Bäche fließen, und in angenehme Wohnstätten in den Gärten Edens. Dies ist der gewaltige Erfolg.",
+    "en": "underneath it"
+   },
+   {
+    "ref": "29:58",
+    "target": 11,
+    "ar": "1:وَٱلَّذِينَ 2:ءَامَنُوا۟ 3:وَعَمِلُوا۟ 4:ٱلصَّٰلِحَٰتِ 5:لَنُبَوِّئَنَّهُم 6:مِّنَ 7:ٱلْجَنَّةِ 8:غُرَفًا 9:تَجْرِى 10:مِن 11:تَحْتِهَا 12:ٱلْأَنْهَٰرُ 13:خَٰلِدِينَ 14:فِيهَا 15:نِعْمَ 16:أَجْرُ 17:ٱلْعَٰمِلِينَ",
+    "de": "Und denjenigen, die glauben und rechtschaffene Taten verrichten, werden Wir im (Paradies)garten ganz gewiss in Obergemächer einweisen, unter denen Bäche fließen; ewig (werden sie) darin verweilen. Wie trefflich ist doch der Lohn der (gut) Handelnden.",
+    "en": "underneath it"
+   },
+   {
+    "ref": "25:10",
+    "target": 13,
+    "ar": "1:تَبَارَكَ 2:ٱلَّذِىٓ 3:إِن 4:شَآءَ 5:جَعَلَ 6:لَكَ 7:خَيْرًا 8:مِّن 9:ذَٰلِكَ 10:جَنَّٰتٍ 11:تَجْرِى 12:مِن 13:تَحْتِهَا 14:ٱلْأَنْهَٰرُ 15:وَيَجْعَل 16:لَّكَ 17:قُصُورًۢا",
+    "de": "Segensreich ist Derjenige, Der dir, wenn Er will, etwas Besseres als dies zuteilen kann: Gärten, durcheilt von Bächen, und Der dir Schlösser zuteilen kann.",
+    "en": "underneath it"
+   },
+   {
+    "ref": "22:14",
+    "target": 11,
+    "ar": "1:إِنَّ 2:ٱللَّهَ 3:يُدْخِلُ 4:ٱلَّذِينَ 5:ءَامَنُوا۟ 6:وَعَمِلُوا۟ 7:ٱلصَّٰلِحَٰتِ 8:جَنَّٰتٍ 9:تَجْرِى 10:مِن 11:تَحْتِهَا 12:ٱلْأَنْهَٰرُ 13:إِنَّ 14:ٱللَّهَ 15:يَفْعَلُ 16:مَا 17:يُرِيدُ",
+    "de": "Wahrlich, Allah lässt diejenigen, die glauben und rechtschaffene Taten verrichten, in Gärten eingehen, unter denen Bäche fließen. Wahrlich, Allah tut, was Er will.",
+    "en": "underneath it"
+   },
+   {
+    "ref": "14:23",
+    "target": 9,
+    "ar": "1:وَأُدْخِلَ 2:ٱلَّذِينَ 3:ءَامَنُوا۟ 4:وَعَمِلُوا۟ 5:ٱلصَّٰلِحَٰتِ 6:جَنَّٰتٍ 7:تَجْرِى 8:مِن 9:تَحْتِهَا 10:ٱلْأَنْهَٰرُ 11:خَٰلِدِينَ 12:فِيهَا 13:بِإِذْنِ 14:رَبِّهِمْ 15:تَحِيَّتُهُمْ 16:فِيهَا 17:سَلَٰمٌ",
+    "de": "Und diejenigen, die glauben und rechtschaffene Werke tun, werden in Gärten eingelassen, die von Bächen durcheilt sind; ewig werden sie darin verweilen, mit der Erlaubnis ihres Herrn. Ihr Gruß darin wird sein: „Friede!“",
+    "en": "underneath it"
+   },
+   {
+    "ref": "48:5",
+    "target": 7,
+    "ar": "1:لِّيُدْخِلَ 2:ٱلْمُؤْمِنِينَ 3:وَٱلْمُؤْمِنَٰتِ 4:جَنَّٰتٍ 5:تَجْرِى 6:مِن 7:تَحْتِهَا 8:ٱلْأَنْهَٰرُ 9:خَٰلِدِينَ 10:فِيهَا 11:وَيُكَفِّرَ 12:عَنْهُمْ 13:سَيِّـَٔاتِهِمْ 14:وَكَانَ 15:ذَٰلِكَ 16:عِندَ 17:ٱللَّهِ 18:فَوْزًا 19:عَظِيمًا",
+    "de": "(Dies,) damit Er die gläubigen Männer und die gläubigen Frauen in Gärten eingehen lasse, unter denen Bäche fließen - ewig verweilen sie darin -, und ihnen ihre schlechten Taten tilge; und dies ist bei Allah ein gewaltiger Erfolg.",
+    "en": "underneath them"
+   },
+   {
+    "ref": "13:35",
+    "target": 8,
+    "ar": "1:مَّثَلُ 2:ٱلْجَنَّةِ 3:ٱلَّتِى 4:وُعِدَ 5:ٱلْمُتَّقُونَ 6:تَجْرِى 7:مِن 8:تَحْتِهَا 9:ٱلْأَنْهَٰرُ 10:أُكُلُهَا 11:دَآئِمٌ 12:وَظِلُّهَا 13:تِلْكَ 14:عُقْبَى 15:ٱلَّذِينَ 16:ٱتَّقَوا۟ 17:وَّعُقْبَى 18:ٱلْكَٰفِرِينَ 19:ٱلنَّارُ",
+    "de": "(Dies ist) das Gleichnis des (Paradies)gartens, der den (Allah-)Fürchtenden versprochen wurde: Unter ihm fließen Bäche und sein Ernteertrag ist ständig und (ebenso) sein Schatten. Dies ist der (letztendliche) Ausgang für diejenigen (, die Allah) fürchten. Und der Ausgang der Ungläubigen ist das (Höllen)feuer.",
+    "en": "underneath it"
+   },
+   {
+    "ref": "39:20",
+    "target": 13,
+    "ar": "1:لَٰكِنِ 2:ٱلَّذِينَ 3:ٱتَّقَوْا۟ 4:رَبَّهُمْ 5:لَهُمْ 6:غُرَفٌ 7:مِّن 8:فَوْقِهَا 9:غُرَفٌ 10:مَّبْنِيَّةٌ 11:تَجْرِى 12:مِن 13:تَحْتِهَا 14:ٱلْأَنْهَٰرُ 15:وَعْدَ 16:ٱللَّهِ 17:لَا 18:يُخْلِفُ 19:ٱللَّهُ 20:ٱلْمِيعَادَ",
+    "de": "Aber diejenigen, die ihren Herrn fürchten, für sie wird es Obergemächer geben, über denen (andere) Obergemächer gebaut sind, (und) unter denen Bäche fließen. (Das ist) das Versprechen Allahs. Allah bricht nicht das Versprechen.",
+    "en": "beneath it"
+   }
+  ]
+ },
+ {
+  "form": "F0320",
+  "ar": "يَكُونُ",
+  "meaning": "er ist, es wird sein (Gegenwart/Zukunft von „sein“)",
+  "keep": [
+   {
+    "id": "F0320-E02",
+    "ref": "101:4",
+    "ctx": "Am Tag, da die Menschen wie flatternde Motten sein werden",
+    "target_de": "sein werden"
+   },
+   {
+    "id": "F0320-E01",
+    "ref": "36:82",
+    "ctx": "Sein Befehl, wenn Er etwas will, ist, dazu nur zu sagen: „Sei!“, und so ist es.",
+    "target_de": "ist es"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0320-E03",
+    "ref": "19:20",
+    "ctx": "Sie sagte: „Wie soll mir denn ein Junge gegeben werden, wo mich doch kein menschliches Wesen berührt hat und ich keine Hure bin.“",
+    "gloss": "es wird sein"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "25:77",
+    "target": 11,
+    "ar": "1:قُلْ 2:مَا 3:يَعْبَؤُا۟ 4:بِكُمْ 5:رَبِّى 6:لَوْلَا 7:دُعَآؤُكُمْ 8:فَقَدْ 9:كَذَّبْتُمْ 10:فَسَوْفَ 11:يَكُونُ 12:لِزَامًۢا",
+    "de": "Sag: „Mein Herr kümmert Sich nicht um euch, wenn nicht euer Bittgebet (zu Ihm) wäre. Ihr habt ja bereits (alles) für Lüge erklärt, und so wird (eure Strafe hierfür) unerlässlich sein.“",
+    "en": "will be"
+   },
+   {
+    "ref": "7:13",
+    "target": 5,
+    "ar": "1:قَالَ 2:فَٱهْبِطْ 3:مِنْهَا 4:فَمَا 5:يَكُونُ 6:لَكَ 7:أَن 8:تَتَكَبَّرَ 9:فِيهَا 10:فَٱخْرُجْ 11:إِنَّكَ 12:مِنَ 13:ٱلصَّٰغِرِينَ",
+    "de": "Er (also Allah) sagte: „So geh fort von ihm! Es steht dir nicht zu, darin hochmütig zu sein. So geh hinaus, denn du gehörst fürwahr zu den Geringgeachteten.“",
+    "en": "it is"
+   },
+   {
+    "ref": "24:16",
+    "target": 6,
+    "ar": "1:وَلَوْلَآ 2:إِذْ 3:سَمِعْتُمُوهُ 4:قُلْتُم 5:مَّا 6:يَكُونُ 7:لَنَآ 8:أَن 9:نَّتَكَلَّمَ 10:بِهَٰذَا 11:سُبْحَٰنَكَ 12:هَٰذَا 13:بُهْتَٰنٌ 14:عَظِيمٌ",
+    "de": "Und hättet ihr doch, als ihr es hörtet, gesagt: „Es steht uns nicht zu, darüber zu sprechen. Gepriesen seist Du! Das ist eine gewaltige Verleumdung!“",
+    "en": "it is"
+   },
+   {
+    "ref": "19:8",
+    "target": 4,
+    "ar": "1:قَالَ 2:رَبِّ 3:أَنَّىٰ 4:يَكُونُ 5:لِى 6:غُلَٰمٌ 7:وَكَانَتِ 8:ٱمْرَأَتِى 9:عَاقِرًا 10:وَقَدْ 11:بَلَغْتُ 12:مِنَ 13:ٱلْكِبَرِ 14:عِتِيًّا",
+    "de": "Er sagte: „Mein Herr, wie soll ich einen Jungen haben, wo doch meine Frau unfruchtbar ist und ich vom hohen Alter bereits einen Dürrezustand erreicht habe?“",
+    "en": "can"
+   },
+   {
+    "ref": "4:159",
+    "target": 12,
+    "ar": "1:وَإِن 2:مِّنْ 3:أَهْلِ 4:ٱلْكِتَٰبِ 5:إِلَّا 6:لَيُؤْمِنَنَّ 7:بِهِۦ 8:قَبْلَ 9:مَوْتِهِۦ 10:وَيَوْمَ 11:ٱلْقِيَٰمَةِ 12:يَكُونُ 13:عَلَيْهِمْ 14:شَهِيدًا",
+    "de": "Und es gibt keinen unter den Leuten der Schrift, der nicht noch vor dessen Tod ganz gewiss an ihn glauben wird. Und am Tag der Auferstehung wird er Zeuge über sie sein.",
+    "en": "he will be"
+   },
+   {
+    "ref": "3:40",
+    "target": 4,
+    "ar": "1:قَالَ 2:رَبِّ 3:أَنَّىٰ 4:يَكُونُ 5:لِى 6:غُلَٰمٌ 7:وَقَدْ 8:بَلَغَنِىَ 9:ٱلْكِبَرُ 10:وَٱمْرَأَتِى 11:عَاقِرٌ 12:قَالَ 13:كَذَٰلِكَ 14:ٱللَّهُ 15:يَفْعَلُ 16:مَا 17:يَشَآءُ",
+    "de": "Er sagte: „Mein Herr, wie soll ich denn einen Jungen bekommen, wo mich schon hohes Alter überkommen hat und meine Frau unfruchtbar ist?“ Er sagte: „So (wird es sein); Allah tut, was Er will.“",
+    "en": "can (there) be"
+   },
+   {
+    "ref": "6:101",
+    "target": 5,
+    "ar": "1:بَدِيعُ 2:ٱلسَّمَٰوَٰتِ 3:وَٱلْأَرْضِ 4:أَنَّىٰ 5:يَكُونُ 6:لَهُۥ 7:وَلَدٌ 8:وَلَمْ 9:تَكُن 10:لَّهُۥ 11:صَٰحِبَةٌ 12:وَخَلَقَ 13:كُلَّ 14:شَىْءٍ 15:وَهُوَ 16:بِكُلِّ 17:شَىْءٍ 18:عَلِيمٌ",
+    "de": "(Er ist) der Schöpfer der Himmel und der Erde in ihrer schönsten Form. Wie soll Er denn einen Sohn haben, wo Er doch keine Gefährtin hat und Er (sonst) alles erschaffen hat? Und Er ist wissend über alles.",
+    "en": "can be"
+   },
+   {
+    "ref": "4:109",
+    "target": 16,
+    "ar": "1:هَٰٓأَنتُمْ 2:هَٰٓؤُلَآءِ 3:جَٰدَلْتُمْ 4:عَنْهُمْ 5:فِى 6:ٱلْحَيَوٰةِ 7:ٱلدُّنْيَا 8:فَمَن 9:يُجَٰدِلُ 10:ٱللَّهَ 11:عَنْهُمْ 12:يَوْمَ 13:ٱلْقِيَٰمَةِ 14:أَم 15:مَّن 16:يَكُونُ 17:عَلَيْهِمْ 18:وَكِيلًا",
+    "de": "Ihr da seid es doch, die ihr im diesseitigen Leben zu ihrer Verteidigung gestritten habt. Wer wird aber am Tag der Auferstehung mit Allah für sie (und ihre Verteidigung) streiten, oder wer wird (dann) ihr Sachwalter sein?",
+    "en": "will be"
+   },
+   {
+    "ref": "9:7",
+    "target": 2,
+    "ar": "1:كَيْفَ 2:يَكُونُ 3:لِلْمُشْرِكِينَ 4:عَهْدٌ 5:عِندَ 6:ٱللَّهِ 7:وَعِندَ 8:رَسُولِهِۦٓ 9:إِلَّا 10:ٱلَّذِينَ 11:عَٰهَدتُّمْ 12:عِندَ 13:ٱلْمَسْجِدِ 14:ٱلْحَرَامِ 15:فَمَا 16:ٱسْتَقَٰمُوا۟ 17:لَكُمْ 18:فَٱسْتَقِيمُوا۟ 19:لَهُمْ 20:إِنَّ 21:ٱللَّهَ 22:يُحِبُّ 23:ٱلْمُتَّقِينَ",
+    "de": "Wie soll es denn für die Götzendiener bei Allah und bei Seinem Gesandten einen Vertrag geben, außer (für) diejenigen, mit denen ihr bei der geschützten (Haram-)Gebetsstätte einen Vertrag abgeschlossen habt? Solange sie sich euch gegenüber recht verhalten, verhaltet auch ihr euch ihnen gegenüber recht. Wahrlich, Allah liebt die (Allah-)Fürchtenden.",
+    "en": "can (there) be"
+   },
+   {
+    "ref": "3:47",
+    "target": 4,
+    "ar": "1:قَالَتْ 2:رَبِّ 3:أَنَّىٰ 4:يَكُونُ 5:لِى 6:وَلَدٌ 7:وَلَمْ 8:يَمْسَسْنِى 9:بَشَرٌ 10:قَالَ 11:كَذَٰلِكِ 12:ٱللَّهُ 13:يَخْلُقُ 14:مَا 15:يَشَآءُ 16:إِذَا 17:قَضَىٰٓ 18:أَمْرًا 19:فَإِنَّمَا 20:يَقُولُ 21:لَهُۥ 22:كُن 23:فَيَكُونُ",
+    "de": "Sie sagte: „Mein Herr, wie soll ich ein Kind bekommen, wo mich (doch) kein menschliches Wesen berührt hat?“ Er sagte: „So (wird es sein); Allah erschafft, was Er will. Wenn Er eine Angelegenheit bestimmt hat, so sagt Er zu ihr nur: ,Sei!‘ und so ist sie.“",
+    "en": "is [it]"
+   },
+   {
+    "ref": "57:20",
+    "target": 24,
+    "ar": "1:ٱعْلَمُوٓا۟ 2:أَنَّمَا 3:ٱلْحَيَوٰةُ 4:ٱلدُّنْيَا 5:لَعِبٌ 6:وَلَهْوٌ 7:وَزِينَةٌ 8:وَتَفَاخُرٌۢ 9:بَيْنَكُمْ 10:وَتَكَاثُرٌ 11:فِى 12:ٱلْأَمْوَٰلِ 13:وَٱلْأَوْلَٰدِ 14:كَمَثَلِ 15:غَيْثٍ 16:أَعْجَبَ 17:ٱلْكُفَّارَ 18:نَبَاتُهُۥ 19:ثُمَّ 20:يَهِيجُ 21:فَتَرَىٰهُ 22:مُصْفَرًّا 23:ثُمَّ 24:يَكُونُ 25:حُطَٰمًا 26:وَفِى 27:ٱلْـَٔاخِرَةِ 28:عَذَابٌ 29:شَدِيدٌ 30:وَمَغْفِرَةٌ 31:مِّنَ 32:ٱللَّهِ 33:وَرِضْوَٰنٌ 34:وَمَا 35:ٱلْحَيَوٰةُ 36:ٱلدُّنْيَآ 37:إِلَّا 38:مَتَٰعُ 39:ٱلْغُرُورِ",
+    "de": "Wisst, dass das diesseitige Leben nur Spiel und Zerstreuung ist, und Schmuck und Geprahle unter euch und Wettstreit nach noch mehr Besitz und Kindern. Es ist wie das Gleichnis von Regen, dessen Pflanzenwuchs den Ungläubigen gefällt. Hierauf aber trocknet er aus, und da siehst du ihn gelb werden. Daraufhin wird es zu zermalmtem Zeug. Im Jenseits aber gibt es strenge Strafe und (auch) Vergebung von Allah und Wohlgefallen. Und das diesseitige Leben ist nur trügerischer Genuss.",
+    "en": "becomes"
+   },
+   {
+    "ref": "10:15",
+    "target": 19,
+    "ar": "1:وَإِذَا 2:تُتْلَىٰ 3:عَلَيْهِمْ 4:ءَايَاتُنَا 5:بَيِّنَٰتٍ 6:قَالَ 7:ٱلَّذِينَ 8:لَا 9:يَرْجُونَ 10:لِقَآءَنَا 11:ٱئْتِ 12:بِقُرْءَانٍ 13:غَيْرِ 14:هَٰذَآ 15:أَوْ 16:بَدِّلْهُ 17:قُلْ 18:مَا 19:يَكُونُ 20:لِىٓ 21:أَنْ 22:أُبَدِّلَهُۥ 23:مِن 24:تِلْقَآئِ 25:نَفْسِىٓ 26:إِنْ 27:أَتَّبِعُ 28:إِلَّا 29:مَا 30:يُوحَىٰٓ 31:إِلَىَّ 32:إِنِّىٓ 33:أَخَافُ 34:إِنْ 35:عَصَيْتُ 36:رَبِّى 37:عَذَابَ 38:يَوْمٍ 39:عَظِيمٍ",
+    "de": "Und wenn ihnen Unsere Zeichen als klare Beweise verlesen werden, sagen diejenigen, die nicht die Begegnung mit Uns erwarten: „Bringe einen anderen Quran als diesen oder ändere ihn ab.“ Sag: „Es steht mir nicht zu, ihn von mir selbst aus abzuändern. Ich folge nur dem, was mir (als Offenbarung) eingegeben wird. Wahrlich, ich fürchte, wenn ich mich meinem Herrn widersetze, die Strafe eines gewaltigen Tages.“",
+    "en": "(it) is"
+   },
+   {
+    "ref": "7:89",
+    "target": 16,
+    "ar": "1:قَدِ 2:ٱفْتَرَيْنَا 3:عَلَى 4:ٱللَّهِ 5:كَذِبًا 6:إِنْ 7:عُدْنَا 8:فِى 9:مِلَّتِكُم 10:بَعْدَ 11:إِذْ 12:نَجَّىٰنَا 13:ٱللَّهُ 14:مِنْهَا 15:وَمَا 16:يَكُونُ 17:لَنَآ 18:أَن 19:نَّعُودَ 20:فِيهَآ 21:إِلَّآ 22:أَن 23:يَشَآءَ 24:ٱللَّهُ 25:رَبُّنَا 26:وَسِعَ 27:رَبُّنَا 28:كُلَّ 29:شَىْءٍ 30:عِلْمًا 31:عَلَى 32:ٱللَّهِ 33:تَوَكَّلْنَا 34:رَبَّنَا 35:ٱفْتَحْ 36:بَيْنَنَا 37:وَبَيْنَ 38:قَوْمِنَا 39:بِٱلْحَقِّ 40:وَأَنتَ 41:خَيْرُ 42:ٱلْفَٰتِحِينَ",
+    "de": "Wir würden ja gegen Allah eine Lüge ersinnen, wenn wir zu eurer Glaubensrichtung zurückkehrten, nachdem Allah uns davor errettet hat. Es steht uns nicht zu, dazu zurückzukehren, außer dass Allah - unser Herr - (es) wollte. Unser Herr umfasst alles mit (Seinem) Wissen. Auf Allah verlassen wir uns. Unser Herr, entscheide zwischen uns und unserem Volk der Wahrheit entsprechend! Und Du bist ja der beste Entscheider.“",
+    "en": "it is"
+   },
+   {
+    "ref": "2:247",
+    "target": 13,
+    "ar": "1:وَقَالَ 2:لَهُمْ 3:نَبِيُّهُمْ 4:إِنَّ 5:ٱللَّهَ 6:قَدْ 7:بَعَثَ 8:لَكُمْ 9:طَالُوتَ 10:مَلِكًا 11:قَالُوٓا۟ 12:أَنَّىٰ 13:يَكُونُ 14:لَهُ 15:ٱلْمُلْكُ 16:عَلَيْنَا 17:وَنَحْنُ 18:أَحَقُّ 19:بِٱلْمُلْكِ 20:مِنْهُ 21:وَلَمْ 22:يُؤْتَ 23:سَعَةً 24:مِّنَ 25:ٱلْمَالِ 26:قَالَ 27:إِنَّ 28:ٱللَّهَ 29:ٱصْطَفَىٰهُ 30:عَلَيْكُمْ 31:وَزَادَهُۥ 32:بَسْطَةً 33:فِى 34:ٱلْعِلْمِ 35:وَٱلْجِسْمِ 36:وَٱللَّهُ 37:يُؤْتِى 38:مُلْكَهُۥ 39:مَن 40:يَشَآءُ 41:وَٱللَّهُ 42:وَٰسِعٌ 43:عَلِيمٌ",
+    "de": "Und ihr Prophet sagte zu ihnen: „Wahrlich, Allah hat euch (hiermit) Talut als König geschickt.“ Sie sagten: „Wie sollte er die (Königs)herrschaft über uns haben, wo wir doch ein größeres Anrecht auf die (Königs)herrschaft haben als er, und ihm nicht beachtliches Vermögen zuteil wurde?“ Er sagte: „Wahrlich, Allah hat ihn vor euch auserwählt und ihm ein Übermaß an Wissen und Körperkraft verliehen.“ Allah gibt Seine Herrschaft, wem Er will. Und Allah ist allumfassend und allwissend.",
+    "en": "can be"
+   }
+  ]
+ },
+ {
+  "form": "F0522",
+  "ar": "أُو۟لُوا۟",
+  "meaning": "die Besitzer von, diejenigen mit",
+  "keep": [
+   {
+    "id": "F0522-E01",
+    "ref": "38:29",
+    "ctx": "Und damit diejenigen bedenken, die Verstand besitzen.",
+    "target_de": "besitzen"
+   },
+   {
+    "id": "F0522-E02",
+    "ref": "27:33",
+    "ctx": "Sie sagten: „Wir besitzen eine (kräftige) Streitmacht und besitzen eine starke Gewalt.“",
+    "target_de": "besitzen"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0522-E03",
+    "ref": "4:8",
+    "ctx": "Und wenn bei der Verteilung die Verwandten, Waisen und Bedürftigen anwesend sind.",
+    "gloss": "Besitzer von"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "39:18",
+    "target": 12,
+    "ar": "1:ٱلَّذِينَ 2:يَسْتَمِعُونَ 3:ٱلْقَوْلَ 4:فَيَتَّبِعُونَ 5:أَحْسَنَهُۥٓ 6:أُو۟لَٰٓئِكَ 7:ٱلَّذِينَ 8:هَدَىٰهُمُ 9:ٱللَّهُ 10:وَأُو۟لَٰٓئِكَ 11:هُمْ 12:أُو۟لُوا۟ 13:ٱلْأَلْبَٰبِ",
+    "de": "die auf das Wort hören und dann dem Besten davon folgen. Jene sind es, die Allah rechtgeleitet hat, und jene sind es, die Verstand besitzen.",
+    "en": "the men"
+   },
+   {
+    "ref": "14:52",
+    "target": 12,
+    "ar": "1:هَٰذَا 2:بَلَٰغٌ 3:لِّلنَّاسِ 4:وَلِيُنذَرُوا۟ 5:بِهِۦ 6:وَلِيَعْلَمُوٓا۟ 7:أَنَّمَا 8:هُوَ 9:إِلَٰهٌ 10:وَٰحِدٌ 11:وَلِيَذَّكَّرَ 12:أُو۟لُوا۟ 13:ٱلْأَلْبَٰبِ",
+    "de": "Dies ist eine Botschaft an die Menschen, damit sie dadurch gewarnt werden und damit sie wissen, dass Er ein Einziger Anbetungswürdiger ist, und damit diejenigen bedenken, die Verstand besitzen.",
+    "en": "men"
+   },
+   {
+    "ref": "13:19",
+    "target": 14,
+    "ar": "1:أَفَمَن 2:يَعْلَمُ 3:أَنَّمَآ 4:أُنزِلَ 5:إِلَيْكَ 6:مِن 7:رَّبِّكَ 8:ٱلْحَقُّ 9:كَمَنْ 10:هُوَ 11:أَعْمَىٰٓ 12:إِنَّمَا 13:يَتَذَكَّرُ 14:أُو۟لُوا۟ 15:ٱلْأَلْبَٰبِ",
+    "de": "Ist etwa derjenige, der weiß, dass das, was zu dir von deinem Herrn (als Offenbarung) hinabgesandt worden ist, die Wahrheit ist, wie derjenige, der blind ist? Jedoch bedenken nur diejenigen, die Verstand besitzen.",
+    "en": "men"
+   },
+   {
+    "ref": "2:269",
+    "target": 15,
+    "ar": "1:يُؤْتِى 2:ٱلْحِكْمَةَ 3:مَن 4:يَشَآءُ 5:وَمَن 6:يُؤْتَ 7:ٱلْحِكْمَةَ 8:فَقَدْ 9:أُوتِىَ 10:خَيْرًا 11:كَثِيرًا 12:وَمَا 13:يَذَّكَّرُ 14:إِلَّآ 15:أُو۟لُوا۟ 16:ٱلْأَلْبَٰبِ",
+    "de": "Er gibt die Weisheit, wem Er will; und wem die Weisheit gegeben wurde, dem wurde ja viel Gutes gegeben. Und nur diejenigen bedenken, die Verstand besitzen.",
+    "en": "those"
+   },
+   {
+    "ref": "9:86",
+    "target": 11,
+    "ar": "1:وَإِذَآ 2:أُنزِلَتْ 3:سُورَةٌ 4:أَنْ 5:ءَامِنُوا۟ 6:بِٱللَّهِ 7:وَجَٰهِدُوا۟ 8:مَعَ 9:رَسُولِهِ 10:ٱسْتَـْٔذَنَكَ 11:أُو۟لُوا۟ 12:ٱلطَّوْلِ 13:مِنْهُمْ 14:وَقَالُوا۟ 15:ذَرْنَا 16:نَكُن 17:مَّعَ 18:ٱلْقَٰعِدِينَ",
+    "de": "Und wenn eine Surah (als Offenbarung) hinabgesandt wird: „Glaubt an Allah und müht euch (zusammen) mit Seinem Gesandten ab“, (dann) bitten dich die Wohlhabenden unter ihnen um Erlaubnis und sagen: „Lasse uns (daheim) mit den Sitzengebliebenen sein!“",
+    "en": "(the) men"
+   },
+   {
+    "ref": "39:9",
+    "target": 23,
+    "ar": "1:أَمَّنْ 2:هُوَ 3:قَٰنِتٌ 4:ءَانَآءَ 5:ٱلَّيْلِ 6:سَاجِدًا 7:وَقَآئِمًا 8:يَحْذَرُ 9:ٱلْـَٔاخِرَةَ 10:وَيَرْجُوا۟ 11:رَحْمَةَ 12:رَبِّهِۦ 13:قُلْ 14:هَلْ 15:يَسْتَوِى 16:ٱلَّذِينَ 17:يَعْلَمُونَ 18:وَٱلَّذِينَ 19:لَا 20:يَعْلَمُونَ 21:إِنَّمَا 22:يَتَذَكَّرُ 23:أُو۟لُوا۟ 24:ٱلْأَلْبَٰبِ",
+    "de": "Ist etwa einer, der sich zu (verschiedenen) Stunden der Nacht in demütiger Andacht befindet, (und) sich niederwirft oder aufrecht steht, (und) sich vor dem Jenseits vorsieht und auf seines Herrn Barmherzigkeit hofft (gleich dem, der ungläubig ist)? - Sag: „Sind etwa diejenigen, die wissen, und diejenigen, die nicht wissen, gleich?“ Jedoch bedenken nur diejenigen, die Verstand besitzen.",
+    "en": "those"
+   },
+   {
+    "ref": "24:22",
+    "target": 3,
+    "ar": "1:وَلَا 2:يَأْتَلِ 3:أُو۟لُوا۟ 4:ٱلْفَضْلِ 5:مِنكُمْ 6:وَٱلسَّعَةِ 7:أَن 8:يُؤْتُوٓا۟ 9:أُو۟لِى 10:ٱلْقُرْبَىٰ 11:وَٱلْمَسَٰكِينَ 12:وَٱلْمُهَٰجِرِينَ 13:فِى 14:سَبِيلِ 15:ٱللَّهِ 16:وَلْيَعْفُوا۟ 17:وَلْيَصْفَحُوٓا۟ 18:أَلَا 19:تُحِبُّونَ 20:أَن 21:يَغْفِرَ 22:ٱللَّهُ 23:لَكُمْ 24:وَٱللَّهُ 25:غَفُورٌ 26:رَّحِيمٌ",
+    "de": "Und es sollen diejenigen von euch, die Vorzug und Wohlstand besitzen, nicht schwören, sie würden den Verwandten, den Armen und denjenigen, die auf dem Weg Allahs ausgewandert sind, nichts mehr geben, sondern sie sollen verzeihen und nachsichtig sein. Liebt ihr es (selbst) nicht, dass Allah euch vergibt? Und Allah ist allvergebend und barmherzig.",
+    "en": "those"
+   },
+   {
+    "ref": "11:116",
+    "target": 7,
+    "ar": "1:فَلَوْلَا 2:كَانَ 3:مِنَ 4:ٱلْقُرُونِ 5:مِن 6:قَبْلِكُمْ 7:أُو۟لُوا۟ 8:بَقِيَّةٍ 9:يَنْهَوْنَ 10:عَنِ 11:ٱلْفَسَادِ 12:فِى 13:ٱلْأَرْضِ 14:إِلَّا 15:قَلِيلًا 16:مِّمَّنْ 17:أَنجَيْنَا 18:مِنْهُمْ 19:وَٱتَّبَعَ 20:ٱلَّذِينَ 21:ظَلَمُوا۟ 22:مَآ 23:أُتْرِفُوا۟ 24:فِيهِ 25:وَكَانُوا۟ 26:مُجْرِمِينَ",
+    "de": "Wenn es unter den Generationen vor euch doch einen tugendhaften Rest von Leuten gäbe, die das (Anrichten von) Unheil auf der Erde verbieten - bis auf wenige unter denen, die Wir von ihnen gerettet haben! Und diejenigen, die Unrecht taten, folgten dem ihnen verliehenen üppigen Leben und wurden Übeltäter.",
+    "en": "those"
+   },
+   {
+    "ref": "46:35",
+    "target": 4,
+    "ar": "1:فَٱصْبِرْ 2:كَمَا 3:صَبَرَ 4:أُو۟لُوا۟ 5:ٱلْعَزْمِ 6:مِنَ 7:ٱلرُّسُلِ 8:وَلَا 9:تَسْتَعْجِل 10:لَّهُمْ 11:كَأَنَّهُمْ 12:يَوْمَ 13:يَرَوْنَ 14:مَا 15:يُوعَدُونَ 16:لَمْ 17:يَلْبَثُوٓا۟ 18:إِلَّا 19:سَاعَةً 20:مِّن 21:نَّهَارٍۭ 22:بَلَٰغٌ 23:فَهَلْ 24:يُهْلَكُ 25:إِلَّا 26:ٱلْقَوْمُ 27:ٱلْفَٰسِقُونَ",
+    "de": "Sei nun geduldig, wie diejenigen der Gesandten, die Entschlossenheit besaßen, geduldig waren; und eile nicht (im Wunsch nach der Strafe) für sie. An dem Tag, an dem sie sehen, was ihnen angedroht wird, wird es ihnen vorkommen, als hätten sie nur eine Stunde eines Tages (im Diesseits) verweilt. (Das ist) eine Botschaft. Wird denn jemand vernichtet, außer dem Volk der Frevler?",
+    "en": "those"
+   },
+   {
+    "ref": "3:7",
+    "target": 45,
+    "ar": "1:هُوَ 2:ٱلَّذِىٓ 3:أَنزَلَ 4:عَلَيْكَ 5:ٱلْكِتَٰبَ 6:مِنْهُ 7:ءَايَٰتٌ 8:مُّحْكَمَٰتٌ 9:هُنَّ 10:أُمُّ 11:ٱلْكِتَٰبِ 12:وَأُخَرُ 13:مُتَشَٰبِهَٰتٌ 14:فَأَمَّا 15:ٱلَّذِينَ 16:فِى 17:قُلُوبِهِمْ 18:زَيْغٌ 19:فَيَتَّبِعُونَ 20:مَا 21:تَشَٰبَهَ 22:مِنْهُ 23:ٱبْتِغَآءَ 24:ٱلْفِتْنَةِ 25:وَٱبْتِغَآءَ 26:تَأْوِيلِهِۦ 27:وَمَا 28:يَعْلَمُ 29:تَأْوِيلَهُۥٓ 30:إِلَّا 31:ٱللَّهُ 32:وَٱلرَّٰسِخُونَ 33:فِى 34:ٱلْعِلْمِ 35:يَقُولُونَ 36:ءَامَنَّا 37:بِهِۦ 38:كُلٌّ 39:مِّنْ 40:عِندِ 41:رَبِّنَا 42:وَمَا 43:يَذَّكَّرُ 44:إِلَّآ 45:أُو۟لُوا۟ 46:ٱلْأَلْبَٰبِ",
+    "de": "Er ist es, Der das Buch (als Offenbarung) auf dich hinabgesandt hat. Dazu gehören eindeutige Verse - sie sind der Kern des Buches - und andere, mehrdeutige (Verse). Was nun diejenigen angeht, in deren Herzen (Neigung zum) Abschweifen ist, so folgen sie dem, was davon mehrdeutig ist, (und dies) im Trachten nach Irreführung und im Trachten nach ihrer Missdeutung. Aber niemand weiß ihre Deutung außer Allah. Diejenigen aber, die im Wissen fest gegründet sind, sagen: „Wir glauben daran; alles ist von unserem Herrn.“ Und nur diejenigen bedenken, die Verstand besitzen.",
+    "en": "men"
+   }
+  ]
+ },
+ {
+  "form": "F0541",
+  "ar": "أَحَدٍ",
+  "meaning": "einer, jemand",
+  "keep": [
+   {
+    "id": "F0541-E02",
+    "ref": "69:47",
+    "ctx": "und niemand von euch hätte (Uns) dann von ihm abhalten können.",
+    "target_de": "niemand"
+   },
+   {
+    "id": "F0541-E03",
+    "ref": "7:80",
+    "ctx": "Wollt ihr denn das Abscheuliche begehen, wie es vor euch niemand von den Weltenbewohnern begangen hat?",
+    "target_de": "niemand"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0541-E01",
+    "ref": "2:285",
+    "ctx": "Wir machen keinen Unterschied zwischen Seinen Gesandten.",
+    "gloss": "einem (jeden)"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "29:28",
+    "target": 12,
+    "ar": "1:وَلُوطًا 2:إِذْ 3:قَالَ 4:لِقَوْمِهِۦٓ 5:إِنَّكُمْ 6:لَتَأْتُونَ 7:ٱلْفَٰحِشَةَ 8:مَا 9:سَبَقَكُم 10:بِهَا 11:مِنْ 12:أَحَدٍ 13:مِّنَ 14:ٱلْعَٰلَمِينَ",
+    "de": "Und (gedenke) Luts, als er zu seinem Volk sagte: „Wahrlich, ihr begeht ja das Abscheuliche, wie es vor euch niemand von den Weltenbewohnern getan hat.",
+    "en": "one"
+   },
+   {
+    "ref": "19:98",
+    "target": 10,
+    "ar": "1:وَكَمْ 2:أَهْلَكْنَا 3:قَبْلَهُم 4:مِّن 5:قَرْنٍ 6:هَلْ 7:تُحِسُّ 8:مِنْهُم 9:مِّنْ 10:أَحَدٍ 11:أَوْ 12:تَسْمَعُ 13:لَهُمْ 14:رِكْزًۢا",
+    "de": "Und wie viele Gemeinschaften haben Wir vor ihnen vernichtet! Nimmst du noch irgendjemanden von ihnen wahr, oder hörst du von ihnen noch den geringsten Laut?",
+    "en": "one"
+   },
+   {
+    "ref": "33:40",
+    "target": 5,
+    "ar": "1:مَّا 2:كَانَ 3:مُحَمَّدٌ 4:أَبَآ 5:أَحَدٍ 6:مِّن 7:رِّجَالِكُمْ 8:وَلَٰكِن 9:رَّسُولَ 10:ٱللَّهِ 11:وَخَاتَمَ 12:ٱلنَّبِيِّـۧنَ 13:وَكَانَ 14:ٱللَّهُ 15:بِكُلِّ 16:شَىْءٍ 17:عَلِيمًا",
+    "de": "Muhammad ist nicht der Vater irgendjemandes von euren Männern, sondern der Gesandte Allahs und das Siegel der Propheten. Und Allah ist über alles wissend.",
+    "en": "(of) anyone"
+   },
+   {
+    "ref": "4:152",
+    "target": 8,
+    "ar": "1:وَٱلَّذِينَ 2:ءَامَنُوا۟ 3:بِٱللَّهِ 4:وَرُسُلِهِۦ 5:وَلَمْ 6:يُفَرِّقُوا۟ 7:بَيْنَ 8:أَحَدٍ 9:مِّنْهُمْ 10:أُو۟لَٰٓئِكَ 11:سَوْفَ 12:يُؤْتِيهِمْ 13:أُجُورَهُمْ 14:وَكَانَ 15:ٱللَّهُ 16:غَفُورًا 17:رَّحِيمًا",
+    "de": "Und denjenigen aber, die an Allah und Seine Gesandten glauben und keinen Unterschied zwischen einem von ihnen machen, denen wird Er ihre Löhne geben. Und Allah ist allvergebend und barmherzig.",
+    "en": "(any) one"
+   },
+   {
+    "ref": "9:84",
+    "target": 4,
+    "ar": "1:وَلَا 2:تُصَلِّ 3:عَلَىٰٓ 4:أَحَدٍ 5:مِّنْهُم 6:مَّاتَ 7:أَبَدًا 8:وَلَا 9:تَقُمْ 10:عَلَىٰ 11:قَبْرِهِۦٓ 12:إِنَّهُمْ 13:كَفَرُوا۟ 14:بِٱللَّهِ 15:وَرَسُولِهِۦ 16:وَمَاتُوا۟ 17:وَهُمْ 18:فَٰسِقُونَ",
+    "de": "Und bete niemals über jemandem von ihnen, der gestorben ist, und stehe nicht an seinem Grab! Sie verleugneten ja Allah und Seinen Gesandten, und sie starben als Frevler.",
+    "en": "any"
+   },
+   {
+    "ref": "35:41",
+    "target": 13,
+    "ar": "1:إِنَّ 2:ٱللَّهَ 3:يُمْسِكُ 4:ٱلسَّمَٰوَٰتِ 5:وَٱلْأَرْضَ 6:أَن 7:تَزُولَا 8:وَلَئِن 9:زَالَتَآ 10:إِنْ 11:أَمْسَكَهُمَا 12:مِنْ 13:أَحَدٍ 14:مِّنۢ 15:بَعْدِهِۦٓ 16:إِنَّهُۥ 17:كَانَ 18:حَلِيمًا 19:غَفُورًا",
+    "de": "Wahrlich, Allah hält die Himmel und die Erde, dass sie nicht vergehen. Und wenn sie vergehen würden, so könnte niemand nach Ihm sie halten. Wahrlich, Er ist nachsichtig und allvergebend.",
+    "en": "one"
+   },
+   {
+    "ref": "9:127",
+    "target": 12,
+    "ar": "1:وَإِذَا 2:مَآ 3:أُنزِلَتْ 4:سُورَةٌ 5:نَّظَرَ 6:بَعْضُهُمْ 7:إِلَىٰ 8:بَعْضٍ 9:هَلْ 10:يَرَىٰكُم 11:مِّنْ 12:أَحَدٍ 13:ثُمَّ 14:ٱنصَرَفُوا۟ 15:صَرَفَ 16:ٱللَّهُ 17:قُلُوبَهُم 18:بِأَنَّهُمْ 19:قَوْمٌ 20:لَّا 21:يَفْقَهُونَ",
+    "de": "Und wenn eine Surah (als Offenbarung) hinabgesandt wird, schauen sie einander an (und sagen): „Sieht euch irgendjemand?“ Hierauf wenden sie sich ab. Allah hat ihre Herzen abgewendet, weil sie Leute sind, die nicht verstehen.",
+    "en": "one?\""
+   },
+   {
+    "ref": "3:153",
+    "target": 6,
+    "ar": "1:إِذْ 2:تُصْعِدُونَ 3:وَلَا 4:تَلْوُۥنَ 5:عَلَىٰٓ 6:أَحَدٍ 7:وَٱلرَّسُولُ 8:يَدْعُوكُمْ 9:فِىٓ 10:أُخْرَىٰكُمْ 11:فَأَثَٰبَكُمْ 12:غَمًّۢا 13:بِغَمٍّ 14:لِّكَيْلَا 15:تَحْزَنُوا۟ 16:عَلَىٰ 17:مَا 18:فَاتَكُمْ 19:وَلَا 20:مَآ 21:أَصَٰبَكُمْ 22:وَٱللَّهُ 23:خَبِيرٌۢ 24:بِمَا 25:تَعْمَلُونَ",
+    "de": "Als ihr wegliefet und euch nach niemandem umdrehtet, während der Gesandte euch von hinten zurief. Da belohnte Er euch mit Kummer für (den) Kummer (des Propheten), damit ihr weder traurig wäret über das, was euch entgangen war, noch über das, was euch getroffen hatte. Und Allah ist kundig dessen, was ihr tut.",
+    "en": "anyone"
+   },
+   {
+    "ref": "3:84",
+    "target": 25,
+    "ar": "1:قُلْ 2:ءَامَنَّا 3:بِٱللَّهِ 4:وَمَآ 5:أُنزِلَ 6:عَلَيْنَا 7:وَمَآ 8:أُنزِلَ 9:عَلَىٰٓ 10:إِبْرَٰهِيمَ 11:وَإِسْمَٰعِيلَ 12:وَإِسْحَٰقَ 13:وَيَعْقُوبَ 14:وَٱلْأَسْبَاطِ 15:وَمَآ 16:أُوتِىَ 17:مُوسَىٰ 18:وَعِيسَىٰ 19:وَٱلنَّبِيُّونَ 20:مِن 21:رَّبِّهِمْ 22:لَا 23:نُفَرِّقُ 24:بَيْنَ 25:أَحَدٍ 26:مِّنْهُمْ 27:وَنَحْنُ 28:لَهُۥ 29:مُسْلِمُونَ",
+    "de": "Sag: „Wir glauben an Allah und an das, was auf uns hinabgesandt worden ist, und was hinabgesandt worden ist auf Ibrahim, Isma'il, Ishaq, Ya'qub und den (Propheten unter den) Enkeln (Ya'qubs), und was Musa, 'Isa und den Propheten von ihrem Herrn gegeben worden ist. Wir machen keinen Unterschied zwischen ihnen, und wir sind (Ihm ergebene) Muslime.“",
+    "en": "any"
+   },
+   {
+    "ref": "2:136",
+    "target": 27,
+    "ar": "1:قُولُوٓا۟ 2:ءَامَنَّا 3:بِٱللَّهِ 4:وَمَآ 5:أُنزِلَ 6:إِلَيْنَا 7:وَمَآ 8:أُنزِلَ 9:إِلَىٰٓ 10:إِبْرَٰهِـۧمَ 11:وَإِسْمَٰعِيلَ 12:وَإِسْحَٰقَ 13:وَيَعْقُوبَ 14:وَٱلْأَسْبَاطِ 15:وَمَآ 16:أُوتِىَ 17:مُوسَىٰ 18:وَعِيسَىٰ 19:وَمَآ 20:أُوتِىَ 21:ٱلنَّبِيُّونَ 22:مِن 23:رَّبِّهِمْ 24:لَا 25:نُفَرِّقُ 26:بَيْنَ 27:أَحَدٍ 28:مِّنْهُمْ 29:وَنَحْنُ 30:لَهُۥ 31:مُسْلِمُونَ",
+    "de": "Sagt: „Wir glauben an Allah und an das, was zu uns hinabgesandt worden ist, und an das, was zu Ibrahim, Isma'il, lshaq, Ya'qub und zu (den Propheten unter den) Enkeln (Ya'qubs) hinabgesandt wurde, und an das, was Musa und 'Isa gegeben wurde, und an das, was den Propheten von ihrem Herrn gegeben wurde. Wir machen bei keinem unter ihnen einen Unterschied, und wir sind Ihm (ergebene) Muslime.“",
+    "en": "any"
+   },
+   {
+    "ref": "24:21",
+    "target": 25,
+    "ar": "1:يَٰٓأَيُّهَا 2:ٱلَّذِينَ 3:ءَامَنُوا۟ 4:لَا 5:تَتَّبِعُوا۟ 6:خُطُوَٰتِ 7:ٱلشَّيْطَٰنِ 8:وَمَن 9:يَتَّبِعْ 10:خُطُوَٰتِ 11:ٱلشَّيْطَٰنِ 12:فَإِنَّهُۥ 13:يَأْمُرُ 14:بِٱلْفَحْشَآءِ 15:وَٱلْمُنكَرِ 16:وَلَوْلَا 17:فَضْلُ 18:ٱللَّهِ 19:عَلَيْكُمْ 20:وَرَحْمَتُهُۥ 21:مَا 22:زَكَىٰ 23:مِنكُم 24:مِّنْ 25:أَحَدٍ 26:أَبَدًا 27:وَلَٰكِنَّ 28:ٱللَّهَ 29:يُزَكِّى 30:مَن 31:يَشَآءُ 32:وَٱللَّهُ 33:سَمِيعٌ 34:عَلِيمٌ",
+    "de": "O die ihr glaubt, folgt nicht den Fußstapfen des Satans, denn wer den Fußstapfen des Satans folgt, so gebietet er fürwahr das Schändliche und Verwerfliche. Und wäre nicht die Huld Allahs gegen euch und Seine Barmherzigkeit gewesen, würde niemand von euch jemals lauter sein. Aber Allah läutert, wen Er will, und Allah ist allhörend und allwissend.",
+    "en": "anyone"
+   },
+   {
+    "ref": "2:102",
+    "target": 27,
+    "ar": "1:وَٱتَّبَعُوا۟ 2:مَا 3:تَتْلُوا۟ 4:ٱلشَّيَٰطِينُ 5:عَلَىٰ 6:مُلْكِ 7:سُلَيْمَٰنَ 8:وَمَا 9:كَفَرَ 10:سُلَيْمَٰنُ 11:وَلَٰكِنَّ 12:ٱلشَّيَٰطِينَ 13:كَفَرُوا۟ 14:يُعَلِّمُونَ 15:ٱلنَّاسَ 16:ٱلسِّحْرَ 17:وَمَآ 18:أُنزِلَ 19:عَلَى 20:ٱلْمَلَكَيْنِ 21:بِبَابِلَ 22:هَٰرُوتَ 23:وَمَٰرُوتَ 24:وَمَا 25:يُعَلِّمَانِ 26:مِنْ 27:أَحَدٍ 28:حَتَّىٰ 29:يَقُولَآ 30:إِنَّمَا 31:نَحْنُ 32:فِتْنَةٌ 33:فَلَا 34:تَكْفُرْ 35:فَيَتَعَلَّمُونَ 36:مِنْهُمَا 37:مَا 38:يُفَرِّقُونَ 39:بِهِۦ 40:بَيْنَ 41:ٱلْمَرْءِ 42:وَزَوْجِهِۦ 43:وَمَا 44:هُم 45:بِضَآرِّينَ 46:بِهِۦ 47:مِنْ 48:أَحَدٍ 49:إِلَّا 50:بِإِذْنِ 51:ٱللَّهِ 52:وَيَتَعَلَّمُونَ 53:مَا 54:يَضُرُّهُمْ 55:وَلَا 56:يَنفَعُهُمْ 57:وَلَقَدْ 58:عَلِمُوا۟ 59:لَمَنِ 60:ٱشْتَرَىٰهُ 61:مَا 62:لَهُۥ 63:فِى 64:ٱلْـَٔاخِرَةِ 65:مِنْ 66:خَلَٰقٍ 67:وَلَبِئْسَ 68:مَا 69:شَرَوْا۟ 70:بِهِۦٓ 71:أَنفُسَهُمْ 72:لَوْ 73:كَانُوا۟ 74:يَعْلَمُونَ",
+    "de": "Und sie folgten dem, was die Satane unter der Herrschaft Sulaymans (den Menschen) verlasen. Und nicht Sulayman war ungläubig, sondern die Satane waren ungläubig, indem sie die Menschen die Zauberei lehrten und das, was auf die beiden Engel in Babil, Harut und Marut, hinabgesandt worden war. Und sie beide lehrten niemanden (in der Zauberei), ohne zu sagen: „Wir sind nur eine Versuchung; so werde nicht ungläubig!“ So lernten sie von den beiden das, womit sie zwischen dem Mann und seiner Ehegattin spalten. Doch können sie damit niemandem schaden, außer mit Allahs Erlaubnis. Und sie erlernten, was ihnen schadet und nicht nützt. Und sie wussten doch, dass derjenige, der es erkaufte, am Jenseits ja keinen Anteil hätte. Und fürwahr, wie schlimm ist das, wofür sie ihre Seelen verkauft haben, wenn sie (es) nur wüssten!",
+    "en": "one"
+   }
+  ]
+ },
+ {
+  "form": "F0576",
+  "ar": "لَوْ",
+  "meaning": "wenn; dass doch (nach „wünschen“)",
+  "keep": [
+   {
+    "id": "F0576-E03",
+    "ref": "70:11",
+    "ctx": "Der Übeltäter hätte es gern, wenn er sich von der Strafe jenes Tages loskaufte mit seinen Söhnen.",
+    "target_de": "wenn"
+   },
+   {
+    "id": "F0576-E02",
+    "ref": "68:9",
+    "ctx": "Sie möchten gern, dass du schmeichelst, sodass (auch) sie schmeicheln (können).",
+    "target_de": "dass"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0576-E01",
+    "ref": "3:69",
+    "ctx": "Gern möchte euch eine Gruppe von den Leuten der Schrift in die Irre führen. Aber sie führen nur sich selbst in die Irre, ohne (es) zu merken.",
+    "gloss": "(dass) doch"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "102:5",
+    "target": 2,
+    "ar": "1:كَلَّا 2:لَوْ 3:تَعْلَمُونَ 4:عِلْمَ 5:ٱلْيَقِينِ",
+    "de": "Keineswegs! Wenn ihr es (doch) nur mit dem Wissen der Gewissheit wüsstet!",
+    "en": "If"
+   },
+   {
+    "ref": "56:65",
+    "target": 1,
+    "ar": "1:لَوْ 2:نَشَآءُ 3:لَجَعَلْنَٰهُ 4:حُطَٰمًا 5:فَظَلْتُمْ 6:تَفَكَّهُونَ",
+    "de": "Wenn Wir wollten, könnten Wir es gewiss zu zermalmtem Zeug machen, und ihr würdet dann dauernd verwundert darüber reden:",
+    "en": "If"
+   },
+   {
+    "ref": "56:70",
+    "target": 1,
+    "ar": "1:لَوْ 2:نَشَآءُ 3:جَعَلْنَٰهُ 4:أُجَاجًا 5:فَلَوْلَا 6:تَشْكُرُونَ",
+    "de": "Wenn Wir wollten, könnten Wir es bitter machen. Wenn ihr doch dankbar sein würdet!",
+    "en": "If"
+   },
+   {
+    "ref": "37:168",
+    "target": 1,
+    "ar": "1:لَوْ 2:أَنَّ 3:عِندَنَا 4:ذِكْرًا 5:مِّنَ 6:ٱلْأَوَّلِينَ",
+    "de": "„Wenn wir nur eine Ermahnung (gleich derjenigen) der Früheren hätten,",
+    "en": "\"If"
+   },
+   {
+    "ref": "26:113",
+    "target": 6,
+    "ar": "1:إِنْ 2:حِسَابُهُمْ 3:إِلَّا 4:عَلَىٰ 5:رَبِّى 6:لَوْ 7:تَشْعُرُونَ",
+    "de": "Ihre Abrechnung obliegt nur meinem Herrn, wenn ihr nur merken würdet!",
+    "en": "if"
+   },
+   {
+    "ref": "15:2",
+    "target": 5,
+    "ar": "1:رُّبَمَا 2:يَوَدُّ 3:ٱلَّذِينَ 4:كَفَرُوا۟ 5:لَوْ 6:كَانُوا۟ 7:مُسْلِمِينَ",
+    "de": "Vielleicht werden diejenigen, die ungläubig sind, (sich) wünschen, Muslime gewesen zu sein.",
+    "en": "if"
+   },
+   {
+    "ref": "68:33",
+    "target": 6,
+    "ar": "1:كَذَٰلِكَ 2:ٱلْعَذَابُ 3:وَلَعَذَابُ 4:ٱلْـَٔاخِرَةِ 5:أَكْبَرُ 6:لَوْ 7:كَانُوا۟ 8:يَعْلَمُونَ",
+    "de": "Auf diese Weise ist die Strafe; aber die Strafe des Jenseits ist gewiss größer, wenn sie nur wüssten!",
+    "en": "if"
+   },
+   {
+    "ref": "39:57",
+    "target": 3,
+    "ar": "1:أَوْ 2:تَقُولَ 3:لَوْ 4:أَنَّ 5:ٱللَّهَ 6:هَدَىٰنِى 7:لَكُنتُ 8:مِنَ 9:ٱلْمُتَّقِينَ",
+    "de": "Oder dass sie nicht etwa sage(n soll): „Wenn Allah mich nur rechtgeleitet hätte, würde ich gewiss zu den (Allah-)Fürchtenden gehören.“",
+    "en": "\"If"
+   },
+   {
+    "ref": "21:99",
+    "target": 1,
+    "ar": "1:لَوْ 2:كَانَ 3:هَٰٓؤُلَآءِ 4:ءَالِهَةً 5:مَّا 6:وَرَدُوهَا 7:وَكُلٌّ 8:فِيهَا 9:خَٰلِدُونَ",
+    "de": "Wären diese da Anbetungswürdige, wären sie nicht darin hineingegangen. Und alle werden ewig darin verweilen.",
+    "en": "If"
+   },
+   {
+    "ref": "67:10",
+    "target": 2,
+    "ar": "1:وَقَالُوا۟ 2:لَوْ 3:كُنَّا 4:نَسْمَعُ 5:أَوْ 6:نَعْقِلُ 7:مَا 8:كُنَّا 9:فِىٓ 10:أَصْحَٰبِ 11:ٱلسَّعِيرِ",
+    "de": "Und sie werden sagen: „Hätten wir (doch) nur gehört und begriffen, wären wir (nun) nicht unter den Insassen der Feuerglut.“",
+    "en": "\"If"
+   },
+   {
+    "ref": "21:17",
+    "target": 1,
+    "ar": "1:لَوْ 2:أَرَدْنَآ 3:أَن 4:نَّتَّخِذَ 5:لَهْوًا 6:لَّٱتَّخَذْنَٰهُ 7:مِن 8:لَّدُنَّآ 9:إِن 10:كُنَّا 11:فَٰعِلِينَ",
+    "de": "Wenn Wir Uns einen Zeitvertreib hätten nehmen wollen, dann hätten Wir ihn fürwahr von Uns aus genommen - wenn Wir das (überhaupt) hätten tun wollen.",
+    "en": "If"
+   },
+   {
+    "ref": "11:80",
+    "target": 2,
+    "ar": "1:قَالَ 2:لَوْ 3:أَنَّ 4:لِى 5:بِكُمْ 6:قُوَّةً 7:أَوْ 8:ءَاوِىٓ 9:إِلَىٰ 10:رُكْنٍ 11:شَدِيدٍ",
+    "de": "Er sagte: „Hätte ich doch (genug) Kraft euch gegenüber, oder könnte ich mich einer starken Stütze zuwenden!“",
+    "en": "\"If"
+   },
+   {
+    "ref": "9:57",
+    "target": 1,
+    "ar": "1:لَوْ 2:يَجِدُونَ 3:مَلْجَـًٔا 4:أَوْ 5:مَغَٰرَٰتٍ 6:أَوْ 7:مُدَّخَلًا 8:لَّوَلَّوْا۟ 9:إِلَيْهِ 10:وَهُمْ 11:يَجْمَحُونَ",
+    "de": "Wenn sie einen Zufluchtsort oder Höhlen oder (sonst) ein Schlupfloch fänden, würden sie gewiss dorthin flüchten, während sie sich beeilen.",
+    "en": "If"
+   },
+   {
+    "ref": "39:26",
+    "target": 10,
+    "ar": "1:فَأَذَاقَهُمُ 2:ٱللَّهُ 3:ٱلْخِزْىَ 4:فِى 5:ٱلْحَيَوٰةِ 6:ٱلدُّنْيَا 7:وَلَعَذَابُ 8:ٱلْـَٔاخِرَةِ 9:أَكْبَرُ 10:لَوْ 11:كَانُوا۟ 12:يَعْلَمُونَ",
+    "de": "So ließ Allah sie im diesseitigen Leben die Schande kosten; aber die Strafe des Jenseits ist gewiss größer, wenn sie nur wüssten!",
+    "en": "if"
+   }
+  ]
+ },
+ {
+  "form": "F0584",
+  "ar": "أَنَّكُمْ",
+  "meaning": "dass ihr",
+  "keep": [
+   {
+    "id": "F0584-E03",
+    "ref": "43:39",
+    "ctx": "Heute wird euch, da ihr Unrecht getan habt, nicht nützen, dass ihr an der(selben) Strafe teilhabt.",
+    "target_de": "dass ihr"
+   },
+   {
+    "id": "F0584-E01",
+    "ref": "23:115",
+    "ctx": "Meint ihr denn, dass Wir euch (nur) zum sinnlosen Spiel erschaffen hätten und dass ihr nicht zu Uns zurückgebracht würdet?“",
+    "target_de": "dass ihr"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0584-E02",
+    "ref": "56:82",
+    "ctx": "und (als Dankbarkeit) für eure Versorgung soll euer Ableugnen sein?",
+    "gloss": "dass ihr"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "51:23",
+    "target": 8,
+    "ar": "1:فَوَرَبِّ 2:ٱلسَّمَآءِ 3:وَٱلْأَرْضِ 4:إِنَّهُۥ 5:لَحَقٌّ 6:مِّثْلَ 7:مَآ 8:أَنَّكُمْ 9:تَنطِقُونَ",
+    "de": "So beim Herrn des Himmels und der Erde, das ist wahrlich so wahr, genauso wie (es wahr ist,) dass ihr reden könnt.",
+    "en": "you"
+   },
+   {
+    "ref": "23:35",
+    "target": 2,
+    "ar": "1:أَيَعِدُكُمْ 2:أَنَّكُمْ 3:إِذَا 4:مِتُّمْ 5:وَكُنتُمْ 6:تُرَابًا 7:وَعِظَٰمًا 8:أَنَّكُم 9:مُّخْرَجُونَ",
+    "de": "Verspricht er euch etwa, dass ihr, wenn ihr gestorben und zu Erde und Knochen geworden seid, (wieder) hervorgebracht werdet?",
+    "en": "that you"
+   },
+   {
+    "ref": "23:114",
+    "target": 7,
+    "ar": "1:قَٰلَ 2:إِن 3:لَّبِثْتُمْ 4:إِلَّا 5:قَلِيلًا 6:لَّوْ 7:أَنَّكُمْ 8:كُنتُمْ 9:تَعْلَمُونَ",
+    "de": "Er wird sagen: „Ihr habt nur ein wenig verweilt, wenn ihr doch nur wüsstet!",
+    "en": "only you"
+   },
+   {
+    "ref": "9:2",
+    "target": 7,
+    "ar": "1:فَسِيحُوا۟ 2:فِى 3:ٱلْأَرْضِ 4:أَرْبَعَةَ 5:أَشْهُرٍ 6:وَٱعْلَمُوٓا۟ 7:أَنَّكُمْ 8:غَيْرُ 9:مُعْجِزِى 10:ٱللَّهِ 11:وَأَنَّ 12:ٱللَّهَ 13:مُخْزِى 14:ٱلْكَٰفِرِينَ",
+    "de": "So zieht nun im Land vier Monate umher und wisst, dass ihr euch Allah nicht entziehen könnt, und dass Allah die Ungläubigen in Schande stürzt!",
+    "en": "that you"
+   },
+   {
+    "ref": "2:223",
+    "target": 13,
+    "ar": "1:نِسَآؤُكُمْ 2:حَرْثٌ 3:لَّكُمْ 4:فَأْتُوا۟ 5:حَرْثَكُمْ 6:أَنَّىٰ 7:شِئْتُمْ 8:وَقَدِّمُوا۟ 9:لِأَنفُسِكُمْ 10:وَٱتَّقُوا۟ 11:ٱللَّهَ 12:وَٱعْلَمُوٓا۟ 13:أَنَّكُم 14:مُّلَٰقُوهُ 15:وَبَشِّرِ 16:ٱلْمُؤْمِنِينَ",
+    "de": "Eure Frauen sind euch ein Saatfeld. So kommt zu eurem Saatfeld, wann und wie ihr wollt. Und schickt (Gutes) für euch selbst voraus, und fürchtet Allah und wisst, dass ihr Ihm begegnen werdet. Und verkünde den Gläubigen frohe Botschaft.",
+    "en": "that you"
+   },
+   {
+    "ref": "62:6",
+    "target": 7,
+    "ar": "1:قُلْ 2:يَٰٓأَيُّهَا 3:ٱلَّذِينَ 4:هَادُوٓا۟ 5:إِن 6:زَعَمْتُمْ 7:أَنَّكُمْ 8:أَوْلِيَآءُ 9:لِلَّهِ 10:مِن 11:دُونِ 12:ٱلنَّاسِ 13:فَتَمَنَّوُا۟ 14:ٱلْمَوْتَ 15:إِن 16:كُنتُمْ 17:صَٰدِقِينَ",
+    "de": "Sag: „O die ihr dem Judentum angehört, wenn ihr behauptet, dass ihr die Gefolgsleute Allahs unter Ausschluss der (anderen) Menschen seid, dann wünscht (euch doch) den Tod, wenn ihr Wahrhaftige seid.“",
+    "en": "that you"
+   },
+   {
+    "ref": "6:81",
+    "target": 7,
+    "ar": "1:وَكَيْفَ 2:أَخَافُ 3:مَآ 4:أَشْرَكْتُمْ 5:وَلَا 6:تَخَافُونَ 7:أَنَّكُمْ 8:أَشْرَكْتُم 9:بِٱللَّهِ 10:مَا 11:لَمْ 12:يُنَزِّلْ 13:بِهِۦ 14:عَلَيْكُمْ 15:سُلْطَٰنًا 16:فَأَىُّ 17:ٱلْفَرِيقَيْنِ 18:أَحَقُّ 19:بِٱلْأَمْنِ 20:إِن 21:كُنتُمْ 22:تَعْلَمُونَ",
+    "de": "Und wie sollte ich fürchten, was ihr (Ihm) beigesellt, wo ihr euch nicht fürchtet, Allah beizugesellen, wozu Er euch keine Ermächtigung offenbart hat? Welche der beiden Gruppen hat also ein größeres Anrecht auf Sicherheit, wenn ihr (wirklich) wisst?“",
+    "en": "that you"
+   },
+   {
+    "ref": "2:203",
+    "target": 23,
+    "ar": "1:وَٱذْكُرُوا۟ 2:ٱللَّهَ 3:فِىٓ 4:أَيَّامٍ 5:مَّعْدُودَٰتٍ 6:فَمَن 7:تَعَجَّلَ 8:فِى 9:يَوْمَيْنِ 10:فَلَآ 11:إِثْمَ 12:عَلَيْهِ 13:وَمَن 14:تَأَخَّرَ 15:فَلَآ 16:إِثْمَ 17:عَلَيْهِ 18:لِمَنِ 19:ٱتَّقَىٰ 20:وَٱتَّقُوا۟ 21:ٱللَّهَ 22:وَٱعْلَمُوٓا۟ 23:أَنَّكُمْ 24:إِلَيْهِ 25:تُحْشَرُونَ",
+    "de": "Und gedenkt Allahs während einer bestimmten Anzahl von Tagen. Wer sich nun in zwei Tagen (mit dem Aufbruch) beeilt, den trifft keine Sünde, und wer länger bleibt, den trifft keine Sünde. (Dies gilt) für den, der (Allah) fürchtet. Und fürchtet Allah und wisst, dass ihr zu Ihm versammelt werdet!",
+    "en": "that you"
+   },
+   {
+    "ref": "9:3",
+    "target": 24,
+    "ar": "1:وَأَذَٰنٌ 2:مِّنَ 3:ٱللَّهِ 4:وَرَسُولِهِۦٓ 5:إِلَى 6:ٱلنَّاسِ 7:يَوْمَ 8:ٱلْحَجِّ 9:ٱلْأَكْبَرِ 10:أَنَّ 11:ٱللَّهَ 12:بَرِىٓءٌ 13:مِّنَ 14:ٱلْمُشْرِكِينَ 15:وَرَسُولُهُۥ 16:فَإِن 17:تُبْتُمْ 18:فَهُوَ 19:خَيْرٌ 20:لَّكُمْ 21:وَإِن 22:تَوَلَّيْتُمْ 23:فَٱعْلَمُوٓا۟ 24:أَنَّكُمْ 25:غَيْرُ 26:مُعْجِزِى 27:ٱللَّهِ 28:وَبَشِّرِ 29:ٱلَّذِينَ 30:كَفَرُوا۟ 31:بِعَذَابٍ 32:أَلِيمٍ",
+    "de": "Und (das ist) eine Bekanntmachung vonseiten Allahs und Seines Gesandten an die Menschen am Tag der großen Pilgerfahrt, dass Allah Sich frei sagt von den Götzendienern, und (ebenso) Sein Gesandter. Wenn ihr nun bereut, so ist es besser für euch. Wenn ihr euch jedoch abkehrt, so wisst, dass ihr euch Allah nicht entziehen könnt! Und verkünde denen, die ungläubig sind, schmerzhafte Strafe!",
+    "en": "that you"
+   },
+   {
+    "ref": "2:235",
+    "target": 16,
+    "ar": "1:وَلَا 2:جُنَاحَ 3:عَلَيْكُمْ 4:فِيمَا 5:عَرَّضْتُم 6:بِهِۦ 7:مِنْ 8:خِطْبَةِ 9:ٱلنِّسَآءِ 10:أَوْ 11:أَكْنَنتُمْ 12:فِىٓ 13:أَنفُسِكُمْ 14:عَلِمَ 15:ٱللَّهُ 16:أَنَّكُمْ 17:سَتَذْكُرُونَهُنَّ 18:وَلَٰكِن 19:لَّا 20:تُوَاعِدُوهُنَّ 21:سِرًّا 22:إِلَّآ 23:أَن 24:تَقُولُوا۟ 25:قَوْلًا 26:مَّعْرُوفًا 27:وَلَا 28:تَعْزِمُوا۟ 29:عُقْدَةَ 30:ٱلنِّكَاحِ 31:حَتَّىٰ 32:يَبْلُغَ 33:ٱلْكِتَٰبُ 34:أَجَلَهُۥ 35:وَٱعْلَمُوٓا۟ 36:أَنَّ 37:ٱللَّهَ 38:يَعْلَمُ 39:مَا 40:فِىٓ 41:أَنفُسِكُمْ 42:فَٱحْذَرُوهُ 43:وَٱعْلَمُوٓا۟ 44:أَنَّ 45:ٱللَّهَ 46:غَفُورٌ 47:حَلِيمٌ",
+    "de": "Und es liegt für euch kein Vergehen darin, wenn ihr den Frauen Andeutungen auf einen Heiratsantrag macht, oder dass ihr etwas (derartiges) in euch hegt. Allah weiß, dass ihr an sie denken werdet. Aber trefft nicht heimlich eine Abmachung mit ihnen, außer ihr sagt geziemende Worte. Und schließt nicht den Ehebund, bevor die vorgeschriebene Frist ihre festgesetzte Zeit erreicht hat. Und wisst, dass Allah weiß, was in eurem Innersten ist. So seht euch vor Ihm vor! Und wisst, dass Allah allvergebend und nachsichtig ist.",
+    "en": "that you"
+   },
+   {
+    "ref": "2:187",
+    "target": 16,
+    "ar": "1:أُحِلَّ 2:لَكُمْ 3:لَيْلَةَ 4:ٱلصِّيَامِ 5:ٱلرَّفَثُ 6:إِلَىٰ 7:نِسَآئِكُمْ 8:هُنَّ 9:لِبَاسٌ 10:لَّكُمْ 11:وَأَنتُمْ 12:لِبَاسٌ 13:لَّهُنَّ 14:عَلِمَ 15:ٱللَّهُ 16:أَنَّكُمْ 17:كُنتُمْ 18:تَخْتَانُونَ 19:أَنفُسَكُمْ 20:فَتَابَ 21:عَلَيْكُمْ 22:وَعَفَا 23:عَنكُمْ 24:فَٱلْـَٰٔنَ 25:بَٰشِرُوهُنَّ 26:وَٱبْتَغُوا۟ 27:مَا 28:كَتَبَ 29:ٱللَّهُ 30:لَكُمْ 31:وَكُلُوا۟ 32:وَٱشْرَبُوا۟ 33:حَتَّىٰ 34:يَتَبَيَّنَ 35:لَكُمُ 36:ٱلْخَيْطُ 37:ٱلْأَبْيَضُ 38:مِنَ 39:ٱلْخَيْطِ 40:ٱلْأَسْوَدِ 41:مِنَ 42:ٱلْفَجْرِ 43:ثُمَّ 44:أَتِمُّوا۟ 45:ٱلصِّيَامَ 46:إِلَى 47:ٱلَّيْلِ 48:وَلَا 49:تُبَٰشِرُوهُنَّ 50:وَأَنتُمْ 51:عَٰكِفُونَ 52:فِى 53:ٱلْمَسَٰجِدِ 54:تِلْكَ 55:حُدُودُ 56:ٱللَّهِ 57:فَلَا 58:تَقْرَبُوهَا 59:كَذَٰلِكَ 60:يُبَيِّنُ 61:ٱللَّهُ 62:ءَايَٰتِهِۦ 63:لِلنَّاسِ 64:لَعَلَّهُمْ 65:يَتَّقُونَ",
+    "de": "Erlaubt wurde euch, in der Nacht des Fasten(monat)s den Beischlaf mit euren Frauen auszuüben; sie sind euch ein Kleid, und ihr seid ihnen ein Kleid. Allah weiß, dass ihr euch selbst (immer wieder) betrogen habt, und so hat Er eure Reue angenommen und euch verziehen. Von jetzt an verkehrt mit ihnen und trachtet nach dem, was Allah für euch (vor)geschrieben hat. Und esst und trinkt, bis sich für euch der weiße vom schwarzen Faden der Morgendämmerung (klar) unterscheidet. Alsdann vollzieht das Fasten bis zur Nacht! Und verkehrt nicht mit ihnen, während ihr euch (zum I'tikaf) in die Moscheen zurückgezogen habt! Dies sind Allahs Grenzen, so kommt ihnen nicht zu nahe! Auf diese Weise macht Allah den Menschen Seine Zeichen klar, auf dass sie (Allah) fürchten mögen.",
+    "en": "that you"
+   }
+  ]
+ },
+ {
+  "form": "F0639",
+  "ar": "مَا",
+  "meaning": "was; solange; so viel wie",
+  "keep": [
+   {
+    "id": "F0639-E03",
+    "ref": "64:16",
+    "ctx": "So fürchtet Allah, soweit ihr könnt.",
+    "target_de": "soweit"
+   },
+   {
+    "id": "F0639-E02",
+    "ref": "5:24",
+    "ctx": "„O Musa, wir werden es wahrlich niemals betreten, solange sie sich darin befinden.“",
+    "target_de": "solange"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0639-E01",
+    "ref": "3:172",
+    "ctx": "Diejenigen, die auf Allah und den Gesandten hörten, nachdem ihnen eine Wunde zugefügt worden war.",
+    "gloss": "was"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "101:2",
+    "target": 1,
+    "ar": "1:مَا 2:ٱلْقَارِعَةُ",
+    "de": "Was ist die verhängnisvolle (Stunde)?",
+    "en": "What"
+   },
+   {
+    "ref": "69:2",
+    "target": 1,
+    "ar": "1:مَا 2:ٱلْحَآقَّةُ",
+    "de": "was ist die fälligwerdende (Stunde)?",
+    "en": "What"
+   },
+   {
+    "ref": "82:12",
+    "target": 2,
+    "ar": "1:يَعْلَمُونَ 2:مَا 3:تَفْعَلُونَ",
+    "de": "die wissen, was ihr tut.",
+    "en": "whatever"
+   },
+   {
+    "ref": "56:58",
+    "target": 2,
+    "ar": "1:أَفَرَءَيْتُم 2:مَّا 3:تُمْنُونَ",
+    "de": "Was meint ihr denn zu dem, was ihr als Samen ausspritzt?",
+    "en": "what"
+   },
+   {
+    "ref": "56:63",
+    "target": 2,
+    "ar": "1:أَفَرَءَيْتُم 2:مَّا 3:تَحْرُثُونَ",
+    "de": "Was meint ihr denn zu dem, was ihr an Saatfeldern pflügt?",
+    "en": "what"
+   },
+   {
+    "ref": "53:54",
+    "target": 2,
+    "ar": "1:فَغَشَّىٰهَا 2:مَا 3:غَشَّىٰ",
+    "de": "So überdeckte sie, was (sie dann) überdeckte.",
+    "en": "what"
+   },
+   {
+    "ref": "113:2",
+    "target": 3,
+    "ar": "1:مِن 2:شَرِّ 3:مَا 4:خَلَقَ",
+    "de": "vor dem Übel dessen, was Er erschaffen hat,",
+    "en": "(of) what"
+   },
+   {
+    "ref": "109:2",
+    "target": 3,
+    "ar": "1:لَآ 2:أَعْبُدُ 3:مَا 4:تَعْبُدُونَ",
+    "de": "ich diene nicht dem, dem ihr dient,",
+    "en": "what"
+   },
+   {
+    "ref": "104:5",
+    "target": 3,
+    "ar": "1:وَمَآ 2:أَدْرَىٰكَ 3:مَا 4:ٱلْحُطَمَةُ",
+    "de": "Und was lässt dich wissen, was Al-Hutamah ist?",
+    "en": "what"
+   },
+   {
+    "ref": "101:3",
+    "target": 3,
+    "ar": "1:وَمَآ 2:أَدْرَىٰكَ 3:مَا 4:ٱلْقَارِعَةُ",
+    "de": "Und was lässt dich wissen, was die verhängnisvolle (Stunde) ist?",
+    "en": "what"
+   },
+   {
+    "ref": "101:10",
+    "target": 3,
+    "ar": "1:وَمَآ 2:أَدْرَىٰكَ 3:مَا 4:هِيَهْ",
+    "de": "Und was lässt dich wissen, was dies ist?",
+    "en": "what"
+   },
+   {
+    "ref": "100:10",
+    "target": 2,
+    "ar": "1:وَحُصِّلَ 2:مَا 3:فِى 4:ٱلصُّدُورِ",
+    "de": "und herausgeholt wird, was in den Brüsten ist,",
+    "en": "what"
+   },
+   {
+    "ref": "99:3",
+    "target": 3,
+    "ar": "1:وَقَالَ 2:ٱلْإِنسَٰنُ 3:مَا 4:لَهَا",
+    "de": "und der Mensch sagt: „Was ist mit ihr?“,",
+    "en": "\"What"
+   },
+   {
+    "ref": "90:12",
+    "target": 3,
+    "ar": "1:وَمَآ 2:أَدْرَىٰكَ 3:مَا 4:ٱلْعَقَبَةُ",
+    "de": "Und was lässt dich wissen, was der steile Passweg (, der zum Eintritt in den Paradiesgarten überquert werden muss,) ist?",
+    "en": "what"
+   }
+  ]
+ },
+ {
+  "form": "F0656",
+  "ar": "ذَا",
+  "meaning": "Besitzer von, mit",
+  "keep": [
+   {
+    "id": "F0656-E02",
+    "ref": "17:26",
+    "ctx": "Und lass dem Verwandten sein Recht zukommen, ebenso dem Bedürftigen und dem Sohn des Weges, und handle nicht ganz verschwenderisch.",
+    "target_de": "dem Verwandten"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0656-E03",
+    "ref": "90:15",
+    "ctx": "(oder die Speisung) ein(es) Waisenkind, das einem nahe ist,",
+    "gloss": "besitzend"
+   },
+   {
+    "id": "F0656-E01",
+    "ref": "73:13",
+    "ctx": "und Speise, die im Hals Würgen hervorruft, und schmerzhafte Strafe",
+    "gloss": "verursachend"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "90:16",
+    "target": 3,
+    "ar": "1:أَوْ 2:مِسْكِينًا 3:ذَا 4:مَتْرَبَةٍ",
+    "de": "oder (die Speisung) eines Bedürftigen, der (vor Armut) dem Boden nahe ist.",
+    "en": "in"
+   },
+   {
+    "ref": "68:14",
+    "target": 3,
+    "ar": "1:أَن 2:كَانَ 3:ذَا 4:مَالٍ 5:وَبَنِينَ",
+    "de": "(nur deshalb), weil er über Besitz und Söhne verfügt.",
+    "en": "a possessor"
+   },
+   {
+    "ref": "38:17",
+    "target": 8,
+    "ar": "1:ٱصْبِرْ 2:عَلَىٰ 3:مَا 4:يَقُولُونَ 5:وَٱذْكُرْ 6:عَبْدَنَا 7:دَاوُۥدَ 8:ذَا 9:ٱلْأَيْدِ 10:إِنَّهُۥٓ 11:أَوَّابٌ",
+    "de": "Sei geduldig in Bezug auf das, was sie sagen. Und gedenke Unseres Dieners Dawud, des Besitzers von Stärke (gegenüber seinen Feinden und während der Anbetung). Wahrlich, er war immer wieder umkehrbereit.",
+    "en": "the possessor"
+   },
+   {
+    "ref": "57:11",
+    "target": 2,
+    "ar": "1:مَّن 2:ذَا 3:ٱلَّذِى 4:يُقْرِضُ 5:ٱللَّهَ 6:قَرْضًا 7:حَسَنًا 8:فَيُضَٰعِفَهُۥ 9:لَهُۥ 10:وَلَهُۥٓ 11:أَجْرٌ 12:كَرِيمٌ",
+    "de": "Wer ist es denn, der Allah ein schönes Darlehen gibt? So vermehrt Er es ihm; und für ihn wird es trefflichen Lohn geben.",
+    "en": "(is)"
+   },
+   {
+    "ref": "23:77",
+    "target": 6,
+    "ar": "1:حَتَّىٰٓ 2:إِذَا 3:فَتَحْنَا 4:عَلَيْهِم 5:بَابًا 6:ذَا 7:عَذَابٍ 8:شَدِيدٍ 9:إِذَا 10:هُمْ 11:فِيهِ 12:مُبْلِسُونَ",
+    "de": "Wenn Wir ihnen dann ein Tor zu strenger Strafe öffnen, sind sie darin sogleich ganz verzweifelt.",
+    "en": "of"
+   },
+   {
+    "ref": "30:38",
+    "target": 2,
+    "ar": "1:فَـَٔاتِ 2:ذَا 3:ٱلْقُرْبَىٰ 4:حَقَّهُۥ 5:وَٱلْمِسْكِينَ 6:وَٱبْنَ 7:ٱلسَّبِيلِ 8:ذَٰلِكَ 9:خَيْرٌ 10:لِّلَّذِينَ 11:يُرِيدُونَ 12:وَجْهَ 13:ٱللَّهِ 14:وَأُو۟لَٰٓئِكَ 15:هُمُ 16:ٱلْمُفْلِحُونَ",
+    "de": "So lass dem Verwandten sein Recht zukommen, ebenso dem Bedürftigen und dem Sohn des Weges. Dies ist besser für diejenigen, die das Angesicht Allahs begehren. Und jene sind es, denen es wohl ergeht.",
+    "en": "(of)"
+   },
+   {
+    "ref": "2:245",
+    "target": 2,
+    "ar": "1:مَّن 2:ذَا 3:ٱلَّذِى 4:يُقْرِضُ 5:ٱللَّهَ 6:قَرْضًا 7:حَسَنًا 8:فَيُضَٰعِفَهُۥ 9:لَهُۥٓ 10:أَضْعَافًا 11:كَثِيرَةً 12:وَٱللَّهُ 13:يَقْبِضُ 14:وَيَبْصُۜطُ 15:وَإِلَيْهِ 16:تُرْجَعُونَ",
+    "de": "Wer ist es denn, der Allah ein schönes Darlehen gibt? So vermehrt Er es ihm um ein Vielfaches. Und Allah hält zurück und gewährt, und zu Ihm werdet ihr zurückgebracht.",
+    "en": "(is) the one"
+   },
+   {
+    "ref": "3:160",
+    "target": 10,
+    "ar": "1:إِن 2:يَنصُرْكُمُ 3:ٱللَّهُ 4:فَلَا 5:غَالِبَ 6:لَكُمْ 7:وَإِن 8:يَخْذُلْكُمْ 9:فَمَن 10:ذَا 11:ٱلَّذِى 12:يَنصُرُكُم 13:مِّنۢ 14:بَعْدِهِۦ 15:وَعَلَى 16:ٱللَّهِ 17:فَلْيَتَوَكَّلِ 18:ٱلْمُؤْمِنُونَ",
+    "de": "Wenn euch Allah unterstützt, dann kann euch keiner besiegen. Doch wenn Er euch im Stich lässt, wer ist es denn, der euch dann, nach Ihm, noch unterstützen könnte? Und auf Allah sollen sich die Gläubigen verlassen.",
+    "en": "(is)"
+   },
+   {
+    "ref": "33:17",
+    "target": 3,
+    "ar": "1:قُلْ 2:مَن 3:ذَا 4:ٱلَّذِى 5:يَعْصِمُكُم 6:مِّنَ 7:ٱللَّهِ 8:إِنْ 9:أَرَادَ 10:بِكُمْ 11:سُوٓءًا 12:أَوْ 13:أَرَادَ 14:بِكُمْ 15:رَحْمَةً 16:وَلَا 17:يَجِدُونَ 18:لَهُم 19:مِّن 20:دُونِ 21:ٱللَّهِ 22:وَلِيًّا 23:وَلَا 24:نَصِيرًا",
+    "de": "Sag: „Wer ist es denn, der euch vor Allah schützen könnte, wenn Er euch Schlechtes will oder wenn Er euch Barmherzigkeit (erweisen) will?“ Und sie werden für sich außer Allah weder Schutzherrn noch Unterstützer finden.",
+    "en": "(is) it that"
+   },
+   {
+    "ref": "35:18",
+    "target": 17,
+    "ar": "1:وَلَا 2:تَزِرُ 3:وَازِرَةٌ 4:وِزْرَ 5:أُخْرَىٰ 6:وَإِن 7:تَدْعُ 8:مُثْقَلَةٌ 9:إِلَىٰ 10:حِمْلِهَا 11:لَا 12:يُحْمَلْ 13:مِنْهُ 14:شَىْءٌ 15:وَلَوْ 16:كَانَ 17:ذَا 18:قُرْبَىٰٓ 19:إِنَّمَا 20:تُنذِرُ 21:ٱلَّذِينَ 22:يَخْشَوْنَ 23:رَبَّهُم 24:بِٱلْغَيْبِ 25:وَأَقَامُوا۟ 26:ٱلصَّلَوٰةَ 27:وَمَن 28:تَزَكَّىٰ 29:فَإِنَّمَا 30:يَتَزَكَّىٰ 31:لِنَفْسِهِۦ 32:وَإِلَى 33:ٱللَّهِ 34:ٱلْمَصِيرُ",
+    "de": "Keine lasttragende (Seele) nimmt die Last einer anderen auf sich. Und wenn eine Schwerbeladene (zum Mittragen) ihrer Last aufruft, wird nichts davon (für sie) getragen, selbst wenn es sich dabei um einen Verwandten handeln sollte. Du kannst nur diejenigen warnen, die ihren Herrn im Verborgenen fürchten und das Gebet verrichten. Und wer sich läutert, läutert sich nur zu seinem eigenen Vorteil, und zu Allah ist die Rückkehr.",
+    "en": "near"
+   },
+   {
+    "ref": "6:152",
+    "target": 26,
+    "ar": "1:وَلَا 2:تَقْرَبُوا۟ 3:مَالَ 4:ٱلْيَتِيمِ 5:إِلَّا 6:بِٱلَّتِى 7:هِىَ 8:أَحْسَنُ 9:حَتَّىٰ 10:يَبْلُغَ 11:أَشُدَّهُۥ 12:وَأَوْفُوا۟ 13:ٱلْكَيْلَ 14:وَٱلْمِيزَانَ 15:بِٱلْقِسْطِ 16:لَا 17:نُكَلِّفُ 18:نَفْسًا 19:إِلَّا 20:وُسْعَهَا 21:وَإِذَا 22:قُلْتُمْ 23:فَٱعْدِلُوا۟ 24:وَلَوْ 25:كَانَ 26:ذَا 27:قُرْبَىٰ 28:وَبِعَهْدِ 29:ٱللَّهِ 30:أَوْفُوا۟ 31:ذَٰلِكُمْ 32:وَصَّىٰكُم 33:بِهِۦ 34:لَعَلَّكُمْ 35:تَذَكَّرُونَ",
+    "de": "Und nähert euch nicht dem Besitz des Waisenkindes, außer auf die beste Art, bis es seine Vollreife erlangt hat. Und gebt volles Maß und Gewicht in Gerechtigkeit. - Wir erlegen keiner Seele mehr auf, als sie zu leisten vermag. Und wenn ihr euer Wort gebt, dann seid gerecht, auch wenn es um einen Verwandten geht. Und haltet euren Bund gegenüber Allah. Dies hat Er euch anbefohlen, auf dass ihr (es) bedenken möget!“",
+    "en": "(one of)"
+   },
+   {
+    "ref": "2:255",
+    "target": 21,
+    "ar": "1:ٱللَّهُ 2:لَآ 3:إِلَٰهَ 4:إِلَّا 5:هُوَ 6:ٱلْحَىُّ 7:ٱلْقَيُّومُ 8:لَا 9:تَأْخُذُهُۥ 10:سِنَةٌ 11:وَلَا 12:نَوْمٌ 13:لَّهُۥ 14:مَا 15:فِى 16:ٱلسَّمَٰوَٰتِ 17:وَمَا 18:فِى 19:ٱلْأَرْضِ 20:مَن 21:ذَا 22:ٱلَّذِى 23:يَشْفَعُ 24:عِندَهُۥٓ 25:إِلَّا 26:بِإِذْنِهِۦ 27:يَعْلَمُ 28:مَا 29:بَيْنَ 30:أَيْدِيهِمْ 31:وَمَا 32:خَلْفَهُمْ 33:وَلَا 34:يُحِيطُونَ 35:بِشَىْءٍ 36:مِّنْ 37:عِلْمِهِۦٓ 38:إِلَّا 39:بِمَا 40:شَآءَ 41:وَسِعَ 42:كُرْسِيُّهُ 43:ٱلسَّمَٰوَٰتِ 44:وَٱلْأَرْضَ 45:وَلَا 46:يَـُٔودُهُۥ 47:حِفْظُهُمَا 48:وَهُوَ 49:ٱلْعَلِىُّ 50:ٱلْعَظِيمُ",
+    "de": "Allah - es gibt keinen Anbetungswürdigen, außer Ihm, dem Lebendigen, dem Beständigen. Ihn überkommt weder Schlummer noch Schlaf. Ihm gehört, was in den Himmeln und was auf der Erde ist. Wer ist es denn, der bei Ihm Fürsprache einlegen könnte - außer mit Seiner Erlaubnis? Er weiß, was vor ihnen und was hinter ihnen liegt, sie aber umfassen nichts von Seinem Wissen - außer, was Er will. Sein Thronschemel umfasst die Himmel und die Erde, und ihre Behütung beschwert Ihn nicht. Und Er ist der Hohe, (und) der Gewaltige.",
+    "en": "(is) the one"
+   },
+   {
+    "ref": "5:106",
+    "target": 42,
+    "ar": "1:يَٰٓأَيُّهَا 2:ٱلَّذِينَ 3:ءَامَنُوا۟ 4:شَهَٰدَةُ 5:بَيْنِكُمْ 6:إِذَا 7:حَضَرَ 8:أَحَدَكُمُ 9:ٱلْمَوْتُ 10:حِينَ 11:ٱلْوَصِيَّةِ 12:ٱثْنَانِ 13:ذَوَا 14:عَدْلٍ 15:مِّنكُمْ 16:أَوْ 17:ءَاخَرَانِ 18:مِنْ 19:غَيْرِكُمْ 20:إِنْ 21:أَنتُمْ 22:ضَرَبْتُمْ 23:فِى 24:ٱلْأَرْضِ 25:فَأَصَٰبَتْكُم 26:مُّصِيبَةُ 27:ٱلْمَوْتِ 28:تَحْبِسُونَهُمَا 29:مِنۢ 30:بَعْدِ 31:ٱلصَّلَوٰةِ 32:فَيُقْسِمَانِ 33:بِٱللَّهِ 34:إِنِ 35:ٱرْتَبْتُمْ 36:لَا 37:نَشْتَرِى 38:بِهِۦ 39:ثَمَنًا 40:وَلَوْ 41:كَانَ 42:ذَا 43:قُرْبَىٰ 44:وَلَا 45:نَكْتُمُ 46:شَهَٰدَةَ 47:ٱللَّهِ 48:إِنَّآ 49:إِذًا 50:لَّمِنَ 51:ٱلْـَٔاثِمِينَ",
+    "de": "O die ihr glaubt, wenn einem von euch der Tod naht zu der Zeit, da (er sein) Vermächtnis (macht), (soll) das Zeugnis unter euch (erfolgen) - durch zwei gerechte Personen von euch oder durch zwei andere, (die) nicht von euch (sind) -, wenn ihr im Land umherreist und euch dann das Unglück des Todes trifft. Ihr sollt beide (Personen) nach dem Gebet festhalten, und sie sollen dann, wenn ihr zweifelt, bei Allah schwören: „Wir verkaufen es für keinen Preis, auch wenn es sich um einen Verwandten handelt, und verheimlichen das Zeugnis Allahs nicht; wir gehören sonst gewiss zu den Sündhaften.“",
+    "en": "(of)"
+   }
+  ]
+ },
+ {
+  "form": "F0765",
+  "ar": "عَلَيْهِنَّ",
+  "meaning": "auf ihnen (Frauen)",
+  "keep": [
+   {
+    "id": "F0765-E01",
+    "ref": "33:55",
+    "ctx": "Es besteht für sie kein Vergehen hinsichtlich ihrer Väter.",
+    "target_de": "für sie"
+   },
+   {
+    "id": "F0765-E02",
+    "ref": "12:31",
+    "ctx": "Und sagte (zu Yusuf): „Geh zu ihnen hinaus!“",
+    "target_de": "zu ihnen"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0765-E03",
+    "ref": "24:60",
+    "ctx": "ist es kein Vergehen, wenn sie ihre (Ober-)Gewänder ablegen",
+    "gloss": "für sie"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "33:59",
+    "target": 9,
+    "ar": "1:يَٰٓأَيُّهَا 2:ٱلنَّبِىُّ 3:قُل 4:لِّأَزْوَٰجِكَ 5:وَبَنَاتِكَ 6:وَنِسَآءِ 7:ٱلْمُؤْمِنِينَ 8:يُدْنِينَ 9:عَلَيْهِنَّ 10:مِن 11:جَلَٰبِيبِهِنَّ 12:ذَٰلِكَ 13:أَدْنَىٰٓ 14:أَن 15:يُعْرَفْنَ 16:فَلَا 17:يُؤْذَيْنَ 18:وَكَانَ 19:ٱللَّهُ 20:غَفُورًا 21:رَّحِيمًا",
+    "de": "O Prophet, sag deinen Gattinnen und deinen Töchtern und den Frauen der Gläubigen, sie sollen etwas von ihrem Überwurf über sich herunterziehen. Dies ist eher geeignet, dass sie erkannt und so nicht belästigt werden. Und Allah ist allvergebend und barmherzig.",
+    "en": "over themselves"
+   },
+   {
+    "ref": "33:49",
+    "target": 15,
+    "ar": "1:يَٰٓأَيُّهَا 2:ٱلَّذِينَ 3:ءَامَنُوٓا۟ 4:إِذَا 5:نَكَحْتُمُ 6:ٱلْمُؤْمِنَٰتِ 7:ثُمَّ 8:طَلَّقْتُمُوهُنَّ 9:مِن 10:قَبْلِ 11:أَن 12:تَمَسُّوهُنَّ 13:فَمَا 14:لَكُمْ 15:عَلَيْهِنَّ 16:مِنْ 17:عِدَّةٍ 18:تَعْتَدُّونَهَا 19:فَمَتِّعُوهُنَّ 20:وَسَرِّحُوهُنَّ 21:سَرَاحًا 22:جَمِيلًا",
+    "de": "O die ihr glaubt, wenn ihr gläubige Frauen heiratet und euch hierauf von ihnen scheidet, bevor ihr sie berührt habt, dann habt ihr ihnen gegenüber keine Wartezeit, die ihr zu berechnen hättet. So gewährt ihnen eine Abfindung und gebt sie auf schöne Weise frei.",
+    "en": "on them"
+   },
+   {
+    "ref": "4:15",
+    "target": 7,
+    "ar": "1:وَٱلَّٰتِى 2:يَأْتِينَ 3:ٱلْفَٰحِشَةَ 4:مِن 5:نِّسَآئِكُمْ 6:فَٱسْتَشْهِدُوا۟ 7:عَلَيْهِنَّ 8:أَرْبَعَةً 9:مِّنكُمْ 10:فَإِن 11:شَهِدُوا۟ 12:فَأَمْسِكُوهُنَّ 13:فِى 14:ٱلْبُيُوتِ 15:حَتَّىٰ 16:يَتَوَفَّىٰهُنَّ 17:ٱلْمَوْتُ 18:أَوْ 19:يَجْعَلَ 20:ٱللَّهُ 21:لَهُنَّ 22:سَبِيلًا",
+    "de": "Und diejenigen von euren Frauen, die das Abscheuliche begehen, - so bringt vier Zeugen von euch gegen sie. Wenn sie (es) bezeugen sollten, dann haltet sie (also die Frauen) in den Häusern fest, bis der Tod sie abberuft oder Allah ihnen einen (Aus)weg schafft.",
+    "en": "against them"
+   },
+   {
+    "ref": "65:6",
+    "target": 10,
+    "ar": "1:أَسْكِنُوهُنَّ 2:مِنْ 3:حَيْثُ 4:سَكَنتُم 5:مِّن 6:وُجْدِكُمْ 7:وَلَا 8:تُضَآرُّوهُنَّ 9:لِتُضَيِّقُوا۟ 10:عَلَيْهِنَّ 11:وَإِن 12:كُنَّ 13:أُو۟لَٰتِ 14:حَمْلٍ 15:فَأَنفِقُوا۟ 16:عَلَيْهِنَّ 17:حَتَّىٰ 18:يَضَعْنَ 19:حَمْلَهُنَّ 20:فَإِنْ 21:أَرْضَعْنَ 22:لَكُمْ 23:فَـَٔاتُوهُنَّ 24:أُجُورَهُنَّ 25:وَأْتَمِرُوا۟ 26:بَيْنَكُم 27:بِمَعْرُوفٍ 28:وَإِن 29:تَعَاسَرْتُمْ 30:فَسَتُرْضِعُ 31:لَهُۥٓ 32:أُخْرَىٰ",
+    "de": "Lasst sie dort wohnen, wo ihr (selbst) wohnt, von dem, was ihr euch leisten könnt. Und fügt ihnen keinen Schaden zu, um sie (dadurch) zu bedrängen. Und wenn sie schwanger sind, dann gebt für sie (das Nötige an Unterhalt) aus, bis sie mit dem niederkommen, was sie (in ihren Leibern) tragen. Wenn sie nun für euch (das Kind) stillen, dann gebt ihnen ihren Lohn, und beratet untereinander (darüber) in rechtlicher Weise. Wenn ihr aber einander Schwierigkeiten bereitet, dann soll eine andere (das Kind) für ihn (also den Vater) stillen.",
+    "en": "[on] them"
+   },
+   {
+    "ref": "4:34",
+    "target": 34,
+    "ar": "1:ٱلرِّجَالُ 2:قَوَّٰمُونَ 3:عَلَى 4:ٱلنِّسَآءِ 5:بِمَا 6:فَضَّلَ 7:ٱللَّهُ 8:بَعْضَهُمْ 9:عَلَىٰ 10:بَعْضٍ 11:وَبِمَآ 12:أَنفَقُوا۟ 13:مِنْ 14:أَمْوَٰلِهِمْ 15:فَٱلصَّٰلِحَٰتُ 16:قَٰنِتَٰتٌ 17:حَٰفِظَٰتٌ 18:لِّلْغَيْبِ 19:بِمَا 20:حَفِظَ 21:ٱللَّهُ 22:وَٱلَّٰتِى 23:تَخَافُونَ 24:نُشُوزَهُنَّ 25:فَعِظُوهُنَّ 26:وَٱهْجُرُوهُنَّ 27:فِى 28:ٱلْمَضَاجِعِ 29:وَٱضْرِبُوهُنَّ 30:فَإِنْ 31:أَطَعْنَكُمْ 32:فَلَا 33:تَبْغُوا۟ 34:عَلَيْهِنَّ 35:سَبِيلًا 36:إِنَّ 37:ٱللَّهَ 38:كَانَ 39:عَلِيًّا 40:كَبِيرًا",
+    "de": "Die Männer stehen in Verantwortung für die Frauen wegen dem, womit Allah die einen von ihnen vor den anderen ausgezeichnet hat und weil sie von ihrem Besitz (für sie) ausgeben. So sind die rechtschaffenen Frauen (Allah) demütig ergeben und hüten das zu Verbergende, weil Allah (es) hütet. Und diejenigen (Frauen), deren Widersetzlichkeit ihr befürchtet, so ermahnt sie (zunächst), meidet sie (danach) im Ehebett und (hierauf) schlagt sie (leicht). Wenn sie euch aber gehorchen, dann sucht kein (ungerechtes) Mittel gegen sie. Wahrlich, Allah ist (hoch) erhoben und groß.",
+    "en": "against them"
+   },
+   {
+    "ref": "2:228",
+    "target": 33,
+    "ar": "1:وَٱلْمُطَلَّقَٰتُ 2:يَتَرَبَّصْنَ 3:بِأَنفُسِهِنَّ 4:ثَلَٰثَةَ 5:قُرُوٓءٍ 6:وَلَا 7:يَحِلُّ 8:لَهُنَّ 9:أَن 10:يَكْتُمْنَ 11:مَا 12:خَلَقَ 13:ٱللَّهُ 14:فِىٓ 15:أَرْحَامِهِنَّ 16:إِن 17:كُنَّ 18:يُؤْمِنَّ 19:بِٱللَّهِ 20:وَٱلْيَوْمِ 21:ٱلْـَٔاخِرِ 22:وَبُعُولَتُهُنَّ 23:أَحَقُّ 24:بِرَدِّهِنَّ 25:فِى 26:ذَٰلِكَ 27:إِنْ 28:أَرَادُوٓا۟ 29:إِصْلَٰحًا 30:وَلَهُنَّ 31:مِثْلُ 32:ٱلَّذِى 33:عَلَيْهِنَّ 34:بِٱلْمَعْرُوفِ 35:وَلِلرِّجَالِ 36:عَلَيْهِنَّ 37:دَرَجَةٌ 38:وَٱللَّهُ 39:عَزِيزٌ 40:حَكِيمٌ",
+    "de": "Und die geschiedenen Frauen sollen (mit sich) selbst drei Perioden abwarten. Und es ist ihnen nicht erlaubt, zu verheimlichen, was Allah in ihren Mutterleibern erschaffen hat, wenn sie an Allah und den Jüngsten Tag glauben. Und ihre Ehemänner haben ein größeres Anrecht, sie zurückzunehmen, wenn sie eine Aussöhnung wollen. Und ihnen (also den Frauen) steht in rechtlicher Weise (gegenüber den Männern) das gleiche zu, wie (den Männern) gegenüber ihnen. Die Männer stehen aber eine Stufe über ihnen. Und Allah ist allmächtig und allweise.",
+    "en": "(is) on them"
+   }
+  ]
+ },
+ {
+  "form": "F0889",
+  "ar": "مَا",
+  "meaning": "(verstärkend, wird nicht übersetzt); z. B. „wo auch immer“",
+  "keep": [
+   {
+    "id": "F0889-E03",
+    "ref": "2:148",
+    "ctx": "Wo immer ihr auch sein werdet, Allah wird euch alle herbeibringen.",
+    "target_de": "immer"
+   }
+  ],
+  "replace": [
+   {
+    "id": "F0889-E02",
+    "ref": "89:16",
+    "ctx": "Was (ihn) aber angeht, wenn Er ihn prüft und ihm da(bei) seine Versorgung bemisst, so sagt er: „Mein Herr hat mich erniedrigt.“",
+    "gloss": "(verstärkend)"
+   },
+   {
+    "id": "F0889-E01",
+    "ref": "7:10",
+    "ctx": "Wie wenig ihr doch dankbar seid!",
+    "gloss": "was (verstärkend)"
+   }
+  ],
+  "cands": [
+   {
+    "ref": "101:2",
+    "target": 1,
+    "ar": "1:مَا 2:ٱلْقَارِعَةُ",
+    "de": "Was ist die verhängnisvolle (Stunde)?",
+    "en": "What"
+   },
+   {
+    "ref": "69:2",
+    "target": 1,
+    "ar": "1:مَا 2:ٱلْحَآقَّةُ",
+    "de": "was ist die fälligwerdende (Stunde)?",
+    "en": "What"
+   },
+   {
+    "ref": "82:12",
+    "target": 2,
+    "ar": "1:يَعْلَمُونَ 2:مَا 3:تَفْعَلُونَ",
+    "de": "die wissen, was ihr tut.",
+    "en": "whatever"
+   },
+   {
+    "ref": "56:58",
+    "target": 2,
+    "ar": "1:أَفَرَءَيْتُم 2:مَّا 3:تُمْنُونَ",
+    "de": "Was meint ihr denn zu dem, was ihr als Samen ausspritzt?",
+    "en": "what"
+   },
+   {
+    "ref": "56:63",
+    "target": 2,
+    "ar": "1:أَفَرَءَيْتُم 2:مَّا 3:تَحْرُثُونَ",
+    "de": "Was meint ihr denn zu dem, was ihr an Saatfeldern pflügt?",
+    "en": "what"
+   },
+   {
+    "ref": "53:54",
+    "target": 2,
+    "ar": "1:فَغَشَّىٰهَا 2:مَا 3:غَشَّىٰ",
+    "de": "So überdeckte sie, was (sie dann) überdeckte.",
+    "en": "what"
+   },
+   {
+    "ref": "113:2",
+    "target": 3,
+    "ar": "1:مِن 2:شَرِّ 3:مَا 4:خَلَقَ",
+    "de": "vor dem Übel dessen, was Er erschaffen hat,",
+    "en": "(of) what"
+   },
+   {
+    "ref": "109:2",
+    "target": 3,
+    "ar": "1:لَآ 2:أَعْبُدُ 3:مَا 4:تَعْبُدُونَ",
+    "de": "ich diene nicht dem, dem ihr dient,",
+    "en": "what"
+   },
+   {
+    "ref": "104:5",
+    "target": 3,
+    "ar": "1:وَمَآ 2:أَدْرَىٰكَ 3:مَا 4:ٱلْحُطَمَةُ",
+    "de": "Und was lässt dich wissen, was Al-Hutamah ist?",
+    "en": "what"
+   },
+   {
+    "ref": "101:3",
+    "target": 3,
+    "ar": "1:وَمَآ 2:أَدْرَىٰكَ 3:مَا 4:ٱلْقَارِعَةُ",
+    "de": "Und was lässt dich wissen, was die verhängnisvolle (Stunde) ist?",
+    "en": "what"
+   },
+   {
+    "ref": "101:10",
+    "target": 3,
+    "ar": "1:وَمَآ 2:أَدْرَىٰكَ 3:مَا 4:هِيَهْ",
+    "de": "Und was lässt dich wissen, was dies ist?",
+    "en": "what"
+   },
+   {
+    "ref": "100:10",
+    "target": 2,
+    "ar": "1:وَحُصِّلَ 2:مَا 3:فِى 4:ٱلصُّدُورِ",
+    "de": "und herausgeholt wird, was in den Brüsten ist,",
+    "en": "what"
+   },
+   {
+    "ref": "99:3",
+    "target": 3,
+    "ar": "1:وَقَالَ 2:ٱلْإِنسَٰنُ 3:مَا 4:لَهَا",
+    "de": "und der Mensch sagt: „Was ist mit ihr?“,",
+    "en": "\"What"
+   },
+   {
+    "ref": "90:12",
+    "target": 3,
+    "ar": "1:وَمَآ 2:أَدْرَىٰكَ 3:مَا 4:ٱلْعَقَبَةُ",
+    "de": "Und was lässt dich wissen, was der steile Passweg (, der zum Eintritt in den Paradiesgarten überquert werden muss,) ist?",
+    "en": "what"
+   }
+  ]
+ }
+]

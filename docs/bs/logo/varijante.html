@@ -1,0 +1,38 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Logo varijante</title>
+<style>
+  @font-face { font-family: M; font-weight: 700; src: url('../../../app/node_modules/@expo-google-fonts/montserrat/700Bold/Montserrat_700Bold.ttf'); }
+  @font-face { font-family: M; font-weight: 600; src: url('../../../app/node_modules/@expo-google-fonts/montserrat/600SemiBold/Montserrat_600SemiBold.ttf'); }
+  @font-face { font-family: Q; src: url('../../../app/node_modules/@expo-google-fonts/amiri-quran/400Regular/AmiriQuran_400Regular.ttf'); }
+  html, body { margin: 0; width: 1254px; height: 1254px; overflow: hidden; background: #fff; }
+  .wrap { position: relative; width: 1254px; height: 1254px; }
+  .wrap img { position: absolute; inset: 0; width: 1254px; height: 1254px; }
+  .t { position: absolute; left: 470px; width: 470px; text-align: center; }
+  .lat { font-family: M; font-weight: 700; color: #fff; letter-spacing: 6px; text-shadow: 0 3px 8px rgba(0,0,30,.35); }
+  .sub { font-family: M; font-weight: 600; color: #F5C542; letter-spacing: 1px; text-shadow: 0 2px 6px rgba(0,0,30,.35); }
+  .ar { font-family: Q; color: #F5C542; direction: rtl; text-shadow: 0 3px 8px rgba(0,0,30,.35); }
+  .v { display: none; } body.a .va, body.b .vb, body.c .vc { display: block; }
+</style></head>
+<body>
+<div class="wrap">
+  <img src="logo-bosna-original.webp" alt="">
+  <!-- A: samo latinica -->
+  <div class="t v va" style="top: 300px">
+    <div class="lat" style="font-size: 104px">KURAN</div>
+    <div class="sub" style="font-size: 54px; margin-top: 4px">riječ po riječ</div>
+  </div>
+  <!-- B: arapski naziv + latinica -->
+  <div class="t v vb" style="top: 250px; left: 500px">
+    <div class="ar" style="font-size: 100px; line-height: 1.45">ٱلْقُرْءَان</div>
+    <div class="lat" style="font-size: 60px; letter-spacing: 4px; margin-top: 0">KURAN</div>
+    <div class="sub" style="font-size: 40px; margin-top: 0">riječ po riječ</div>
+  </div>
+  <!-- C: ajet 73:4 + latinica -->
+  <div class="t v vc" style="top: 262px">
+    <div class="ar" style="font-size: 50px; line-height: 1.8">وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا</div>
+    <div class="lat" style="font-size: 88px; margin-top: 0">KURAN</div>
+    <div class="sub" style="font-size: 50px; margin-top: 4px">riječ po riječ</div>
+  </div>
+</div>
+<script>document.body.className = (location.hash || '#a').slice(1);</script>
+</body></html>

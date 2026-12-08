@@ -1,0 +1,926 @@
+[
+  {
+    "lem": "qatala",
+    "form": "يَقْتُلُونَ",
+    "meaning_de": "sie töten",
+    "examples": [
+      {
+        "ref": "5:70",
+        "start_word": 1,
+        "end_word": 19,
+        "target": 19,
+        "context_de": "Wir haben bereits mit den Kindern Israils ein Abkommen getroffen und sandten zu ihnen Gesandte. Jedes Mal, wenn ein Gesandter zu ihnen kam mit etwas, wozu sie selbst nicht neigten, bezichtigten sie einen Teil (der Gesandten) der Lüge und töteten einen (anderen) Teil.",
+        "target_de": "töteten",
+        "gloss_de": "sie töten(ten)"
+      },
+      {
+        "ref": "25:68",
+        "start_word": 8,
+        "end_word": 15,
+        "target": 9,
+        "context_de": "und nicht die Seele töten, die Allah (zu töten) verboten hat, außer aus einem rechtmäßigen Grund,",
+        "target_de": "töten",
+        "gloss_de": "sie töten"
+      },
+      {
+        "ref": "3:21",
+        "start_word": 1,
+        "end_word": 18,
+        "target": 6,
+        "context_de": "Wahrlich, diejenigen, die die Zeichen Allahs verleugnen, die Propheten zu Unrecht töten und diejenigen unter den Menschen töten, die Gerechtigkeit befehlen, so verkünde ihnen schmerzhafte Strafe.",
+        "target_de": "töten",
+        "gloss_de": "und sie töten"
+      }
+    ]
+  },
+  {
+    "lem": "wajoh",
+    "form": "وُجُوهٌ",
+    "meaning_de": "(manche) Gesichter",
+    "examples": [
+      {
+        "ref": "88:2",
+        "start_word": 1,
+        "end_word": 3,
+        "target": 1,
+        "context_de": "(Die einen) Gesichter werden an jenem Tag demütig sein,",
+        "target_de": "Gesichter"
+      },
+      {
+        "ref": "88:8",
+        "start_word": 1,
+        "end_word": 3,
+        "target": 1,
+        "context_de": "(Die anderen) Gesichter werden an jenem Tag (hoch) erfreut sein,",
+        "target_de": "Gesichter"
+      },
+      {
+        "ref": "80:38",
+        "start_word": 1,
+        "end_word": 3,
+        "target": 1,
+        "context_de": "(Die einen) Gesichter werden an jenem Tag strahlend sein,",
+        "target_de": "Gesichter"
+      }
+    ]
+  },
+  {
+    "lem": "bayot",
+    "form": "ٱلْبَيْتِ",
+    "meaning_de": "das Haus (die Kaaba)",
+    "examples": [
+      {
+        "ref": "106:3",
+        "start_word": 1,
+        "end_word": 4,
+        "target": 4,
+        "context_de": "So sollen sie dem Herrn dieses Hauses dienen,",
+        "target_de": "Hauses",
+        "gloss_de": "das Haus"
+      },
+      {
+        "ref": "8:35",
+        "start_word": 1,
+        "end_word": 8,
+        "target": 5,
+        "context_de": "Und ihr Gebet beim Haus war ja nur Pfeifen und Klatschen.",
+        "target_de": "Haus"
+      },
+      {
+        "ref": "22:33",
+        "start_word": 1,
+        "end_word": 11,
+        "target": 10,
+        "context_de": "Ihr habt an ihnen (also an diesen Opfergaben) allerlei Nutzen auf eine festgesetzte Frist, hierauf liegt ihr Schlachtort beim alt(ehrwürdig)en Haus.",
+        "target_de": "Haus"
+      }
+    ]
+  },
+  {
+    "lem": ">aSaAba",
+    "form": "أَصَابَهُمْ",
+    "meaning_de": "es traf sie, es befiel sie",
+    "examples": [
+      {
+        "ref": "22:35",
+        "start_word": 1,
+        "end_word": 15,
+        "target": 10,
+        "context_de": "denjenigen, deren Herzen sich vor Ehrfurcht regen, wenn Allahs gedacht wird, die das geduldig ertragen, was sie trifft, das Gebet verrichten und von dem, womit Wir sie versorgt haben, ausgeben.",
+        "target_de": "sie trifft",
+        "gloss_de": "es hat sie getroffen"
+      },
+      {
+        "ref": "3:146",
+        "start_word": 8,
+        "end_word": 14,
+        "target": 11,
+        "context_de": "Sie erlahmten nicht wegen dessen, was sie auf dem Weg Allahs traf,",
+        "target_de": "sie … traf",
+        "gloss_de": "es traf sie"
+      },
+      {
+        "ref": "11:81",
+        "start_word": 1,
+        "end_word": 23,
+        "target": 23,
+        "context_de": "Sie sagten: „O Lut, wir sind die Gesandten deines Herrn. Sie werden nicht zu dir gelangen. So zieh mit deinen Angehörigen in einem Teil der Nacht fort, und niemand von euch soll sich umdrehen - außer deiner Frau! Wahrlich, es wird sie das treffen, was jene trifft.",
+        "target_de": "jene trifft",
+        "gloss_de": "es trifft sie"
+      }
+    ]
+  },
+  {
+    "lem": "Eayon",
+    "form": "عُيُونٍ",
+    "meaning_de": "Quellen",
+    "examples": [
+      {
+        "ref": "26:134",
+        "start_word": 1,
+        "end_word": 2,
+        "target": 2,
+        "context_de": "und Gärten und Quellen.",
+        "target_de": "Quellen",
+        "gloss_de": "und Quellen"
+      },
+      {
+        "ref": "44:52",
+        "start_word": 1,
+        "end_word": 3,
+        "target": 3,
+        "context_de": "in Gärten und an Quellen.",
+        "target_de": "Quellen",
+        "gloss_de": "und Quellen"
+      },
+      {
+        "ref": "26:57",
+        "start_word": 1,
+        "end_word": 4,
+        "target": 4,
+        "context_de": "So trieben Wir sie hinaus von Gärten und Quellen,",
+        "target_de": "Quellen",
+        "gloss_de": "und Quellen"
+      }
+    ],
+    "note": "alle Belege nur mit و-Präfix (وَعُيُونٍ)"
+  },
+  {
+    "lem": "mas~a",
+    "form": "مَسَّ",
+    "meaning_de": "es berührte, es traf",
+    "examples": [
+      {
+        "ref": "7:95",
+        "start_word": 1,
+        "end_word": 18,
+        "target": 10,
+        "context_de": "Hierauf tauschten Wir anstelle des Schlechten Gutes ein, bis sie (sich und ihren Besitz) vermehrten und sagten: „Bereits unseren Vätern ist Leid und (auch) Freude widerfahren.“ Da ergriffen Wir sie plötzlich, ohne dass sie es merkten.",
+        "target_de": "ist … widerfahren",
+        "gloss_de": "es hat getroffen"
+      },
+      {
+        "ref": "30:33",
+        "start_word": 1,
+        "end_word": 18,
+        "target": 2,
+        "context_de": "Und wenn die Menschen ein Schaden trifft, rufen sie ihren Herrn an, indem sie sich Ihm reumütig zuwenden. Wenn Er sie hierauf Barmherzigkeit von Sich kosten lässt, gesellt sogleich eine Gruppe von ihnen ihrem Herrn (andere) bei,",
+        "target_de": "trifft",
+        "gloss_de": "es trifft, es berührt"
+      },
+      {
+        "ref": "10:12",
+        "start_word": 1,
+        "end_word": 10,
+        "target": 2,
+        "context_de": "Und wenn dem Menschen Schaden zustößt, ruft er Uns auf der Seite (liegend), im Sitzen oder Stehen an.",
+        "target_de": "zustößt",
+        "gloss_de": "es trifft, es berührt"
+      }
+    ]
+  },
+  {
+    "lem": "qa`tala",
+    "form": "قَٰتِلُوا۟",
+    "meaning_de": "kämpft! (Befehl, Mehrzahl)",
+    "examples": [
+      {
+        "ref": "9:29",
+        "start_word": 1,
+        "end_word": 8,
+        "target": 1,
+        "context_de": "Kämpft gegen diejenigen, die nicht an Allah und nicht an den Jüngsten Tag glauben",
+        "target_de": "Kämpft"
+      },
+      {
+        "ref": "9:123",
+        "start_word": 1,
+        "end_word": 8,
+        "target": 4,
+        "context_de": "O die ihr glaubt, bekämpft diejenigen unter den Ungläubigen, die in eurer Nähe sind,",
+        "target_de": "bekämpft",
+        "gloss_de": "kämpft (gegen)!"
+      },
+      {
+        "ref": "3:167",
+        "start_word": 1,
+        "end_word": 12,
+        "target": 7,
+        "context_de": "und damit Er diejenigen kennt (und sieht), die heucheln, zu denen gesagt wurde: „Kommt her und kämpft auf dem Weg Allahs oder wehrt ab.“",
+        "target_de": "kämpft",
+        "gloss_de": "kämpft!"
+      }
+    ]
+  },
+  {
+    "lem": "baEava",
+    "form": "يُبْعَثُونَ",
+    "meaning_de": "sie werden auferweckt",
+    "examples": [
+      {
+        "ref": "26:87",
+        "start_word": 1,
+        "end_word": 4,
+        "target": 4,
+        "context_de": "Und stürze mich nicht in Schande am Tag, da sie auferweckt werden,",
+        "target_de": "sie auferweckt werden"
+      },
+      {
+        "ref": "7:14",
+        "start_word": 1,
+        "end_word": 5,
+        "target": 5,
+        "context_de": "Er (also Iblis) sagte: „Gewähre mir Aufschub bis zu dem Tag, an dem sie auferweckt werden.“",
+        "target_de": "sie auferweckt werden"
+      },
+      {
+        "ref": "16:21",
+        "start_word": 1,
+        "end_word": 7,
+        "target": 7,
+        "context_de": "(Sie sind) Tote, keine Lebendigen; und sie merken nicht, wann sie auferweckt werden.",
+        "target_de": "sie auferweckt werden"
+      }
+    ]
+  },
+  {
+    "lem": "suw^'",
+    "form": "سُوٓءُ",
+    "meaning_de": "das Böse, das Schlimme (von …)",
+    "examples": [
+      {
+        "ref": "27:5",
+        "start_word": 1,
+        "end_word": 10,
+        "target": 4,
+        "context_de": "Jene sind es, für die es böse Strafe geben wird, und im Jenseits sind sie die größten Verlierer.",
+        "target_de": "böse",
+        "gloss_de": "das Böse (von …)"
+      },
+      {
+        "ref": "40:45",
+        "start_word": 1,
+        "end_word": 10,
+        "target": 9,
+        "context_de": "So bewahrte Allah ihn vor den Bosheiten dessen, was sie an Ränken geschmiedet hatten, und die Leute Fir'auns umschloß die böse Strafe,",
+        "target_de": "böse",
+        "gloss_de": "das Böse (von …)"
+      },
+      {
+        "ref": "13:25",
+        "start_word": 1,
+        "end_word": 23,
+        "target": 22,
+        "context_de": "Und diejenigen, die den Bund Allahs nach seiner Abmachung brechen, und (das) trennen, was Allah angeordnet hat, dass es verbunden werden soll, und auf der Erde Unheil stiften, für jene gibt es den Fluch und eine schlimme Wohnstätte.",
+        "target_de": "schlimme",
+        "gloss_de": "das Schlimme (von …)"
+      }
+    ]
+  },
+  {
+    "lem": "niEomap",
+    "form": "نِعْمَتَ",
+    "meaning_de": "die Gunst (von …), die Gunstgabe",
+    "examples": [
+      {
+        "ref": "16:83",
+        "start_word": 1,
+        "end_word": 7,
+        "target": 2,
+        "context_de": "Sie (er)kennen die Gunstgabe Allahs, hierauf verleugnen sie diese, und die meisten von ihnen sind ja Ungläubige.",
+        "target_de": "Gunstgabe",
+        "gloss_de": "die Gunst (von …)"
+      },
+      {
+        "ref": "35:3",
+        "start_word": 1,
+        "end_word": 6,
+        "target": 4,
+        "context_de": "O ihr Menschen, gedenkt der Gunstgabe Allahs euch gegenüber.",
+        "target_de": "Gunstgabe",
+        "gloss_de": "die Gunst (von …)"
+      },
+      {
+        "ref": "14:34",
+        "start_word": 6,
+        "end_word": 11,
+        "target": 8,
+        "context_de": "Und wenn ihr die Gunstgaben Allahs aufzählen wolltet, könntet ihr sie nicht erfassen.",
+        "target_de": "Gunstgaben",
+        "gloss_de": "die Gunst (von …)"
+      }
+    ]
+  },
+  {
+    "lem": "zaAda",
+    "form": "زَادَهُمْ",
+    "meaning_de": "er/es mehrte ihnen, gab ihnen mehr",
+    "examples": [
+      {
+        "ref": "47:17",
+        "start_word": 1,
+        "end_word": 6,
+        "target": 3,
+        "context_de": "Und denjenigen, die rechtgeleitet sind, mehrt Er die Rechtleitung und verleiht ihnen ihre Furcht (vor Allah).",
+        "target_de": "mehrt Er",
+        "gloss_de": "Er mehrte ihnen"
+      },
+      {
+        "ref": "33:22",
+        "start_word": 14,
+        "end_word": 18,
+        "target": 15,
+        "context_de": "Und es mehrte ihnen nur den Glauben und die Ergebung.",
+        "target_de": "mehrte ihnen",
+        "gloss_de": "es mehrte ihnen"
+      },
+      {
+        "ref": "35:42",
+        "start_word": 13,
+        "end_word": 19,
+        "target": 17,
+        "context_de": "Als dann aber ein Warner zu ihnen kam, mehrte es in ihnen nur (noch) die Abneigung,",
+        "target_de": "mehrte es in ihnen",
+        "gloss_de": "es mehrte ihnen"
+      }
+    ]
+  },
+  {
+    "lem": "baSar",
+    "form": "ٱلْأَبْصَٰرُ",
+    "meaning_de": "die Blicke, die Augen",
+    "examples": [
+      {
+        "ref": "6:103",
+        "start_word": 1,
+        "end_word": 9,
+        "target": 3,
+        "context_de": "Die Blicke erfassen Ihn nicht, Er aber erfasst die Blicke. Und Er ist der Feinfühlige und Allkundige.",
+        "target_de": "Blicke"
+      },
+      {
+        "ref": "14:42",
+        "start_word": 8,
+        "end_word": 13,
+        "target": 13,
+        "context_de": "Vielmehr stellt Er sie nur zurück bis zu einem Tag, an dem die Blicke starr werden.",
+        "target_de": "Blicke"
+      },
+      {
+        "ref": "22:46",
+        "start_word": 14,
+        "end_word": 20,
+        "target": 17,
+        "context_de": "Denn nicht die Blicke sind blind, sondern blind sind die Herzen,",
+        "target_de": "Blicke"
+      }
+    ]
+  },
+  {
+    "lem": "daAr",
+    "form": "ٱلدَّارِ",
+    "meaning_de": "die Wohnstätte (oft: das Jenseits)",
+    "examples": [
+      {
+        "ref": "13:24",
+        "start_word": 1,
+        "end_word": 7,
+        "target": 7,
+        "context_de": "„Friede sei auf euch dafür, dass ihr geduldig wart!“ Wie trefflich ist doch die endgültige Wohnstätte!",
+        "target_de": "Wohnstätte"
+      },
+      {
+        "ref": "40:52",
+        "start_word": 8,
+        "end_word": 10,
+        "target": 10,
+        "context_de": "und es für sie die schlimme Wohnstätte geben wird.",
+        "target_de": "Wohnstätte"
+      },
+      {
+        "ref": "6:135",
+        "start_word": 1,
+        "end_word": 18,
+        "target": 14,
+        "context_de": "Sag: „O mein Volk, handelt nach eurer Stellung! Ich werde ebenfalls (so) handeln. Dann werdet ihr (noch) erfahren, wem die letztendliche Wohnstätte gehören wird.“ Wahrlich, den Ungerechten wird es nicht wohl ergehen.",
+        "target_de": "Wohnstätte"
+      }
+    ]
+  },
+  {
+    "lem": "Zan~a",
+    "form": "ظَنُّوٓا۟",
+    "meaning_de": "sie meinten, sie glaubten",
+    "examples": [
+      {
+        "ref": "28:39",
+        "start_word": 8,
+        "end_word": 12,
+        "target": 8,
+        "context_de": "und glaubten, dass sie (am Tag der Auferstehung) nicht zu Uns zurückgebracht würden.",
+        "target_de": "glaubten",
+        "gloss_de": "und sie glaubten"
+      },
+      {
+        "ref": "12:110",
+        "start_word": 5,
+        "end_word": 8,
+        "target": 5,
+        "context_de": "und sie meinten, dass sie belogen worden seien,",
+        "target_de": "sie meinten",
+        "gloss_de": "und sie meinten"
+      },
+      {
+        "ref": "7:171",
+        "start_word": 7,
+        "end_word": 10,
+        "target": 7,
+        "context_de": "und sie glaubten, er würde auf sie fallen",
+        "target_de": "sie glaubten",
+        "gloss_de": "und sie glaubten"
+      }
+    ],
+    "note": "alle Belege nur mit و/ف-Präfix"
+  },
+  {
+    "lem": "naba>",
+    "form": "أَنۢبَآءِ",
+    "meaning_de": "die Nachrichten (von …)",
+    "examples": [
+      {
+        "ref": "11:100",
+        "start_word": 1,
+        "end_word": 4,
+        "target": 3,
+        "context_de": "Dies gehört zu den Kunden von den Ortschaften;",
+        "target_de": "Kunden",
+        "gloss_de": "Nachrichten (von …)"
+      },
+      {
+        "ref": "12:102",
+        "start_word": 1,
+        "end_word": 6,
+        "target": 3,
+        "context_de": "Dies gehört zu den Kunden vom Verborgenen, das Wir dir (als Offenbarung) eingeben.",
+        "target_de": "Kunden",
+        "gloss_de": "Nachrichten (von …)"
+      },
+      {
+        "ref": "3:44",
+        "start_word": 1,
+        "end_word": 6,
+        "target": 3,
+        "context_de": "Dies gehört zu den Nachrichten über das Verborgene, die Wir dir (als Offenbarung) eingeben.",
+        "target_de": "Nachrichten",
+        "gloss_de": "Nachrichten (von …)"
+      }
+    ]
+  },
+  {
+    "lem": "Hasiba",
+    "form": "يَحْسَبُونَ",
+    "meaning_de": "sie meinen, sie denken",
+    "examples": [
+      {
+        "ref": "43:80",
+        "start_word": 1,
+        "end_word": 7,
+        "target": 2,
+        "context_de": "Oder meinen sie, dass Wir ihr Geheimes und ihre vertraulichen Gespräche nicht hören?",
+        "target_de": "meinen sie"
+      },
+      {
+        "ref": "63:4",
+        "start_word": 12,
+        "end_word": 15,
+        "target": 12,
+        "context_de": "Sie meinen, jeder Schrei sei gegen sie.",
+        "target_de": "Sie meinen"
+      },
+      {
+        "ref": "33:20",
+        "start_word": 1,
+        "end_word": 4,
+        "target": 1,
+        "context_de": "Sie meinen, die Gruppierungen seien nicht weggegangen.",
+        "target_de": "Sie meinen"
+      }
+    ]
+  },
+  {
+    "lem": "$ahida",
+    "form": "شَهِدَ",
+    "meaning_de": "er bezeugte; er war anwesend",
+    "examples": [
+      {
+        "ref": "3:18",
+        "start_word": 1,
+        "end_word": 7,
+        "target": 1,
+        "context_de": "Allah bezeugt, dass es keinen Anbetungswürdigen gibt außer Ihm;",
+        "target_de": "bezeugt",
+        "gloss_de": "er bezeugt(e)"
+      },
+      {
+        "ref": "43:86",
+        "start_word": 1,
+        "end_word": 13,
+        "target": 10,
+        "context_de": "Und diejenigen, die sie anstatt Seiner anrufen, verfügen nicht über die Fürsprache, außer wer der Wahrheit entsprechend bezeugt, und sie wissen (es).",
+        "target_de": "bezeugt",
+        "gloss_de": "er bezeugt(e)"
+      },
+      {
+        "ref": "2:185",
+        "start_word": 13,
+        "end_word": 17,
+        "target": 14,
+        "context_de": "Wer von euch nun während dieses Monats anwesend ist, der soll ihn fasten,",
+        "target_de": "anwesend ist",
+        "gloss_de": "er ist anwesend"
+      }
+    ]
+  },
+  {
+    "lem": ">an*ara",
+    "form": "لِتُنذِرَ",
+    "meaning_de": "damit du warnst",
+    "examples": [
+      {
+        "ref": "36:6",
+        "start_word": 1,
+        "end_word": 7,
+        "target": 1,
+        "context_de": "damit du ein Volk warnst, dessen Väter nicht gewarnt wurden, sodass sie (gegenüber allem) unachtsam sind.",
+        "target_de": "damit du … warnst"
+      },
+      {
+        "ref": "7:2",
+        "start_word": 1,
+        "end_word": 13,
+        "target": 10,
+        "context_de": "(Das ist) ein Buch, das zu dir (als Offenbarung) hinabgesandt worden ist - so soll seinetwegen in deiner Brust keine Bedrängnis sein -, damit du mit ihm warnst, und als Ermahnung für die Gläubigen.",
+        "target_de": "damit du … warnst"
+      },
+      {
+        "ref": "32:3",
+        "start_word": 1,
+        "end_word": 18,
+        "target": 9,
+        "context_de": "Oder sagen sie: „Er hat es ersonnen?“ Vielmehr ist es die Wahrheit von deinem Herrn, damit du ein Volk warnst, zu dem noch kein Warner vor dir gekommen ist, auf dass sie rechtgeleitet werden mögen.",
+        "target_de": "damit du … warnst"
+      }
+    ]
+  },
+  {
+    "lem": ">udoxila",
+    "form": "يُدْخِلْهُ",
+    "meaning_de": "er lässt ihn eintreten",
+    "examples": [
+      {
+        "ref": "4:14",
+        "start_word": 1,
+        "end_word": 13,
+        "target": 7,
+        "context_de": "Und wer sich aber Allah und Seinem Gesandten widersetzt und Seine Grenzen überschreitet, den lässt Er in ein Feuer eingehen, ewig wird er darin verweilen; und für ihn gibt es schmachvolle Strafe.",
+        "target_de": "den lässt Er … eingehen",
+        "gloss_de": "er lässt ihn eintreten"
+      },
+      {
+        "ref": "4:13",
+        "start_word": 1,
+        "end_word": 18,
+        "target": 8,
+        "context_de": "Dies sind die Grenzen Allahs. Wer nun Allah und Seinem Gesandten gehorcht, den wird Er in Gärten eingehen lassen, durcheilt von Bächen, ewig verweilen sie darin; und dies ist der gewaltige Erfolg.",
+        "target_de": "den wird Er … eingehen lassen",
+        "gloss_de": "er lässt ihn eintreten"
+      },
+      {
+        "ref": "48:17",
+        "start_word": 13,
+        "end_word": 22,
+        "target": 17,
+        "context_de": "Wer Allah und Seinem Gesandten gehorcht, den wird Er in Gärten eingehen lassen, unter denen Bäche fließen.",
+        "target_de": "den wird Er … eingehen lassen",
+        "gloss_de": "er lässt ihn eintreten"
+      }
+    ]
+  },
+  {
+    "lem": "fawoq",
+    "form": "فَوْقَ",
+    "meaning_de": "über, oberhalb",
+    "examples": [
+      {
+        "ref": "44:48",
+        "start_word": 1,
+        "end_word": 7,
+        "target": 3,
+        "context_de": "Hierauf gießt über seinen Kopf von der Strafe des heißen Wassers.“",
+        "target_de": "über"
+      },
+      {
+        "ref": "6:18",
+        "start_word": 1,
+        "end_word": 7,
+        "target": 3,
+        "context_de": "Und Er ist der Bezwinger über (und oberhalb) Seine(r) Diener, und Er ist der Allweise und Allkundige.",
+        "target_de": "über"
+      },
+      {
+        "ref": "49:2",
+        "start_word": 1,
+        "end_word": 9,
+        "target": 7,
+        "context_de": "O die ihr glaubt, erhebt nicht eure Stimmen über die Stimme des Propheten,",
+        "target_de": "über"
+      }
+    ]
+  },
+  {
+    "lem": "Hamala",
+    "form": "تَحْمِلُ",
+    "meaning_de": "sie trägt (weiblich); sie wird schwanger",
+    "examples": [
+      {
+        "ref": "29:60",
+        "start_word": 1,
+        "end_word": 6,
+        "target": 5,
+        "context_de": "Und wie viele Tiere tragen ihre (eigene) Versorgung nicht (selbst) herbei!",
+        "target_de": "tragen … herbei",
+        "gloss_de": "sie trägt"
+      },
+      {
+        "ref": "13:8",
+        "start_word": 1,
+        "end_word": 6,
+        "target": 4,
+        "context_de": "Allah weiß, was jedes weibliche Wesen trägt (und womit sie schwanger ist)",
+        "target_de": "trägt",
+        "gloss_de": "sie trägt"
+      },
+      {
+        "ref": "35:11",
+        "start_word": 11,
+        "end_word": 18,
+        "target": 12,
+        "context_de": "Und nicht schwanger wird ein weibliches Wesen noch kommt es nieder, außer mit Seinem Wissen.",
+        "target_de": "schwanger wird",
+        "gloss_de": "sie wird schwanger"
+      }
+    ]
+  },
+  {
+    "lem": "Ea*~aba",
+    "form": "يُعَذِّبُ",
+    "meaning_de": "er straft",
+    "examples": [
+      {
+        "ref": "29:21",
+        "start_word": 1,
+        "end_word": 8,
+        "target": 1,
+        "context_de": "Er straft, wen Er will, und Er erbarmt Sich, wessen Er will. Und zu Ihm werdet ihr zurückgebracht.",
+        "target_de": "straft"
+      },
+      {
+        "ref": "5:40",
+        "start_word": 9,
+        "end_word": 14,
+        "target": 9,
+        "context_de": "Er straft, wen Er will, und vergibt, wem Er will.",
+        "target_de": "straft"
+      },
+      {
+        "ref": "89:25",
+        "start_word": 1,
+        "end_word": 5,
+        "target": 3,
+        "context_de": "So wird an jenem Tag niemand strafen, so wie Er straft,",
+        "target_de": "strafen",
+        "gloss_de": "er straft"
+      }
+    ]
+  },
+  {
+    "lem": "$ariyk",
+    "form": "شُرَكَآءَ",
+    "meaning_de": "Teilhaber",
+    "examples": [
+      {
+        "ref": "34:27",
+        "start_word": 1,
+        "end_word": 6,
+        "target": 6,
+        "context_de": "Sag: „Zeigt mir diejenigen, die ihr Ihm als Teilhaber angeschlossen habt.",
+        "target_de": "Teilhaber"
+      },
+      {
+        "ref": "6:100",
+        "start_word": 1,
+        "end_word": 4,
+        "target": 3,
+        "context_de": "Und sie haben Allah Teilhaber zugeschrieben: die Jinn,",
+        "target_de": "Teilhaber"
+      },
+      {
+        "ref": "13:33",
+        "start_word": 9,
+        "end_word": 11,
+        "target": 11,
+        "context_de": "Und dennoch stellen sie Allah Teilhaber zur Seite.",
+        "target_de": "Teilhaber"
+      }
+    ]
+  },
+  {
+    "lem": "xa$iYa",
+    "form": "يَخْشَوْنَ",
+    "meaning_de": "sie fürchten",
+    "examples": [
+      {
+        "ref": "21:49",
+        "start_word": 1,
+        "end_word": 8,
+        "target": 2,
+        "context_de": "die ihren Herrn im Verborgenen fürchten und die wegen der Stunde besorgt sind.",
+        "target_de": "fürchten",
+        "gloss_de": "sie fürchten"
+      },
+      {
+        "ref": "67:12",
+        "start_word": 1,
+        "end_word": 9,
+        "target": 3,
+        "context_de": "Wahrlich, diejenigen, die ihren Herrn im Verborgenen fürchten, für sie wird es Vergebung und großen Lohn geben.",
+        "target_de": "fürchten",
+        "gloss_de": "sie fürchten"
+      },
+      {
+        "ref": "33:39",
+        "start_word": 6,
+        "end_word": 10,
+        "target": 7,
+        "context_de": "und (sonst) niemanden fürchten außer Allah.",
+        "target_de": "fürchten",
+        "gloss_de": "sie fürchten"
+      }
+    ]
+  },
+  {
+    "lem": ">arayo",
+    "form": "نُرِيَنَّكَ",
+    "meaning_de": "Wir zeigen dir (gewiss)",
+    "examples": [
+      {
+        "ref": "43:42",
+        "start_word": 1,
+        "end_word": 7,
+        "target": 2,
+        "context_de": "Oder Wir zeigen dir, was Wir ihnen angedroht haben; so haben Wir ja gewiss die Macht über sie.",
+        "target_de": "Wir zeigen dir"
+      },
+      {
+        "ref": "13:40",
+        "start_word": 1,
+        "end_word": 6,
+        "target": 3,
+        "context_de": "Und ob Wir dich nun einen Teil dessen, was Wir ihnen androhen, sehen lassen",
+        "target_de": "Wir dich … sehen lassen",
+        "gloss_de": "Wir zeigen dir"
+      },
+      {
+        "ref": "40:77",
+        "start_word": 6,
+        "end_word": 10,
+        "target": 7,
+        "context_de": "Ob Wir dich einen Teil dessen, was Wir ihnen androhen, sehen lassen",
+        "target_de": "Wir dich … sehen lassen",
+        "gloss_de": "Wir zeigen dir"
+      }
+    ]
+  },
+  {
+    "lem": "tawak~alo",
+    "form": "تَوَكَّلْ",
+    "meaning_de": "verlass dich! (Befehl)",
+    "examples": [
+      {
+        "ref": "26:217",
+        "start_word": 1,
+        "end_word": 4,
+        "target": 1,
+        "context_de": "Und verlasse dich auf den Allmächtigen und Barmherzigen,",
+        "target_de": "verlasse dich",
+        "gloss_de": "und verlass dich!"
+      },
+      {
+        "ref": "33:3",
+        "start_word": 1,
+        "end_word": 6,
+        "target": 1,
+        "context_de": "Und verlasse dich auf Allah, und Allah genügt ja als Sachwalter.",
+        "target_de": "verlasse dich",
+        "gloss_de": "und verlass dich!"
+      },
+      {
+        "ref": "27:79",
+        "start_word": 1,
+        "end_word": 7,
+        "target": 1,
+        "context_de": "So verlasse dich auf Allah, denn du befindest dich fürwahr auf der offenkundigen Wahrheit.",
+        "target_de": "verlasse dich",
+        "gloss_de": "so verlass dich!"
+      }
+    ],
+    "note": "alle Belege nur mit و/ف-Präfix"
+  },
+  {
+    "lem": "{sotagofara",
+    "form": "ٱسْتَغْفِرْ",
+    "meaning_de": "bitte um Vergebung! (Befehl)",
+    "examples": [
+      {
+        "ref": "12:97",
+        "start_word": 1,
+        "end_word": 8,
+        "target": 3,
+        "context_de": "Sie sagten: „O unser Vater, bitte für uns um Vergebung unserer Sünden, denn wir waren fürwahr Schuldige.“",
+        "target_de": "bitte … um Vergebung",
+        "gloss_de": "bitte um Vergebung!"
+      },
+      {
+        "ref": "9:80",
+        "start_word": 1,
+        "end_word": 6,
+        "target": 1,
+        "context_de": "Bitte um Vergebung für sie oder bitte nicht um Vergebung für sie;",
+        "target_de": "Bitte um Vergebung"
+      },
+      {
+        "ref": "40:55",
+        "start_word": 6,
+        "end_word": 7,
+        "target": 6,
+        "context_de": "Und bitte um Vergebung für deine Sünde",
+        "target_de": "bitte um Vergebung",
+        "gloss_de": "und bitte um Vergebung!"
+      }
+    ]
+  },
+  {
+    "lem": "{som",
+    "form": "ٱسْمَ",
+    "meaning_de": "den Namen (von …)",
+    "examples": [
+      {
+        "ref": "87:1",
+        "start_word": 1,
+        "end_word": 4,
+        "target": 2,
+        "context_de": "Preise den Namen deines Herrn, dem Höchsten,",
+        "target_de": "Namen",
+        "gloss_de": "den Namen (von …)"
+      },
+      {
+        "ref": "87:15",
+        "start_word": 1,
+        "end_word": 4,
+        "target": 2,
+        "context_de": "und des Namens seines Herrn gedenkt; so betet er.",
+        "target_de": "Namens",
+        "gloss_de": "den Namen (von …)"
+      },
+      {
+        "ref": "22:34",
+        "start_word": 1,
+        "end_word": 13,
+        "target": 6,
+        "context_de": "Und für jede Gemeinschaft haben Wir einen (Schlacht-)Ritus festgelegt, damit sie den Namen Allahs über dem erwähnen, womit Er sie an den Vierfüßlern unter dem Vieh versorgt hat.",
+        "target_de": "Namen",
+        "gloss_de": "den Namen (von …)"
+      }
+    ]
+  }
+]

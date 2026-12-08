@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "darajah-de-web",
+      "runtimeExecutable": "npm.cmd",
+      "runtimeArgs": ["--prefix", "app", "run", "web", "--", "--port", "8082"],
+      "env": { "NODE_OPTIONS": "--max-old-space-size=8192" },
+      "port": 8082
+    },
+    {
+      "name": "darajah-de-web-clear",
+      "runtimeExecutable": "npm.cmd",
+      "runtimeArgs": ["--prefix", "app", "run", "web", "--", "--port", "8084", "--clear"],
+      "env": { "NODE_OPTIONS": "--max-old-space-size=8192" },
+      "port": 8084
+    }
+  ]
+}
