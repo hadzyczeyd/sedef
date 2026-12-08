@@ -127,13 +127,17 @@ export const altitudeAtWords = (words: number) => Math.round((SUMMIT_M * Math.mi
 /** Visina na kraju etape `n` */
 export const altitudeOf = (n: number) => altitudeAtWords(LEVELS.slice(0, n).reduce((k, lv) => k + lv.lessons.length, 0));
 // Intl formateri se prave jednom (skupo ih je praviti pri svakom iscrtavanju)
-const NUM = new Intl.NumberFormat('bs');
+// Bosanski format brojeva ručno („1.050“): 'bs' locale ne postoji u svakom pregledniku/Hermesu (tada izlazi „1,050“).
+export const fmtNum = (n: number) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const NUM = { format: fmtNum };
 export const altitudeLabel = (n: number) => `${NUM.format(altitudeOf(n))} m`;
 /** visina za broj naučenih riječi (pređeni put), npr. „1.240 m“ */
 export const altitudeWordsLabel = (words: number) => `${NUM.format(altitudeAtWords(words))} m`;
-const MONTH_YEAR = new Intl.DateTimeFormat('bs', { month: 'long', year: 'numeric' });
-/** "2026-11-09" -> "November 2026" */
-export const monthYear = (day: string) => { const [y, m] = day.split('-').map(Number); return MONTH_YEAR.format(new Date(y, m - 1, 1)); };
+const MONTHS = ['januar', 'februar', 'mart', 'april', 'maj', 'juni', 'juli', 'august', 'septembar', 'oktobar', 'novembar', 'decembar'];
+/** "2026-11-09" -> "novembar 2026" */
+export const monthYear = (day: string) => { const [y, m] = day.split('-').map(Number); return `${MONTHS[m - 1]} ${y}`; };
+/** "8. 12. 2026." — bosanski datum, bez Intl */
+export const fmtDate = (d: Date) => `${d.getDate()}. ${d.getMonth() + 1}. ${d.getFullYear()}.`;
 
 export const F = {
   arabic: 'AmiriQuran_400Regular',
