@@ -54,5 +54,5 @@ const s = StyleSheet.create({
   wrap: { alignItems: 'center', justifyContent: 'center', zIndex: 100, backgroundColor: '#FFFFFF' },
   dots: { position: 'absolute', flexDirection: 'row', gap: 8, height: 24, alignItems: 'flex-end' },
   // tri bisera
-  dot: { width: 12, height: 12, borderRadius: 6, backgroundColor: BRAND.pearl, borderWidth: 1.5, borderColor: BRAND.navy },
+  dot: { width: 12, height: 12, borderRadius: 6, backgroundColor: BRAND.pearl, borderWidth: 1.5, borderColor: '#134E3A' }, // ekran učenja je uvijek bijel (kao sistemski splash)
 });

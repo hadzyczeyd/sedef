@@ -82,7 +82,36 @@ export interface LevelColor { main: string; dark: string; soft: string; sky: str
 
 /** Predio etape — određuje pejzaž scene i ukrase uz stazu. */
 export type Land = 'tal' | 'wiese' | 'wald' | 'lichtung' | 'alm' | 'hang' | 'fels' | 'hoch' | 'gipfel';
-export type EtappeSymbol = 'pin' | 'grass' | 'trees2' | 'trees3' | 'hut' | 'sun' | 'flower' | 'slope' | 'binoculars' | 'rocks' | 'peaks' | 'path' | 'hiker' | 'flag' | 'bench' | 'edelweiss' | 'mushaf';
+export type EtappeSymbol = 'pin' | 'grass' | 'trees2' | 'trees3' | 'hut' | 'sun' | 'flower' | 'slope' | 'binoculars' | 'rocks' | 'peaks' | 'path' | 'hiker' | 'flag' | 'bench' | 'edelweiss' | 'mushaf'
+  | 'kula' | 'tvrdjava' | 'sahat' | 'dzamija' | 'dvorac' | 'vodopad' | 'izvor' | 'vodenica' | 'most' | 'cuprija' | 'fenjer' | 'tabija' | 'sebilj';
+
+/**
+ * Znak cilja svake etape (bosanska verzija, odluka autora 8.12.2026.: umjesto planinarskih simbola):
+ * značka u profilu, krug etape na početnoj i tabla etape pokazuju znamenitost cilja iz ruta.csv.
+ */
+const GOAL_SYMBOLS: EtappeSymbol[] = [
+  'kula', // 1 Gradačac – Kula Husein-kapetana
+  'tvrdjava', // 2 Srebrenik – starogradska tvrđava
+  'sahat', // 3 Tešanj – sahat-kula i Gradina
+  'dzamija', // 4 Banja Luka – Ferhadija
+  'tvrdjava', // 5 Velika Kladuša – stari grad
+  'dvorac', // 6 Ostrožac na Uni
+  'dzamija', // 7 Bihać – Fethija
+  'vodopad', // 8 Jajce – vodopad Plive
+  'dzamija', // 9 Travnik – Šarena džamija
+  'izvor', // 10 Livno – Duman
+  'vodenica', // 11 Stolac – vodenice na Bregavi
+  'kula', // 12 Počitelj – kula
+  'most', // 13 Mostar – Stari most
+  'cuprija', // 14 Konjic – Stara ćuprija
+  'peaks', // 15 Sutjeska i Zelengora – vrhovi
+  'dzamija', // 16 Foča – Aladža
+  'cuprija', // 17 Višegrad – Ćuprija na Drini
+  'fenjer', // 18 Knežina – kovani fenjer
+  'izvor', // 19 Vrelo Bosne
+  'tabija', // 20 Bijela tabija
+  'sebilj', // 21 Baščaršija – Sebilj
+];
 export type RestKind = keyof typeof REST;
 
 /**
@@ -132,7 +161,10 @@ const ETAPPEN: { land: Land; symbol: EtappeSymbol; rest: RestKind; h: number; s:
   { land: 'gipfel', symbol: 'flag', rest: 'berghuette', h: 230, s: 0.46 }, // 21 Gipfelstürmer (vrh, 27.11.2026)
 ];
 
-export const etappeOf = (n: number) => ETAPPEN[Math.min(ETAPPEN.length, Math.max(1, n)) - 1];
+export const etappeOf = (n: number) => {
+  const i = Math.min(ETAPPEN.length, Math.max(1, n)) - 1;
+  return { ...ETAPPEN[i], symbol: GOAL_SYMBOLS[i] ?? ETAPPEN[i].symbol };
+};
 
 /**
  * Regije puta (ruta.csv) kao na starinskoj karti: boja etape i boja „zemlje“ na mapi.

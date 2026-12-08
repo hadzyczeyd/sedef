@@ -25,7 +25,10 @@ function hsl2rgb(h, s, l) {
 
 // 1 = svijetli smaragd, 2 = tamni smaragd kao gornja traka aplikacije (#134E3A)
 const VARIANT = process.argv[2] === '2' ? { s: 0.8, l: 0.66, tag: 'tamni' } : { s: 0.85, l: 0.92, tag: 'zeleni' };
-for (const name of ['splash-icon', 'logo-mark', 'logo-lockup', 'logo-app']) {
+// `--apply`: tamni smaragd (izbor autora 8.12.2026.) upisuje se pravo u app/assets/images
+// (plavi original ostaje u logo-original.png i u gitu)
+const APPLY = process.argv.includes('--apply');
+for (const name of ['splash-icon', 'logo-mark', 'logo-lockup', 'logo-app', 'icon', 'android-icon-foreground', 'favicon']) {
   const src = path.join(ROOT, `app/assets/images/${name}.png`);
   if (!fs.existsSync(src)) continue;
   const png = PNG.sync.read(fs.readFileSync(src));
@@ -41,7 +44,7 @@ for (const name of ['splash-icon', 'logo-mark', 'logo-lockup', 'logo-app']) {
       d[i] = r; d[i + 1] = g; d[i + 2] = b; n++;
     }
   }
-  const out = path.join(ROOT, `docs/mockups/${VARIANT.tag}-${name}.png`);
+  const out = APPLY ? src : path.join(ROOT, `docs/mockups/${VARIANT.tag}-${name}.png`);
   fs.writeFileSync(out, PNG.sync.write(png));
   console.log(`${name}: ${n} piksela → ${path.relative(ROOT, out)}`);
 }

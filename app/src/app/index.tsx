@@ -14,7 +14,7 @@ import { Avatar } from '@/components/Avatar';
 import { BootIcon, EtappeIcon, SymbolIcon } from '@/components/EtappeIcon';
 import { EtappeMiniSign, EtappeSign, SIGN_H } from '@/components/EtappeSign';
 import { BrandName, Logo } from '@/components/Logo';
-import { Kilim } from '@/components/Kilim';
+import { Kilim, KilimMotif } from '@/components/Kilim';
 import { Trail } from '@/components/Scenery';
 import { Btn, Chip, ProgressBar } from '@/components/ui';
 import { LESSONS, LEVELS, campById, isCamp, lessonById, levelLemmas, type Level } from '@/content';
@@ -355,8 +355,10 @@ function PathNode({ title, a11y, restSymbol, camp, color, done, current, stars, 
               camp && current && { borderWidth: 4, borderColor: '#fff' }]}>
               {camp && restSymbol
                 ? <SymbolIcon symbol={restSymbol} size={current ? 46 : 42} color={reachable ? '#fff' : C.lockedDark} bg={reachable ? C.gold : C.locked} />
-                // riječ = biser (blijed dok nije dostignut, sjajan kad jeste); na trenutnoj riječi stoji obuća putnika
-                : current ? <BootIcon size={60} color={boots} /> : <Pearl size={42} pale={!reachable} />}
+                // riječ = motiv ćilima u boji regije (blijed dok nije dostignut); biseri su samo nagrada.
+                // Na trenutnoj riječi stoji obuća putnika.
+                : current ? <BootIcon size={60} color={boots} />
+                  : <KilimMotif size={46} colors={reachable ? [color.dark, color.main, '#FDF1DA', '#C3102F'] : [C.lockedDark, C.lockedDark, C.locked, C.lockedDark]} />}
             </View>
           </View>
         )}

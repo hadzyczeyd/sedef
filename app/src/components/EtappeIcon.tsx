@@ -11,7 +11,7 @@ import { etappeOf, type EtappeSymbol } from '@/theme';
 
 const GREEN = '#2F5E3E';
 const CREAM = '#FBF7EE';
-const LOCKED = '#B7C6D4';
+const LOCKED = '#CDBFA5'; // topli papir (ranije alpsko sivo-plavo)
 
 const pine = (x: number, y: number, s: number) =>
   `M${x},${y - 36 * s} L${x + 11 * s},${y - 21 * s} L${x + 6 * s},${y - 21 * s} L${x + 14 * s},${y - 8 * s} L${x - 14 * s},${y - 8 * s} L${x - 6 * s},${y - 21 * s} L${x - 11 * s},${y - 21 * s} Z M${x - 2.5 * s},${y - 8 * s} L${x + 2.5 * s},${y - 8 * s} L${x + 2.5 * s},${y} L${x - 2.5 * s},${y} Z`;
@@ -159,6 +159,130 @@ function Glyph({ symbol, fg, bg }: { symbol: EtappeSymbol; fg: string; bg: strin
           {[[50, 40], [46, 46], [54, 46], [50, 49], [45, 41], [55, 41]].map(([x, y], i) => (
             <Circle key={i} cx={x} cy={y} r={2.6} fill="#E3BE6A" />
           ))}
+        </G>
+      );
+    // ---- znakovi ciljeva etapa (bosanska verzija, 8.12.2026.) ----
+    case 'kula': // kula (Gradačac, Počitelj): visoka četvrtasta kula sa zupcima i prozorom
+      return (
+        <G>
+          <Path d="M36,80 L36,30 L40,30 L40,24 L45,24 L45,30 L48,30 L48,24 L52,24 L52,30 L55,30 L55,24 L60,24 L60,30 L64,30 L64,80 Z" fill={fg} />
+          <Rect x={46} y={40} width={8} height={12} rx={4} fill={bg} />
+          <Path d="M44,80 L44,68 Q50,60 56,68 L56,80 Z" fill={bg} />
+        </G>
+      );
+    case 'tvrdjava': // tvrđava (Srebrenik, Velika Kladuša): zid s dvije kule i kapijom
+      return (
+        <G>
+          <Path d="M18,80 L18,34 L21,34 L21,29 L25,29 L25,34 L28,34 L28,29 L32,29 L32,34 L36,34 L36,48 L64,48 L64,34 L68,34 L68,29 L72,29 L72,34 L75,34 L75,29 L79,29 L79,34 L82,34 L82,80 Z" fill={fg} />
+          <Path d="M40,48 L40,43 L45,43 L45,48 M55,48 L55,43 L60,43 L60,48" fill={fg} stroke={fg} strokeWidth={0.5} />
+          <Path d="M42,80 L42,66 Q50,56 58,66 L58,80 Z" fill={bg} />
+          <Rect x={24} y={44} width={6} height={9} rx={3} fill={bg} />
+          <Rect x={70} y={44} width={6} height={9} rx={3} fill={bg} />
+        </G>
+      );
+    case 'sahat': // sahat-kula (Tešanj): vitka kula, četverostrani krov, sat
+      return (
+        <G>
+          <Path d="M50,14 L64,34 L36,34 Z" fill={fg} />
+          <Rect x={39} y={34} width={22} height={46} fill={fg} />
+          <Circle cx={50} cy={46} r={7} fill={bg} />
+          <Path d="M50,42 L50,46 L53,48" stroke={fg} strokeWidth={2} strokeLinecap="round" fill="none" />
+          <Path d="M46,80 L46,68 Q50,62 54,68 L54,80 Z" fill={bg} />
+        </G>
+      );
+    case 'dzamija': // džamija (Ferhadija, Fethija, Šarena, Aladža): kubeta i munara
+      return (
+        <G>
+          <Path d="M20,80 L20,58 L24,58 Q24,38 42,36 Q60,38 60,58 L64,58 L64,80 Z" fill={fg} />
+          <Path d="M42,36 L42,29" stroke={fg} strokeWidth={2.5} strokeLinecap="round" />
+          <Path d="M70,80 L70,34 L68,34 L73,16 L78,34 L76,34 L76,80 Z" fill={fg} />
+          <Rect x={66.5} y={42} width={13} height={3.5} rx={1.5} fill={fg} />
+          <Path d="M34,80 L34,68 Q42,59 50,68 L50,80 Z" fill={bg} />
+        </G>
+      );
+    case 'dvorac': // stari grad na stijeni (Ostrožac): središnja kula i dvije okrugle
+      return (
+        <G>
+          <Path d="M14,82 Q30,72 50,74 Q70,72 86,82 Z" fill={fg} />
+          <Path d="M24,74 L24,44 Q30,38 36,44 L36,74 Z M64,74 L64,44 Q70,38 76,44 L76,74 Z" fill={fg} />
+          <Path d="M38,74 L38,28 L42,28 L42,23 L46,23 L46,28 L54,28 L54,23 L58,23 L58,28 L62,28 L62,74 Z" fill={fg} />
+          <Path d="M36,74 L36,54 L64,54 L64,74 Z" fill={fg} />
+          <Rect x={46} y={36} width={8} height={11} rx={4} fill={bg} />
+        </G>
+      );
+    case 'vodopad': // vodopad (Jajce): stijene lijevo i desno, voda pada u bazen
+      return (
+        <G>
+          <Path d="M14,80 L14,28 L38,24 L40,62 L30,80 Z" fill={fg} />
+          <Path d="M86,80 L86,32 L62,26 L60,62 L70,80 Z" fill={fg} />
+          <Path d="M44,26 L44,64 M50,24 L50,70 M56,26 L56,64" stroke={fg} strokeWidth={4} strokeLinecap="round" />
+          <Path d="M30,78 Q40,72 50,78 Q60,84 70,78" stroke={fg} strokeWidth={4} strokeLinecap="round" fill="none" />
+        </G>
+      );
+    case 'izvor': // izvor (Duman u Livnu, Vrelo Bosne): kap i talasi
+      return (
+        <G>
+          <Path d="M50,16 C50,16 34,36 34,47 C34,56 41,62 50,62 C59,62 66,56 66,47 C66,36 50,16 50,16 Z" fill={fg} />
+          <Path d="M43,48 Q44,42 48,38" stroke={bg} strokeWidth={3} strokeLinecap="round" fill="none" />
+          <Path d="M20,72 Q28,66 36,72 Q44,78 52,72 Q60,66 68,72 Q76,78 82,72" stroke={fg} strokeWidth={4.5} strokeLinecap="round" fill="none" />
+          <Path d="M28,82 Q36,77 44,82 Q52,87 60,82 Q68,77 74,82" stroke={fg} strokeWidth={4} strokeLinecap="round" fill="none" />
+        </G>
+      );
+    case 'vodenica': // vodenica na Bregavi (Stolac): kućica na stubovima iznad vode
+      return (
+        <G>
+          <Path d="M24,44 L50,24 L76,44 Z" fill={fg} />
+          <Rect x={30} y={44} width={40} height={20} fill={fg} />
+          <Rect x={45} y={50} width={10} height={14} fill={bg} />
+          <Path d="M34,64 L34,72 M66,64 L66,72" stroke={fg} strokeWidth={4} />
+          <Path d="M16,76 Q25,70 34,76 Q43,82 52,76 Q61,70 70,76 Q79,82 86,76" stroke={fg} strokeWidth={4.5} strokeLinecap="round" fill="none" />
+        </G>
+      );
+    case 'most': // Stari most (Mostar): jedan visoki luk
+      return (
+        <G>
+          <Path d="M12,62 Q50,22 88,62 L88,70 L78,70 Q50,40 22,70 L12,70 Z" fill={fg} />
+          <Path d="M8,62 L22,62 M78,62 L92,62" stroke={fg} strokeWidth={4} strokeLinecap="round" />
+          <Path d="M24,80 Q32,75 40,80 Q48,85 56,80 Q64,75 72,80" stroke={fg} strokeWidth={4} strokeLinecap="round" fill="none" />
+        </G>
+      );
+    case 'cuprija': // ćuprija s više lukova (Konjic, Višegrad)
+      return (
+        <G>
+          <Rect x={10} y={40} width={80} height={8} rx={2} fill={fg} />
+          <Path d="M12,48 L88,48 L88,72 L83,72 Q78,56 73,72 L65,72 Q59,56 54,72 L46,72 Q41,56 35,72 L27,72 Q22,56 17,72 L12,72 Z" fill={fg} />
+          <Path d="M14,82 Q24,77 34,82 Q44,87 54,82 Q64,77 74,82 Q80,85 86,82" stroke={fg} strokeWidth={4} strokeLinecap="round" fill="none" />
+        </G>
+      );
+    case 'fenjer': // stari kovani fenjer (Knežina)
+      return (
+        <G>
+          <Circle cx={50} cy={16} r={4} stroke={fg} strokeWidth={3} fill="none" />
+          <Path d="M36,32 L50,20 L64,32 Z" fill={fg} />
+          <Path d="M38,34 L62,34 L60,70 L40,70 Z" fill={fg} />
+          <Path d="M43,38 L48,38 L47,66 L44,66 Z M52,38 L57,38 L56,66 L53,66 Z" fill={bg} />
+          <Circle cx={50} cy={54} r={3.5} fill="#E3BE6A" />
+          <Rect x={34} y={70} width={32} height={6} rx={2} fill={fg} />
+        </G>
+      );
+    case 'tabija': // Bijela tabija (Sarajevo): niska tvrđava na brdu
+      return (
+        <G>
+          <Path d="M8,84 Q50,58 92,84 Z" fill={fg} />
+          <Path d="M24,70 L24,46 L28,46 L28,41 L33,41 L33,46 L38,46 L38,41 L43,41 L43,46 L57,46 L57,41 L62,41 L62,46 L67,46 L67,41 L72,41 L72,46 L76,46 L76,70 Z" fill={fg} />
+          <Path d="M44,70 L44,60 Q50,52 56,60 L56,70 Z" fill={bg} />
+          <Path d="M30,56 L36,56 M64,56 L70,56" stroke={bg} strokeWidth={3} strokeLinecap="round" />
+        </G>
+      );
+    case 'sebilj': // Sebilj na Baščaršiji: osmougaona česma s kubetom
+      return (
+        <G>
+          <Path d="M50,12 L50,20" stroke={fg} strokeWidth={2.5} strokeLinecap="round" />
+          <Path d="M36,44 Q34,26 50,20 Q66,26 64,44 Z" fill={fg} />
+          <Path d="M22,48 L78,48 L72,42 L28,42 Z" fill={fg} />
+          <Path d="M28,48 L72,48 L72,74 L28,74 Z" fill={fg} />
+          <Path d="M33,74 L33,60 Q37,53 41,60 L41,74 Z M46,74 L46,58 Q50,51 54,58 L54,74 Z M59,74 L59,60 Q63,53 67,60 L67,74 Z" fill={bg} />
+          <Rect x={22} y={74} width={56} height={7} rx={2} fill={fg} />
         </G>
       );
     case 'flag':

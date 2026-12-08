@@ -59,6 +59,19 @@ export const Kilim = memo(function Kilim({ width, opacity = 0.07, colors, height
   );
 });
 
+/** Jedan motiv ćilima u kvadratu `size` (čvor riječi na stazi). */
+export const KilimMotif = memo(function KilimMotif({ size, colors }: { size: number; colors: [string, string, string, string] }) {
+  const pad = VB.w * 0.04;
+  return (
+    <Svg width={size} height={size} viewBox={`${VB.x - pad} ${VB.y + (VB.h - VB.w) / 2 - pad} ${VB.w + 2 * pad} ${VB.w + 2 * pad}`} pointerEvents="none">
+      <Path d={HOOKS} fill={colors[0]} />
+      <Path d={BODY} fill={colors[1]} />
+      <Path d={DIAMOND} fill={colors[2]} />
+      <Path d={STAR} fill={colors[3]} />
+    </Svg>
+  );
+});
+
 export const KILIM_H = H;
 /** oblici motiva (za pločicu mustre na mapi putovanja) */
 export const KILIM_SHAPES = { VB, HOOKS, BODY, DIAMOND, STAR };
