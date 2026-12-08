@@ -10,40 +10,40 @@ import { tr } from '@/lib/i18n';
 import { go, goBack } from '@/lib/nav';
 import { C, F } from '@/theme';
 
-// Izvori (već na njemačkom, ne prolaze kroz tr)
+// Izvori (već na bosanskom, ne prolaze kroz tr)
 const SOURCES = [
-  'Arabischer Text: Tanzil Project (tanzil.net), Uthmani-Schrift, Version 1.1, Creative Commons Attribution 3.0 – unverändert',
-  'Wortformen und Wortfolge: Quranic Arabic Corpus von Kais Dukes (corpus.quran.com), GNU General Public License',
-  'Wortliste, Bedeutungen und Beispielsätze: QAC-Wortformen, deutsche Ausgabe (G01–G20); die Wortbedeutung im Vers wurde Wort für Wort mit dem Quranic Arabic Corpus abgeglichen',
-  'Übersetzung der Bedeutungen: Rowwad Translation Center, QuranEnc.com (german_rwwad v1.0.16-csv.1), unverändert; einige Beispielsätze sind Arbeitsübersetzungen nach Rowwad',
-  'Alle Aufnahmen (Wörter und Verse, eine Stimme): „muallim“-Lehrrezitation, zaibihassan/Quranic-Word-By-Word-Audio-Data auf Hugging Face (Apache 2.0)',
-  'Hinweis: Für das Lernen in der App wurden die Inhalte aufbereitet – passende Versauszüge gewählt, das gelernte Wort im Satz hervorgehoben, Wortbedeutungen vereinfacht und Grammatikangaben ergänzt bzw. korrigiert. Der Wortlaut der Übersetzung (Rowwad) und der arabische Text (Tanzil) bleiben dabei unverändert.',
+  'Arapski tekst: Tanzil Project (tanzil.net), uthmani pismo, verzija 1.1, Creative Commons Attribution 3.0 – bez izmjena',
+  'Oblici riječi i redoslijed riječi: Quranic Arabic Corpus, Kais Dukes (corpus.quran.com), GNU General Public License',
+  'Lista riječi: najčešći oblici riječi prema Quranic Arabic Corpusu; značenje svake riječi u ajetu usklađeno je riječ po riječ s Quranic Arabic Corpusom',
+  'Prijevod značenja: Rowwad Translation Center, QuranEnc.com (bosnian_rwwad v2.0.4-csv.1), bez izmjena',
+  'Svi snimci (riječi i ajeti, jedan glas): „muallim“ poučno učenje, zaibihassan/Quranic-Word-By-Word-Audio-Data na Hugging Faceu (Apache 2.0)',
+  'Napomena: za učenje u aplikaciji sadržaj je pripremljen – izabrani su odgovarajući dijelovi ajeta, naučena riječ je istaknuta u rečenici, značenja riječi su pojednostavljena i dodani su gramatički podaci. Tekst prijevoda (Rowwad) i arapski tekst (Tanzil) pri tome ostaju neizmijenjeni.',
 ];
 
-// Impressum (§ 5 ECG / § 25 MedienG, Österreich): pružateljica = vlasnica developer naloga i merchant profila (AT račun);
-// autor aplikacije je Zejd Hadzic. Isto kao u docs/store/datenschutz.md.
+// Impressum (§ 5 ECG / § 25 MedienG, Austrija): pružateljica = vlasnica developer naloga i merchant profila (AT račun);
+// autor aplikacije je Zejd Hadzic.
 const EMAIL = 'wientuzla@gmail.com';
-/** autor aplikacije (Idee, Inhalte, Entwicklung) — vidi se u „Über die App“ i u Impressumu */
+/** autor aplikacije (ideja, sadržaj, razvoj) — vidi se u postavkama i u Impressumu */
 const AUTHOR = 'Zejd Hadzic';
 const IMPRINT = [
-  'Anbieterin, Medieninhaberin und Herausgeberin:',
+  'Pružateljica usluge, vlasnica i izdavačica (Anbieterin, Medieninhaberin und Herausgeberin):',
   'Emira Hadzic',
-  'Roesslergasse 11/18, 1230 Wien, Österreich',
-  ...(EMAIL ? [`E-Mail: ${EMAIL}`] : []),
+  'Roesslergasse 11/18, 1230 Wien, Austrija',
+  ...(EMAIL ? [`E-mail: ${EMAIL}`] : []),
   '',
-  `Idee, Inhalte und Entwicklung: ${AUTHOR}`,
-  `Gegenstand: Bereitstellung der Lern-App QuranALP, eines Lern-Projekts von ${AUTHOR}.`,
-  'Grundlegende Richtung (§ 25 Abs. 4 MedienG): Lern-App, mit der man die häufigsten Wörter des Qur’an im Zusammenhang der Verse kennenlernt. Die App bietet keine Auslegung (Tafsir).',
+  `Ideja, sadržaj i razvoj: ${AUTHOR}`,
+  `Predmet: aplikacija za učenje „Riječ po riječ kroz Kuran“, projekat učenja autora ${AUTHOR}.`,
+  'Osnovni smjer (§ 25 st. 4 MedienG): aplikacija za učenje najčešćih riječi Kurana u kontekstu ajeta. Aplikacija ne nudi tumačenje (tefsir).',
 ].join('\n');
-const COPYRIGHT = '© 2026 Zejd Hadzic. Alle Rechte vorbehalten. Gestaltung, Programmcode, Lernweg, Illustrationen und eigene Texte der App sind urheberrechtlich geschützt. Inhalte Dritter (siehe „Quellen“) und Open-Source-Software unterliegen ihren eigenen Lizenzen.';
+const COPYRIGHT = '© 2026 Zejd Hadzic. Sva prava zadržana. Izgled, programski kod, put učenja, ilustracije i vlastiti tekstovi aplikacije zaštićeni su autorskim pravom. Sadržaj trećih strana (vidi „Izvori“) i open-source softver podliježu svojim licencama.';
 
-// Datenschutz (kratko; puni tekst za Play Store je u docs/store/datenschutz.md)
+// Privatnost (kratko)
 const PRIVACY = [
-  'QuranALP funktioniert vollständig offline. Die App hat keinen Internetzugriff, keine Werbung, keine Analyse- oder Tracking-Dienste und kein Benutzerkonto.',
-  'Profilname, Lernfortschritt, gespeicherte Verse und Einstellungen werden nur auf diesem Gerät gespeichert und nicht an uns oder Dritte übertragen. Es gibt keine automatische Datensicherung in eine Cloud.',
-  'Projektunterstützung (freiwillig): Wenn du unter „Wertschätzung zeigen“ einen Betrag wählst, wickelt Google Play die Zahlung ab. Wir erhalten keine Zahlungsdaten; es gelten die Datenschutzbestimmungen von Google.',
-  'Nur wenn du selbst „Als PDF teilen“ wählst, wird eine PDF-Datei erstellt und an die App übergeben, die du auswählst.',
-  'Beim Löschen eines Profils oder der App werden alle Daten auf dem Gerät gelöscht.',
+  'Aplikacija „Riječ po riječ kroz Kuran“ radi potpuno bez interneta. Nema pristup internetu, nema reklama, nema analitike ni praćenja i nema korisničkog naloga.',
+  'Ime profila, napredak, sačuvani ajeti i postavke čuvaju se samo na ovom uređaju i ne šalju se nama ni trećim stranama. Nema automatske rezervne kopije u oblak.',
+  'Podrška projektu (dobrovoljno): kad pod „Pokaži zahvalnost“ izabereš iznos, plaćanje obavlja Google Play. Mi ne dobijamo podatke o plaćanju; vrijede pravila privatnosti Googlea.',
+  'Samo kad sam izabereš „Podijeli kao PDF“, pravi se PDF fajl i predaje aplikaciji koju izabereš.',
+  'Brisanjem profila ili aplikacije brišu se svi podaci na uređaju.',
 ];
 
 export default function Settings() {
@@ -61,7 +61,7 @@ export default function Settings() {
       <Card style={{ gap: 0, paddingVertical: 4 }}>
         <Text style={[s.author, { paddingTop: 10 }]}>{tr('Idea, content and development: {name}', { name: AUTHOR })}</Text>
         {/* broj verzije: da se vidi koji APK je instaliran (raste sa svakim APK-om) */}
-        <Text style={[s.src, { fontSize: 13, paddingBottom: 10 }]}>Version {Constants.expoConfig?.version ?? '–'}</Text>
+        <Text style={[s.src, { fontSize: 13, paddingBottom: 10 }]}>Verzija {Constants.expoConfig?.version ?? '–'}</Text>
         <Section title={tr('Sources')}>
           {SOURCES.map((t) => <Text key={t} style={s.src}>• {t}</Text>)}
           <Body style={{ fontSize: 15, color: C.inkSoft, lineHeight: 22 }}>

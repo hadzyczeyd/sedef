@@ -183,7 +183,7 @@ function SummitHero() {
   );
 }
 
-const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.quranalp.de';
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.rijecporijec.bs'; // = android.package u app.json (potvrditi prije objave)
 const shareApp = () => {
   // Share otvara izbornik telefona (WhatsApp, SMS …); aplikacija sama ništa ne šalje
   void Share.share({ message: `${tr('I am learning the most frequent words of the Qur’an with QuranALP – free and without ads:')} ${PLAY_URL}` }).catch(() => {});
