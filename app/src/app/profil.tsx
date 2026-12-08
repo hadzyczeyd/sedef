@@ -13,7 +13,7 @@ import { tr } from '@/lib/i18n';
 import { goBack, go } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
 import { kioskItem } from '@/lib/rewards';
-import { C, F, monthYear } from '@/theme';
+import { C, F, PAL, fmtNum, monthYearSince } from '@/theme';
 
 /** Profil: jednostavne brojke, Textgröße, meni, Meine Erfrischungen (kiosk) i Wanderabzeichen (etape). */
 export default function ProfileScreen() {
@@ -41,11 +41,12 @@ export default function ProfileScreen() {
   return (
     <Screen footer={<Btn kind="secondary" title={tr('Back to the path')} icon="map" onPress={goBack} />}>
       <View style={s.head}>
-        <LinearGradient colors={[profile.color, '#0F2236']} start={{ x: 0, y: 0 }} end={{ x: 1.2, y: 1.2 }} style={StyleSheet.absoluteFill} />
+        {/* smaragd sa zlatnim rubom (kao početna) */}
+        <LinearGradient colors={[PAL.emeraldHi, PAL.emeraldDeep]} start={{ x: 0, y: 0 }} end={{ x: 1.2, y: 1.2 }} style={StyleSheet.absoluteFill} />
         <Avatar icon={profile.avatar} color={profile.color} size={64} ring="#fff" />
         <View style={{ flex: 1, gap: 2 }}>
           <Text style={s.name} numberOfLines={1}>{profile.name}</Text>
-          <Text style={s.since}>{tr('Climbing since {d}', { d: monthYear(profile.createdAt) })}</Text>
+          <Text style={s.since}>{tr('Climbing since {d}', { d: monthYearSince(profile.createdAt) })}</Text>
         </View>
         <Pressable onPress={() => go('/profili')} accessibilityRole="button" accessibilityLabel={tr('Edit or switch profile')} hitSlop={8} style={s.editBtn}>
           <Ionicons name="create-outline" size={20} color="#fff" />
@@ -118,7 +119,7 @@ function Stat({ icon, color, n, of, label, onPress, narrow }: { icon: IconName; 
       <View style={s.statTop}>
         <Ionicons name={icon} size={16} color={color} />
         {/* uzak ekran ili veliki font: broj i oznaka se smanje umjesto da se riječ prelomi */}
-        <Text style={[s.statN, { color, flexShrink: 1 }]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.6}>{n}{of ? <Text style={s.statOf}>/{of}</Text> : null}</Text>
+        <Text style={[s.statN, { color, flexShrink: 1 }]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.6}>{n}{of ? <Text style={s.statOf}>/{fmtNum(of)}</Text> : null}</Text>
       </View>
       <Text style={s.statL} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.75} maxFontSizeMultiplier={1.2}>{label}</Text>
     </>

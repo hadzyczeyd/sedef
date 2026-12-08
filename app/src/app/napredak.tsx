@@ -15,7 +15,7 @@ import { tr } from '@/lib/i18n';
 import { go, goBack } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
 import { LEVEL_LABEL, levelOf, type Level } from '@/lib/srs';
-import { C, F, levelColor, scaleOf } from '@/theme';
+import { C, F, fmtNum, levelColor, scaleOf } from '@/theme';
 
 const ORDER: Level[] = ['repeat', 'learning', 'known'];
 
@@ -147,7 +147,7 @@ function Stat({ icon, color, n, of, label }: { icon: IconName; color: string; n:
   return (
     <View style={s.stat}>
       <Ionicons name={icon} size={22} color={color} />
-      <Text style={[s.statN, { color }]}>{n}{of ? <Text style={s.statOf}> / {of}</Text> : null}</Text>
+      <Text style={[s.statN, { color }]}>{n}{of ? <Text style={s.statOf}> / {fmtNum(of)}</Text> : null}</Text>
       <Text style={s.statL}>{label}</Text>
     </View>
   );

@@ -167,6 +167,9 @@ export const stageJourneyLabel = (n: number) => `${journeyPct(LEVELS.slice(0, n)
 const MONTHS = ['januar', 'februar', 'mart', 'april', 'maj', 'juni', 'juli', 'august', 'septembar', 'oktobar', 'novembar', 'decembar'];
 /** "2026-11-09" -> "novembar 2026" */
 export const monthYear = (day: string) => { const [y, m] = day.split('-').map(Number); return `${MONTHS[m - 1]} ${y}`; };
+/** iza „od“ (genitiv): "2026-12-08" -> "decembra 2026." */
+const MONTHS_GEN = ['januara', 'februara', 'marta', 'aprila', 'maja', 'juna', 'jula', 'augusta', 'septembra', 'oktobra', 'novembra', 'decembra'];
+export const monthYearSince = (day: string) => { const [y, m] = day.split('-').map(Number); return `${MONTHS_GEN[m - 1] ?? ''} ${y}.`; };
 /** "8. 12. 2026." — bosanski datum, bez Intl */
 export const fmtDate = (d: Date) => `${d.getDate()}. ${d.getMonth() + 1}. ${d.getFullYear()}.`;
 

@@ -26,7 +26,7 @@ const EMAIL = 'wientuzla@gmail.com';
 /** autor aplikacije (ideja, sadržaj, razvoj) — vidi se u postavkama i u Impressumu */
 const AUTHOR = 'Zejd Hadzic';
 const IMPRINT = [
-  'Pružateljica usluge, vlasnica i izdavačica (Anbieterin, Medieninhaberin und Herausgeberin):',
+  'Pružateljica usluge, vlasnica i izdavačica:',
   'Emira Hadzic',
   'Roesslergasse 11/18, 1230 Wien, Austrija',
   ...(EMAIL ? [`E-mail: ${EMAIL}`] : []),
