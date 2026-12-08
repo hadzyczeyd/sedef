@@ -12,7 +12,7 @@ import { MAX_FONT_MULT, fitLine, shown } from '@/lib/fit';
 import { tr } from '@/lib/i18n';
 import { goBack, go } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
-import { KIOSK } from '@/lib/rewards';
+import { kioskItem } from '@/lib/rewards';
 import { C, F, monthYear } from '@/theme';
 
 /** Profil: jednostavne brojke, Textgröße, meni, Meine Erfrischungen (kiosk) i Wanderabzeichen (etape). */
@@ -24,11 +24,11 @@ export default function ProfileScreen() {
   const flags = Object.values(p.stars).reduce((a, b) => a + b, 0);
   const done = new Set(p.completed);
   const stagesDone = LEVELS.filter((lv) => lv.lessons.every((id) => done.has(id)));
-  const pack = KIOSK.filter((k) => p.rucksack[k.id]);
+  const pack = Object.keys(p.rucksack).map((id) => kioskItem(id)).filter((k) => !!k);
   const narrow = width < 380;
   const menu = [
     ['list', tr('My words'), '/napredak'],
-    ['bag-handle', tr('Buy new hiking boots'), '/trgovina'],
+    ['bag-handle', tr('My sehara'), '/trgovina'],
     ['bookmark', `${tr('Saved verses')} (${p.saved.length})`, '/gespeichert'],
     ['information-circle', tr('How it works'), '/regeln'],
     ['settings', tr('Settings'), '/postavke'],
@@ -57,7 +57,7 @@ export default function ProfileScreen() {
         {/* Lektionen = gelernte Wörter, zato samo jedna kartica */}
         <Stat narrow={narrow} icon="book" color={C.pri} n={words} of={LESSONS.length} label={tr('words learned')} />
         <Stat narrow={narrow} icon="flag" color={C.gold} n={flags} label={tr('flags')} />
-        <Stat narrow={narrow} icon="diamond" color="#7B4FC9" n={p.gems} label={tr('crystals')} onPress={() => go('/regeln')} />
+        <Stat narrow={narrow} icon="ellipse" color="#B9AE9C" n={p.gems} label={tr('crystals')} onPress={() => go('/regeln')} />
         <Stat narrow={narrow} icon="ribbon" color={C.goldDark} n={stagesDone.length} of={LEVELS.length} label={tr('stages')} />
       </View>
 
@@ -89,7 +89,7 @@ export default function ProfileScreen() {
               </View>
             ))}
           </View>
-        ) : <Text style={s.note}>{tr('Still empty – treat yourself to something at the hut kiosk at the next rest stop.')}</Text>}
+        ) : <Text style={s.note}>{tr('Still empty – at the rest stops you can treat yourself with pearls.')}</Text>}
       </Card>
 
       {/* Wanderabzeichen: jedna značka po etapi */}

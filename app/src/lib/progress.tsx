@@ -3,7 +3,7 @@ import { createContext, useContext, useEffect, useRef, useState, type ReactNode 
 import { EXAMPLE_BY_ID, LEMMA_CONTEXT, LEVELS, PATH, campById, isStageEndCamp, lessonById } from '@/content';
 import type { FontScaleKey } from '@/theme';
 
-import { BOOTS, GEMS, STARTER_BOOTS, prizeBoots, type KioskItem } from './rewards';
+import { BOOTS, GEMS, STARTER_BOOTS, goalOf, kioskItem, prizeBoots, type KioskItem } from './rewards';
 import { answer, introduce, today, type AnswerKind, type LemmaState } from './srs';
 import { loadItem, removeItem, saveItem } from './storage';
 
@@ -33,13 +33,15 @@ interface Saved {
   saved: string[];
   /** učenje napamet (odmorište): 'ok' = „Kann ich“, 'again' = „Noch üben“ (ID primjera) */
   memo: Record<string, 'ok' | 'again'>;
-  /** Halal-Kiosk: šta je učenik sebi „priuštio“ na odmorištu (id -> broj) — „Meine Erfrischungen“ */
+  /** okrijepa na odmorištu: šta je učenik uzeo (id „riječ-mjesto“ -> broj) — „Moj ruksak“ */
   rucksack: Record<string, number>;
-  /** obučene Wanderschuhe (boja na stazi) i dostupne boje (početne + osvojene na kraju etapa 5/10/15/20) */
+  /** obuća na stazi i osvojena obuća (jednostavna + trofeji regija, vidi BOOTS) */
   boots: string;
   ownedBoots: string[];
-  /** početne cipele (Orange ili Grün) izabrane prije 1. etape */
+  /** ostalo iz QuranALP (izbor početnih cipela); ovdje uvijek true — nema izbora na početku */
   bootsChosen: boolean;
+  /** „Moja sehara“: etape čija je nagrada osvojena (ostaje i kad se put krene ispočetka) */
+  sehara: number[];
   /** boja cipela po etapi (broj etape -> boja): određuje se na prvoj lekciji etape; nove cipele vrijede od sljedeće etape */
   stageBoots: Record<string, string>;
 }
@@ -54,7 +56,7 @@ const progressKey = (id: string) => `hd/progress/${id}`;
 const EMPTY: Saved = {
   version: 1, completed: [], current: null, lemmas: {}, settings: { fontScale: 'm' },
   stars: {}, contentVersion: CONTENT_VERSION, gems: 0, saved: [], memo: {},
-  rucksack: {}, boots: 'orange', ownedBoots: [...STARTER_BOOTS], bootsChosen: false, stageBoots: {},
+  rucksack: {}, boots: 'obicna', ownedBoots: [...STARTER_BOOTS], bootsChosen: true, stageBoots: {}, sehara: [],
 };
 
 export interface Answer { lemma: string; kind: AnswerKind; correct: boolean }
@@ -136,20 +138,13 @@ function parse(raw: string | null): Saved {
     if (saved.current && !known.has(saved.current)) saved.current = null;
     // kiosk i cipele (oštećeni podaci ne smiju srušiti aplikaciju)
     const rs = saved.rucksack && typeof saved.rucksack === 'object' ? saved.rucksack : {};
-    saved.rucksack = Object.fromEntries(Object.entries(rs).filter(([, n]) => typeof n === 'number' && n > 0));
-    // cipele: početne su uvijek dostupne, nagradne samo ako su osvojene.
-    // Stari zapis (prije 29.11.2026, kad su se cipele kupovale) nema `bootsChosen`: kupljene boje se ne prenose,
-    // nego se dodijele nagrade za već završene etape 5/10/15/20.
-    let owned: string[];
-    if (typeof rawSaved?.bootsChosen !== 'boolean') {
-      const doneStages = new Set(saved.completed.filter(isStageEndCamp).map((id) => campById(id)?.level));
-      owned = BOOTS.filter((b) => b.prize && doneStages.has(b.prize)).map((b) => b.id);
-      saved.bootsChosen = saved.completed.length > 0;
-    } else {
-      owned = Array.isArray(saved.ownedBoots) ? saved.ownedBoots.filter((b) => BOOTS.some((x) => x.id === b && x.prize)) : [];
-    }
-    saved.ownedBoots = [...STARTER_BOOTS, ...owned];
-    if (!saved.ownedBoots.includes(saved.boots)) saved.boots = 'orange';
+    saved.rucksack = Object.fromEntries(Object.entries(rs).filter(([id, n]) => typeof n === 'number' && n > 0 && !!kioskItem(id)));
+    // obuća: jednostavna je uvijek dostupna, trofeji samo ako su osvojeni; nema izbora na početku
+    const owned = Array.isArray(saved.ownedBoots) ? saved.ownedBoots.filter((b) => BOOTS.some((x) => x.id === b && x.prize)) : [];
+    saved.ownedBoots = [...STARTER_BOOTS, ...new Set(owned)];
+    if (!saved.ownedBoots.includes(saved.boots)) saved.boots = STARTER_BOOTS[0];
+    saved.bootsChosen = true;
+    saved.sehara = Array.isArray(saved.sehara) ? [...new Set(saved.sehara.filter((n) => typeof n === 'number' && !!goalOf(n)))] : [];
     const sb = saved.stageBoots && typeof saved.stageBoots === 'object' ? saved.stageBoots : {};
     saved.stageBoots = Object.fromEntries(Object.entries(sb).filter(([, b]) => typeof b === 'string' && saved.ownedBoots.includes(b)));
     if (typeof saved.gems !== 'number' || !(saved.gems >= 0)) saved.gems = 0;
@@ -243,9 +238,11 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       current: null,
     };
     const stageEnd = isStageEndCamp(id);
-    const { next, reward } = award(base, stageEnd ? GEMS.stageReview : GEMS.camp);
-    // kraj etape 5/10/15/20: nove Wanderschuhe kao nagrada
-    const prize = stageEnd ? prizeBoots(campById(id)?.level ?? 0) : undefined;
+    const { next: n0, reward } = award(base, stageEnd ? GEMS.stageReview : GEMS.camp);
+    // cilj etape: nagrada u seharu; kraj regije (etape 3, 7, 10, 14, 18) i finale: trofej obuće
+    const lv = campById(id)?.level ?? 0;
+    const next = stageEnd && !n0.sehara.includes(lv) ? { ...n0, sehara: [...n0.sehara, lv] } : n0;
+    const prize = stageEnd ? prizeBoots(lv) : undefined;
     if (prize && !next.ownedBoots.includes(prize.id)) {
       setState({ ...next, ownedBoots: [...next.ownedBoots, prize.id] });
       return { ...reward, boots: prize.id };

@@ -1,60 +1,76 @@
+import RUTA from '@/content/ruta.json';
+
 /**
- * Jednostavan i povezan sistem nagrada (odluka autorice, 22.11.2026):
- *   Lektion → Fähnchen (1–3, ocjena) → isto toliko Bergkristalle
- *   Bergkristalle → Halal-Kiosk na odmorištu (hrana i piće, za zabavu); na Gipfelu ostatak pada kao kiša kristala
- *   Wanderschuhe se ne kupuju: početne po izboru, nove kao nagrada na kraju etapa 5, 10, 15 i 20
- * Höhenmeter su samo visina na stazi; nema ranga, XP-bodova, Rückenwinda ni Regenjacke.
+ * Nagrade (koncept „Korak po korak kroz Bosnu“, content/bs/ruta.csv):
+ *   lekcija → 1–3 bisera (ocjena = valuta); ponavljanje +2, kraj etape +5
+ *   biseri → okrijepa na odmorištu (tri jela/pića TE stanice), ide u ruksak
+ *   cilj etape → etapna nagrada u „Moju seharu“ + poruka; kraj regije → trofej obuće
+ * Tekstovi stanica (mjesto, jela, nagrade, poruke) su autorovi i prikazuju se doslovno.
  */
 
-/** Bergkristalle: 1 Fähnchen = 1 💎; ponavljanje +2; versteil novo naučen napamet +1 */
-// ponavljanje: na početnoj stranici i na odmorištu +2, na kraju etape (riječi cijele etape) +5
+/** biseri: 1 ocjena = 1 biser; ponavljanje +2; dio ajeta novo naučen napamet +1 */
 export const GEMS = { review: 2, memo: 1, camp: 2, stageReview: 5 } as const;
 
-export type KioskKind = 'fruit' | 'drink' | 'food';
+export type StationType = 'rest' | 'goal' | 'region' | 'final';
+export interface Station {
+  camp: string; word: number; level: number; region: string; type: StationType; place: string;
+  /** [slano, piće, slatko] */
+  food: string[];
+  prize?: string; trophy?: string; popup?: string;
+}
+export const STATIONS = RUTA as Station[];
+const BY_CAMP = new Map(STATIONS.map((st) => [st.camp, st]));
+export const stationOf = (campId: string) => BY_CAMP.get(campId);
+/** cilj etape n (nagrada, poruka, trofej) */
+export const goalOf = (level: number) => STATIONS.find((st) => st.level === level && st.type !== 'rest');
+/** regija etape n */
+export const regionOf = (level: number) => goalOf(level)?.region ?? '';
+
+export type KioskKind = 'salty' | 'drink' | 'sweet';
 export interface KioskItem { id: string; emoji: string; name: string; price: number; kind: KioskKind }
-/** Halal-Kiosk: 15 stvari; na svakom odmorištu ponuda je uvijek 1 voće + 1 piće + 1 jelo (nasumično). */
-export const KIOSK: KioskItem[] = [
-  { id: 'apfel', emoji: '🍎', name: 'Apple', price: 2, kind: 'fruit' },
-  { id: 'banane', emoji: '🍌', name: 'Banana', price: 2, kind: 'fruit' },
-  { id: 'orange', emoji: '🍊', name: 'Orange', price: 2, kind: 'fruit' },
-  { id: 'wasser', emoji: '💧', name: 'Water', price: 2, kind: 'drink' },
-  { id: 'tee', emoji: '🍵', name: 'Tea', price: 3, kind: 'drink' },
-  { id: 'saft', emoji: '🧃', name: 'Juice', price: 4, kind: 'drink' },
-  { id: 'kaffee', emoji: '☕', name: 'Coffee', price: 5, kind: 'drink' },
-  { id: 'kakao', emoji: '🥛', name: 'Cocoa', price: 5, kind: 'drink' },
-  { id: 'kekse', emoji: '🍪', name: 'Biscuits', price: 4, kind: 'food' },
-  { id: 'schokolade', emoji: '🍫', name: 'Chocolate', price: 4, kind: 'food' },
-  { id: 'toast', emoji: '🍞', name: 'Toast', price: 6, kind: 'food' },
-  { id: 'kaesebrot', emoji: '🥪', name: 'Cheese sandwich', price: 7, kind: 'food' },
-  { id: 'pommes', emoji: '🍟', name: 'Fries', price: 8, kind: 'food' },
-  { id: 'pizza', emoji: '🍕', name: 'Pizza', price: 10, kind: 'food' },
-  { id: 'kebab', emoji: '🥙', name: 'Kebab', price: 12, kind: 'food' },
+const SLOTS: { kind: KioskKind; emoji: string; price: number }[] = [
+  { kind: 'salty', emoji: '🍲', price: 6 },
+  { kind: 'drink', emoji: '☕', price: 3 },
+  { kind: 'sweet', emoji: '🍯', price: 4 },
 ];
-const pick = <T>(a: T[]) => a[Math.floor(Math.random() * a.length)];
-/** ponuda za jedno odmorište: uvijek jedno voće, jedno piće i jedno jelo */
-export function kioskOffer(): KioskItem[] {
-  return (['fruit', 'drink', 'food'] as const).map((k) => pick(KIOSK.filter((it) => it.kind === k)));
+/** okrijepa jedne stanice: slano, piće i slatko (id = „riječ-mjesto“, npr. „10-0“) */
+export function kioskOffer(campId: string): KioskItem[] {
+  const st = stationOf(campId);
+  return (st?.food ?? []).map((name, i) => ({ id: `${st!.word}-${i}`, name, ...SLOTS[i] }));
+}
+/** stvar iz ruksaka po id-u (za „Moj ruksak“) */
+export function kioskItem(id: string): KioskItem | undefined {
+  const [w, i] = id.split('-').map(Number);
+  const st = STATIONS.find((x) => x.word === w);
+  const name = st?.food[i];
+  return st && name ? { id, name, ...SLOTS[i] } : undefined;
 }
 
 export interface BootColor {
   id: string; name: string;
-  /** nagrada na kraju etape `prize`; bez `prize` = početne cipele (Orange ili Grün, bira se prije 1. etape) */
+  /** trofej na kraju etape `prize`; bez `prize` = jednostavna obuća s početka */
   prize?: number;
   upper: string; shade: string; heel: string;
 }
 /**
- * Wanderschuhe: boja cipela na stazi (odluka autorice, 29.11.2026) — ne kupuju se.
- * Prije 1. etape bira se Orange ili Grün; Lila nakon 5. etape, Blau nakon 10., Rot nakon 15., Gold nakon 20.
+ * Obuća na stazi: na početku jednostavna obuća, zatim trofeji regija (etape 3, 7, 10, 14, 18) i glavni trofej
+ * na finalu (21). Nazivi trofeja su iz ruta.csv. Nova obuća vrijedi od sljedeće etape; u sehari se bira i ranija.
  */
+const SHOE_COLORS: Record<number, Omit<BootColor, 'id' | 'name' | 'prize'>> = {
+  3: { upper: '#8B5A2B', shade: '#7A4E25', heel: '#5E3B1B' },   // mestve: meka smeđa koža
+  7: { upper: '#C9A46A', shade: '#B8935B', heel: '#8C6A3A' },   // nanule: drvo sa sedefom
+  10: { upper: '#4E3426', shade: '#452E21', heel: '#2E1E15' },  // planinske kundure: tamna koža
+  14: { upper: '#B5743A', shade: '#A46733', heel: '#7E4E25' },  // opanci oputari
+  18: { upper: '#9E2B2B', shade: '#8C2525', heel: '#C69A2A' },  // carske kundure: crvena i zlato
+  21: { upper: '#C0392B', shade: '#E8B526', heel: '#9A6912' },  // jemenije: crvene sa srmom
+};
 export const BOOTS: BootColor[] = [
-  { id: 'orange', name: 'Orange', upper: '#F7A21B', shade: '#F59A1A', heel: '#F37E1F' },
-  { id: 'gruen', name: 'Green', upper: '#3FA659', shade: '#37964F', heel: '#2D7E42' },
-  { id: 'lila', name: 'Purple', prize: 5, upper: '#8E5CD9', shade: '#7F50C6', heel: '#6A41AA' },
-  { id: 'blau', name: 'Blue', prize: 10, upper: '#3B82D6', shade: '#3274C2', heel: '#2860A6' },
-  { id: 'rot', name: 'Red', prize: 15, upper: '#E5484D', shade: '#D93D43', heel: '#B8323A' },
-  { id: 'gold', name: 'Gold', prize: 20, upper: '#E8C24A', shade: '#DDB43C', heel: '#C69A2A' },
+  { id: 'obicna', name: 'Simple shoes', upper: '#7C8B99', shade: '#6E7C89', heel: '#56636F' },
+  ...STATIONS.filter((st) => st.trophy).map((st) => ({ id: `trofej-${st.level}`, name: st.trophy!, prize: st.level, ...SHOE_COLORS[st.level] })),
 ];
-export const STARTER_BOOTS = BOOTS.filter((b) => !b.prize).map((b) => b.id);
+export const STARTER_BOOTS = ['obicna'];
 export const bootColor = (id: string | undefined) => BOOTS.find((b) => b.id === id) ?? BOOTS[0];
-/** cipele koje se dobiju na kraju etape n (ili undefined) */
+/** obuća (trofej) koja se dobije na kraju etape n (ili undefined) */
 export const prizeBoots = (level: number) => BOOTS.find((b) => b.prize === level);
+/** naziv obuće: trofeji su doslovno iz CSV-a, jednostavna obuća ide kroz tr */
+export const bootName = (b: BootColor, tr: (s: string) => string) => (b.prize ? b.name : tr(b.name));

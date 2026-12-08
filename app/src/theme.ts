@@ -54,15 +54,14 @@ export type RestKind = keyof typeof REST;
  * `symbol` je znak odmorišta, `next` tekst dugmeta koje vodi do njega („Wanderung fortsetzen“),
  * `done` naslov kad je završeno („Waldhütte erreicht!“ …).
  */
-export const REST: Record<'rastplatz' | 'waldhuette' | 'schutzhuette' | 'forsthuette' | 'almhuette' | 'berghuette' | 'ziel', { label: string; symbol: EtappeSymbol; next: string; done: string }> = {
-  rastplatz: { label: 'Rest stop', symbol: 'bench', next: 'Continue the hike', done: 'Rest stop reached!' },
-  waldhuette: { label: 'Forest hut', symbol: 'hut', next: 'Continue the hike', done: 'Forest hut reached!' },
-  // Lichtung → Schutzhütte, Forstweg → Forsthütte (ALP_korr.docx)
-  schutzhuette: { label: 'Shelter hut', symbol: 'hut', next: 'Continue the hike', done: 'Shelter hut reached!' },
-  forsthuette: { label: 'Forester’s hut', symbol: 'hut', next: 'Continue the hike', done: 'Forester’s hut reached!' },
-  almhuette: { label: 'Alpine hut', symbol: 'flower', next: 'Continue the hike', done: 'Alpine hut reached!' },
-  berghuette: { label: 'Mountain hut', symbol: 'hut', next: 'Continue the hike', done: 'Mountain hut reached!' },
-  ziel: { label: 'Goal reached', symbol: 'flag', next: 'Continue the hike', done: 'Goal reached!' },
+// Bosanska verzija (ruta.csv): odmorište (riječi 10–40 etape), cilj etape (50), kraj regije, veliko finale.
+// Stari ključevi ostaju (tabela ETAPPEN ih koristi), a vrsta stanice dolazi iz ruta.csv (vidi restOfCamp).
+const ODMOR = { label: 'Rest stop', symbol: 'bench', next: 'Continue the journey', done: 'Rest stop reached!' } as const;
+export const REST: Record<'rastplatz' | 'waldhuette' | 'schutzhuette' | 'forsthuette' | 'almhuette' | 'berghuette' | 'ziel' | 'cilj' | 'regija', { label: string; symbol: EtappeSymbol; next: string; done: string }> = {
+  rastplatz: ODMOR, waldhuette: ODMOR, schutzhuette: ODMOR, forsthuette: ODMOR, almhuette: ODMOR, berghuette: ODMOR,
+  cilj: { label: 'Stage goal', symbol: 'flag', next: 'Continue the journey', done: 'Stage goal reached!' },
+  regija: { label: 'End of region', symbol: 'flag', next: 'Continue the journey', done: 'Region completed!' },
+  ziel: { label: 'Grand finale', symbol: 'flag', next: 'Continue the journey', done: 'Grand finale!' },
 };
 
 /**
@@ -110,29 +109,29 @@ const GROUND: Record<Land, string> = {
 };
 export const groundOf = (n: number) => GROUND[etappeOf(n).land];
 
-/** Odmorište `k`. međukoraka etape `n`; zadnje na zadnjoj etapi je cilj. */
+/** Stanica na kraju dionice etape `n`: odmorište, a zadnja u etapi je cilj etape / kraj regije / veliko finale. */
 export function restOf(n: number, last = false) {
-  return REST[last && n >= LEVELS.length ? 'ziel' : etappeOf(n).rest];
+  if (!last) return REST.rastplatz;
+  if (n >= LEVELS.length) return REST.ziel;
+  return REST[REGION_END.has(n) ? 'regija' : 'cilj'];
 }
+/** etape na čijem kraju se završava regija (ruta.csv: Tip_Stanice „Cilj etape / Kraj regije“) */
+const REGION_END = new Set([3, 7, 10, 14, 18]);
 /** Odmorište kampa (međukoraka) `c`. */
 export const restOfCamp = (c: { level: number; k: number }) => restOf(c.level, c.k === LEVELS[c.level - 1]?.sections.length);
 
-/**
- * Höhenmeter = pređeni put: svaka naučena riječ je korak uzbrdo, vrh (sve riječi) je na 8.848 m.
- * Visina etape = visina na njenom kraju; odmorište i trenutna visina se računaju istom formulom.
- */
-const SUMMIT_M = 8848;
-const TOTAL_WORDS = LEVELS.reduce((n, lv) => n + lv.lessons.length, 0);
-export const altitudeAtWords = (words: number) => Math.round((SUMMIT_M * Math.min(words, TOTAL_WORDS)) / Math.max(1, TOTAL_WORDS) / 10) * 10;
-/** Visina na kraju etape `n` */
-export const altitudeOf = (n: number) => altitudeAtWords(LEVELS.slice(0, n).reduce((k, lv) => k + lv.lessons.length, 0));
-// Intl formateri se prave jednom (skupo ih je praviti pri svakom iscrtavanju)
 // Bosanski format brojeva ručno („1.050“): 'bs' locale ne postoji u svakom pregledniku/Hermesu (tada izlazi „1,050“).
 export const fmtNum = (n: number) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
-const NUM = { format: fmtNum };
-export const altitudeLabel = (n: number) => `${NUM.format(altitudeOf(n))} m`;
-/** visina za broj naučenih riječi (pređeni put), npr. „1.240 m“ */
-export const altitudeWordsLabel = (words: number) => `${NUM.format(altitudeAtWords(words))} m`;
+
+/**
+ * Pređeni put (umjesto visine u metrima): naučene riječi od svih, i postotak puta kroz Bosnu.
+ * „650 od 1.050 riječi · 62 % puta“
+ */
+export const TOTAL_WORDS = LEVELS.reduce((n, lv) => n + lv.lessons.length, 0);
+export const journeyPct = (words: number) => Math.round((100 * Math.min(words, TOTAL_WORDS)) / Math.max(1, TOTAL_WORDS));
+export const journeyLabel = (words: number) => `${fmtNum(words)} od ${fmtNum(TOTAL_WORDS)} riječi · ${journeyPct(words)} % puta`;
+/** postotak puta na kraju etape `n` (tabla etape), npr. „62 % puta“ */
+export const stageJourneyLabel = (n: number) => `${journeyPct(LEVELS.slice(0, n).reduce((k, lv) => k + lv.lessons.length, 0))} % puta`;
 const MONTHS = ['januar', 'februar', 'mart', 'april', 'maj', 'juni', 'juli', 'august', 'septembar', 'oktobar', 'novembar', 'decembar'];
 /** "2026-11-09" -> "novembar 2026" */
 export const monthYear = (day: string) => { const [y, m] = day.split('-').map(Number); return `${MONTHS[m - 1]} ${y}`; };

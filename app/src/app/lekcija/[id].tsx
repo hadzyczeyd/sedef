@@ -7,6 +7,8 @@ import Animated, { FadeInDown } from 'react-native-reanimated';
 import { ArabicText } from '@/components/ArabicText';
 import { EtappeMiniSign } from '@/components/EtappeSign';
 import { Burst, ExerciseView, type ExerciseResult } from '@/components/Exercises';
+import { BRAND } from '@/components/Logo';
+import { Pearl } from '@/components/Pearl';
 import { PinButton } from '@/components/PinButton';
 import { ArabicLine, Translation, type WordMark } from '@/components/Fragment';
 import { Screen } from '@/components/Screen';
@@ -224,8 +226,8 @@ function LessonScreen({ id }: { id: string }) {
           </View>
           <Text style={s.rewardEq}>=</Text>
           <View style={s.rewardVal}>
-            <Ionicons name="diamond" size={20} color="#7B4FC9" />
-            <Text style={[s.rewardNum, { color: '#7B4FC9' }]}>+{reward?.gems ?? 0}</Text>
+            <Pearl size={22} />
+            <Text style={[s.rewardNum, { color: BRAND.navy }]}>+{reward?.gems ?? 0}</Text>
           </View>
         </Animated.View>
         {/* objašnjenja samo na početku puta (prvih 5 riječi), poslije ih učenik zna */}

@@ -21,8 +21,10 @@ import { MAX_FONT_MULT, fitLine, shown } from '@/lib/fit';
 import { tr } from '@/lib/i18n';
 import { go } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
-import { prizeBoots } from '@/lib/rewards';
-import { C, F, altitudeLabel, altitudeWordsLabel, etappeOf, groundOf, levelColor, restOf, restOfCamp, type EtappeSymbol, type LevelColor } from '@/theme';
+import { Pearl } from '@/components/Pearl';
+import { bootName, prizeBoots, regionOf } from '@/lib/rewards';
+import { BRAND } from '@/components/Logo';
+import { C, F, etappeOf, groundOf, journeyLabel, levelColor, restOf, restOfCamp, stageJourneyLabel, type EtappeSymbol, type LevelColor } from '@/theme';
 
 // Staza: svaki čvor ima red fiksne visine; pomak lijevo-desno daje vijugavu stazu.
 const OFFSETS = [0, 56, 88, 56, 0, -56, -88, -56];
@@ -38,9 +40,7 @@ const GAP = 44; // razmak da oznaka "START" ne dira tablu
 const SEP = 22;
 /** Visina od vrha etape do prvog reda staze: scena, tabla, razmak. */
 const HEAD = SCENE + SIGN_GAP + SIGN_H + GAP;
-/** Aussichtspunkt: pola puta („50 % erreicht“). */
-const HALFWAY = 11;
-/** kremasta pozadina čvora riječi (iza cipele) */
+/** pozadina čvora riječi (biser; trenutni čvor nosi obuću) */
 const BOOT_BG = '#FBF6EA';
 /** Čvorovi nivoa redom: riječi dionice, pa kamp (međukorak), pa sljedeća dionica… */
 const ITEMS = LEVELS.map((lv) => lv.sections.flatMap((ls, k) => [...ls, `camp-${lv.n}-${k + 1}`]));
@@ -56,7 +56,7 @@ export default function Home() {
   const [headerH, setHeaderH] = useState(0);
 
   // Lekcija se otvara odmah; "trenutnu lekciju" upisuje sam ekran lekcije (bez osvježavanja staze prije prelaza).
-  const open = (id: string) => goItem(id, p.bootsChosen || p.completed.length > 0);
+  const open = goItem;
   const currentLevel = LEVELS.find((lv) => ITEMS[lv.n - 1].includes(p.nextLesson ?? '')) ?? LEVELS[LEVELS.length - 1];
   const sky = levelColor(currentLevel.n);
   const contentW = Math.min(vw, 560) - 32;
@@ -92,7 +92,7 @@ export default function Home() {
             {/* mala tabla etape = trenutna etapa (1–20) */}
             <EtappeMiniSign n={currentLevel.n} label={tr('Level {n}', { n: currentLevel.n })} />
             <Pressable onPress={() => go('/regeln')} accessibilityRole="button" accessibilityLabel={tr('{n} gems, open shop', { n: p.gems })}>
-              <Chip icon="diamond" text={p.gems} color="#7B4FC9" bg="#EEE6FA" />
+              <Chip glyph={<Pearl size={18} />} text={p.gems} color={BRAND.navy} bg="#EEF1FA" />
             </Pressable>
           </View>
         </View>
@@ -142,10 +142,10 @@ export default function Home() {
         ListFooterComponent={
         <View style={s.inner}>
           <LinearGradient colors={[groundOf(LEVELS.length), `${groundOf(LEVELS.length)}00`]} style={s.band} pointerEvents="none" />
-          {/* Ziel-Tafel: kraj puta na vrhu */}
+          {/* tabla na kraju puta: Baščaršija */}
           <View style={s.summit}>
-            <EtappeSign n={LEVELS.length} title={tr('Summit')} ribbon={p.nextLesson ? tr('GOAL') : tr('GOAL REACHED')}
-              a11y={`${tr('Summit')} · ${altitudeLabel(LEVELS.length)}. ${tr('The {n} most frequent words of the Qur’an', { n: LESSONS.length })}`} />
+            <EtappeSign n={LEVELS.length} title="Baščaršija" ribbon={p.nextLesson ? tr('GOAL') : tr('GOAL REACHED')}
+              a11y={`Baščaršija. ${tr('The {n} most frequent words of the Qur’an', { n: LESSONS.length })}`} />
           </View>
 
           <View style={s.links}>
@@ -159,10 +159,9 @@ export default function Home() {
   );
 }
 
-/** Otvori lekciju ili odmorište; prije 1. etape prvo izbor Wanderschuhe (Orange ili Grün). */
-function goItem(id: string, bootsChosen: boolean) {
-  if (!bootsChosen) go({ pathname: '/trgovina', params: { start: '1' } });
-  else go(isCamp(id) ? { pathname: '/kamp/[id]', params: { id } } : { pathname: '/lekcija/[id]', params: { id } });
+/** Otvori lekciju ili odmorište (nema izbora obuće na početku). */
+function goItem(id: string) {
+  go(isCamp(id) ? { pathname: '/kamp/[id]', params: { id } } : { pathname: '/lekcija/[id]', params: { id } });
 }
 
 /** Kartica "gdje sam sada": nivo, napredak u nivou i veliko dugme. */
@@ -192,25 +191,26 @@ function CurrentLevelCard({ level }: { level: Level }) {
       <View style={s.bismillahRow} accessible accessibilityLabel="Bismillāhi">
         <ArabicText size={26} tight style={{ color: '#FFFFFF' }}>بِسْمِ ٱللَّٰهِ</ArabicText>
       </View>
+      {/* regija i etapa („Hercegovina · Etapa 13“) */}
+      <Text style={s.levelKicker} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8} maxFontSizeMultiplier={MAX_FONT_MULT}>
+        {regionOf(level.n)} · {tr('Level {n}', { n: level.n })}
+      </Text>
       <View style={s.levelCardHead}>
         <EtappeIcon n={level.n} size={54} ring />
         {/* naziv etape: ista veličina u svih 20 etapa (koliko stane najduži naziv), uvijek cijela riječ u jednom redu */}
         <Text style={[s.levelTitle, { fontSize: titleSize, flex: 1 }]} numberOfLines={1} maxFontSizeMultiplier={MAX_FONT_MULT}>{level.name}</Text>
       </View>
       <ProgressBar value={lemmas.length ? learned / lemmas.length : 0} color="#fff" track="rgba(255,255,255,0.28)" />
-      {/* broj riječi lijevo, visina (pređeni put) desno ispod naziva — ne gura naziv */}
-      <View style={s.levelMetaRow}>
-        <Text style={[s.levelMeta, { flex: 1 }]} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('{a} of {b} words in this level', { a: learned, b: lemmas.length })}</Text>
-        <View style={s.altitude}>
-          <Ionicons name="trending-up" size={14} color="#fff" />
-          {/* trenutna visina = pređeni put (naučene riječi); etapa završava na altitudeLabel(level.n) */}
-          <Text style={s.altitudeText} numberOfLines={1} maxFontSizeMultiplier={MAX_FONT_MULT}>{altitudeWordsLabel(p.completed.filter((id) => !isCamp(id)).length)}</Text>
-        </View>
+      {/* riječi u etapi, pa pređeni put kroz Bosnu („650 od 1.050 riječi · 62 % puta“) */}
+      <Text style={s.levelMeta} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('{a} of {b} words in this level', { a: learned, b: lemmas.length })}</Text>
+      <View style={s.altitude}>
+        <Ionicons name="footsteps" size={14} color="#fff" />
+        <Text style={s.altitudeText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8} maxFontSizeMultiplier={MAX_FONT_MULT}>{journeyLabel(p.completed.filter((id) => !isCamp(id)).length)}</Text>
       </View>
       {next && (
         <Btn big title={nextRest ? tr('Take a break') : started ? tr('Continue learning') : tr('Start learning')} icon="play" symbol={nextRest?.symbol}
           color={{ main: '#FFFFFF', dark: 'rgba(255,255,255,0.35)', fg: color.dark }} style={{ marginTop: 4 }}
-          onPress={() => goItem(next, p.bootsChosen || p.completed.length > 0)} />
+          onPress={() => goItem(next)} />
       )}
     </View>
   );
@@ -239,8 +239,8 @@ function BootsReminder({ level }: { level: Level }) {
       <Animated.View style={[StyleSheet.absoluteFill, s.bootsGlow, glow]} pointerEvents="none" />
       <BootIcon size={40} color={prize.id} />
       <View style={{ flex: 1 }}>
-        <Text style={s.bootsTitle} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('New hiking boots won: {x}!', { x: tr(prize.name) })}</Text>
-        <Text style={s.bootsText} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Put them on for stage {n}.', { n: level.n })}</Text>
+        <Text style={s.bootsTitle} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Regional trophy: {x}', { x: bootName(prize, tr) })}</Text>
+        <Text style={s.bootsText} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('You wear it from stage {n}.', { n: level.n })}</Text>
       </View>
       <Ionicons name="chevron-forward" size={20} color={C.inkSoft} />
     </Pressable>
@@ -263,16 +263,16 @@ const LevelSection = memo(function LevelSection({ level, width, vh, scrollY, bas
   const currentIdx = items.indexOf(next ?? '');
   const lastDone = items.reduce((acc, id, i) => (completed.includes(id) ? i : acc), -1);
   const xs = items.map((_, i) => width / 2 + OFFSETS[i % OFFSETS.length]);
-  // traka na tabli: početak puta i pola puta (lista „20 Etappen“)
-  const ribbon = level.n === 1 ? tr('START') : level.n === HALFWAY ? tr('50 % REACHED') : undefined;
+  // traka na tabli: „START“ samo na prvoj etapi
+  const ribbon = level.n === 1 ? tr('START') : undefined;
   return (
     <View>
       <LevelScene n={level.n} name={level.name}
         unlocked={unlocked} scrollY={scrollY} baseY={baseY} vh={vh} width={width} />
       <View style={{ marginTop: SIGN_GAP }}>
         <EtappeSign n={level.n} title={`${tr('Level {n}', { n: level.n })} · ${level.name}`} subtitle={level.subtitle}
-          alt={altitudeLabel(level.n)} ribbon={ribbon} locked={!unlocked}
-          a11y={`${tr('Level {n}', { n: level.n })} · ${level.name}. ${level.subtitle}. ${altitudeLabel(level.n)}${ribbon ? `. ${ribbon}` : ''}${unlocked ? '' : `, ${tr('locked')}`}`} />
+          alt={stageJourneyLabel(level.n)} ribbon={ribbon} locked={!unlocked}
+          a11y={`${tr('Level {n}', { n: level.n })} · ${level.name}. ${level.subtitle}. ${stageJourneyLabel(level.n)}${ribbon ? `. ${ribbon}` : ''}${unlocked ? '' : `, ${tr('locked')}`}`} />
       </View>
       <View style={{ height: items.length * ROW, marginTop: GAP }}>
         <Trail xs={xs} row={ROW} cy={CY} width={width} doneUpTo={Math.max(lastDone + 1, currentIdx)} color={color}
@@ -334,7 +334,8 @@ function PathNode({ title, a11y, restSymbol, camp, color, done, current, stars, 
               camp && current && { borderWidth: 4, borderColor: '#fff' }]}>
               {camp && restSymbol
                 ? <SymbolIcon symbol={restSymbol} size={current ? 46 : 42} color={reachable ? '#fff' : C.lockedDark} bg={reachable ? C.gold : C.locked} />
-                : <BootIcon size={current ? 60 : 50} pale={!reachable} color={boots} />}
+                // riječ = biser (blijed dok nije dostignut, sjajan kad jeste); na trenutnoj riječi stoji obuća putnika
+                : current ? <BootIcon size={60} color={boots} /> : <Pearl size={42} pale={!reachable} />}
             </View>
           </View>
         )}
@@ -390,8 +391,7 @@ const s = StyleSheet.create({
   bismillahRow: { alignItems: 'center', marginTop: -6, marginBottom: -12 },
   levelTitle: { fontFamily: F.bold, fontSize: 26, color: '#fff', marginTop: 2 },
   levelMeta: { fontFamily: F.medium, fontSize: 14, color: 'rgba(255,255,255,0.92)' },
-  levelMetaRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  altitude: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: 'rgba(0,0,0,0.18)', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 5 },
+  altitude: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: 6, backgroundColor: 'rgba(0,0,0,0.18)', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 5, maxWidth: '100%' },
   altitudeText: { fontFamily: F.bold, color: '#fff', fontSize: 13 },
   nodeSlot: { position: 'absolute', width: 100, height: ROW },
   band: { position: 'absolute', top: 0, bottom: 0, left: 0, right: 0 },

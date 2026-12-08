@@ -1,11 +1,11 @@
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { Pressable, Share, StyleSheet, Text, View } from 'react-native';
+import { Modal, Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import Animated, { ZoomIn, cancelAnimation, useAnimatedStyle, useSharedValue, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
 
 import { ArabicText } from '@/components/ArabicText';
-import { CrystalRain } from '@/components/CrystalRain';
+import { PearlRain } from '@/components/PearlRain';
 import { DonateReminder } from '@/components/Donate';
 import { BootIcon, HikeBadge } from '@/components/EtappeIcon';
 import { Burst } from '@/components/Exercises';
@@ -20,7 +20,7 @@ import { tr } from '@/lib/i18n';
 import { memoItems } from '@/lib/memo';
 import { go, goBack, goReplace } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
-import { GEMS, prizeBoots } from '@/lib/rewards';
+import { GEMS, bootName, prizeBoots, stationOf } from '@/lib/rewards';
 import { campPairs } from '@/lib/quiz';
 import { C, F, etappeOf, levelColor, restOfCamp } from '@/theme';
 
@@ -59,6 +59,7 @@ function CampScreen({ id }: { id: string }) {
   const learned = p.completed.filter((x) => !isCamp(x)).length;
   const summit = stageEnd && camp.level === LEVELS.length;
   const prize = stageEnd ? prizeBoots(camp.level) : undefined;
+  const station = stationOf(camp.id);
   // kraj etape: riječi do UKLJUČUJUĆI ovu etapu (i kad se ranije odmorište ponavlja, broj odgovara toj etapi)
   const upTo = new Set(LEVELS.slice(0, camp.level).flatMap((lv) => lv.lessons).filter((id) => p.completed.includes(id)));
   const words = upTo.size;
@@ -69,6 +70,9 @@ function CampScreen({ id }: { id: string }) {
     + p.completed.filter((x) => x.startsWith(`camp-${level.n}-`)).reduce((n, x) => n + (isStageEndCamp(x) ? GEMS.stageReview : GEMS.camp), 0) : 0;
 
   if (phase === 'rest' && items.length > 0) {
+    const food = (station?.food.length ?? 0) > 0;
+    // redni brojevi koraka (izračunati unaprijed — React Compiler ne garantuje redoslijed izraza u JSX-u)
+    const stepReview = food ? 2 : 1;
     return (
       <Screen tint={color.soft} etappe={camp.level}
         header={(
@@ -78,21 +82,26 @@ function CampScreen({ id }: { id: string }) {
         )}
         footer={<Btn title={`🔁 ${tr('Review words')}`} color={color} onPress={() => setPhase('review')} />}>
         <Burst symbol={rest.symbol} color={color.main} size={72} />
-        {/* dolazak: samo „Rastplatz/Hütte erreicht!“ — šta je postignuto (Etappe geschafft, riječi, kristali) dolazi na kraju, poslije ponavljanja */}
-        <Text style={[s.h1, { color: color.main }]} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr(rest.done)}</Text>
-        {/* kraj etape 5/10/15/20: odmah ispod naslova (na telefonu se vidi bez skrolanja) — poslije ponavljanja nove Wanderschuhe */}
+        {/* dolazak: vrsta stanice i njeno mjesto (ruta.csv) — nagrada i poruka dolaze na kraju, poslije ponavljanja */}
+        <Text style={[s.kicker, { color: color.dark }]} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr(rest.done)}</Text>
+        {station ? <Text style={[s.h1, { color: color.main }]} maxFontSizeMultiplier={MAX_FONT_MULT}>{station.place}</Text> : null}
+        {/* kraj regije i finale: odmah ispod naslova (na telefonu se vidi bez skrolanja) */}
         {prize && !p.ownedBoots.includes(prize.id) ? (
           <View style={s.boots}>
             <BootIcon size={40} color={prize.id} />
-            <Text style={s.bootsText} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Win new hiking boots here!')}</Text>
+            <Text style={s.bootsText} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Win the regional trophy here!')}</Text>
           </View>
         ) : null}
-        <Text style={s.step} maxFontSizeMultiplier={MAX_FONT_MULT}>1. {tr('Get a refreshment')}</Text>
-        <Kiosk />
-        <Text style={s.step} maxFontSizeMultiplier={MAX_FONT_MULT}>2. {tr(stageEnd ? 'Review the words of the whole stage' : 'Review words')} <Text style={[s.optional, { color: color.dark }]}>– {tr(summit ? 'then you reach the summit' : 'then the hike goes on')} (+{stageEnd ? GEMS.stageReview : GEMS.camp} 💎)</Text></Text>
+        {food ? (
+          <>
+            <Text style={s.step} maxFontSizeMultiplier={MAX_FONT_MULT}>1. {tr('Get a refreshment')}</Text>
+            <Kiosk camp={camp.id} />
+          </>
+        ) : null}
+        <Text style={s.step} maxFontSizeMultiplier={MAX_FONT_MULT}>{stepReview}. {tr(stageEnd ? 'Review the words of the whole stage' : 'Review words')} <Text style={[s.optional, { color: color.dark }]}>– {tr(summit ? 'then you reach the goal' : 'then the journey goes on')} (+{tr('{n} pearls', { n: stageEnd ? GEMS.stageReview : GEMS.camp })})</Text></Text>
         {/* 📌 spremljeni dijelovi ajeta: dugme se pojavi poslije ponavljanja — ovdje se najavi */}
         {memoCount > 0 ? (
-          <Text style={s.step} maxFontSizeMultiplier={MAX_FONT_MULT}>3. 📌 {tr('Memorise verses')} ({memoCount})</Text>
+          <Text style={s.step} maxFontSizeMultiplier={MAX_FONT_MULT}>{stepReview + 1}. 📌 {tr('Memorise verses')} ({memoCount})</Text>
         ) : null}
       </Screen>
     );
@@ -100,24 +109,36 @@ function CampScreen({ id }: { id: string }) {
   return (
     <ReviewSession items={items} label={`${tr(rest.label)} · ${camp.level}.${camp.k}`} color={color.main} tint={color.soft} etappe={camp.level}
       // redoslijed: ponavljanje → na kraju pohvala i šta je postignuto (riječi, % Qur'ana, kristali, nagrade)
-      doneTitle={stageEnd && level ? `${level.done || tr('Stage {n} done!', { n: level.n })} – ${tr('{g} crystals won', { g: stageGems })}` : tr('Words reviewed!')}
+      doneTitle={stageEnd && level ? `${level.done || tr('Stage {n} done!', { n: level.n })} – ${tr('{g} pearls won', { g: stageGems })}` : tr('Words reviewed!')}
       doneSymbol={rest.symbol} reviewHint={stageEnd}
       doneHero={summit ? <SummitHero /> : stageEnd && level ? <Animated.View entering={ZoomIn.springify().damping(9)}><HikeBadge symbol={etappeOf(level.n).symbol} size={100} /></Animated.View> : undefined}
       doneText={stageEnd && level?.cheer ? level.cheer : undefined}
       doneNote={stageEnd
         ? `${words >= LESSONS.length ? tr('Bravo! You now know all {n} words in this app.', { n: LESSONS.length }) : tr('Bravo! Words learned so far: {w} of {t}.', { w: words, t: LESSONS.length })} ${coverage}`
         : `${tr('Words learned so far: {n}', { n: learned })} · ${coverage}`}
-      // Gipfel: prvo trepće „Al-hamdu lillah“, pa kiša kristala dok je ekran otvoren
-      doneOverlay={summit ? <CrystalRain count={p.gems} startDelay={2500} times={-1} /> : undefined}
+      // finale: prvo trepće „Elhamdulillah“, pa kiša bisera dok je ekran otvoren (iznenađenje)
+      doneOverlay={summit ? <PearlRain count={p.gems} startDelay={2500} times={-1} /> : undefined}
       doneExtra={stageEnd ? (
         <View style={{ gap: 12 }}>
-          {summit ? <Text style={[s.rain, { color: color.dark }]} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Your {g} crystals rain down on the summit!', { g: p.gems })}</Text> : null}
+          {/* poruka autora s cilja etape (ruta.csv, doslovno) iskoči preko ekrana */}
+          {station?.popup ? <StationPopup text={station.popup} prize={station.prize} /> : null}
+          {summit ? <Text style={[s.rain, { color: color.dark }]} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Your {g} pearls rain down on Baščaršija!', { g: p.gems })}</Text> : null}
+          {station?.prize ? (
+            <Pressable onPress={() => go('/trgovina')} accessibilityRole="button" style={({ pressed }) => [s.boots, pressed && { opacity: 0.8 }]}>
+              <Text style={{ fontSize: 36 }}>🎁</Text>
+              <Text style={s.bootsText} maxFontSizeMultiplier={MAX_FONT_MULT}>
+                {station.prize}{'\n'}
+                <Text style={s.optional}>{tr('New in your sehara')}</Text>
+              </Text>
+              <Ionicons name="chevron-forward" size={20} color={C.inkSoft} />
+            </Pressable>
+          ) : null}
           {prize ? (
             <Pressable onPress={() => go('/trgovina')} accessibilityRole="button" style={({ pressed }) => [s.boots, pressed && { opacity: 0.8 }]}>
               <BootIcon size={44} color={prize.id} />
               <Text style={s.bootsText} maxFontSizeMultiplier={MAX_FONT_MULT}>
-                {tr('New hiking boots won: {x}!', { x: tr(prize.name) })}{'\n'}
-                <Text style={s.optional}>{tr('Put them on for stage {n}.', { n: camp.level + 1 })}</Text>
+                {tr('Regional trophy: {x}', { x: bootName(prize, tr) })}{'\n'}
+                <Text style={s.optional}>{summit ? tr('The main trophy of the whole journey!') : tr('You wear it from stage {n}.', { n: camp.level + 1 })}</Text>
               </Text>
               <Ionicons name="chevron-forward" size={20} color={C.inkSoft} />
             </Pressable>
@@ -164,7 +185,24 @@ function CampScreen({ id }: { id: string }) {
   );
 }
 
-/** Gipfel: „الحمد لله“ trepće (polako, bez kraja) iznad Wanderabzeichen */
+/** Poruka s cilja etape (autorov tekst iz ruta.csv, doslovno): iskoči jednom kad se etapa završi. */
+function StationPopup({ text, prize }: { text: string; prize?: string }) {
+  const [open, setOpen] = useState(true);
+  return (
+    <Modal visible={open} transparent animationType="fade" onRequestClose={() => setOpen(false)} statusBarTranslucent>
+      <View style={s.popBack}>
+        <View style={s.pop} accessibilityViewIsModal>
+          <Text style={{ fontSize: 44, textAlign: 'center' }}>🎁</Text>
+          {prize ? <Text style={s.popPrize} maxFontSizeMultiplier={MAX_FONT_MULT}>{prize}</Text> : null}
+          <Text style={s.popText} maxFontSizeMultiplier={MAX_FONT_MULT}>{text}</Text>
+          <Btn title={tr('Into the sehara!')} icon="checkmark" onPress={() => setOpen(false)} />
+        </View>
+      </View>
+    </Modal>
+  );
+}
+
+/** finale: „الحمد لله“ trepće (polako, bez kraja) iznad znaka puta */
 function SummitHero() {
   const o = useSharedValue(1);
   useEffect(() => {
@@ -174,10 +212,10 @@ function SummitHero() {
   const blink = useAnimatedStyle(() => ({ opacity: o.value }));
   return (
     <View style={{ alignItems: 'center', gap: 4 }}>
-      <Animated.View style={blink} accessible accessibilityLabel="Al-hamdu lillah">
+      <Animated.View style={blink} accessible accessibilityLabel="Elhamdulillah">
         <ArabicText size={52} tight>ٱلْحَمْدُ لِلَّهِ</ArabicText>
       </Animated.View>
-      <Text style={s.hamd}>Al-hamdu lillah</Text>
+      <Text style={s.hamd}>Elhamdulillah</Text>
       <Animated.View entering={ZoomIn.springify().damping(9)}><HikeBadge symbol={etappeOf(LEVELS.length).symbol} size={84} /></Animated.View>
     </View>
   );
@@ -192,7 +230,12 @@ const shareApp = () => {
 const s = StyleSheet.create({
   hamd: { fontFamily: F.medium, fontSize: 14, color: C.inkSoft, marginTop: -4 },
   close: { width: 40, height: 40, alignItems: 'center', justifyContent: 'center' },
-  h1: { fontFamily: F.bold, fontSize: 24, textAlign: 'center' },
+  h1: { fontFamily: F.bold, fontSize: 24, textAlign: 'center', lineHeight: 30 },
+  kicker: { fontFamily: F.bold, fontSize: 15, textAlign: 'center', textTransform: 'uppercase', letterSpacing: 0.6, marginBottom: -8 },
+  popBack: { flex: 1, backgroundColor: 'rgba(11,42,143,0.45)', alignItems: 'center', justifyContent: 'center', padding: 20 },
+  pop: { width: '100%', maxWidth: 440, backgroundColor: '#FFFDF7', borderRadius: 24, padding: 20, gap: 12, borderWidth: 3, borderColor: '#E8B526' },
+  popPrize: { fontFamily: F.bold, fontSize: 18, color: '#0B2A8F', textAlign: 'center', lineHeight: 24 },
+  popText: { fontFamily: F.medium, fontSize: 16, color: C.ink, lineHeight: 24, textAlign: 'center' },
   rain: { fontFamily: F.bold, fontSize: 17, textAlign: 'center', lineHeight: 23 },
   tip: { flexDirection: 'row', alignItems: 'center', gap: 10, borderRadius: 16, padding: 12, backgroundColor: C.priSoft },
   tipTitle: { fontFamily: F.bold, fontSize: 15, color: C.ink, lineHeight: 20 },

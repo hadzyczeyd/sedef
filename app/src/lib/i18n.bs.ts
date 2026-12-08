@@ -134,7 +134,7 @@ export const BS: Record<string, string> = {
   'Put the ayah you want to learn by heart on your PDF list. You find the vocabulary list to listen to in “My words”.':
     'Stavi ajet koji želiš naučiti napamet na svoju PDF listu. Listu riječi za slušanje naći ćeš u „Moje riječi“.',
   // podnaslov aplikacije, kao na splash slici
-  'Discover the most frequent words of the Qur’an in the context of the verses': 'Riječ po riječ kroz Kuran',
+  'Discover the most frequent words of the Qur’an in the context of the verses': 'Korak po korak kroz Bosnu',
   // doslovni izvod iz Rowwada (bs) za 58:11 (ne prepričavati)
   '“Allah will raise those who have believed among you and those who were given knowledge, by degrees.” (58:11)':
     '„Allah će na visoke stepene uzdignuti one među vama koji vjeruju i kojima je dato znanje.“ (58:11)',
@@ -157,26 +157,30 @@ export const BS: Record<string, string> = {
   'flags': 'biseri', 'crystals': 'biseri', 'stages': 'etape',
   'My rucksack': 'Moj ruksak',
   'Still empty – treat yourself to something at the hut kiosk at the next rest stop.': 'Još je prazan – na sljedećem odmorištu čeka te Halal kiosk.',
-  'Hiking badges': 'Planinarske značke',
-  // planinarska obuća: narandžasta ili zelena za početak, ostale kao nagrada (etapa 5/10/15/20)
-  'Choose your hiking boots': 'Izaberi planinarsku obuću',
-  'Which boots do you start with? Orange or green – you win the others on the way.': 'S kojom obućom kreće tvoj put? Narandžasta ili zelena – ostale osvajaš usput.',
-  'Tap orange or green.': 'Dodirni narandžastu ili zelenu.', 'Start the hike': 'Kreni na put',
-  'New boots: you wear them from the next stage.': 'Novu obuću osvajaš na kraju etapa 5, 10, 15 i 20. Nosiš je od sljedeće etape.',
+  'Hiking badges': 'Značke etapa',
+  // obuća: jednostavna na početku, trofeji regija (etape 3, 7, 10, 14, 18) i glavni trofej na finalu
+  'Simple shoes': 'Jednostavna obuća', 'Footwear': 'Obuća',
+  'New footwear: you wear it from the next stage.': 'Novu obuću nosiš od sljedeće etape. Ranije osvojenu možeš obuti i ovdje.',
   'after stage {n}': 'nakon etape {n}',
-  'New hiking boots won: {x}!': 'Osvojena nova planinarska obuća: {x}!', 'Put them on for stage {n}.': 'Obuj je za etapu {n}.',
-  'Hiking boots': 'Planinarska obuća', 'wearing': 'nosiš', 'put on': 'obuj',
+  'Regional trophy: {x}': 'Trofej regije: {x}', 'You wear it from stage {n}.': 'Nosiš ga od etape {n}.',
+  'The main trophy of the whole journey!': 'Glavni trofej cijelog puta!',
+  'Win the regional trophy here!': 'Ovdje osvoji regionalni trofej!',
+  'wearing': 'nosiš', 'put on': 'obuj',
   'You are now wearing: {x}': 'Sada nosiš: {x}',
+  // sehara (etapne nagrade) i okrijepa na odmorištu (jela i pića iz ruta.csv)
+  'My sehara': 'Moja sehara', 'Gifts': 'Darovi',
+  'Gifts from the goal of every stage. {a} of {b} collected.': 'Darovi s cilja svake etape i trofeji obuće. Sakupljeno: {a} od {b}.',
+  'New in your sehara': 'Novo u tvojoj sehari', 'Into the sehara!': 'U seharu!',
+  'Still empty – at the rest stops you can treat yourself with pearls.': 'Još je prazan – na odmorištima se možeš počastiti za bisere.',
+  'Refreshment': 'Okrijepa', 'Treat yourself to something – or save your pearls for later.': 'Počasti se nečim – ili sačuvaj bisere za kasnije.',
+  'Bon appétit!': 'Prijatno!',
+  '{n} pearls': '{n} bisera', '{g} pearls won': 'osvojeno bisera: {g}',
+  'Your {g} pearls rain down on Baščaršija!': 'Tvojih {g} bisera pada kao kiša na Baščaršiju!',
+  'Continue the journey': 'Nastavi put', 'then the journey goes on': 'zatim se put nastavlja', 'then you reach the goal': 'zatim stižeš na cilj',
+  'Stage goal': 'Cilj etape', 'Stage goal reached!': 'Cilj etape', 'End of region': 'Kraj regije', 'Region completed!': 'Kraj regije',
+  'Grand finale': 'Veliko finale', 'Grand finale!': 'Veliko finale',
   'Voluntary, from 3 € via Google Play. Unlocks nothing; not Zakat or Sadaqa.': 'Sviđa ti se aplikacija? Simbolični palac gore za podršku projektu – dobrovoljno, od 1 € preko Google Playa. Ništa ne otključava; nije zekat ni sadaka.',
-  'Hut kiosk': 'Halal kiosk', 'Treat yourself to something – or save your crystals for new hiking boots in your profile.': 'Počasti se nečim za svoje bisere.',
-  'Yum!': 'Njam!',
   'Correct: {ok} of {total} · +{gems} crystals': 'Tačno: {ok} od {total} · +{gems} bisera', 'Correct: {ok} of {total}': 'Tačno: {ok} od {total}',
-  // Halal kiosk
-  'Water': 'Voda', 'Apple': 'Jabuka', 'Banana': 'Banana', 'Orange': 'Narandža', 'Biscuits': 'Keksi', 'Chocolate': 'Čokolada',
-  'Tea': 'Čaj', 'Juice': 'Sok', 'Coffee': 'Kafa', 'Cocoa': 'Kakao', 'Toast': 'Tost', 'Cheese sandwich': 'Sendvič sa sirom',
-  'Fries': 'Pomfrit', 'Pizza': 'Pizza', 'Kebab': 'Kebab',
-  // planinarska obuća (boje)
-  'Red': 'Crvena', 'Blue': 'Plava', 'Green': 'Zelena', 'Purple': 'Ljubičasta', 'Gold': 'Zlatna',
   // Kako ovo radi
   'Goal': 'Cilj', 'How you learn': 'Kako učiš', 'Rewards': 'Nagrade',
   'You learn {n} important words of the Qur’an – each one in real verses. Together they make up about {p}% of the Qur’an text.':
@@ -188,10 +192,10 @@ export const BS: Record<string, string> = {
   'Learn by heart': 'Nauči napamet', 'Save verse parts with 📌 and learn them by heart at the rest stops.': 'Spremi dijelove ajeta sa 📌 i nauči ih napamet na odmorištu (+1 biser).',
   'Learn words': 'Uči riječi', 'Each word is one step on your path. The path leads through 20 stages from the valley to the summit.': 'Svaka riječ = jedan korak. 21 etapa, korak po korak kroz Bosnu.',
   'Flags': 'Biseri', 'After each lesson you get 1–3 flags: 3 = no mistakes. You can repeat a lesson to get all 3.': '1–3 za svaku lekciju – 3 = (skoro) bez greške. Ponovljena lekcija donosi više.',
-  'Crystals': 'Biseri', 'Every flag gives you 1 crystal. Reviewing words gives +2.': 'Ponavljanje riječi: +2 bisera (kraj etape: +5). Biseri idu u tvoj ruksak – kad postane težak, zamijeni ih u Halal kiosku za okrijepu.',
-  'After every 10 words you reach a rest stop: find the pairs, then get a refreshment at the hut kiosk.': 'Svakih 10 riječi pauza na odmorištu: uzmi okrijepu (za bisere), zatim ponovi riječi (+2) – tek onda se put nastavlja. Na kraju svake etape: ponovi riječi cijele etape (+5).',
-  'Rest stop & hut': 'Odmorište i dom',
-  'Equipment': 'Oprema', 'Buy new hiking boots with crystals – you wear them from the next stage.': 'Prije prve etape biraš planinarsku obuću: narandžastu ili zelenu. Novu osvajaš na kraju etapa 5 (ljubičasta), 10 (plava), 15 (crvena) i 20 (zlatna) – nosiš je od sljedeće etape.',
+  'Crystals': 'Biseri', 'Every flag gives you 1 crystal. Reviewing words gives +2.': 'Biseri su tvoja valuta: ponavljanje riječi donosi +2 (kraj etape: +5), a na odmorištima ih mijenjaš za okrijepu.',
+  'After every 10 words you reach a rest stop: find the pairs, then get a refreshment at the hut kiosk.': 'Svakih 10 riječi stižeš na stanicu s pravim imenom: uzmi okrijepu te stanice (za bisere), zatim ponovi riječi (+2) – tek onda se put nastavlja. Na cilju etape: ponovi riječi cijele etape (+5) i dobij dar za seharu.',
+  'Rest stop & hut': 'Odmorište i cilj etape',
+  'Equipment': 'Sehara i obuća', 'Buy new hiking boots with crystals – you wear them from the next stage.': 'Na kraju svake regije osvajaš trofej obuće: mestve, nanule, kundure, opanke i carske kundure – a na finalu sarajevske jemenije. Nosiš ih od sljedeće etape; sve je u „Mojoj sehari“.',
   'Stage': 'Etapa', 'The small sign at the top shows which stage you are on (1–20).': 'Mala tabla gore pokazuje tvoju etapu.',
-  'Hiking badge': 'Planinarska značka', 'At the end of each stage you receive its badge.': 'Za svaku završenu etapu.',
+  'Hiking badge': 'Značka etape', 'At the end of each stage you receive its badge.': 'Za svaku završenu etapu.',
 };
