@@ -18,7 +18,7 @@ import levelsJson from './levels.json';
 import statsJson from './stats.json';
 import surahsJson from './surahs.json';
 
-export type Lang = 'de';
+export type Lang = 'bs';
 
 export interface Word {
   /** "surah:verse:word" (QAC numeracija) */
@@ -127,14 +127,14 @@ export const LEMMA_CONTEXT: Record<string, LemmaContext> = Object.fromEntries(LE
 
 // ---------- Jezik ----------
 let lang: Lang | null = null;
-export const currentLang = (): Lang => lang ?? 'de';
+export const currentLang = (): Lang => lang ?? 'bs';
 
 /** Postavi jezik tekstova (značenja, prijevodi, nazivi nivoa). Poziva se prije iscrtavanja aplikacije. */
 export function setLanguage(next: Lang) {
   if (lang === next) return;
   lang = next;
   // tekst se učita tek kad zatreba (Metro modul se izvršava pri prvom require)
-  const T: Text = require('./text/de.json');
+  const T: Text = require('./text/bs.json');
   for (const l of LESSONS) {
     for (const e of l.examples) {
       // [rečenica, istaknuti dio, radni prijevod, značenje ispod riječi (ako se razlikuje od istaknutog), pojavljivanje]
@@ -150,8 +150,8 @@ export function setLanguage(next: Lang) {
     const f = T.forms[l.lemma];
     LEMMAS[l.lemma] = { ar: l.title, rank: l.rank, freq: l.freq, pos: f?.pos ?? '', meaning: f?.meaning ?? '', short: f?.short ?? '', grammar: f?.grammar ?? '', root: f?.root ?? '', example: l.examples[0].focus };
   }
-  LEVELS.forEach((lv, i) => { lv.name = T.levels[i]?.name ?? `Etappe ${lv.n}`; lv.subtitle = T.levels[i]?.subtitle ?? ''; lv.done = T.levels[i]?.done ?? ''; lv.cheer = T.levels[i]?.cheer ?? ''; });
+  LEVELS.forEach((lv, i) => { lv.name = T.levels[i]?.name ?? `Etapa ${lv.n}`; lv.subtitle = T.levels[i]?.subtitle ?? ''; lv.done = T.levels[i]?.done ?? ''; lv.cheer = T.levels[i]?.cheer ?? ''; });
 }
-setLanguage('de');
+setLanguage('bs');
 
-export const refLabel = (f: Fragment) => `${SURAHS[String(f.surah)]?.name ?? `Sure ${f.surah}`} ${f.surah}:${f.ayah}`;
+export const refLabel = (f: Fragment) => `${SURAHS[String(f.surah)]?.name ?? `Sura ${f.surah}`} ${f.surah}:${f.ayah}`;
