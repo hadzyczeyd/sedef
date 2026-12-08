@@ -1,0 +1,301 @@
+[
+{ "key": "F2013", "meaning_bs": "kuća, prebivalište (često: ahiret)", "pos_bs": "imenica", "grammar_bs": "imenica دَار, ženski rod, drugi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F2013-E02", "context_bs": "njih će prokletstvo i najgore prebivalište čekati.", "target_bs": "prebivalište", "gloss_bs": "prebivalište" },
+    { "id": "F2013-E01", "context_bs": "Selam neka je vama, zato što ste trpjeli, a divan li je ishod nakon dunjaluka!", "target_bs": "", "gloss_bs": "kuća (ahiret)" },
+    { "id": "F2013-E03", "context_bs": "Reci: \"O narode moj, čini sve što možeš, činit ću, uistinu, i ja; a vi ćete već saznati koga čeka sretan kraj!\" Nepravedni sigurno neće uspjeti.", "target_bs": "", "gloss_bs": "kuća (ahiret)" }
+  ] },
+{ "key": "F2014", "meaning_bs": "oni su mislili, oni su smatrali", "pos_bs": "glagol", "grammar_bs": "glagol ظَنَّ, prošlo vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F2014-E01", "context_bs": "i mislili su da Nam neće biti vraćeni,", "target_bs": "mislili su", "gloss_bs": "i mislili su" },
+    { "id": "F2014-E02", "context_bs": "i pomišljali da će ih za lašce proglasiti,", "target_bs": "pomišljali", "gloss_bs": "i mislili su" },
+    { "id": "F2014-E03", "context_bs": "oni su bili uvjereni da će na njih pasti.", "target_bs": "su bili uvjereni", "gloss_bs": "i mislili su" }
+  ] },
+{ "key": "F2015", "meaning_bs": "vijesti (o kome/čemu)", "pos_bs": "imenica", "grammar_bs": "imenica نَبَأ, muški rod množina, drugi padež",
+  "examples": [
+    { "id": "F2015-E02", "context_bs": "Eto, to su neke vijesti iz onoga što je čulima nedokučivo i koje tebi objavljujemo,", "target_bs": "vijesti", "gloss_bs": "vijesti" },
+    { "id": "F2015-E01", "context_bs": "To su neke vijesti koje ti o naseljima kazujemo;", "target_bs": "vijesti", "gloss_bs": "vijesti" },
+    { "id": "F2015-E03", "context_bs": "To su neke od vijesti o onome što čulima nije dokučivo, a koje ti objavljujemo.", "target_bs": "vijesti", "gloss_bs": "vijesti" }
+  ] },
+{ "key": "F2016", "meaning_bs": "oni misle, oni smatraju", "pos_bs": "glagol", "grammar_bs": "glagol حَسِبَ, sadašnje/buduće vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F2016-E02", "context_bs": "i misle da je svaki povik protiv njih.", "target_bs": "misle", "gloss_bs": "oni misle" },
+    { "id": "F2016-E01", "context_bs": "Zar oni misle da Mi ne čujemo šta oni nasamo razgovaraju i kako se među sobom dogovaraju?", "target_bs": "oni misle", "gloss_bs": "zar misle" },
+    { "id": "F2016-E03", "context_bs": "Oni misle da saveznici još nisu otišli.", "target_bs": "Oni misle", "gloss_bs": "oni misle" }
+  ] },
+{ "key": "F2017", "meaning_bs": "on je svjedočio; on je bio prisutan", "pos_bs": "glagol", "grammar_bs": "glagol شَهِدَ, prošlo vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F2017-E02", "context_bs": "Oni koje oni, pored Njega, mole – neće se moći za druge zauzimati; moći će samo oni koji Istinu priznaju, oni koji znaju.", "target_bs": "priznaju", "gloss_bs": "svjedoči" },
+    { "id": "F2017-E01", "context_bs": "Allah svjedoči da nema istinskog boga osim Njega,", "target_bs": "svjedoči", "gloss_bs": "svjedoči" },
+    { "id": "F2017-E03", "context_bs": "Ko od vas u tom mjesecu bude kod kuće, neka posti,", "target_bs": "bude kod kuće", "gloss_bs": "bude prisutan" }
+  ] },
+{ "key": "F2018", "meaning_bs": "da opominješ, da upozoriš", "pos_bs": "glagol", "grammar_bs": "glagol أَنْذَرَ, sadašnje/buduće vrijeme, 2. lice muški rod jednina",
+  "examples": [
+    { "id": "F2018-E01", "context_bs": "da opominješ narod čiji preci nisu bili opominjani, pa je ravnodušan!", "target_bs": "da opominješ", "gloss_bs": "da opominješ" },
+    { "id": "F2018-E03", "context_bs": "A oni govore: “On je izmišlja!” Ne, ona je istina od Gospodara tvog da opominješ narod kojem prije tebe nije došao niko da ga opominje, da bi išao Pravim putem.", "target_bs": "da opominješ", "gloss_bs": "da opominješ" },
+    { "id": "F2018-E02", "context_bs": "Ovo je knjiga koja ti se spušta – pa neka ti u grudima ne bude nikakve tegobe zbog nje – da njome upozoravaš, i da vjernicima bude opomena.", "target_bs": "da … upozoravaš", "gloss_bs": "da upozoravaš" }
+  ] },
+{ "key": "F2019", "meaning_bs": "uvede ga, On će ga uvesti", "pos_bs": "glagol", "grammar_bs": "glagol أَدْخَلَ, sadašnje/buduće vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F2019-E03", "context_bs": "Onog koji se pokorava Allahu i Poslaniku Njegovu On će u džennetske bašče, kroz koje teku rijeke, uvesti,", "target_bs": "On će … uvesti", "gloss_bs": "uvest će ga" },
+    { "id": "F2019-E02", "context_bs": "To su Allahovi propisi, a onoga ko se pokorava Allahu i Poslaniku Njegovu On će uvesti u džennetske bašče kroz koje teku rijeke i u kojima će vječno ostati. To je uspjeh veliki.", "target_bs": "On će uvesti", "gloss_bs": "uvest će ga" },
+    { "id": "F2019-E01", "context_bs": "A onoga ko bude nepokoran Allahu i Poslaniku Njegovom, te preko granica Njegovih bude prelazio, On će uvesti u Vatru u kojoj će vječno ostati; njemu pripada patnja ponižavajuća.", "target_bs": "On će uvesti", "gloss_bs": "uvest će ga" }
+  ] },
+{ "key": "F2020", "meaning_bs": "iznad, nad", "pos_bs": "prilog", "grammar_bs": "prilog mjesta فَوْق, četvrti padež",
+  "examples": [
+    { "id": "F2020-E03", "context_bs": "O vi koji vjerujete, ne dižite glasove svoje iznad Vjerovjesnikova glasa", "target_bs": "iznad", "gloss_bs": "iznad" },
+    { "id": "F2020-E01", "context_bs": "a zatim mu, za kaznu, na glavu vodu koja ključa izlijevajte!", "target_bs": "na", "gloss_bs": "na, preko" },
+    { "id": "F2020-E02", "context_bs": "A On je iznad robova Svojih Svepotčinitelj – i On je Mudri, Onaj Koji sve u potpunosti zna.", "target_bs": "iznad", "gloss_bs": "iznad" }
+  ] },
+{ "key": "F2021", "meaning_bs": "ona nosi; ona zanese", "pos_bs": "glagol", "grammar_bs": "glagol حَمَلَ, sadašnje/buduće vrijeme, 3. lice ženski rod jednina",
+  "examples": [
+    { "id": "F2021-E03", "context_bs": "I nijedna žena ne zanese niti rodi, a da to On ne zna.", "target_bs": "zanese", "gloss_bs": "zanese" },
+    { "id": "F2021-E01", "context_bs": "A koliko ima živih bića koja ne mogu skupljati opskrbu sebi,", "target_bs": "skupljati", "gloss_bs": "nosi" },
+    { "id": "F2021-E02", "context_bs": "Allah zna šta svako žensko nosi", "target_bs": "nosi", "gloss_bs": "nosi" }
+  ] },
+{ "key": "F2022", "meaning_bs": "on kažnjava", "pos_bs": "glagol", "grammar_bs": "glagol عَذَّبَ, sadašnje/buduće vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F2022-E03", "context_bs": "A Dan taj niko neće kao On kažnjavati", "target_bs": "kažnjavati", "gloss_bs": "kažnjava" },
+    { "id": "F2022-E01", "context_bs": "On kažnjava onog koga On hoće i milost ukazuje onom kome On hoće, i Njemu ćete se vratiti.", "target_bs": "kažnjava", "gloss_bs": "On kažnjava" },
+    { "id": "F2022-E02", "context_bs": "On patnji podvrgava onoga koga hoće, a prašta onome kome hoće.", "target_bs": "patnji podvrgava", "gloss_bs": "On kažnjava" }
+  ] },
+{ "key": "F2023", "meaning_bs": "ortake, sudruge", "pos_bs": "imenica", "grammar_bs": "imenica شَرِيك, muški rod množina, četvrti padež",
+  "examples": [
+    { "id": "F2023-E01", "context_bs": "Reci: “Pokažite mi one koje smatrate Njemu ravnim!”", "target_bs": "ravnim", "gloss_bs": "ortake" },
+    { "id": "F2023-E03", "context_bs": "A Allahu su pridružili ortake.", "target_bs": "ortake", "gloss_bs": "ortake" },
+    { "id": "F2023-E02", "context_bs": "I oni drže da su džini Allahu takmaci,", "target_bs": "takmaci", "gloss_bs": "ortake" }
+  ] },
+{ "key": "F2024", "meaning_bs": "oni se boje", "pos_bs": "glagol", "grammar_bs": "glagol خَشِىَ, sadašnje/buduće vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F2024-E02", "context_bs": "Onima koji se Gospodara svoga boje i kad ih niko ne vidi – pripada oprost i nagrada velika!", "target_bs": "se … boje", "gloss_bs": "boje se" },
+    { "id": "F2024-E03", "context_bs": "i koji se nikog, osim Allaha, nisu bojali.", "target_bs": "se … bojali", "gloss_bs": "boje se" },
+    { "id": "F2024-E01", "context_bs": "za one koji se Gospodara svoga budu bojali i kad ih niko ne vidi, i koji od časa oživljenja budu strepjeli.", "target_bs": "se … budu bojali", "gloss_bs": "boje se" }
+  ] },
+{ "key": "F2025", "meaning_bs": "(sigurno) Mi ti pokažemo", "pos_bs": "glagol", "grammar_bs": "glagol أَرَى, sadašnje/buduće vrijeme, 1. lice množina + spojena zamjenica (2. lice muški rod jednina)",
+  "examples": [
+    { "id": "F2025-E01", "context_bs": "ili, kad bismo ti htjeli pokazati ono što smo im obećali, pa Mi nad njima, zaista, potpunu moć imamo.", "target_bs": "bismo ti htjeli pokazati", "gloss_bs": "pokažemo ti" },
+    { "id": "F2025-E03", "context_bs": "Bilo da ti pokažemo dio onog čime im Mi prijetimo,", "target_bs": "ti pokažemo", "gloss_bs": "pokažemo ti" },
+    { "id": "F2025-E02", "context_bs": "Bilo da ti pokažemo dio onoga što im prijeteći obećavamo,", "target_bs": "ti pokažemo", "gloss_bs": "pokažemo ti" }
+  ] },
+{ "key": "F2026", "meaning_bs": "pouzdaj se!", "pos_bs": "glagol", "grammar_bs": "glagol تَوَكَّلَ, zapovijed, 2. lice muški rod jednina",
+  "examples": [
+    { "id": "F2026-E02", "context_bs": "I u Allaha se pouzdaj, Allah je zaštitnik dovoljan!", "target_bs": "se pouzdaj", "gloss_bs": "i pouzdaj se" },
+    { "id": "F2026-E03", "context_bs": "zato se pouzdaj u Allaha, jer ti, doista, slijediš pravu istinu!", "target_bs": "se pouzdaj", "gloss_bs": "pa pouzdaj se" },
+    { "id": "F2026-E01", "context_bs": "I pouzdaj se u Silnoga i Milostivoga,", "target_bs": "pouzdaj se", "gloss_bs": "i pouzdaj se" }
+  ] },
+{ "key": "F2027", "meaning_bs": "traži oprost!, moli za oprost!", "pos_bs": "glagol", "grammar_bs": "glagol اِسْتَغْفَرَ, zapovijed, 2. lice muški rod jednina",
+  "examples": [
+    { "id": "F2027-E03", "context_bs": "i moli da ti budu oprošteni tvoji grijesi,", "target_bs": "moli", "gloss_bs": "i traži oprost" },
+    { "id": "F2027-E01", "context_bs": "\"O oče naš\", rekoše oni, \"zamoli za oprost grijeha naših, mi smo, zaista, griješili.\"", "target_bs": "zamoli za oprost", "gloss_bs": "traži oprost" },
+    { "id": "F2027-E02", "context_bs": "Molio ti oprosta za njih ili ne molio,", "target_bs": "Molio … oprosta", "gloss_bs": "traži oprost" }
+  ] },
+{ "key": "F2028", "meaning_bs": "ime (koga/čega)", "pos_bs": "imenica", "grammar_bs": "imenica اِسْم, četvrti padež",
+  "examples": [
+    { "id": "F2028-E01", "context_bs": "Slavi i uzvisuj ime Gospodara svoga Svevišnjeg,", "target_bs": "ime", "gloss_bs": "ime" },
+    { "id": "F2028-E02", "context_bs": "i spomene ime Gospodara svoga pa namaz obavi!", "target_bs": "ime", "gloss_bs": "ime" },
+    { "id": "F2028-E03", "context_bs": "Svakoj vjerskoj zajednici propisali smo klanje kurbana da bi spominjali Allahovo ime prilikom klanja stoke koju im On daje.", "target_bs": "ime", "gloss_bs": "ime" }
+  ] },
+{ "key": "F2029", "meaning_bs": "oni su umrli", "pos_bs": "glagol", "grammar_bs": "glagol مَاتَ, prošlo vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F2029-E02", "context_bs": "Onima koji ne vjeruju i od Allahova puta odvraćaju, pa poslije kao nevjernici umiru,", "target_bs": "umiru", "gloss_bs": "umrli su" },
+    { "id": "F2029-E01", "context_bs": "one koji su svoj rodni kraj napustili da bi se na Allahovu putu borili, pa zatim poginuli ili umrli,", "target_bs": "umrli", "gloss_bs": "umrli su" },
+    { "id": "F2029-E03", "context_bs": "\"Da su bili s nama, ne bi umrli, niti bi poginuli!\"", "target_bs": "umrli", "gloss_bs": "umrli bi" }
+  ] },
+{ "key": "F2030", "meaning_bs": "oni su bili zadovoljni", "pos_bs": "glagol", "grammar_bs": "glagol رَضِىَ, prošlo vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F2030-E02", "context_bs": "Ako im se iz njega da, zadovolje se;", "target_bs": "zadovolje se", "gloss_bs": "zadovoljni su" },
+    { "id": "F2030-E01", "context_bs": "Zadovoljavaju se da budu s onima koji ne idu u boj,", "target_bs": "Zadovoljavaju se", "gloss_bs": "zadovoljni su" },
+    { "id": "F2030-E03", "context_bs": "Zadovoljavaju se da ostanu sa onima koji ne idu u boj,", "target_bs": "Zadovoljavaju se", "gloss_bs": "zadovoljni su" }
+  ] },
+{ "key": "F2031", "meaning_bs": "zbog njihovih grijeha", "pos_bs": "imenica", "grammar_bs": "prijedlog bi- + imenica ذَنب, muški rod množina, drugi padež + spojena zamjenica (3. lice muški rod množina)",
+  "examples": [
+    { "id": "F2031-E02", "context_bs": "u Allahove dokaze nisu vjerovali, pa ih je Allah zbog grijeha njihovih kaznio.", "target_bs": "zbog grijeha njihovih", "gloss_bs": "zbog njihovih grijeha" },
+    { "id": "F2031-E03", "context_bs": "dokaze Gospodara svog nisu priznavali, pa smo ih Mi, zbog grijeha njihovih, uništili,", "target_bs": "zbog grijeha njihovih", "gloss_bs": "zbog njihovih grijeha" },
+    { "id": "F2031-E01", "context_bs": "koji su znakove naše lažnim smatrali, pa ih je Allah zbog grijeha njihovih kaznio.", "target_bs": "zbog grijeha njihovih", "gloss_bs": "zbog njihovih grijeha" }
+  ] },
+{ "key": "F2032", "meaning_bs": "bit ćete sakupljeni", "pos_bs": "glagol", "grammar_bs": "glagol حَشَرَ, sadašnje/buduće vrijeme, 2. lice muški rod množina, trpno",
+  "examples": [
+    { "id": "F2032-E03", "context_bs": "Reci: “On vas je po Zemlji razasuo i pred Njim ćete biti sakupljeni.”", "target_bs": "ćete biti sakupljeni", "gloss_bs": "bit ćete sakupljeni" },
+    { "id": "F2032-E01", "context_bs": "On vas na Zemlji stvara, i pred Njim ćete se sakupiti.", "target_bs": "ćete se sakupiti", "gloss_bs": "bit ćete sakupljeni" },
+    { "id": "F2032-E02", "context_bs": "I bilo da umrete ili poginete, vi ćete pred Allaha sigurno sakupljeni biti.", "target_bs": "ćete … sakupljeni biti", "gloss_bs": "bit ćete sakupljeni" }
+  ] },
+{ "key": "F2033", "meaning_bs": "oni odvraćaju; oni se okreću", "pos_bs": "glagol", "grammar_bs": "glagol صَدَّ, sadašnje/buduće vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F2033-E03", "context_bs": "i vidiš ih kako nadmeno odbijaju.", "target_bs": "odbijaju", "gloss_bs": "okreću se" },
+    { "id": "F2033-E02", "context_bs": "A kako da ih Allah ne kazni kad brane drugima pristup Časnoj džamiji,", "target_bs": "brane", "gloss_bs": "odvraćaju" },
+    { "id": "F2033-E01", "context_bs": "koji su od Allahova puta odvraćali i nastojali da ga iskrive, i koji u ahiret nisu vjerovali!\"", "target_bs": "odvraćali", "gloss_bs": "odvraćaju" }
+  ] },
+{ "key": "F2034", "meaning_bs": "on biva vraćen; biva odbijen", "pos_bs": "glagol", "grammar_bs": "glagol رَدَّ, sadašnje/buduće vrijeme, 3. lice muški rod jednina, trpno",
+  "examples": [
+    { "id": "F2034-E01", "context_bs": "“Onoga ko nepravdu čini”, reče, “kaznit ćemo, a poslije će se svome Gospodaru vratiti, pa će ga i On teškoj patnji podvrgnuti.", "target_bs": "će se … vratiti", "gloss_bs": "bit će vraćen" },
+    { "id": "F2034-E02", "context_bs": "među vama ima onih koji senilnost – duboku starost dožive,", "target_bs": "dožive", "gloss_bs": "bude vraćen" },
+    { "id": "F2034-E03", "context_bs": "ali kazne Njegove ne bivaju pošteđeni ljudi prestupnici.\"", "target_bs": "bivaju pošteđeni", "gloss_bs": "biva odbijena" }
+  ] },
+{ "key": "F2035", "meaning_bs": "idi! (jednina)", "pos_bs": "glagol", "grammar_bs": "glagol ذَهَبَ, zapovijed, 2. lice muški rod jednina",
+  "examples": [
+    { "id": "F2035-E01", "context_bs": "“Idi faraonu, on se, doista, osilio,", "target_bs": "Idi", "gloss_bs": "idi" },
+    { "id": "F2035-E02", "context_bs": "Idite ti i brat tvoj, s dokazima Mojim, i neka sam vam Ja uvijek na pameti.", "target_bs": "Idite", "gloss_bs": "idi" },
+    { "id": "F2035-E03", "context_bs": "“Odlazi!”, reče On. “A svakom od njih ko te bude slijedio – Džehennem će svima vama biti obilna kazna.", "target_bs": "Odlazi", "gloss_bs": "idi" }
+  ] },
+{ "key": "F2036", "meaning_bs": "padnite ničice!, učinite sedždu!", "pos_bs": "glagol", "grammar_bs": "glagol سَجَدَ, zapovijed, 2. lice muški rod množina",
+  "examples": [
+    { "id": "F2036-E02", "context_bs": "A kad im se rekne: “Padajte ničice pred Milostivim!”, oni pitaju: “A ko je Milostivi? Zar da padamo ničice samo zato što nam ti naređuješ?” I još se više otuđuju.", "target_bs": "Padajte ničice", "gloss_bs": "padnite ničice" },
+    { "id": "F2036-E03", "context_bs": "A kad smo melekima rekli: “Sedždu učinite Ademu!”,", "target_bs": "Sedždu učinite", "gloss_bs": "učinite sedždu" },
+    { "id": "F2036-E01", "context_bs": "A kad rekosmo melecima: \"Sedždu učinite Ademu!\",", "target_bs": "Sedždu učinite", "gloss_bs": "učinite sedždu" }
+  ] },
+{ "key": "F2037", "meaning_bs": "oni su zaboravili", "pos_bs": "glagol", "grammar_bs": "glagol نَسِىَ, prošlo vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F2037-E01", "context_bs": "I ne budite kao oni koji su zaboravili Allaha, pa je On učinio da sami sebe zaborave;", "target_bs": "su zaboravili", "gloss_bs": "zaboravili su" },
+    { "id": "F2037-E02", "context_bs": "zaboravljaju Allaha, pa je i On njih zaboravio.", "target_bs": "zaboravljaju", "gloss_bs": "zaboravili su" },
+    { "id": "F2037-E03", "context_bs": "I kada bi zaboravili ono čime su opominjani, Mi bismo im kapije svega otvorili; a kada bi se onome što im je dato obradovali, iznenada bismo ih kaznili i oni bi, odjednom, svaku nadu izgubili,", "target_bs": "zaboravili", "gloss_bs": "zaboravili su" }
+  ] },
+{ "key": "F2038", "meaning_bs": "ti ustaješ; ona nastupa", "pos_bs": "glagol", "grammar_bs": "glagol قَامَ, sadašnje/buduće vrijeme, 2. lice muški rod jednina",
+  "examples": [
+    { "id": "F2038-E02", "context_bs": "i veličaj i hvali Gospodara svoga kad ustaješ,", "target_bs": "ustaješ", "gloss_bs": "ustaješ" },
+    { "id": "F2038-E03", "context_bs": "Na Dan kad nastupi Čas suda, prestupnici će očajavati.", "target_bs": "nastupi", "gloss_bs": "nastupi" },
+    { "id": "F2038-E01", "context_bs": "Koji te vidi kad ustaneš", "target_bs": "ustaneš", "gloss_bs": "ustaneš" }
+  ] },
+{ "key": "F2039", "meaning_bs": "koristi, od koristi je", "pos_bs": "glagol", "grammar_bs": "glagol نَفَعَ, sadašnje/buduće vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F2039-E02", "context_bs": "na Dan kad nepravednima pravdanja njihova neće od koristi biti – njih će prokletstvo i najgore prebivalište čekati.", "target_bs": "od koristi biti", "gloss_bs": "koristi" },
+    { "id": "F2039-E03", "context_bs": "Reci: “Na Sudnjem danu, kad nevjernicima neće nikako koristiti to što će tad vjerovati i kad im se nimalo vremena neće dati.”", "target_bs": "koristiti", "gloss_bs": "koristi" },
+    { "id": "F2039-E01", "context_bs": "na Dan kad neće nikakvo blago, a ni sinovi od koristi biti,", "target_bs": "od koristi biti", "gloss_bs": "koristi" }
+  ] },
+{ "key": "F2040", "meaning_bs": "zlo; gore", "pos_bs": "imenica", "grammar_bs": "imenica شَرّ, muški rod, prvi padež, neodređeno",
+  "examples": [
+    { "id": "F2040-E03", "context_bs": "Oni koji budu lica okrenutih zemlji u Džehennem vučeni bit će u najgorem položaju i u najvećoj nevolji.", "target_bs": "najgorem", "gloss_bs": "najgori" },
+    { "id": "F2040-E02", "context_bs": "Naprotiv, to je zlo za njih.", "target_bs": "zlo", "gloss_bs": "zlo" },
+    { "id": "F2040-E01", "context_bs": "možda nešto volite, a to je zlo po vas!", "target_bs": "zlo", "gloss_bs": "zlo" }
+  ] },
+{ "key": "F2041", "meaning_bs": "vi ste boravili, vi ste ostali", "pos_bs": "glagol", "grammar_bs": "glagol لَبِثَ, prošlo vrijeme, 2. lice muški rod množina",
+  "examples": [
+    { "id": "F2041-E02", "context_bs": "“Pa da, kratko ste proveli”, reći će im se, “da ste samo znali!”", "target_bs": "ste proveli", "gloss_bs": "boravili ste" },
+    { "id": "F2041-E01", "context_bs": "i jedan drugom će tiho govoriti: “Niste ostali više od deset dana.”", "target_bs": "Niste ostali", "gloss_bs": "ostali ste" },
+    { "id": "F2041-E03", "context_bs": "“Ostali ste samo dan jedan!”", "target_bs": "Ostali ste", "gloss_bs": "ostali ste" }
+  ] },
+{ "key": "F2042", "meaning_bs": "vjetrovi", "pos_bs": "imenica", "grammar_bs": "imenica رِيح, ženski rod množina, četvrti padež, određeno (s al-)",
+  "examples": [
+    { "id": "F2042-E02", "context_bs": "Allah šalje vjetrove koji pokreću oblake,", "target_bs": "vjetrove", "gloss_bs": "vjetrove" },
+    { "id": "F2042-E03", "context_bs": "Allah je Taj Koji vjetrove šalje, pa oni oblake tjeraju", "target_bs": "vjetrove", "gloss_bs": "vjetrove" },
+    { "id": "F2042-E01", "context_bs": "Mi šaljemo vjetrove da oplođuju,", "target_bs": "vjetrove", "gloss_bs": "vjetrove" }
+  ] },
+{ "key": "F2043", "meaning_bs": "savez, obavezu (koga/čega)", "pos_bs": "imenica", "grammar_bs": "prijedlog bi- + imenica عَهْد, drugi padež",
+  "examples": [
+    { "id": "F2043-E03", "context_bs": "I ispunjavajte obaveze na koje ste se Allahovim imenom obavezali", "target_bs": "obaveze", "gloss_bs": "savez, obavezu" },
+    { "id": "F2043-E02", "context_bs": "I ne zamjenjujte obavezu datu Allahu za nešto što malo vrijedi", "target_bs": "obavezu", "gloss_bs": "savez, obavezu" },
+    { "id": "F2043-E01", "context_bs": "oni koji obavezu prema Allahu ispunjavaju i ne krše obećanje;", "target_bs": "obavezu", "gloss_bs": "savez, obavezu" }
+  ] },
+{ "key": "F2044", "meaning_bs": "(jedan) čovjek, muškarac", "pos_bs": "imenica", "grammar_bs": "imenica رَجُل, prvi padež, neodređeno",
+  "examples": [
+    { "id": "F2044-E01", "context_bs": "I s kraja grada žurno dođe jedan čovjek", "target_bs": "jedan čovjek", "gloss_bs": "jedan čovjek" },
+    { "id": "F2044-E03", "context_bs": "I jedan čovjek s kraja grada dotrča:", "target_bs": "jedan čovjek", "gloss_bs": "jedan čovjek" },
+    { "id": "F2044-E02", "context_bs": "On je čovjek koji o Allahu iznosi laži,", "target_bs": "čovjek", "gloss_bs": "čovjek" }
+  ] },
+{ "key": "F2045", "meaning_bs": "riječ", "pos_bs": "imenica", "grammar_bs": "imenica كَلِمَة, prvi padež, neodređeno",
+  "examples": [
+    { "id": "F2045-E02", "context_bs": "Nikad! To su riječi koje će on uzalud govoriti", "target_bs": "riječi", "gloss_bs": "riječ" },
+    { "id": "F2045-E01", "context_bs": "I da nije ranije izrečene riječi Gospodara tvoga, kazna bi već bila neminovna.", "target_bs": "riječi", "gloss_bs": "riječ" },
+    { "id": "F2045-E03", "context_bs": "Ljudi su bili samo jedna zajednica, a onda su se razdvojili. A da nije riječi ranije izrečene od Gospodara tvoga, ovima bi već bilo presuđeno o onome u čemu se razilaze.", "target_bs": "riječi", "gloss_bs": "riječ" }
+  ] },
+{ "key": "F2046", "meaning_bs": "dobro, dobro djelo", "pos_bs": "imenica", "grammar_bs": "imenica حَسَنَة, četvrti padež, neodređeno",
+  "examples": [
+    { "id": "F2046-E01", "context_bs": "I dali smo mu dobro na ovome svijetu, a na onome svijetu doista će biti među čestitima.", "target_bs": "dobro", "gloss_bs": "dobro" },
+    { "id": "F2046-E03", "context_bs": "pa ako to bude dobro djelo, On će ga umnogostručiti", "target_bs": "dobro djelo", "gloss_bs": "dobro djelo" },
+    { "id": "F2046-E02", "context_bs": "\"Gospodaru naš, daj nam dobro i na ovome i na onome svijetu", "target_bs": "dobro", "gloss_bs": "dobro" }
+  ] },
+{ "key": "F2047", "meaning_bs": "govor, kazivanje", "pos_bs": "imenica", "grammar_bs": "imenica حَدِيث, drugi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F2047-E01", "context_bs": "pa kako ovaj govor omalovažavate,", "target_bs": "govor", "gloss_bs": "govor" },
+    { "id": "F2047-E02", "context_bs": "Pa zar se ovom govoru iščuđavate,", "target_bs": "govoru", "gloss_bs": "govor" },
+    { "id": "F2047-E03", "context_bs": "Pa zar ćeš ti za njima od tuge svisnuti, ako oni u govor ovaj neće povjerovati?", "target_bs": "govor", "gloss_bs": "govor, kazivanje" }
+  ] },
+{ "key": "F2048", "meaning_bs": "potomstvo, potomci", "pos_bs": "imenica", "grammar_bs": "imenica ذُرِّيَّة, četvrti padež, neodređeno",
+  "examples": [
+    { "id": "F2048-E01", "context_bs": "Ili da ne reknete: \"Naši su preci prije nas druge Allahu ravnim smatrali, a mi smo pokoljenje poslije njih. Zar ćeš nas kazniti za ono što su lažljivci činili?\"", "target_bs": "pokoljenje", "gloss_bs": "potomstvo" },
+    { "id": "F2048-E02", "context_bs": "I neka se plaše oni, koji bi strahovali za svoju nejaku djecu ako ih ostave iza sebe.", "target_bs": "djecu", "gloss_bs": "potomstvo" },
+    { "id": "F2048-E03", "context_bs": "\"Gospodaru moj, podari mi od Sebe čestita potomka,", "target_bs": "potomka", "gloss_bs": "potomstvo" }
+  ] },
+{ "key": "F2049", "meaning_bs": "bit će vam ukazana milost", "pos_bs": "glagol", "grammar_bs": "glagol رَحِمَ, sadašnje/buduće vrijeme, 2. lice muški rod množina, trpno",
+  "examples": [
+    { "id": "F2049-E02", "context_bs": "A vi namaz obavljajte i zekat dajite i Poslaniku poslušni budite da bi vam se ukazala milost.", "target_bs": "vam se ukazala milost", "gloss_bs": "da vam se smiluje" },
+    { "id": "F2049-E03", "context_bs": "A kad se uči Kur'an, vi ga slušajte i šutite da bi vam milost ukazana bila.", "target_bs": "vam milost ukazana bila", "gloss_bs": "da vam se smiluje" },
+    { "id": "F2049-E01", "context_bs": "I pokoravajte se Allahu i Poslaniku kako bi vam milost ukazana bila.", "target_bs": "vam milost ukazana bila", "gloss_bs": "da vam se smiluje" }
+  ] },
+{ "key": "F2050", "meaning_bs": "on je popravio (se); on je izmirio", "pos_bs": "glagol", "grammar_bs": "glagol أَصْلَحَ, prošlo vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F2050-E02", "context_bs": "Kazna za zlo je slično zlo, a onoga koji oprosti i izmiri se Allah će nagraditi; On, uistinu, ne voli nepravedne.", "target_bs": "izmiri se", "gloss_bs": "i izmiri" },
+    { "id": "F2050-E01", "context_bs": "A onome ko se poslije nepravde svoje pokaje i popravi se – Allah će sigurno oprostiti, Allah je, doista, Onaj Koji oprašta grijehe i milostiv je.", "target_bs": "popravi se", "gloss_bs": "i popravi se" },
+    { "id": "F2050-E03", "context_bs": "Pa ko se boji pogreške ili grešnog postupka oporučioca, pa to valjano između onih kojih se oporuka tiče popravi, nije zgriješio! Allah je, doista, Onaj Koji oprašta grijehe i milostiv je.", "target_bs": "popravi", "gloss_bs": "pa izmiri" }
+  ] },
+{ "key": "F2051", "meaning_bs": "(da) se odazovu, (da) odgovore", "pos_bs": "glagol", "grammar_bs": "glagol اِسْتَجَابَ, sadašnje/buduće vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F2051-E01", "context_bs": "pa će ih oni pozivati, ali im se ona neće odazvati,", "target_bs": "odazvati", "gloss_bs": "odazovu se" },
+    { "id": "F2051-E02", "context_bs": "i kad ih pozovu, oni im se neće odazvati,", "target_bs": "odazvati", "gloss_bs": "odazovu se" },
+    { "id": "F2051-E03", "context_bs": "A ako vam se ne odazovu,", "target_bs": "odazovu", "gloss_bs": "odazovu se" }
+  ] },
+{ "key": "F2052", "meaning_bs": "vrata, kapija", "pos_bs": "imenica", "grammar_bs": "imenica بَاب, četvrti padež, određeno (s al-)",
+  "examples": [
+    { "id": "F2052-E03", "context_bs": "I njih dvoje prema vratima potrčaše", "target_bs": "vratima", "gloss_bs": "vrata" },
+    { "id": "F2052-E02", "context_bs": "\"Navalite na njihovu kapiju,", "target_bs": "kapiju", "gloss_bs": "kapija" },
+    { "id": "F2052-E01", "context_bs": "i rekli smo im: \"Na kapiju pognutih glava uđite!\"", "target_bs": "kapiju", "gloss_bs": "kapija" }
+  ] },
+{ "key": "F2053", "meaning_bs": "on je oprostio", "pos_bs": "glagol", "grammar_bs": "glagol عَفَا, prošlo vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F2053-E02", "context_bs": "Kazna za zlo je slično zlo, a onoga koji oprosti i izmiri se Allah će nagraditi; On, uistinu, ne voli nepravedne.", "target_bs": "oprosti", "gloss_bs": "oprosti" },
+    { "id": "F2053-E01", "context_bs": "Neka ti Allah oprosti", "target_bs": "oprosti", "gloss_bs": "oprostio je" },
+    { "id": "F2053-E03", "context_bs": "A Allah im je već oprostio,", "target_bs": "je … oprostio", "gloss_bs": "oprostio je" }
+  ] },
+{ "key": "F2054", "meaning_bs": "blizu, blizak; uskoro", "pos_bs": "pridjev", "grammar_bs": "pridjev قَرِيب, muški rod, četvrti padež, neodređeno",
+  "examples": [
+    { "id": "F2054-E02", "context_bs": "Mi vas, zaista, na patnju blisku upozoravamo,", "target_bs": "blisku", "gloss_bs": "bliska" },
+    { "id": "F2054-E01", "context_bs": "a mi smatramo da je blizu.", "target_bs": "blizu", "gloss_bs": "blizu" },
+    { "id": "F2054-E03", "context_bs": "A ti ne znaš, možda je Smak svijeta blizu!", "target_bs": "blizu", "gloss_bs": "blizu" }
+  ] },
+{ "key": "F2055", "meaning_bs": "neistinom; na nepošten način", "pos_bs": "imenica", "grammar_bs": "prijedlog bi- + imenica بَٰطِل, drugi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F2055-E02", "context_bs": "O vi kojima je data Knjiga, zašto Istinu neistinom zaogrćete, i krijete Istinu, a vi je znate!?", "target_bs": "neistinom", "gloss_bs": "neistinom" },
+    { "id": "F2055-E01", "context_bs": "I ne miješajte Istinu s neistinom,", "target_bs": "s neistinom", "gloss_bs": "s neistinom" },
+    { "id": "F2055-E03", "context_bs": "Ne jedite imovinu jedni drugih na nepošten način", "target_bs": "na nepošten način", "gloss_bs": "na nepošten način" }
+  ] },
+{ "key": "F2056", "meaning_bs": "zavjet, obavezu (koga/čega)", "pos_bs": "imenica", "grammar_bs": "imenica مِيثَٰق, četvrti padež",
+  "examples": [
+    { "id": "F2056-E01", "context_bs": "Mi smo od sinova Israilovih zavjet uzeli", "target_bs": "zavjet", "gloss_bs": "zavjet" },
+    { "id": "F2056-E03", "context_bs": "A kada Allah uze obavezu od onih kojima je data Knjiga", "target_bs": "obavezu", "gloss_bs": "zavjet" },
+    { "id": "F2056-E02", "context_bs": "I kada smo od potomaka Israilovih zavjet uzeli", "target_bs": "zavjet", "gloss_bs": "zavjet" }
+  ] },
+{ "key": "F2057", "meaning_bs": "Naša kazna", "pos_bs": "imenica", "grammar_bs": "imenica بَأْس, prvi padež + spojena zamjenica (1. lice množina)",
+  "examples": [
+    { "id": "F2057-E03", "context_bs": "a kazna Naša ne bi mimoišla ljude prestupnike.", "target_bs": "kazna Naša", "gloss_bs": "Naša kazna" },
+    { "id": "F2057-E02", "context_bs": "Koliko smo Mi samo naselja razorili; a kazna im je Naša dolazila noću ili danju kad bi prilegli?", "target_bs": "kazna … Naša", "gloss_bs": "Naša kazna" },
+    { "id": "F2057-E01", "context_bs": "A zar su stanovnici naselja sigurni da ih Naša kazna neće snaći noću dok budu spavali?", "target_bs": "Naša kazna", "gloss_bs": "Naša kazna" }
+  ] },
+{ "key": "F2058", "meaning_bs": "njihove jezike", "pos_bs": "imenica", "grammar_bs": "imenica لِسَان, muški rod množina, četvrti padež + spojena zamjenica (3. lice muški rod množina)",
+  "examples": [
+    { "id": "F2058-E02", "context_bs": "Ako vas se oni domognu, bit će neprijatelji vaši i pružit će prema vama, u zloj namjeri, ruke svoje i jezike svoje, i poželjet će da uznevjerujete.", "target_bs": "jezike svoje", "gloss_bs": "i njihove jezike" },
+    { "id": "F2058-E01", "context_bs": "Jedna skupina njihova uvija jezike svoje Knjigu čitajući,", "target_bs": "jezike svoje", "gloss_bs": "njihove jezike" }
+  ] },
+{ "key": "F2059", "meaning_bs": "on se prepire, on raspravlja", "pos_bs": "glagol", "grammar_bs": "glagol جَادَلَ, sadašnje/buduće vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F2059-E02", "context_bs": "O Allahovim ajetima i znakovima raspravljaju samo oni koji ne vjeruju,", "target_bs": "raspravljaju", "gloss_bs": "raspravlja" },
+    { "id": "F2059-E01", "context_bs": "Ima ljudi koji se bez ikakva znanja prepiru o Allahu", "target_bs": "se … prepiru", "gloss_bs": "prepire se" },
+    { "id": "F2059-E03", "context_bs": "Eto, vi se zauzimate za njih u životu na ovome svijetu, a ko će se pred Allahom za njih zauzimati na Kijametskom danu, ili ko će im zastupnik biti?!", "target_bs": "će se … zauzimati", "gloss_bs": "će se prepirati" }
+  ] },
+{ "key": "F2060", "meaning_bs": "iza; mimo, pored", "pos_bs": "prilog", "grammar_bs": "prilog mjesta وَرَآء, četvrti padež",
+  "examples": [
+    { "id": "F2060-E01", "context_bs": "a onaj kome bude knjiga njegova iza leđa njegovih data,", "target_bs": "iza", "gloss_bs": "iza" },
+    { "id": "F2060-E02", "context_bs": "Oni koji i pored toga nešto traže,", "target_bs": "pored", "gloss_bs": "mimo (toga)" },
+    { "id": "F2060-E03", "context_bs": "oni su je za leđa svoja bacili,", "target_bs": "za", "gloss_bs": "iza" }
+  ] },
+{ "key": "F2061", "meaning_bs": "Njega (samog), Njemu (samom)", "pos_bs": "zamjenica", "grammar_bs": "zamjenica إِيَّا, muški rod",
+  "examples": [
+    { "id": "F2061-E03", "context_bs": "Među znamenjima Njegovim jesu noć i dan, i Sunce i Mjesec. Ne padajte licem na tlo ni pred Suncem ni pred Mjesecom, već padajte licem na tlo pred Allahom Koji ih je stvorio, ako samo Njemu ibadet činite.", "target_bs": "samo Njemu", "gloss_bs": "samo Njemu" },
+    { "id": "F2061-E02", "context_bs": "i budite zahvalni Allahu na blagodatima Njegovim, ako samo Njega obožavate.", "target_bs": "samo Njega", "gloss_bs": "samo Njega" },
+    { "id": "F2061-E01", "context_bs": "Naprotiv, Njega samo molite", "target_bs": "Njega samo", "gloss_bs": "samo Njega" }
+  ] },
+{ "key": "F2062", "meaning_bs": "on je blizu da, gotovo, skoro", "pos_bs": "glagol", "grammar_bs": "glagol كَادَ, sadašnje/buduće vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F2062-E03", "context_bs": "koja se užiže blagoslovljenim drvetom maslinovim, i istočnim i zapadnim, čije ulje gotovo da sija kad ga vatra ne dotakne", "target_bs": "gotovo da", "gloss_bs": "gotovo" },
+    { "id": "F2062-E02", "context_bs": "blijesak munje Njegove gotovo da oduzme vid.", "target_bs": "gotovo da", "gloss_bs": "gotovo" },
+    { "id": "F2062-E01", "context_bs": "Munja samo što ih ne zaslijepi:", "target_bs": "samo što", "gloss_bs": "gotovo" }
+  ] }
+]
