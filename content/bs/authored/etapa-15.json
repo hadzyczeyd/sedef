@@ -1,0 +1,302 @@
+[
+{ "key": "F0729", "meaning_bs": "u nevidljivo; kad ih niko ne vidi", "pos_bs": "imenica", "grammar_bs": "prijedlog bi- + imenica غَيْب, muški rod, drugi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0729-E03", "context_bs": "Onima koji se Gospodara svoga boje i kad ih niko ne vidi – pripada oprost i nagrada velika!", "target_bs": "kad ih niko ne vidi", "gloss_bs": "i kad niko ne vidi" },
+    { "id": "F0729-E02", "context_bs": "koji se Milostivog bojao, iako Ga nije vidio, i koji je srce odano donio.", "target_bs": "iako Ga nije vidio", "gloss_bs": "iako Ga nije vidio" },
+    { "id": "F0729-E01", "context_bs": "onima koji u svijet nevidljivi vjeruju i koji namaz obavljaju i dijele od onoga čime smo ih Mi opskrbili,", "target_bs": "u svijet nevidljivi", "gloss_bs": "u nevidljivi svijet" }
+  ] },
+{ "key": "F0730", "meaning_bs": "uspješni, oni koji su uspjeli", "pos_bs": "imenica", "grammar_bs": "glagolski pridjev مُفْلِحُون, muški rod množina, prvi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0730-E03", "context_bs": "Njima će svako dobro pripasti i oni će ono što žele ostvariti.", "target_bs": "ostvariti", "gloss_bs": "uspješni" },
+    { "id": "F0730-E02", "context_bs": "I neka među vama bude grupa ljudi koja na dobro poziva i naređuje dobro i odvraća od zla. To su oni koji su uspjeli.", "target_bs": "uspjeli", "gloss_bs": "uspješni" },
+    { "id": "F0730-E01", "context_bs": "Njima je Gospodar njihov na Pravi put ukazao i to su oni koji su uspjeli.", "target_bs": "uspjeli", "gloss_bs": "uspješni" }
+  ] },
+{ "key": "F0731", "meaning_bs": "bolest", "pos_bs": "imenica", "grammar_bs": "imenica مَّرَض, muški rod, neodređeno, prvi padež",
+  "examples": [
+    { "id": "F0731-E02", "context_bs": "Zar oni bolesnih srca misle da Allah zlobe njihove na vidjelo neće iznijeti?", "target_bs": "bolesnih", "gloss_bs": "bolest" },
+    { "id": "F0731-E03", "context_bs": "A što se tiče onih čija su srca bolesna, ona im je sumnju na sumnju koju već imaju dodala i oni kao nevjernici umiru.", "target_bs": "bolesna", "gloss_bs": "bolest" },
+    { "id": "F0731-E01", "context_bs": "U srcima njihovim je bolest i Allah im povećava bolest;", "target_bs": "bolest", "gloss_bs": "bolest" }
+  ] },
+{ "key": "F0732", "meaning_bs": "oni vide, oni će vidjeti", "pos_bs": "glagol", "grammar_bs": "glagol أَبْصَرَ, sadašnje/buduće vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F0732-E02", "context_bs": "i ti ćeš vidjeti, a i oni će vidjeti,", "target_bs": "oni će vidjeti", "gloss_bs": "i oni će vidjeti" },
+    { "id": "F0732-E01", "context_bs": "i posmatraj, i oni će posmatrati!", "target_bs": "će posmatrati", "gloss_bs": "oni će vidjeti" },
+    { "id": "F0732-E03", "context_bs": "Da smo htjeli, oči bi njihove poravnali – slijepim ih učinili, pa kad bi na put pošli [1] , kako bi vidjeli?!", "target_bs": "vidjeli", "gloss_bs": "oni bi vidjeli" }
+  ] },
+{ "key": "F0733", "meaning_bs": "plodovi", "pos_bs": "imenica", "grammar_bs": "imenica ثَمَرَٰت, ženski rod množina, drugi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0733-E02", "context_bs": "On čini da vam pomoću nje raste žito, i masline, i palme, i grožđe, i svakovrsni plodovi", "target_bs": "plodovi", "gloss_bs": "plodovi" },
+    { "id": "F0733-E03", "context_bs": "i od svakog ploda po par, muško i žensko dao;", "target_bs": "ploda", "gloss_bs": "plodovi" },
+    { "id": "F0733-E01", "context_bs": "Mi ćemo vas u iskušenje dovoditi, malo strahom i gladovanjem, te gubljenjem imetka, života i ljetine. A ti obraduj strpljive,", "target_bs": "ljetine", "gloss_bs": "i plodovi" }
+  ] },
+{ "key": "F0734", "meaning_bs": "on se uzdigao; on se usmjerio", "pos_bs": "glagol", "grammar_bs": "glagol ٱسْتَوَىٰٓ, prošlo vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F0734-E02", "context_bs": "snažni, koji se uspravio u liku svome,", "target_bs": "se uspravio", "gloss_bs": "i on se uspravio" },
+    { "id": "F0734-E01", "context_bs": "Milostivi, Koji se iznad Arša uzvisio.", "target_bs": "se … uzvisio", "gloss_bs": "uzdigao se" },
+    { "id": "F0734-E03", "context_bs": "zatim se na nebo usmjerio i kao sedam nebesa ga uredio;", "target_bs": "se … usmjerio", "gloss_bs": "usmjerio se" }
+  ] },
+{ "key": "F0735", "meaning_bs": "meleki", "pos_bs": "imenica", "grammar_bs": "imenica مَلَك, muški rod množina, drugi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0735-E03", "context_bs": "Allah odabire poslanike među melekima i ljudima.", "target_bs": "melekima", "gloss_bs": "meleki" },
+    { "id": "F0735-E01", "context_bs": "Zar je vaš Gospodar vas sinovima obdario, a Sebi, kao kćeri, meleke uzeo? Vi, zaista, izgovarate krupne riječi.", "target_bs": "meleke", "gloss_bs": "meleki" },
+    { "id": "F0735-E02", "context_bs": "A to su oni čija je kazna prokletstvo od Allaha i meleka i svih ljudi!", "target_bs": "meleka", "gloss_bs": "i meleki" }
+  ] },
+{ "key": "F0736", "meaning_bs": "neki od vas, jedni od vas", "pos_bs": "imenica", "grammar_bs": "imenica بَعْض, muški rod, prvi padež + spojena zamjenica (2. lice muški rod množina)",
+  "examples": [
+    { "id": "F0736-E03", "context_bs": "Tog Dana jedni drugima nećete moći ni koristiti ni nauditi,", "target_bs": "jedni", "gloss_bs": "jedni od vas" },
+    { "id": "F0736-E01", "context_bs": "\"Silazite!\", reče On, \"jedni drugima bit ćete neprijatelji! Na Zemlji ćete boraviti i do određenog vremena uživati.\"", "target_bs": "jedni", "gloss_bs": "jedni od vas" },
+    { "id": "F0736-E02", "context_bs": "Kako biste mogli to i uzeti, kada ste jedno s drugim intimni bili", "target_bs": "jedno", "gloss_bs": "jedno od vas" }
+  ] },
+{ "key": "F0737", "meaning_bs": "recite!, govorite! (množina)", "pos_bs": "glagol", "grammar_bs": "glagol قَالَ, zapovijed, 2. lice muški rod množina",
+  "examples": [
+    { "id": "F0737-E01", "context_bs": "O vjernici, bojte se Allaha i govorite samo istinu,", "target_bs": "govorite", "gloss_bs": "i govorite" },
+    { "id": "F0737-E02", "context_bs": "opskrbite ih dijelom toga, i lijepe riječi im recite.", "target_bs": "recite", "gloss_bs": "i recite" },
+    { "id": "F0737-E03", "context_bs": "O vi koji vjerujete, ne govorite: “Ra'ina – Čuvaj nas!”, nego recite: “Unzurna – Pazi nas!”", "target_bs": "recite", "gloss_bs": "nego recite" }
+  ] },
+{ "key": "F0738", "meaning_bs": "on je znao", "pos_bs": "glagol", "grammar_bs": "glagol عَلِمَ, prošlo vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F0738-E03", "context_bs": "On je znao šta je u srcima njihovim,", "target_bs": "je znao", "gloss_bs": "pa je On znao" },
+    { "id": "F0738-E02", "context_bs": "A kad sazna za neke Naše ajete, on im se ruga. Takve ponižavajuća patnja čeka.", "target_bs": "sazna", "gloss_bs": "sazna" },
+    { "id": "F0738-E01", "context_bs": "Da Allah zna da od njih može biti ikakva dobra,", "target_bs": "zna", "gloss_bs": "da je znao" }
+  ] },
+{ "key": "F0739", "meaning_bs": "u ono što; u Onoga Koji", "pos_bs": "zamjenica", "grammar_bs": "prijedlog bi- + odnosna zamjenica ٱلَّذِى, muški rod jednina",
+  "examples": [
+    { "id": "F0739-E02", "context_bs": "Zato se drži onoga što ti se objavljuje, a ti si, uistinu, na Pravom putu.", "target_bs": "onoga", "gloss_bs": "onoga što" },
+    { "id": "F0739-E03", "context_bs": "Reci: “Zar, zaista, nećete da vjerujete u Onog Koji je u dva dana Zemlju stvorio", "target_bs": "u Onog", "gloss_bs": "u Onoga Koji" },
+    { "id": "F0739-E01", "context_bs": "\"A mi, doista, ne vjerujemo u to u što vi vjerujete\", rekoše oni koji su bili oholi.", "target_bs": "u to", "gloss_bs": "u ono što" }
+  ] },
+{ "key": "F0740", "meaning_bs": "vjerovjesnici", "pos_bs": "imenica", "grammar_bs": "imenica نَّبِىّ, muški rod množina, četvrti padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0740-E02", "context_bs": "Mi smo jedne vjerovjesnike nad drugima odlikovali,", "target_bs": "vjerovjesnike", "gloss_bs": "vjerovjesnici" },
+    { "id": "F0740-E03", "context_bs": "bit će u društvu onih koje je Allah blagodario: vjerovjesnika, onih koji srcem iskreno i u potpunosti vjeruju i šehida i čestitih ljudi,", "target_bs": "vjerovjesnika", "gloss_bs": "vjerovjesnici" },
+    { "id": "F0740-E01", "context_bs": "On vam ne naređuje da meleke i vjerovjesnike gospodarima smatrate.", "target_bs": "vjerovjesnike", "gloss_bs": "i vjerovjesnici" }
+  ] },
+{ "key": "F0741", "meaning_bs": "rodbina, bliski srodnici", "pos_bs": "imenica", "grammar_bs": "imenica قُرْبَىٰ, ženski rod, prvi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0741-E01", "context_bs": "Daj bližnjem svom pravo njegovo, i siromahu, i putniku, ali ne rasipaj.", "target_bs": "bližnjem", "gloss_bs": "srodstvo" },
+    { "id": "F0741-E02", "context_bs": "Allah zahtijeva da se svačije pravo poštuje, dobro čini, i da se bližnjima udjeljuje,", "target_bs": "bližnjima", "gloss_bs": "srodstvo" },
+    { "id": "F0741-E03", "context_bs": "A kada diobi prisustvuju rođaci, siročad i siromasi,", "target_bs": "rođaci", "gloss_bs": "rodbina" }
+  ] },
+{ "key": "F0742", "meaning_bs": "siročad", "pos_bs": "imenica", "grammar_bs": "imenica يَتِيم, množina, drugi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0742-E03", "context_bs": "jedna petina pripada Allahu i Poslaniku, i rodbini njegovoj, i siročadi, i siromasima, i putnicima", "target_bs": "siročadi", "gloss_bs": "i siročad" },
+    { "id": "F0742-E01", "context_bs": "A kada diobi prisustvuju rođaci, siročad i siromasi,", "target_bs": "siročad", "gloss_bs": "i siročad" },
+    { "id": "F0742-E02", "context_bs": "Imetak koji ćete udjeljivati neka pripadne roditeljima i rođacima, i siročadi, i siromasima, i putnicima namjernicima;", "target_bs": "siročadi", "gloss_bs": "i siročad" }
+  ] },
+{ "key": "F0743", "meaning_bs": "život", "pos_bs": "imenica", "grammar_bs": "imenica حَيَوٰة, ženski rod, četvrti padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0743-E02", "context_bs": "Ali, vi više život na ovom svijetu volite,", "target_bs": "život", "gloss_bs": "život" },
+    { "id": "F0743-E01", "context_bs": "i život dunjalučki više volio,", "target_bs": "život", "gloss_bs": "život" },
+    { "id": "F0743-E03", "context_bs": "Onaj Koji je stvorio smrt i život da bi iskušao koji će od vas bolja djela imati;", "target_bs": "život", "gloss_bs": "i život" }
+  ] },
+{ "key": "F0744", "meaning_bs": "oni su pridruživali (Allahu druge)", "pos_bs": "glagol", "grammar_bs": "glagol أَشْرَكَ, prošlo vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F0744-E03", "context_bs": "A kad oni koji su Njemu druge u obožavanju pridruživali vide svoja božanstva, reći će: “Gospodaru naš, ovo su naša božanstva", "target_bs": "pridruživali", "gloss_bs": "pridruživali su" },
+    { "id": "F0744-E01", "context_bs": "A na Dan kada ih sve sakupimo, pa upitamo one koji su druge Njemu u obožavanju pridruživali: \"Gdje su vam božanstva vaša koja ste za bogove smatrali?\",", "target_bs": "pridruživali", "gloss_bs": "pridruživali su" },
+    { "id": "F0744-E02", "context_bs": "Mi ćemo uliti strah u srca onih koji ne vjeruju, zato što Allahu pridružuju", "target_bs": "pridružuju", "gloss_bs": "pridruživali su" }
+  ] },
+{ "key": "F0745", "meaning_bs": "jasni, očiti (dokazi)", "pos_bs": "pridjev", "grammar_bs": "pridjev بَيِّنَة, ženski rod množina, neodređeno, drugi padež",
+  "examples": [
+    { "id": "F0745-E02", "context_bs": "Objavljujemo suru i njezine propise činimo obaveznim! U njoj objavljujemo jasne dokaze da biste pouku primili.", "target_bs": "jasne", "gloss_bs": "jasni" },
+    { "id": "F0745-E01", "context_bs": "I tako, eto, Mi ga u vidu jasnih ajeta objavljujemo, a Allah će onom kome hoće na Pravi put ukazati.", "target_bs": "jasnih", "gloss_bs": "jasni" },
+    { "id": "F0745-E03", "context_bs": "A Mi tebi ajete – jasne dokaze spuštamo, u koje jedino grešnici neće vjerovati.", "target_bs": "jasne", "gloss_bs": "jasni" }
+  ] },
+{ "key": "F0746", "meaning_bs": "znak, dokaz", "pos_bs": "imenica", "grammar_bs": "imenica ءَايَة, ženski rod jednina, neodređeno, drugi padež",
+  "examples": [
+    { "id": "F0746-E03", "context_bs": "A koliko ima znakova na nebesima i na Zemlji pored kojih prolaze, i tom prilikom se od njih okreću!", "target_bs": "znakova", "gloss_bs": "znak" },
+    { "id": "F0746-E01", "context_bs": "makar im došli svi dokazi, sve dok ne dožive patnju bolnu.", "target_bs": "dokazi", "gloss_bs": "znak" },
+    { "id": "F0746-E02", "context_bs": "A njima – nevjernicima ne dođe nijedan dokaz od Gospodara njihova, a da se od njega ne okrenu.", "target_bs": "dokaz", "gloss_bs": "nijedan znak" }
+  ] },
+{ "key": "F0747", "meaning_bs": "Njegovom zapoviješću, po njegovoj zapovijedi", "pos_bs": "imenica", "grammar_bs": "prijedlog bi- + imenica أَمْر, muški rod, drugi padež + spojena zamjenica (3. lice muški rod jednina)",
+  "examples": [
+    { "id": "F0747-E01", "context_bs": "I Mi smo dali da mu služe: vjetar – koji je prema zapovijedi njegovoj blago puhao onamo kuda je on htio,", "target_bs": "prema zapovijedi njegovoj", "gloss_bs": "po njegovoj zapovijedi" },
+    { "id": "F0747-E03", "context_bs": "I jedan od znakova Njegovih je i to što nebo i Zemlja opstoje odredbom Njegovom.", "target_bs": "odredbom Njegovom", "gloss_bs": "Njegovom zapoviješću" },
+    { "id": "F0747-E02", "context_bs": "Oni ne govore dok On ne odobri i postupaju onako kako On naredi.", "target_bs": "kako On naredi", "gloss_bs": "po Njegovoj zapovijedi" }
+  ] },
+{ "key": "F0748", "meaning_bs": "on je odredio, on je odlučio", "pos_bs": "glagol", "grammar_bs": "glagol قَضَىٰٓ, prošlo vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F0748-E01", "context_bs": "Život i smrt Njegovo su djelo! A kad nešto odluči, samo za to rekne: 'Budi!’ – i ono bude.", "target_bs": "odluči", "gloss_bs": "odluči" },
+    { "id": "F0748-E03", "context_bs": "Kad nešto odluči, On za to samo rekne: “Budi!”, i ono bude.", "target_bs": "odluči", "gloss_bs": "odluči" },
+    { "id": "F0748-E02", "context_bs": "On vas je od zemlje stvorio i rok odredio, a u Njega je i rok utvrđeni,", "target_bs": "odredio", "gloss_bs": "zatim je odredio" }
+  ] },
+{ "key": "F0749", "meaning_bs": "znak, dokaz", "pos_bs": "imenica", "grammar_bs": "imenica ءَايَة, ženski rod jednina, neodređeno, prvi padež",
+  "examples": [
+    { "id": "F0749-E02", "context_bs": "Dokaz im je mrtva zemlja: Mi joj život dajemo", "target_bs": "Dokaz", "gloss_bs": "i znak" },
+    { "id": "F0749-E01", "context_bs": "Dokaz im je i to što smo Mi nosili potomke njihove u lađi natovarenoj,", "target_bs": "Dokaz", "gloss_bs": "i znak" },
+    { "id": "F0749-E03", "context_bs": "A oni koji ne vjeruju govore: \"Zašto mu Gospodar njegov ne pošalje kakav znak?\"", "target_bs": "znak", "gloss_bs": "znak" }
+  ] },
+{ "key": "F0750", "meaning_bs": "opominjač; opomena", "pos_bs": "imenica", "grammar_bs": "imenica نَذِير, muški rod, neodređeno, četvrti padež",
+  "examples": [
+    { "id": "F0750-E03", "context_bs": "ljudima je opomena;", "target_bs": "opomena", "gloss_bs": "opomena" },
+    { "id": "F0750-E02", "context_bs": "Mi smo te poslali s istinom da radosne vijesti donosiš i da opominješ. A nije bilo naroda kome nije došao onaj koji ga je opominjao.", "target_bs": "opominješ", "gloss_bs": "i (kao) opominjača" },
+    { "id": "F0750-E01", "context_bs": "Neka je uzvišen Onaj Koji robu Svom objavljuje Kur’an da bi svjetovima bio opomena,", "target_bs": "opomena", "gloss_bs": "opominjač" }
+  ] },
+{ "key": "F0751", "meaning_bs": "njihove strasti, njihovi hirovi", "pos_bs": "imenica", "grammar_bs": "imenica أَهْوَآء, muški rod množina, četvrti padež + spojena zamjenica (3. lice muški rod množina)",
+  "examples": [
+    { "id": "F0751-E01", "context_bs": "Oni ne vjeruju i povode se za hirovima svojim, a sve će kod svoga cilja skončati.", "target_bs": "hirovima svojim", "gloss_bs": "njihove strasti" },
+    { "id": "F0751-E02", "context_bs": "Zar je onaj koji ima jasnu predstavu o Gospodaru svome kao onaj kojem se lijepim čine ružna djela njegova i koji se za strastima svojim povodi?", "target_bs": "strastima svojim", "gloss_bs": "njihove strasti" },
+    { "id": "F0751-E03", "context_bs": "Ali, oni koji nepravdu učine, bez znanja slijede hirove svoje,", "target_bs": "hirove svoje", "gloss_bs": "njihove strasti" }
+  ] },
+{ "key": "F0752", "meaning_bs": "došao ti je, došlo ti je", "pos_bs": "glagol", "grammar_bs": "glagol جَآءَ, prošlo vrijeme, 3. lice muški rod jednina + spojena zamjenica (objekat) (2. lice muški rod jednina)",
+  "examples": [
+    { "id": "F0752-E01", "context_bs": "A što se tiče onoga koji ti je došao žureći,", "target_bs": "ti je došao", "gloss_bs": "došao ti je" },
+    { "id": "F0752-E02", "context_bs": "Kad ti licemjeri dolaze, oni govore: “Mi svjedočimo", "target_bs": "ti … dolaze", "gloss_bs": "dođu ti" },
+    { "id": "F0752-E03", "context_bs": "I u ovima došla ti je prava istina, i pouka, i vjernicima opomena.", "target_bs": "došla ti je", "gloss_bs": "i došla ti je" }
+  ] },
+{ "key": "F0753", "meaning_bs": "znanje", "pos_bs": "imenica", "grammar_bs": "imenica عِلْم, muški rod, drugi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0753-E03", "context_bs": "To je vrhunac njihova znanja", "target_bs": "znanja", "gloss_bs": "znanje" },
+    { "id": "F0753-E02", "context_bs": "O oče moj, meni dolazi znanje, a ne tebi;", "target_bs": "znanje", "gloss_bs": "znanje" },
+    { "id": "F0753-E01", "context_bs": "a vama je dato samo malo znanja.", "target_bs": "znanja", "gloss_bs": "znanje" }
+  ] },
+{ "key": "F0754", "meaning_bs": "njegova porodica, njegova čeljad", "pos_bs": "imenica", "grammar_bs": "imenica أَهْل, muški rod, četvrti padež + spojena zamjenica (3. lice muški rod jednina)",
+  "examples": [
+    { "id": "F0754-E03", "context_bs": "I Mi smo mu iz milosti Naše čeljad njegovu darovali i još toliko uz njih,", "target_bs": "čeljad njegovu", "gloss_bs": "njegova porodica" },
+    { "id": "F0754-E01", "context_bs": "I Mi smo sačuvali njega i porodicu njegovu – sve,", "target_bs": "porodicu njegovu", "gloss_bs": "i njegova porodica" },
+    { "id": "F0754-E02", "context_bs": "i tražio je od čeljadi svoje da namaz obavljaju i da zekat udjeljuju,", "target_bs": "čeljadi svoje", "gloss_bs": "njegova porodica" }
+  ] },
+{ "key": "F0755", "meaning_bs": "dođe, donese (skraćeni oblik)", "pos_bs": "glagol", "grammar_bs": "glagol أَتَى, sadašnje/buduće vrijeme, 3. lice muški rod jednina, skraćeni oblik",
+  "examples": [
+    { "id": "F0755-E02", "context_bs": "Ako On hoće, uklonit će vas i nova stvorenja dovesti.", "target_bs": "dovesti", "gloss_bs": "i dovede" },
+    { "id": "F0755-E03", "context_bs": "Zašto oni o Kur’anu ne razmisle? Ili im dolazi nešto što nije dolazilo njihovim precima davnim?", "target_bs": "dolazilo", "gloss_bs": "(nije) došlo" },
+    { "id": "F0755-E01", "context_bs": "A onda kad dođe, bez dopuštenja Njegova niko ni riječ neće izustiti,", "target_bs": "dođe", "gloss_bs": "(kad) dođe" }
+  ] },
+{ "key": "F0756", "meaning_bs": "milost", "pos_bs": "imenica", "grammar_bs": "imenica رَحْمَة, ženski rod, neodređeno, prvi padež",
+  "examples": [
+    { "id": "F0756-E02", "context_bs": "Ovaj Kur’an putokaz je ljudima, i uputa i milost onima koji čvrsto vjeruju.", "target_bs": "milost", "gloss_bs": "i milost" },
+    { "id": "F0756-E01", "context_bs": "i on je, uistinu, putokaz i milost svakom onom koji vjeruje.", "target_bs": "milost", "gloss_bs": "i milost" },
+    { "id": "F0756-E03", "context_bs": "To su oni kojima pripadaju blagoslovi od Gospodara njihova i milost;", "target_bs": "milost", "gloss_bs": "i milost" }
+  ] },
+{ "key": "F0757", "meaning_bs": "lađa, lađe", "pos_bs": "imenica", "grammar_bs": "imenica فُلْك, muški rod, drugi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0757-E02", "context_bs": "Dokaz im je i to što smo Mi nosili potomke njihove u lađi natovarenoj,", "target_bs": "lađi", "gloss_bs": "lađa" },
+    { "id": "F0757-E01", "context_bs": "I Mi smo njega i one koji su bili uz njega u lađi krcatoj spasili,", "target_bs": "lađi", "gloss_bs": "lađa" },
+    { "id": "F0757-E03", "context_bs": "i na njima, i na lađama se vozite.", "target_bs": "lađama", "gloss_bs": "lađe" }
+  ] },
+{ "key": "F0758", "meaning_bs": "živo biće, životinja", "pos_bs": "imenica", "grammar_bs": "imenica دَآبَّة, ženski rod, neodređeno, drugi padež",
+  "examples": [
+    { "id": "F0758-E03", "context_bs": "U stvaranju vas i živih bića koja je razasuo znakovi su za ljude koji su čvrsto uvjereni;", "target_bs": "živih bića", "gloss_bs": "živa bića" },
+    { "id": "F0758-E01", "context_bs": "A koliko ima živih bića koja ne mogu skupljati opskrbu sebi,", "target_bs": "živih bića", "gloss_bs": "živo biće" },
+    { "id": "F0758-E02", "context_bs": "Na Zemlji nema nijednog živog bića, a da ga Allah ne hrani", "target_bs": "živog bića", "gloss_bs": "nijedno živo biće" }
+  ] },
+{ "key": "F0759", "meaning_bs": "on je objavio, on je spustio (postepeno)", "pos_bs": "glagol", "grammar_bs": "glagol نَزَّلَ, prošlo vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F0759-E01", "context_bs": "Neka je uzvišen Onaj Koji robu Svom objavljuje Kur’an da bi svjetovima bio opomena,", "target_bs": "objavljuje", "gloss_bs": "objavio je" },
+    { "id": "F0759-E03", "context_bs": "Moj je, zaista, zaštitnik Allah Koji Knjigu objavljuje", "target_bs": "objavljuje", "gloss_bs": "objavio je" },
+    { "id": "F0759-E02", "context_bs": "On tebi objavljuje Knjigu s Istinom,", "target_bs": "objavljuje", "gloss_bs": "On je objavio" }
+  ] },
+{ "key": "F0760", "meaning_bs": "on je ostavio", "pos_bs": "glagol", "grammar_bs": "glagol تَرَكَ, prošlo vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F0760-E03", "context_bs": "Da Allah kažnjava ljude prema onom što zasluže, ništa živo na površini Zemljinoj ne bi ostavio;", "target_bs": "ostavio", "gloss_bs": "(ne bi) ostavio" },
+    { "id": "F0760-E02", "context_bs": "Kad bi Allah ljude zbog nepravde njihove kažnjavao, ništa živo na Zemlji ne bi ostavio,", "target_bs": "ostavio", "gloss_bs": "(ne bi) ostavio" },
+    { "id": "F0760-E01", "context_bs": "Muškarcima pripada dio onoga što ostave roditelji i rodbina,", "target_bs": "ostave", "gloss_bs": "ostavili su" }
+  ] },
+{ "key": "F0761", "meaning_bs": "Onaj Koji sve čuje", "pos_bs": "imenica", "grammar_bs": "imenica سَمِيع, muški rod jednina, neodređeno, prvi padež",
+  "examples": [
+    { "id": "F0761-E03", "context_bs": "ti potraži utočište u Allaha, On je, uistinu, Onaj Koji sve čuje i Onaj Koji sve zna.", "target_bs": "Onaj Koji sve čuje", "gloss_bs": "Koji sve čuje" },
+    { "id": "F0761-E01", "context_bs": "Allah je Onaj Koji sve čuje i Onaj Koji sve zna.", "target_bs": "Onaj Koji sve čuje", "gloss_bs": "Koji sve čuje" },
+    { "id": "F0761-E02", "context_bs": "I borite se na Allahovu putu i znajte da je Allah Onaj Koji sve čuje i Onaj Koji sve zna.", "target_bs": "Onaj Koji sve čuje", "gloss_bs": "Koji sve čuje" }
+  ] },
+{ "key": "F0762", "meaning_bs": "u težnji za, žudeći za", "pos_bs": "imenica", "grammar_bs": "glagolska imenica ٱبْتِغَآء, muški rod, četvrti padež",
+  "examples": [
+    { "id": "F0762-E01", "context_bs": "već jedino žudeći za Licem Gospodara svoga Svevišnjeg,", "target_bs": "žudeći za", "gloss_bs": "težeći za" },
+    { "id": "F0762-E03", "context_bs": "I oni koji trpe u želji za licem Gospodara svoga,", "target_bs": "u želji za", "gloss_bs": "u težnji za" },
+    { "id": "F0762-E02", "context_bs": "Ima ljudi koji se žrtvuju u težnji za zadovoljstvom Allahovim.", "target_bs": "u težnji za", "gloss_bs": "u težnji za" }
+  ] },
+{ "key": "F0763", "meaning_bs": "silan, svemoćan", "pos_bs": "imenica", "grammar_bs": "imenica عَزِيز, muški rod jednina, neodređeno, prvi padež",
+  "examples": [
+    { "id": "F0763-E02", "context_bs": "Allah je silan i mudar.", "target_bs": "silan", "gloss_bs": "silan" },
+    { "id": "F0763-E03", "context_bs": "a Allah je silan i žestoko kažnjava.", "target_bs": "silan", "gloss_bs": "silan" },
+    { "id": "F0763-E01", "context_bs": "onda znajte da je Allah, zaista, silan i mudar.", "target_bs": "silan", "gloss_bs": "silan" }
+  ] },
+{ "key": "F0764", "meaning_bs": "oni se nadaju, oni očekuju", "pos_bs": "glagol", "grammar_bs": "glagol رَجَا, sadašnje/buduće vrijeme, 3. lice muški rod množina",
+  "examples": [
+    { "id": "F0764-E01", "context_bs": "Zaista se oni nisu nadali polaganju računa", "target_bs": "nadali", "gloss_bs": "nadaju se" },
+    { "id": "F0764-E03", "context_bs": "Reci vjernicima da oproste onima koji ne očekuju Allahove dane", "target_bs": "očekuju", "gloss_bs": "očekuju" },
+    { "id": "F0764-E02", "context_bs": "oni žele milost Allahovu.", "target_bs": "žele", "gloss_bs": "nadaju se" }
+  ] },
+{ "key": "F0765", "meaning_bs": "na njima, njima (ženski rod)", "pos_bs": "prijedlog", "grammar_bs": "prijedlog عَلَىٰ + spojena zamjenica (3. lice ženski rod množina)",
+  "examples": [
+    { "id": "F0765-E01", "context_bs": "Njima nije grijeh da budu otkrivene pred očevima svojim,", "target_bs": "Njima", "gloss_bs": "za njih" },
+    { "id": "F0765-S03", "context_bs": "O Vjerovjesniče, reci ženama svojim, i kćerima svojim, i ženama vjernika neka spuste haljine svoje niza se.", "target_bs": "niza se", "gloss_bs": "preko sebe" },
+    { "id": "F0765-E02", "context_bs": "i reče: \"Izađi pred njih!\"", "target_bs": "pred njih", "gloss_bs": "pred njih" }
+  ] },
+{ "key": "F0766", "meaning_bs": "tmine", "pos_bs": "imenica", "grammar_bs": "imenica ظُلُمَٰت, ženski rod množina, četvrti padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0766-E03", "context_bs": "da bi vas iz tmina na svjetlo izveo", "target_bs": "tmina", "gloss_bs": "tmine" },
+    { "id": "F0766-E01", "context_bs": "Sva hvala neka je Allahu, Koji je nebesa i Zemlju stvorio i tmine i svjetlo dao,", "target_bs": "tmine", "gloss_bs": "tmine" },
+    { "id": "F0766-E02", "context_bs": "Allah je zaštitnik onih koji vjeruju, izvodi ih iz tmina na svjetlo,", "target_bs": "tmina", "gloss_bs": "tmine" }
+  ] },
+{ "key": "F0767", "meaning_bs": "njihovi imeci, njihova imovina", "pos_bs": "imenica", "grammar_bs": "imenica مَال, muški rod množina, četvrti padež + spojena zamjenica (3. lice muški rod množina)",
+  "examples": [
+    { "id": "F0767-E03", "context_bs": "I dao vam je da naslijedite zemlje njihove i domove njihove i bogatstva njihova,", "target_bs": "bogatstva njihova", "gloss_bs": "i njihovi imeci" },
+    { "id": "F0767-E01", "context_bs": "I siročadima imetke njihove dajte,", "target_bs": "imetke njihove", "gloss_bs": "njihovi imeci" },
+    { "id": "F0767-E02", "context_bs": "Onima koji dijele imovinu svoju noću i danju, tajno i javno, pripada nagrada kod Gospodara njihova.", "target_bs": "imovinu svoju", "gloss_bs": "njihova imovina" }
+  ] },
+{ "key": "F0768", "meaning_bs": "on oprašta", "pos_bs": "glagol", "grammar_bs": "glagol غَفَرَ, sadašnje/buduće vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F0768-E03", "context_bs": "Allahova je vlast na nebesima i na Zemlji, On prašta kome On hoće, a kažnjava koga hoće", "target_bs": "prašta", "gloss_bs": "On prašta" },
+    { "id": "F0768-E01", "context_bs": "Allah, sigurno, sve grijehe oprašta.", "target_bs": "oprašta", "gloss_bs": "oprašta" },
+    { "id": "F0768-E02", "context_bs": "\"Danas vam neće biti ukora\", reče, \"Allah će vam oprostiti,", "target_bs": "će … oprostiti", "gloss_bs": "oprostit će" }
+  ] },
+{ "key": "F0769", "meaning_bs": "druga, drugi (ženski rod)", "pos_bs": "imenica", "grammar_bs": "imenica آخَر, ženski rod jednina, prvi padež",
+  "examples": [
+    { "id": "F0769-E02", "context_bs": "A dat će vam i drugu blagodat koju volite: Allahovu pomoć i skoru pobjedu!", "target_bs": "drugu", "gloss_bs": "i druga (blagodat)" },
+    { "id": "F0769-E01", "context_bs": "da ni jedan grešnik tuđe grijehe neće nositi,", "target_bs": "tuđe", "gloss_bs": "druge (duše)" },
+    { "id": "F0769-E03", "context_bs": "i drugi, koji niste bili u stanju uzeti", "target_bs": "drugi", "gloss_bs": "i druga (dobit)" }
+  ] },
+{ "key": "F0770", "meaning_bs": "kaznom, patnjom; o kazni", "pos_bs": "imenica", "grammar_bs": "prijedlog bi- + imenica عَذَاب, muški rod, neodređeno, drugi padež",
+  "examples": [
+    { "id": "F0770-E01", "context_bs": "zato im navijesti patnju bolnu!", "target_bs": "patnju", "gloss_bs": "patnju" },
+    { "id": "F0770-E02", "context_bs": "Neko je hitno zatražio patnju koja će se dogoditi", "target_bs": "patnju", "gloss_bs": "kaznu" },
+    { "id": "F0770-E03", "context_bs": "njemu patnju bolnu navijesti.", "target_bs": "patnju", "gloss_bs": "patnju" }
+  ] },
+{ "key": "F0771", "meaning_bs": "sin (koga/čega)", "pos_bs": "imenica", "grammar_bs": "imenica ٱبْن, muški rod, prvi padež",
+  "examples": [
+    { "id": "F0771-E02", "context_bs": "A kad je narodu tvome kao primjer naveden sin Merjemin, odjednom su oni, zbog toga, uz smijeh zagalamili", "target_bs": "sin", "gloss_bs": "sin" },
+    { "id": "F0771-E01", "context_bs": "To je Isa, sin Merjemin", "target_bs": "sin", "gloss_bs": "sin" },
+    { "id": "F0771-E03", "context_bs": "Isa, sin Merjemin, reče:", "target_bs": "sin", "gloss_bs": "sin" }
+  ] },
+{ "key": "F0772", "meaning_bs": "dijete, sin", "pos_bs": "imenica", "grammar_bs": "imenica وَلَد, muški rod, neodređeno, prvi padež",
+  "examples": [
+    { "id": "F0772-E01", "context_bs": "Reci: “Kad bi Svemilosni imao dijete, ja bih Mu i tada prvi ibadet činio!”", "target_bs": "dijete", "gloss_bs": "dijete" },
+    { "id": "F0772-E02", "context_bs": "Otkud Njemu dijete", "target_bs": "dijete", "gloss_bs": "dijete" },
+    { "id": "F0772-E03", "context_bs": "Ona reče: \"Gospodaru moj, kako ću ja imati dijete", "target_bs": "dijete", "gloss_bs": "dijete" }
+  ] },
+{ "key": "F0773", "meaning_bs": "on stvara", "pos_bs": "glagol", "grammar_bs": "glagol خَلَقَ, sadašnje/buduće vrijeme, 3. lice muški rod jednina",
+  "examples": [
+    { "id": "F0773-E03", "context_bs": "Gospodar tvoj stvara šta hoće, i On odabire.", "target_bs": "stvara", "gloss_bs": "stvara" },
+    { "id": "F0773-E01", "context_bs": "Pa je li onda Onaj Koji stvara kao onaj koji ne stvara!?", "target_bs": "stvara", "gloss_bs": "stvara" },
+    { "id": "F0773-E02", "context_bs": "Zar da Njemu ravnim smatraju one koji ne mogu ništa stvoriti, i sami su stvoreni,", "target_bs": "stvoriti", "gloss_bs": "(ne) stvara" }
+  ] },
+{ "key": "F0774", "meaning_bs": "sa znakom, (donijeti) znak", "pos_bs": "imenica", "grammar_bs": "prijedlog bi- + imenica ءَايَة, ženski rod jednina, neodređeno, drugi padež",
+  "examples": [
+    { "id": "F0774-E02", "context_bs": "zato nam donesi jedno čudo ako je istina to što govoriš!”", "target_bs": "čudo", "gloss_bs": "znak" },
+    { "id": "F0774-E03", "context_bs": "Mnogobošci govore: “Zašto nam ne donese kakvo čudo od Gospodara svog?”", "target_bs": "čudo", "gloss_bs": "znak" },
+    { "id": "F0774-E01", "context_bs": "I nijedan poslanik nije mogao s nekim znakom istupiti, osim s Allahovom dozvolom.", "target_bs": "znakom", "gloss_bs": "sa znakom" }
+  ] },
+{ "key": "F0775", "meaning_bs": "vi jedete (množina)", "pos_bs": "glagol", "grammar_bs": "glagol أَكَلَ, sadašnje/buduće vrijeme, 2. lice muški rod množina",
+  "examples": [
+    { "id": "F0775-E02", "context_bs": "a nasljedstvo pohlepno jedete", "target_bs": "jedete", "gloss_bs": "i jedete" },
+    { "id": "F0775-E01", "context_bs": "i primače im ga: “Zar nećete jesti?”, upita,", "target_bs": "jesti", "gloss_bs": "jedete" },
+    { "id": "F0775-E03", "context_bs": "u njemu ćete raznovrsnog voća imati koje ćete jesti.", "target_bs": "jesti", "gloss_bs": "jest ćete" }
+  ] },
+{ "key": "F0776", "meaning_bs": "svjetovima, za svjetove", "pos_bs": "imenica", "grammar_bs": "prijedlog li- + imenica عَٰلَمِين, muški rod množina, drugi padež, određeno (s al-)",
+  "examples": [
+    { "id": "F0776-E02", "context_bs": "Kur’an je, doista, svijetu cijelom opomena,", "target_bs": "svijetu cijelom", "gloss_bs": "svjetovima" },
+    { "id": "F0776-E01", "context_bs": "A tebe smo samo kao milost svjetovima poslali.", "target_bs": "svjetovima", "gloss_bs": "svjetovima" },
+    { "id": "F0776-E03", "context_bs": "Prva bogomolja podignuta za ljude jeste ona u Bekki [1], blagoslovljena i putokaz svjetovima.", "target_bs": "svjetovima", "gloss_bs": "svjetovima" }
+  ] },
+{ "key": "F0777", "meaning_bs": "o onome što je (u grudima)", "pos_bs": "imenica", "grammar_bs": "prijedlog bi- + imenica ذُو, ženski rod jednina, drugi padež",
+  "examples": [
+    { "id": "F0777-E01", "context_bs": "pa, On, sigurno, zna šta grudi kriju!", "target_bs": "šta", "gloss_bs": "ono što je u" },
+    { "id": "F0777-E03", "context_bs": "i On zna što se u grudima skriva.", "target_bs": "što", "gloss_bs": "ono što je u" },
+    { "id": "F0777-E02", "context_bs": "On dobro zna sve što grudi kriju.", "target_bs": "što", "gloss_bs": "ono što je u" }
+  ] },
+{ "key": "F0778", "meaning_bs": "knjiga, spis", "pos_bs": "imenica", "grammar_bs": "imenica كِتَٰب, muški rod, neodređeno, četvrti padež",
+  "examples": [
+    { "id": "F0778-E01", "context_bs": "a Mi smo sve pobrojali i zapisali.", "target_bs": "zapisali", "gloss_bs": "u Knjizi" },
+    { "id": "F0778-E03", "context_bs": "Ili smo im dali Knjigu prije toga", "target_bs": "Knjigu", "gloss_bs": "knjiga" },
+    { "id": "F0778-E02", "context_bs": "Mi vam Knjigu objavljujemo u kojoj je slava vaša,", "target_bs": "Knjigu", "gloss_bs": "Knjiga" }
+  ] }
+]
