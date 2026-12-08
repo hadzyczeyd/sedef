@@ -46,6 +46,7 @@ Svaki oblik ima:
   - Cijele riječi, tačno prepisane, bez interpunkcije na rubovima.
   - Ako je značenje razdvojeno, dijelovi idu redom kako stoje u `context_bs`, spojeni s " … " (razmak, znak …, razmak).
   - **Ako bosanski prijevod tu riječ ne prevodi posebno** (npr. إِنَّ često nema svoju riječ), stavi `""`. Ne pogađaj i ne uzimaj susjednu riječ.
+- **`occ`** (samo kad treba): ako se `target_bs` (njegov prvi dio) u `context_bs` javlja više puta, a misli se na kasnije pojavljivanje, dodaj `"occ": 2` (ili 3 …). Aplikacija tada ističe to pojavljivanje. Ne proširuj `target_bs` susjednim riječima samo da bi bio jedinstven.
 - **`gloss_bs`**: kratko značenje ciljne riječi **u tom ajetu** (1–4 riječi), npr. „zaista“, „Gospodar“, „oni su rekli“. Prikazuje se ispod arapske riječi, pa mora biti tačno i kad je `target_bs` prazan.
 
 ## Izlaz

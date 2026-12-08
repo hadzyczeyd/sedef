@@ -12,13 +12,12 @@ const only = process.argv[2] ? Number(process.argv[2]) : null;
 const POS = new Set(['imenica', 'glagol', 'pridjev', 'zamjenica', 'prijedlog', 'veznik', 'čestica', 'prilog', 'broj', 'uzvik', 'vlastito ime']);
 const LATIN = /\b(maskulin\w*|feminin\w*|singular\w*|plural\w*|dual\w*|imperativ\w*|pasiv\w*|perfekt\w*|imperfekt\w*|jusiv\w*|genitiv\w*|akuzativ\w*|nominativ\w*|partici\w*|infinitiv\w*)\b/i;
 const FOREIGN = /\b(und|der|die|das|nicht|ist|sind|wahrlich|Allahs|the|and|of|which|who)\b/;
-const isWord = (ctx, t) => {
+const isWord = (ctx, t, occ = 1) => {
   let from = 0;
-  for (const part of t.split(' … ')) {
+  for (const [i, part] of t.split(' … ').entries()) {
     if (!part) return false;
     const re = new RegExp(`(^|[^\\p{L}\\p{M}])${part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?=$|[^\\p{L}\\p{M}])`, 'u');
-    const m = re.exec(ctx.slice(from)); if (!m) return false;
-    from += m.index + m[0].length;
+    for (let k = 0; k < (i === 0 ? occ : 1); k++) { const m = re.exec(ctx.slice(from)); if (!m) return false; from += m.index + m[0].length; }
   }
   return true;
 };
@@ -51,7 +50,8 @@ for (let lv = 1; lv <= 21; lv++) {
       if (e.context_bs === ce.bs_verse) whole++;
       if (typeof e.target_bs !== 'string') err(`${ce.id}: target_bs nije string`);
       else if (e.target_bs === '') empty++;
-      else if (!isWord(e.context_bs, e.target_bs)) err(`${ce.id}: target_bs „${e.target_bs}“ nije cijela riječ (redom) u context_bs`);
+      else if (!isWord(e.context_bs, e.target_bs, e.occ ?? 1)) err(`${ce.id}: target_bs „${e.target_bs}“${e.occ ? ` (occ ${e.occ})` : ''} nije cijela riječ (redom) u context_bs`);
+      if (e.occ !== undefined && !(Number.isInteger(e.occ) && e.occ >= 2)) err(`${ce.id}: occ mora biti cijeli broj ≥ 2`);
       if (!e.gloss_bs || typeof e.gloss_bs !== 'string') err(`${ce.id}: nema gloss_bs`);
       else if (e.gloss_bs.length > 40) warn(`${ce.id}: gloss_bs dug: ${e.gloss_bs}`);
     }
