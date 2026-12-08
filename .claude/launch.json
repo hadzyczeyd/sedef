@@ -2,18 +2,18 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "darajah-de-web",
+      "name": "kuran-bs-web",
       "runtimeExecutable": "npm.cmd",
-      "runtimeArgs": ["--prefix", "app", "run", "web", "--", "--port", "8082"],
+      "runtimeArgs": ["--prefix", "app", "run", "web", "--", "--port", "8083"],
       "env": { "NODE_OPTIONS": "--max-old-space-size=8192" },
-      "port": 8082
+      "port": 8083
     },
     {
-      "name": "darajah-de-web-clear",
+      "name": "kuran-bs-web-clear",
       "runtimeExecutable": "npm.cmd",
-      "runtimeArgs": ["--prefix", "app", "run", "web", "--", "--port", "8084", "--clear"],
+      "runtimeArgs": ["--prefix", "app", "run", "web", "--", "--port", "8085", "--clear"],
       "env": { "NODE_OPTIONS": "--max-old-space-size=8192" },
-      "port": 8084
+      "port": 8085
     }
   ]
 }
