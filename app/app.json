@@ -10,10 +10,10 @@
     "backgroundColor": "#EEF4FA",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "app.rijecporijec.bs"
+      "bundleIdentifier": "app.kuranrijecporijec.ba"
     },
     "android": {
-      "package": "app.rijecporijec.bs",
+      "package": "app.kuranrijecporijec.ba",
       "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#FFFFFF",

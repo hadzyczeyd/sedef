@@ -26,7 +26,7 @@
 
 - **Ime aplikacije:** „Riječ po riječ kroz Kuran“ (25 znakova, stane u Play limit od 30)
 - **Podnaslov:** „Korak po korak kroz Bosnu“
-- Android package: **`app.rijecporijec.bs`**. Package se poslije ne može mijenjati, pa me pitaj da ga potvrdim prije `eas init`. Neka je drugačiji od `app.quranalp.de`, da se obje aplikacije mogu instalirati.
+- Android package: **`app.kuranrijecporijec.ba`** (potvrđeno 2026-12-08). Package se poslije ne može mijenjati. Neka je drugačiji od `app.quranalp.de`, da se obje aplikacije mogu instalirati.
 - Novi EAS projekat (`npx.cmd eas-cli@latest init`), `version` 1.0.0, `versionCode` 1.
 - **Logo (moj, ne mijenjaj crtež):** karta Bosne i Hercegovine u tamnoplavoj boji sa zlatnim rubom, a preko nje niz bisera koji rastu (riječ po riječ) uz zlatne trake.
   - Original bez teksta: `docs/bs/logo/logo-bosna-original.webp` (u QuranALP projektu).

@@ -3,7 +3,7 @@
 20,1,Sjeveroistočna i Sjeverna Bosna,Odmorište,"Atik Behram-begova (Šarena) džamija, Tuzla",Begova čorba,Bosanska kahva,Tufahija,,,
 30,1,Sjeveroistočna i Sjeverna Bosna,Odmorište,"Džamija Husejnija, Gradačac",Keške s maslom,Đul-šerbe,Gradačačka baklava,,,
 40,1,Sjeveroistočna i Sjeverna Bosna,Odmorište,Prirodno jezero Hazna,Krompiruša ispod sača,Sok od zove,Pekmez od šljiva (bestilj) na lepinji,,,
-50,1,Sjeveroistočna i Sjeverna Bosna,Cilj etape,"Kula Husein-kapetana Gradaščevića, Gradačac",,,,Gradačački bakreni ibrik,,Čestitamo! Osvojio si prvih 50 kur'anskih riječi i stigao pod zidine Kule Zmaja od Bosne. Za čistoću i okrijepu na daljem putu darujemo ti ručno kovani bakreni ibrik.
+50,1,Sjeveroistočna i Sjeverna Bosna,Cilj etape,"Kula Husein-kapetana Gradaščevića, Gradačac",,,,Gradačački bakreni ibrik,,Čestitamo! Prvih 50 kur'anskih riječi je tvoje i stižeš pod zidine Kule Zmaja od Bosne. Za čistoću i okrijepu na daljem putu darujemo ti ručno kovani bakreni ibrik.
 60,2,Sjeveroistočna i Sjeverna Bosna,Odmorište,Planina Majevica (vrh Okresanica),Pura s kajmakom i suhim sirom,Mlaćenica (stepka),Halva,,,
 70,2,Sjeveroistočna i Sjeverna Bosna,Odmorište,Džamija u Priluku,Kljukuša s bijelim lukom,Domaći sok od nane,Jabukovača,,,
 80,2,Sjeveroistočna i Sjeverna Bosna,Odmorište,Zaštićeni pejzaž Konjuh (rijeka Oskova),Zeljanica ispod sača,Planinski čaj od majčine dušice,Sutlijaš s cimetom,,,
@@ -13,7 +13,7 @@
 120,3,Sjeveroistočna i Sjeverna Bosna,Odmorište,"Eminagića konak, Tešanj",Tešanjski ćevapi,Bosanska kahva s rahatlokumom,Ružica (baklava),,,
 130,3,Sjeveroistočna i Sjeverna Bosna,Odmorište,Tešanjska sahat-kula,Sogan-dolma,Šerbe od ruže,Kadaif,,,
 140,3,Sjeveroistočna i Sjeverna Bosna,Odmorište,"Azizija džamija, Bosanski Šamac / Orašje",Posavski bosanski lonac,Sok od višnje,Đuzlema (slatka pita),,,
-150,3,Sjeveroistočna i Sjeverna Bosna,Cilj etape / Kraj regije,"Gradina i Gazi Ferhad-begova džamija, Tešanj",,,,Tešanjski bakreni sahan,Meke kožne mestve,"Osvojio si Tešanj i završio cijelu Sjeveroistočnu Bosnu! Iz tešanjske čaršije nosiš bakreni sahan, a kao glavni trofej regije otključao si meke kožne mestve – simbol spremnosti za ulazak u džamije!"
+150,3,Sjeveroistočna i Sjeverna Bosna,Cilj etape / Kraj regije,"Gradina i Gazi Ferhad-begova džamija, Tešanj",,,,Tešanjski bakreni sahan,Meke kožne mestve,"Tešanj je tvoj i cijela Sjeveroistočna Bosna je za tobom! Iz tešanjske čaršije nosiš bakreni sahan, a kao glavni trofej regije otključavaš meke kožne mestve – simbol spremnosti za ulazak u džamije!"
 160,4,Bosanska Krajina,Odmorište,Vodopad Skakavac kod Kotor Varoši,Kukuruzna ljevača sa sirom,Izvorska voda i sok od kupine,Pita od tikve (slatka tikvenjača),,,
 170,4,Bosanska Krajina,Odmorište,Kanjon rijeke Vrbas (Tijesno),Hadžijski ćevap,Boza,Lokumi,,,
 180,4,Bosanska Krajina,Odmorište,"Arnaudija džamija, Banja Luka",Banjalučki ćevap,Bosanska kahva,Tufahija,,,
@@ -23,7 +23,7 @@
 220,5,Bosanska Krajina,Odmorište,"Rijeka Sana i stari kameni most, Ključ",Riječna pastrmka u kukuruznom brašnu,Sok od zove,Pekmez od kruške,,,
 230,5,Bosanska Krajina,Odmorište,Tvrđava Pećigrad,Krajiška kvrguša (piletina u tijestu),Mlaćenica,Maslenica sa šećerom,,,
 240,5,Bosanska Krajina,Odmorište,Stari grad Podzvizd,Maslenica (pita s maslom i pavlakom),Čaj od šipka,Kompot od suhih jabuka,,,
-250,5,Bosanska Krajina,Cilj etape,Stari grad i džamija u Velikoj Kladuši,,,,Krajiška pletena torbica (zobnica),,Stigao si na krajnji sjeverozapad Bosne! Tvoj napredak je zadivljujući. Za čuvanje svih uspomena s puta dobijaš autentičnu krajišku tkanu torbicu.
+250,5,Bosanska Krajina,Cilj etape,Stari grad i džamija u Velikoj Kladuši,,,,Krajiška pletena torbica (zobnica),,Pred tobom je krajnji sjeverozapad Bosne! Tvoj napredak je zadivljujući. Za čuvanje svih uspomena s puta dobijaš autentičnu krajišku tkanu torbicu.
 260,6,Bosanska Krajina,Odmorište,"Gradska džamija, Cazin",Krajiška trahana,Bosanska kahva,Kolač od kestena (cazinski kesten),,,
 270,6,Bosanska Krajina,Odmorište,Japodski otoci na rijeci Uni,Unska pastrmka na žaru,Sok od divlje jabuke,Kesten-pire s orasima,,,
 280,6,Bosanska Krajina,Odmorište,Kanjon rijeke Une,Sirnica ispod sača,Ayran,Halva s orasima,,,
@@ -33,22 +33,22 @@
 320,7,Bosanska Krajina,Odmorište,Vodopad Blihe kod Sanskog Mosta,Kljukuša s kajmakom,Sok od drijena,Lokumi,,,
 330,7,Bosanska Krajina,Odmorište,Dabarska pećina i izvor rijeke Dabar,Cicvara s domaćim maslom,Kiselo mlijeko (stepka),Tufahija,,,
 340,7,Bosanska Krajina,Odmorište,"Hamza-begova džamija, Sanski Most",Bamija s teletinom,Bosanska kahva,Hurmašica s orasima,,,
-350,7,Bosanska Krajina,Cilj etape / Kraj regije,"Džamija Fethija i Kapetanova kula, Bihać",,,,Bihaćka kaligrafska levha,Sedefom ukrašene nanule,"Pokorio si ljutu Krajinu i stigao pred džamiju Fethiju! Osvojio si kaligrafsku levhu, a kao veliki regionalni trofej u tvoju seharu stižu rezbarene nanule ukrašene sedefom!"
+350,7,Bosanska Krajina,Cilj etape / Kraj regije,"Džamija Fethija i Kapetanova kula, Bihać",,,,Bihaćka kaligrafska levha,Sedefom ukrašene nanule,"Ljuta Krajina je za tobom, a pred tobom džamija Fethija! Osvajaš kaligrafsku levhu, a kao veliki regionalni trofej u tvoju seharu stižu rezbarene nanule ukrašene sedefom!"
 360,8,Centralna i Jugozapadna Bosna,Odmorište,Veliko i Malo Plivsko jezero,Jezerska pastrmka,Limunada s medom,Sutlijaš,,,
 370,8,Centralna i Jugozapadna Bosna,Odmorište,Mlinčići na Plivi,Pogača od integralnog brašna iz mlinčića sa sirom,Mlaćenica,Medenjaci,,,
 380,8,Centralna i Jugozapadna Bosna,Odmorište,"Vodopad rijeke Plive, Jajce",Jajački bosanski lonac,Šerbe od ruže,Ružica,,,
 390,8,Centralna i Jugozapadna Bosna,Odmorište,Planina Vlašić (stijena Galica),Vlašićki sir i uštipci,Planinski čaj od vrijeska,Halva,,,
-400,8,Centralna i Jugozapadna Bosna,Cilj etape,"Esma Sultanija džamija, Jajce",,,,Minijatura plivskog mlinčića,,Četiri stotine riječi! Stao si pred veličanstveni vodopad Plive i džamiju Esme Sultanije. Za uspomenu na snagu vode i znanja dobijaš minijaturu plivskog mlinčića.
+400,8,Centralna i Jugozapadna Bosna,Cilj etape,"Esma Sultanija džamija, Jajce",,,,Minijatura plivskog mlinčića,,Četiri stotine riječi! Pred tobom su veličanstveni vodopad Plive i džamija Esme Sultanije. Za uspomenu na snagu vode i znanja dobijaš minijaturu plivskog mlinčića.
 410,9,Centralna i Jugozapadna Bosna,Odmorište,"Izvor Plava voda, Travnik",Travnički ćevapi,Lutvina bosanska kahva,Travnička hurmašica,,,
 420,9,Centralna i Jugozapadna Bosna,Odmorište,Vezirska turbeta i Travnička sahat-kula,Begova čorba,Boza,Tirit-baklava,,,
 430,9,Centralna i Jugozapadna Bosna,Odmorište,Handanagina džamija i Stari grad Prusac,Keške,Hošaf od suhog voća,Ćetenija,,,
 440,9,Centralna i Jugozapadna Bosna,Odmorište,Prokoško jezero na planini Vranici,Pita zeljanica i ovčiji sir,Sok od borovnice (s Vranice),Maslenica s pekmezom,,,
-450,9,Centralna i Jugozapadna Bosna,Cilj etape,"Sulejmanija (Šarena) džamija, Travnik",,,,Travnička bakrena džezva,,Dobro došao u vezirski Travnik! Ispred Šarene džamije i Plave vode čeka te zasluženi predah. Travničke zanatlije poklanjaju ti pravu bakrenu džezvu.
+450,9,Centralna i Jugozapadna Bosna,Cilj etape,"Sulejmanija (Šarena) džamija, Travnik",,,,Travnička bakrena džezva,,Vezirski Travnik ti želi dobrodošlicu! Ispred Šarene džamije i Plave vode čeka te zasluženi predah. Travničke zanatlije poklanjaju ti pravu bakrenu džezvu.
 460,10,Centralna i Jugozapadna Bosna,Odmorište,Planina Cincar i divlji livanjski konji,Livanjski sir i domaći hljeb ispod sača,Kiselo mlijeko,Suhe smokve i orasi,,,
 470,10,Centralna i Jugozapadna Bosna,Odmorište,Ramsko jezero,Pita krompiruša s kajmakom,Sok od šipka,Ramska jabukovača,,,
 480,10,Centralna i Jugozapadna Bosna,Odmorište,Planina Čvrsnica i Hajdučka vrata,Pura s lučnicom (bijeli luk i kiselo mlijeko),Čaj od planinske trave ive,Gurabije,,,
 490,10,Centralna i Jugozapadna Bosna,Odmorište,Park prirode Blidinje i Blidinjsko jezero,Janjetina s ražnja / ispod sača,Ayran,Uštipci s medom,,,
-500,10,Centralna i Jugozapadna Bosna,Cilj etape / Kraj regije,"Duman (izvor Bistrice) i Lala-pašina džamija, Livno",,,,Livanjski kožni pojas (bensilah),Planinske kundure od fine kože,"Na pola si puta – 500 kur'anskih riječi je u tvom srcu! Prešao si Vlašić, Vranicu i visoravni Cincara. Osvajaš kožni bensilah, a kao trofej planinskih vrhova otključavaš čvrste planinske kundure!"
+500,10,Centralna i Jugozapadna Bosna,Cilj etape / Kraj regije,"Duman (izvor Bistrice) i Lala-pašina džamija, Livno",,,,Livanjski kožni pojas (bensilah),Planinske kundure od fine kože,"Na pola si puta – 500 kur'anskih riječi je u tvom srcu! Vlašić, Vranica i visoravni Cincara su iza tebe. Osvajaš kožni bensilah, a kao trofej planinskih vrhova otključavaš čvrste planinske kundure!"
 510,11,Hercegovina,Odmorište,Vodopad Kravica na rijeci Trebižat,Riječna riba s blitvom,Sok od divljeg nara (šipka),Smokvara,,,
 520,11,Hercegovina,Odmorište,Vodopad Koćuša,Pura s domaćim maslom i sirom,Sok od mandarine,Tufahija,,,
 530,11,Hercegovina,Odmorište,Rijeka Bregava i stolačke vodenice,Japrak u listu vinove loze,Đul-šerbe,Stolačka baklava,,,
@@ -58,22 +58,22 @@
 570,12,Hercegovina,Odmorište,Park prirode Hutovo blato,Jegulja na žaru,Sok od divljeg šipka,Lokumi,,,
 580,12,Hercegovina,Odmorište,Bunski kanali,Pastrmka iz Bune,Hladna izvorska voda s limunom,Hurmašica,,,
 590,12,Hercegovina,Odmorište,Vrelo rijeke Bune u Blagaju,Blagajska pastrmka na žaru,Bosanska kahva uz rijeku,Smokvara s kajmakom,,,
-600,12,Hercegovina,Cilj etape,"Šišman Ibrahim-pašina džamija i Kula, Počitelj",,,,Kameni svijećnjak (čirak) iz Počitelja,,Šest stotina riječi! Popeo si se na kamene kule Počitelja iznad Neretve. Neka ti znanje uvijek osvjetljava put poput ovog starinskog počiteljskog čiraka.
+600,12,Hercegovina,Cilj etape,"Šišman Ibrahim-pašina džamija i Kula, Počitelj",,,,Kameni svijećnjak (čirak) iz Počitelja,,Šest stotina riječi! S kamenih kula Počitelja pogled puca na Neretvu. Neka ti znanje uvijek osvjetljava put poput ovog starinskog počiteljskog čiraka.
 610,13,Hercegovina,Odmorište,Koski Mehmed-pašina i Karađoz-begova džamija,Sogan-dolma,Šerbe od ruže,Mostarska baklava,,,
 620,13,Hercegovina,Odmorište,Kriva ćuprija na rijeci Radobolji,Japrak u raštiki,Boza,Tufahija,,,
 630,13,Hercegovina,Odmorište,Park prirode Rujište i endemski bor munika,Teletina ispod sača,Sok od zove,Sutlijaš,,,
 640,13,Hercegovina,Odmorište,Kanjon rijeke Neretve,Burek sjeckani,Ayran,Ružica,,,
-650,13,Hercegovina,Cilj etape,"Stari most i Kujundžiluk, Mostar",,,,Mostarski kujundžijski fildžan sa zarfom,,Stigao si na Stari most! U srcu Kujundžiluka majstori su za tebe iskovali porculanski fildžan u bakrenom zarfu za najljepše trenutke odmora.
+650,13,Hercegovina,Cilj etape,"Stari most i Kujundžiluk, Mostar",,,,Mostarski kujundžijski fildžan sa zarfom,,Stari most je pred tobom! U srcu Kujundžiluka majstori su za tebe iskovali porculanski fildžan u bakrenom zarfu za najljepše trenutke odmora.
 660,14,Hercegovina,Odmorište,Planina Prenj (Bosanski Himalaji),Kukuruzna proja sa sirom,Planinski čaj od majčine dušice,Pekmez od jabuka,,,
 670,14,Hercegovina,Odmorište,Boračko jezero,Pastrmka sa žara,Sok od maline,Palačinke s domaćim pekmezom,,,
 680,14,Hercegovina,Odmorište,Glavatičevo i brzaci gornjeg toka Neretve,Zeljanica ispod sača,Mlaćenica,Jabukovača,,,
 690,14,Hercegovina,Odmorište,"Čaršijska (Junuz-čauševa) džamija, Konjic",Hadžijski ćevap,Bosanska kahva,Hurmašica,,,
-700,14,Hercegovina,Cilj etape / Kraj regije,"Stara kamena ćuprija, Konjic",,,,Konjički drvorezbareni peškun (stočić),Hercegovački opanci oputari s vezenim priglavcima,"Sedam stotina riječi! Prešao si ljuti hercegovački kamenjar sve do Stare ćuprije u Konjicu. Osvajaš čuveni konjički drvorezbareni peškun, a kao trofej regije dobijaš opanke oputare i vezene priglavke!"
+700,14,Hercegovina,Cilj etape / Kraj regije,"Stara kamena ćuprija, Konjic",,,,Konjički drvorezbareni peškun (stočić),Hercegovački opanci oputari s vezenim priglavcima,"Sedam stotina riječi! Ljuti hercegovački kamenjar je iza tebe, sve do Stare ćuprije u Konjicu. Osvajaš čuveni konjički drvorezbareni peškun, a kao trofej regije dobijaš opanke oputare i vezene priglavke!"
 710,15,Istočna Bosna – Podrinje,Odmorište,Trnovačko i Orlovačko jezero na Zelengori,Ovčiji sir i topli somun,Čaj od borovnice,Halva,,,
 720,15,Istočna Bosna – Podrinje,Odmorište,Planina Maglić,Cicvara s kajmakom,Mlaćenica,Suho voće i orasi,,,
 730,15,Istočna Bosna – Podrinje,Odmorište,Prašuma Perućica,Pita krompiruša ispod sača,Izvorska voda s nanom,Đuzlema,,,
 740,15,Istočna Bosna – Podrinje,Odmorište,Vodopad Skakavac u Perućici,Ljevača sa sirom,Sok od divlje kupine,Sutlijaš,,,
-750,15,Istočna Bosna – Podrinje,Cilj etape,Nacionalni park Sutjeska i Zelengora,,,,Rezbarena drvena čutura za izvorsku vodu,,Osvojio si najviše vrhove Bosne i prošao kroz drevnu prašumu Perućicu! Za svježu vodu s planinskih vrela darujemo ti rezbarenu drvenu čuturu.
+750,15,Istočna Bosna – Podrinje,Cilj etape,Nacionalni park Sutjeska i Zelengora,,,,Rezbarena drvena čutura za izvorsku vodu,,Najviši vrhovi Bosne i drevna prašuma Perućica su iza tebe! Za svježu vodu s planinskih vrela darujemo ti rezbarenu drvenu čuturu.
 760,16,Istočna Bosna – Podrinje,Odmorište,Sastavci rijeka Pive i Tare,Pastrmka s Drine,Limunada,Tufahija,,,
 770,16,Istočna Bosna – Podrinje,Odmorište,Pješčane piramide kod Foče,Uštipci s kajmakom,Kiselo mlijeko,Bestilj (pekmez od šljiva),,,
 780,16,Istočna Bosna – Podrinje,Odmorište,"Careva džamija, Foča",Bosanski lonac,Šerbe,Baklava,,,
@@ -83,17 +83,17 @@
 820,17,Istočna Bosna – Podrinje,Odmorište,Kanjon rijeke Drine,Burek ispod sača,Ayran,Hurmašica,,,
 830,17,Istočna Bosna – Podrinje,Odmorište,Džamija Kušlat na stijeni,Klepe,Čaj od šipka,Lokumi,,,
 840,17,Istočna Bosna – Podrinje,Odmorište,Zvornička tvrđava (Kula grad),Bamija s mesom,Boza,Ružica,,,
-850,17,Istočna Bosna – Podrinje,Cilj etape,"Ćuprija Mehmed-paše Sokolovića, Višegrad",,,,Mesingani divit i kaligrafski kalem,,Prešao si jedanaest kamenih lukova Ćuprije na Drini! U čast velikih graditelja i učenjaka dobijaš mesingani divit i kaligrafski kalem za zapisivanje znanja.
+850,17,Istočna Bosna – Podrinje,Cilj etape,"Ćuprija Mehmed-paše Sokolovića, Višegrad",,,,Mesingani divit i kaligrafski kalem,,Jedanaest kamenih lukova Ćuprije na Drini je iza tebe! U čast velikih graditelja i učenjaka dobijaš mesingani divit i kaligrafski kalem za zapisivanje znanja.
 860,18,Istočna Bosna – Podrinje,Odmorište,Izvor rijeke Bioštice,Sirnica ispod sača,Mlaćenica,Sutlijaš,,,
 870,18,Istočna Bosna – Podrinje,Odmorište,Zaštićeni pejzaž Bijambare,Zeljanica i kiselo mlijeko,Sok od borovnice,Tufahija,,,
 880,18,Istočna Bosna – Podrinje,Odmorište,Vodopad Skakavac kod Sarajeva,Teletina ispod sača,Planinski čaj,Halva,,,
 890,18,Istočna Bosna – Podrinje,Odmorište,Rijeka Miljacka i Kozija ćuprija,Begova čorba,Đul-šerbe,Gurabije,,,
-900,18,Istočna Bosna – Podrinje,Cilj etape / Kraj regije,Sultan Selimova (Careva) džamija u Knežini,,,,Stari bosanski kovani fenjer,Carske karavanske čizme (kundure),"Devet stotina riječi! Prošao si cijelo Podrinje i romanjske šume do Careve džamije u Knežini. Dobijaš kovani fenjer, a kao regionalni trofej u seharu stižu carske karavanske kundure!"
+900,18,Istočna Bosna – Podrinje,Cilj etape / Kraj regije,Sultan Selimova (Careva) džamija u Knežini,,,,Stari bosanski kovani fenjer,Carske karavanske čizme (kundure),"Devet stotina riječi! Cijelo Podrinje i romanjske šume su iza tebe, sve do Careve džamije u Knežini. Dobijaš kovani fenjer, a kao regionalni trofej u seharu stižu carske karavanske kundure!"
 910,19,Sarajevska regija – Veliko Finale,Odmorište,Bjelašnica i selo Lukomir,Pita ispod sača (krompiruša/zeljanica),Kiselo mlijeko,Uštipci s domaćim džemom,,,
 920,19,Sarajevska regija – Veliko Finale,Odmorište,Kanjon rijeke Rakitnice i Studeni potok,Pura s kajmakom,Hladna planinska voda s nanom,Suhe šljive s orasima,,,
 930,19,Sarajevska regija – Veliko Finale,Odmorište,Planina Igman (prašuma Ravna vala),Bosanski lonac,Sok od maline,Đuzlema,,,
 940,19,Sarajevska regija – Veliko Finale,Odmorište,Planina Trebević,Uštipci s travničkim sirom i kajmakom,Salep s cimetom,Jabukovača,,,
-950,19,Sarajevska regija – Veliko Finale,Cilj etape,Vrelo Bosne i Rimski most (Ilidža),,,,Vezana mahrama sa zlatnim rubom (čevre),,Još samo stotinu riječi do velikog cilja! Spustio si se s Bjelašnice i Igmana na kristalno Vrelo Bosne. Darujemo ti ručno vezeno bosansko čevre.
+950,19,Sarajevska regija – Veliko Finale,Cilj etape,Vrelo Bosne i Rimski most (Ilidža),,,,Vezana mahrama sa zlatnim rubom (čevre),,Još samo stotinu riječi do velikog cilja! S Bjelašnice i Igmana put te je doveo na kristalno Vrelo Bosne. Darujemo ti ručno vezeno bosansko čevre.
 960,20,Sarajevska regija – Veliko Finale,Odmorište,Ali-pašina džamija,Sogan-dolma,Boza,Kadaif,,,
 970,20,Sarajevska regija – Veliko Finale,Odmorište,Careva ćuprija,Hadžijski ćevap,Šerbe od ruže,Ružica,,,
 980,20,Sarajevska regija – Veliko Finale,Odmorište,Brusa bezistan i Kazandžiluk,Burek ispod sača,Ayran,Sarajevski lokumi,,,
@@ -103,4 +103,4 @@
 1020,21,Sarajevska regija – Veliko Finale,Odmorište,Kuršumlija medresa,Tarhana i somun,Hošaf,Ćetenija,,,
 1030,21,Sarajevska regija – Veliko Finale,Odmorište,Sarajevska sahat-kula,Sarajevska čorba,Đul-šerbe,Sutlijaš,,,
 1040,21,Sarajevska regija – Veliko Finale,Odmorište,Sebilj na Baščaršiji,Sarajevski ćevapi u somunu,Hladna voda sa Sebilja / Boza,Tirit-baklava,,,
-1050,21,Sarajevska regija – Veliko Finale,VELIKO FINALE,"Gazi Husrev-begova džamija i Baščaršija, Sarajevo",Begova čorba i Hadžijski ćevap,Bosanska kahva s rahatlokumom,Sarajevska baklava,Zlatni pečatnjak Gazi Husrev-begovog vakufa,Zlatovezom (srmom) vezene sarajevske jemenije,MAŠALLAH! Naučio si svih 1050 kur'anskih riječi i završio svoje putovanje kroz Bosnu i Hercegovinu u dvorištu Gazi Husrev-begove džamije! Osvojio si Zlatni vakufski pečat i glavni trofej cijele aplikacije: svečane sarajevske jemenije vezene pravom srmom. Neka ti svaka naučena riječ bude svjetlo na ovom i budućem svijetu!
+1050,21,Sarajevska regija – Veliko Finale,VELIKO FINALE,"Gazi Husrev-begova džamija i Baščaršija, Sarajevo",Begova čorba i Hadžijski ćevap,Bosanska kahva s rahatlokumom,Sarajevska baklava,Zlatni pečatnjak Gazi Husrev-begovog vakufa,Zlatovezom (srmom) vezene sarajevske jemenije,MAŠALLAH! Svih 1050 kur'anskih riječi je tvoje, a tvoje putovanje kroz Bosnu i Hercegovinu završava u dvorištu Gazi Husrev-begove džamije! Osvajaš Zlatni vakufski pečat i glavni trofej cijele aplikacije: svečane sarajevske jemenije vezene pravom srmom. Neka ti svaka naučena riječ bude svjetlo na ovom i budućem svijetu!
