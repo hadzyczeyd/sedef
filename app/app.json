@@ -1,20 +1,20 @@
 {
   "expo": {
-    "name": "QuranALP",
-    "slug": "quranalp-de",
-    "version": "1.0.12",
+    "name": "Riječ po riječ kroz Kuran",
+    "slug": "rijec-po-rijec-bs",
+    "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/logo-app.png",
-    "scheme": "quranalp",
+    "scheme": "rijecporijec",
     "userInterfaceStyle": "light",
     "backgroundColor": "#EEF4FA",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "app.quranalp.de"
+      "bundleIdentifier": "app.rijecporijec.bs"
     },
     "android": {
-      "package": "app.quranalp.de",
-      "versionCode": 12,
+      "package": "app.rijecporijec.bs",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#FFFFFF",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -98,9 +98,6 @@
         "asyncRoutes": {
           "web": true
         }
-      },
-      "eas": {
-        "projectId": "3a1ad76e-1fc4-49af-8449-c46132eadec4"
       }
     },
     "owner": "h.zejdd"
