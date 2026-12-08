@@ -70,35 +70,27 @@ export const BS: Record<string, string> = {
   // ponavljanje i kamp
   'Review': 'Ponavljanje', 'Review complete!': 'Ponavljanje je završeno!', 'All caught up': 'Sve je urađeno',
   'No words to review right now. Come back tomorrow.': 'Danas nema ništa za ponavljanje. Navrati sutra.',
-  // odmorišta prema pejzažu (livada → odmorište, šuma → lugarnica, planinski pašnjak → katun, od padine → planinarski dom)
-  'Rest stop': 'Odmorište', 'Forest hut': 'Lugarnica', 'Alpine hut': 'Katun',
-  'Shelter hut': 'Sklonište', 'Forester’s hut': 'Šumarska kuća', 'Shelter hut reached!': 'Sklonište je dostignuto!', 'Forester’s hut reached!': 'Šumarska kuća je dostignuta!',
-  'Mountain hut': 'Planinarski dom', 'Goal reached': 'Cilj je dostignut',
-  'Continue the hike': 'Nastavi put', 'To the next stage': 'Na sljedeću etapu',
+  // odmorišta (svako odmorište je stanica s okrijepom; cilj etape je znamenitost iz ruta.csv)
+  'Rest stop': 'Odmorište', 'To the next stage': 'Na sljedeću etapu',
   '🔁 {n} words come back for review soon.': '🔁 Riječi koje se uskoro opet vježbaju: {n}.', 'All pairs correct!': 'Svi parovi su tačni!',
   // odmorište: odmori se (okrijepa po izboru), pa ponovi (obavezno)
   'Review words': 'Ponovi riječi', 'Get a refreshment': 'Počasti se',
-  'then the hike goes on': 'zatim se put nastavlja', 'Words reviewed!': 'Riječi su ponovljene!', 'Take a break': 'Odmori se', '{g} crystals won': 'Osvojeni biseri: {g}',
+  'Words reviewed!': 'Riječi su ponovljene!', 'Take a break': 'Odmori se',
   'Review the words of the whole stage': 'Ponovi riječi cijele etape',
-  'then you reach the summit': 'zatim si na vrhu',
-  'Win new hiking boots here!': 'Ovdje osvoji novu planinarsku obuću!',
-  'Your {g} crystals rain down on the summit!': 'Tvoji biseri ({g}) padaju kao kiša na vrh!',
   'Stage {n} done!': 'Etapa {n} je završena!',
-  'Rest stop reached!': 'Odmorište je dostignuto!', 'Forest hut reached!': 'Lugarnica je dostignuta!',
-  'Alpine hut reached!': 'Katun je dostignut!', 'Mountain hut reached!': 'Planinarski dom je dostignut!',
-  'Goal reached!': 'Cilj je dostignut!',
+  'Rest stop reached!': 'Odmorište je dostignuto!',
   // početna
   'Open profile': 'Otvori profil', '{n} gems, open shop': 'Biseri: {n}, otvori „Kako ovo radi“',
   'Review words ({n})': 'Ponovi riječi ({n})',
 '{a} of {b} words in this level': '{a} od {b} riječi u ovoj etapi',
-  'Continue learning': 'Nastavi učiti', 'Start learning': 'Kreni na put', 'START': 'START', 'Summit': 'Vrh',
-  '50 % REACHED': '50 % DOSTIGNUTO', 'GOAL': 'CILJ', 'GOAL REACHED': 'CILJ DOSTIGNUT',
+  'Continue learning': 'Nastavi učiti', 'Start learning': 'Kreni na put', 'START': 'START',
+  'GOAL': 'CILJ', 'GOAL REACHED': 'CILJ DOSTIGNUT',
   'The {n} most frequent words of the Qur’an': '{n} najčešćih riječi Kurana', 'Level {n}': 'Etapa {n}',
   'completed': 'završeno', 'next': 'sljedeće', 'locked': 'zaključano',
   // profil
   'Profile': 'Profil', 'Climbing since {d}': 'Na putu od {d}', 'Edit or switch profile': 'Uredi ili promijeni profil',
   'words learned': 'naučene riječi',
-  'not yet': 'još ne', 'My words': 'Moje riječi', 'Shop': 'Oprema', 'Buy new hiking boots': 'Moja planinarska obuća', 'Settings': 'Postavke',
+  'not yet': 'još ne', 'My words': 'Moje riječi', 'Settings': 'Postavke',
   // profili, dobrodošlica, postavke
   'Profiles': 'Profili', 'Profiles are saved on this phone. Everyone in the family can climb with their own.': 'Svako u porodici ide na put sa svojim profilom – sve ostaje na ovom telefonu.',
   'On this phone': 'Na ovom telefonu', '{name}, current profile': '{name}, trenutni profil', 'Switch to {name}': 'Prebaci na {name}', 'You': 'Ti',
@@ -160,7 +152,6 @@ export const BS: Record<string, string> = {
   '1 flag = 1 crystal · spend them at the hut kiosk': '1 lekcija = do 3 bisera · potroši ih u Halal kiosku',
   'flags': 'osvojeni biseri', 'crystals': 'biseri za kiosk', 'stages': 'etape',
   'My rucksack': 'Moje bisage',
-  'Still empty – treat yourself to something at the hut kiosk at the next rest stop.': 'Još su prazne – na sljedećem odmorištu čeka te Halal kiosk.',
   'Hiking badges': 'Značke etapa',
   // obuća: jednostavna na početku, trofeji regija (etape 3, 7, 10, 14, 18) i glavni trofej na finalu
   'Simple shoes': 'Sportske patike', 'Footwear': 'Obuća',
@@ -201,5 +192,5 @@ export const BS: Record<string, string> = {
   'Rest stop & hut': 'Odmorište i cilj etape',
   'Equipment': 'Sehara i obuća', 'Buy new hiking boots with crystals – you wear them from the next stage.': 'Na kraju svake regije osvajaš trofej obuće: mestve, nanule, kundure, opanke i carske kundure – a na finalu sarajevske jemenije. Nosiš ih od sljedeće etape; sve je u „Mojoj sehari“.',
   'Stage': 'Etapa', 'The small sign at the top shows which stage you are on (1–20).': 'Mala tabla gore pokazuje tvoju etapu.',
-  'Hiking badge': 'Značka etape', 'At the end of each stage you receive its badge.': 'Za svaku završenu etapu.',
+  'Hiking badge': 'Značka etape', 'At the end of each stage you receive its badge.': 'Za svaku završenu etapu dobiješ značku njenog cilja: kulu, tvrđavu, džamiju, most, izvor…',
 };
