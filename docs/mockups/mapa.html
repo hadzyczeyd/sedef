@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa putovanja – dva prijedloga</title>
+<meta name="claude:search" content="Probni izgled ekrana mape putovanja za aplikaciju o učenju riječi: karta Bosne i Hercegovine ispunjena motivom ćilima, u dvije varijante boja. Lijevo starinska karta s prirodnim bojama regija, desno plavo-žuta varijanta. Regije koje još nisu otključane su blijede.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: topla, mirna, kao stara karta u porodičnoj kući
+   IDEA: karta BiH „zastrta ćilimom“ — autorova mustra kao tkanje kroz cijelu zemlju
+   PICTURE: dva telefona, u svakom velika karta s regijama i Neretvom
+   COLOUR and TYPE: A pergament + boje prirode; B plava i žuta zastave; Montserrat (aplikacija) + Cormorant za naslove karte
+   LAYOUT: dva ekrana jedan do drugog, ispod svakog legenda; na uskom ekranu jedan ispod drugog */
+:root{color-scheme:light;--ink:#231F1D}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#E9E2D3;color:var(--ink);font:15px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip}
+header{padding:28px max(5vw,16px) 8px;max-width:1100px;margin:auto}
+h1{font:600 clamp(26px,4vw,40px)/1.1 "Cormorant Garamond",serif;margin:0 0 6px;text-wrap:balance}
+header p{margin:0;color:#5b5047;max-width:68ch}
+.row{display:flex;flex-wrap:wrap;gap:36px;justify-content:center;padding:24px 16px 48px;max-width:1100px;margin:auto}
+figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}
+figcaption{font-weight:700;font-size:16px}
+figcaption span{display:block;font-weight:400;font-size:13px;color:#5b5047;text-align:center;max-width:340px}
+
+/* telefon */
+.phone{width:360px;max-width:92vw;height:720px;border-radius:38px;overflow:hidden;position:relative;box-shadow:0 18px 50px rgba(35,31,29,.28),0 0 0 9px #1d1a18;display:flex;flex-direction:column}
+.bar{padding:14px 18px 12px;display:flex;align-items:center;gap:10px;color:#FAF6EE}
+.bar b{font-size:16px}.bar small{display:block;font-size:12px;opacity:.85}
+.chip{margin-left:auto;font-weight:700;font-size:13px;padding:4px 10px;border-radius:12px}
+
+/* papir karte */
+.paper{flex:1;position:relative;overflow:hidden}
+.paper::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(90deg,transparent 0 59px,rgba(90,60,30,.07) 59px 60px),
+             repeating-linear-gradient(0deg,transparent 0 59px,rgba(90,60,30,.07) 59px 60px)}
+.paper::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(110,70,30,.22) 100%)}
+.title{position:absolute;left:0;right:0;top:16px;text-align:center;font:italic 500 20px/1 "Cormorant Garamond",serif;letter-spacing:.06em;z-index:2}
+.title small{display:block;font:600 10px/1.6 Montserrat;letter-spacing:.18em;margin-top:4px;text-transform:uppercase;opacity:.7}
+.compass{position:absolute;right:14px;bottom:150px;width:54px;height:54px;z-index:2;opacity:.75}
+
+/* karta: svi slojevi maskirani siluetom BiH iz loga */
+.map{position:absolute;left:50%;top:62px;width:320px;height:320px;transform:translateX(-50%);z-index:1}
+.map .layer{position:absolute;inset:0;-webkit-mask:url(bih.png) center/contain no-repeat;mask:url(bih.png) center/contain no-repeat}
+.edge{filter:drop-shadow(1.2px 0 0 var(--edge)) drop-shadow(-1.2px 0 0 var(--edge)) drop-shadow(0 1.2px 0 var(--edge)) drop-shadow(0 -1.2px 0 var(--edge)) drop-shadow(0 6px 10px rgba(60,40,20,.25))}
+.blob{position:absolute;border-radius:50%}
+.pin{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;z-index:3;font-size:9.5px;font-weight:700;white-space:nowrap}
+.pin i{width:11px;height:11px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ECE6DA 60%,#C9BEAB);box-shadow:0 0 0 1.5px rgba(35,31,29,.55);display:block}
+.pin.off i{opacity:.45}.pin.off{opacity:.55}
+.pin.now i{width:16px;height:16px;box-shadow:0 0 0 3px var(--now)}
+.pin em{font-style:normal;margin-top:2px;padding:0 4px;border-radius:5px;background:rgba(250,246,238,.82)}
+
+/* legenda */
+.legend{position:absolute;left:12px;right:12px;bottom:12px;z-index:2;border-radius:16px;padding:10px 12px;display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;font-size:11.5px;line-height:1.25}
+.legend div{display:flex;align-items:center;gap:7px}
+.sw{width:22px;height:14px;border-radius:4px;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.lock{opacity:.55}
+@media(max-width:800px){.row{gap:28px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Mapa putovanja: dva prijedloga</h1>
+  <p>Karta je ispunjena tvojom mustrom ćilima, kao na torbi „Bosna je ćilimom zastrta“. Primjer pokazuje stanje kod etape 13 (Mostar): četiri regije su otvorene, Podrinje i Sarajevo su još zaključani (blijedi papir). Ništa još nije ugrađeno u aplikaciju.</p>
+</header>
+
+<div class="row">
+  <figure>
+    <div class="phone" id="A"></div>
+    <figcaption>A · Starinska karta, boje prirode<span>Regije u bojama predjela, mustra blijedo provijava kroz boju, Neretva tirkizna.</span></figcaption>
+  </figure>
+  <figure>
+    <div class="phone" id="B"></div>
+    <figcaption>B · Plavo-žuta (boje zastave)<span>Otvorene regije plave sa žutom mustrom i zlatnim rubom kao u logu; zaključane blijedo plave.</span></figcaption>
+  </figure>
+</div>
+
+<script>
+{
+// ---- mustra (autorova), koordinate kao u aplikaciji (Kilim.tsx) ----
+const poly = p => 'M' + p.map(([x, y]) => x + ',' + y).join(' L') + ' Z';
+const mx = p => p.map(([x, y]) => [1932 - x, y]);
+const my = p => p.map(([x, y]) => [x, 1853 - y]);
+const HOOK = [[492,233],[665,378],[665,432],[490,548],[489,397],[337,503],[337,610],[590,787],[590,926],[490,926],[207,700],[207,437]];
+const HOOKS = [HOOK, mx(HOOK), my(HOOK), mx(my(HOOK))].map(poly).join(' ');
+const TOP = [[573,775],[578,547],[737,651],[742,440],[886,549],[913,275],[1020,325],[1048,549],[1192,440],[1197,653],[1358,547],[1361,776]];
+const BODY = poly([[490,926], ...TOP, [1442,926], ...TOP.map(([x, y]) => [1932 - x, 1853 - y])]);
+const DIAMOND = poly([[536,926],[966,610],[1396,926],[966,1243]]);
+const STAR = poly([[680,882],[742,906],[746,838],[828,885],[836,775],[912,836],[969,718],[1026,840],[1102,779],[1106,887],[1191,838],[1192,904],[1257,882],[1258,983],[1193,955],[1189,1020],[1106,968],[1103,1070],[1020,1010],[968,1140],[919,1010],[836,1073],[834,971],[749,1024],[746,957],[680,987]]);
+// pločica: dva motiva, drugi pomjeren za pola (kao tkanje na torbi)
+const tile = (c, op = 1) => {
+  const m = (dx, dy) => `<g transform="translate(${dx - 207},${dy - 233})"><path d="${HOOKS}" fill="${c[0]}"/><path d="${BODY}" fill="${c[1]}"/><path d="${DIAMOND}" fill="${c[2]}"/><path d="${STAR}" fill="${c[3]}"/></g>`;
+  const W = 1600, H = 1470;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}"><g opacity="${op}">${m(248, 275)}</g></svg>`;
+  return `url('data:image/svg+xml,${encodeURIComponent(svg)}')`;
+};
+
+// ---- regije (koordinate u slici loga 900×900) ----
+const R = [
+  { id: 'ne', name: 'Sjeveroistočna Bosna i Posavina', x: 640, y: 210, r: 300, open: true },
+  { id: 'kr', name: 'Bosanska Krajina', x: 190, y: 250, r: 250, open: true },
+  { id: 'ce', name: 'Centralna i Jugozapadna Bosna', x: 420, y: 440, r: 230, open: true },
+  { id: 'he', name: 'Hercegovina', x: 470, y: 740, r: 250, open: true },
+  { id: 'po', name: 'Istočna Bosna – Podrinje', x: 800, y: 560, r: 210, open: false },
+  { id: 'sa', name: 'Sarajevska regija', x: 650, y: 590, r: 130, open: false },
+];
+const PINS = [
+  ['Gradačac', 640, 170, 1], ['Tuzla', 720, 270, 1], ['Banja Luka', 330, 205, 1], ['Bihać', 95, 215, 1], ['Jajce', 360, 370, 1],
+  ['Travnik', 470, 400, 1], ['Livno', 300, 540, 1], ['Stolac', 575, 800, 1], ['Mostar', 480, 715, 2], ['Konjic', 555, 615, 0],
+  ['Sarajevo', 665, 545, 0], ['Foča', 730, 700, 0], ['Višegrad', 815, 505, 0],
+];
+const NERETVA = 'M600,560 C575,590 560,610 545,640 S505,690 492,725 S470,790 462,830 S452,870 448,900';
+const S = 320 / 900;
+
+const THEMES = {
+  A: {
+    bar: '#134E3A', chip: ['#D4AF37', '#0D3A2B'], paper: '#F1E5C8', titleInk: '#5A3E22', edge: '#6B5434', now: '#C89D46',
+    locked: '#E2D5B6', lockedPat: ['#B9A783', '#B9A783', '#E2D5B6', '#B9A783'], lockedOp: .35,
+    pattern: ['#3A2A22', '#2E2222', '#F7EAD3', '#C3102F'], patternOp: .3, blend: 'multiply',
+    regions: {
+      ne: 'radial-gradient(closest-side,#E7C45C,#E7C45C 45%,#BFD37E 80%,transparent)',
+      kr: 'radial-gradient(closest-side,#2F8A5F,#2F8A5F 55%,transparent)',
+      ce: 'radial-gradient(closest-side,#24583A,#2C6B45 55%,transparent)',
+      he: 'radial-gradient(closest-side,#C99A4E,#D2C9B8 60%,transparent)',
+    },
+    neretva: '#2BB3A8', legendBg: 'rgba(250,246,238,.92)', legendInk: '#231F1D',
+    sw: { ne: 'linear-gradient(90deg,#E7C45C,#BFD37E)', kr: '#2F8A5F', ce: '#24583A', he: 'linear-gradient(90deg,#D2C9B8,#C99A4E)', po: '#E2D5B6', sa: '#E2D5B6' },
+  },
+  B: {
+    bar: '#002395', chip: ['#FECB00', '#00176A'], paper: '#F4EFE3', titleInk: '#002395', edge: '#FECB00', now: '#FECB00',
+    locked: '#C9D1EA', lockedPat: ['#9DAAD6', '#9DAAD6', '#C9D1EA', '#9DAAD6'], lockedOp: .55,
+    pattern: ['#FECB00', '#FECB00', '#002395', '#FFFFFF'], patternOp: .85, blend: 'normal',
+    regions: {
+      ne: 'radial-gradient(closest-side,#002395,#002395 70%,transparent)',
+      kr: 'radial-gradient(closest-side,#002395,#002395 70%,transparent)',
+      ce: 'radial-gradient(closest-side,#002395,#002395 70%,transparent)',
+      he: 'radial-gradient(closest-side,#002395,#002395 70%,transparent)',
+    },
+    neretva: '#7FE3DA', legendBg: 'rgba(255,255,255,.92)', legendInk: '#00176A',
+    sw: { ne: '#002395', kr: '#002395', ce: '#002395', he: '#002395', po: '#C9D1EA', sa: '#C9D1EA' },
+  },
+};
+
+const compass = (c) => `<svg class="compass" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="none" stroke="${c}" stroke-width="1.2"/><circle cx="30" cy="30" r="21" fill="none" stroke="${c}" stroke-width=".6"/><path d="M30 5 L34 30 L30 55 L26 30 Z" fill="${c}"/><path d="M5 30 L30 26 L55 30 L30 34 Z" fill="${c}" opacity=".55"/><text x="30" y="4.5" font-size="7" text-anchor="middle" fill="${c}" font-family="Cormorant Garamond" font-weight="600">S</text></svg>`;
+
+for (const [key, t] of Object.entries(THEMES)) {
+  const open = R.filter(r => r.open);
+  // svaka otvorena regija: mustra (poravnata preko cijele karte) preko boje predjela, rub se meko gubi
+  const blobs = open.map(r => {
+    const L = (r.x - r.r) * S, T = (r.y - r.r) * S, D = 2 * r.r * S;
+    return `<div class="blob" style="left:${L}px;top:${T}px;width:${D}px;height:${D}px;background-image:${tile(t.pattern, t.patternOp)},${t.regions[r.id]};background-size:40px auto,100% 100%;background-position:${-L}px ${-T}px,0 0;-webkit-mask-image:radial-gradient(closest-side,#000 72%,transparent);mask-image:radial-gradient(closest-side,#000 72%,transparent)"></div>`;
+  }).join('');
+  // mustra: na zaključanom papiru blijeda; na otvorenim regijama jača (maskirano istim mrljama)
+  const openMask = open.map(r => `radial-gradient(circle at ${r.x / 9}% ${r.y / 9}%, #000 ${r.r * 0.55 / 9}%, transparent ${r.r / 9}%)`).join(',');
+  const pins = PINS.map(([n, x, y, st]) => `<div class="pin ${st === 0 ? 'off' : ''} ${st === 2 ? 'now' : ''}" style="left:${x * S}px;top:${y * S}px;color:${t.legendInk}"><i></i>${st === 0 && n !== 'Sarajevo' ? '' : `<em>${n}</em>`}</div>`).join('');
+  document.getElementById(key).innerHTML = `
+    <div class="bar" style="background:${t.bar};border-bottom:2px solid ${t.chip[0]}">
+      <div><b>Korak po korak kroz Bosnu</b><small>Etapa 13 · Mostar · 4 od 6 regija</small></div>
+      <span class="chip" style="background:${t.chip[1]};color:${t.chip[0]}">⚪ 128</span>
+    </div>
+    <div class="paper" style="background:${t.paper}">
+      <div class="title" style="color:${t.titleInk}">Bosna i Hercegovina<small>karta putovanja</small></div>
+      <div class="map edge" style="--edge:${t.edge};--now:${t.now}">
+        <div class="layer" style="background:${t.locked}"></div>
+        <div class="layer" style="background-image:${tile(t.lockedPat)};background-size:40px auto;opacity:${t.lockedOp}"></div>
+        <div class="layer">${blobs}</div>
+        <div class="layer"><svg viewBox="0 0 900 900" width="100%" height="100%"><path d="${NERETVA}" fill="none" stroke="${t.neretva}" stroke-width="16" stroke-linecap="round" opacity=".95"/><path d="${NERETVA}" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/></svg></div>
+      </div>
+      <div class="map" style="z-index:3">${pins}</div>
+      ${compass(t.titleInk)}
+      <div class="legend" style="background:${t.legendBg};color:${t.legendInk}">
+        ${R.map(r => `<div class="${r.open ? '' : 'lock'}"><span class="sw" style="background:${t.sw[r.id]}"></span>${r.open ? '' : '🔒 '}${r.name}</div>`).join('')}
+      </div>
+    </div>`;
+}
+}
+</script>
+</body>
+</html>
