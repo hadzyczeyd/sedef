@@ -18,7 +18,7 @@ const LEARN: Row[] = [
   ['🔊', 'New word', 'Listen to it, then tap it in each verse – there you see what it means in that verse.'],
   ['✏️', 'Practice', 'Short exercises after each word: choose the meaning, find the word in a new verse, complete the verse, find the pairs.'],
   ['🔁', 'Reviewing','Learned words come back for review – first more often, then less and less. On the start page: “Review words”.'],
-  ['🎧', 'My words', 'Listen to all your words one after another – also without practising (Profile → My words).'],
+  ['📖', 'My words', 'All your learned words with their meaning in one list (Profile → My words).'],
   ['📌', 'Learn by heart', 'Save verse parts with 📌 and learn them by heart at the rest stops.'],
 ];
 const REWARDS: Row[] = [

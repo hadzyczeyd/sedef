@@ -11,12 +11,11 @@ export const BS: Record<string, string> = {
   'Listen to the word': 'Poslušaj riječ', 'Listen to {w}': 'Poslušaj {w}',
   // slabe riječi (Anki)
   'Practise weak words ({n})': 'Vježbaj teže riječi ({n})', 'Weak words': 'Teže riječi',
-  'These words were often wrong. Listen to them – then practise them.': 'Ove riječi su često bile pogrešne. Poslušaj ih – pa ih vježbaj.',
+  'These words were often wrong. Look at them – then practise them.': 'Ove riječi su često bile pogrešne. Pogledaj ih – pa ih vježbaj.',
   'No weak words right now. Well done!': 'Trenutno nema težih riječi. Bravo!',
   'List': 'Lista',
   'Tap the word in each verse': 'Dodirni riječ u svakom ajetu', 'Here: “{g}”': 'Ovdje: „{g}“',
   'part of the verse': 'dio ajeta', 'Listen word by word': 'Slušaj riječ po riječ', 'Stop': 'Stop',
-  'Listen to all words ({n})': 'Poslušaj sve riječi ({n})', 'listen': 'poslušaj',
   'Close lesson': 'Zatvori lekciju', 'Close': 'Zatvori', 'Lesson not found.': 'Lekcija nije pronađena.',
   'Bravo! Words learned so far: {w} of {t}.': 'Bravo! Dosad naučene riječi: {w} od {t}.',
   'Bravo! You now know all {n} words in this app.': 'Bravo! Sada znaš svih {n} riječi iz ove aplikacije.',
@@ -127,8 +126,8 @@ export const BS: Record<string, string> = {
   'Share the link to QuranALP with family and friends.': 'Podijeli link aplikacije „Riječ po riječ kroz Kuran“ s porodicom i prijateljima.',
   'I am learning the most frequent words of the Qur’an with QuranALP – free and without ads:': 'Učim najčešće riječi Kurana uz aplikaciju „Riječ po riječ kroz Kuran“ – besplatno i bez reklama:',
   'Learn {n} of the most frequent words of the Qur’an in their context.': 'Nauči {n} najčešćih riječi Kurana u njihovom kontekstu.',
-  'Put the ayah you want to learn by heart on your PDF list. You find the vocabulary list to listen to in “My words”.':
-    'Stavi ajet koji želiš naučiti napamet na svoju PDF listu. Listu riječi za slušanje naći ćeš u „Moje riječi“.',
+  'Put the ayah you want to learn by heart on your PDF list. You find the list of your learned words in “My words”.':
+    'Stavi ajet koji želiš naučiti napamet na svoju PDF listu. Listu naučenih riječi naći ćeš u „Moje riječi“.',
   // podnaslov aplikacije, kao na splash slici
   'Discover the most frequent words of the Qur’an in the context of the verses': 'Korak po korak kroz Bosnu',
   // doslovni izvod iz Rowwada (bs) za 58:11 (ne prepričavati)
@@ -143,7 +142,7 @@ export const BS: Record<string, string> = {
   'Sources': 'Izvori', 'Privacy': 'Politika privatnosti',
   'This app does not offer interpretation (tafsir). It shows the original text, a published translation and the meaning of each word in its verse.': 'Ova aplikacija ne nudi tumačenje (tefsir). Prikazuje originalni tekst, objavljeni prijevod značenja i značenje naučene riječi u njenom ajetu.',
   // „Moje riječi“
-  'recognized in a new verse': 'prepoznato u novom ajetu', 'words': 'riječi', 'Levels': 'Etape',
+  'recognized in a new verse': 'prepoznato u novom ajetu', 'words': 'riječi',
   'Finish your first lesson and your words will appear here.': 'Nakon prve lekcije ovdje će biti tvoje riječi.',
   'Needs review': 'Ponoviti', 'Still learning': 'Još se uči', 'Know well': 'Dobro poznato',
   // sistem nagrada: biseri → Halal kiosk; planinarska obuća kao nagrada etapa
@@ -183,7 +182,7 @@ export const BS: Record<string, string> = {
   'Listen to it, then tap it in each verse – there you see what it means in that verse.': 'Poslušaj je, pa je dodirni u svakom ajetu – tako vidiš šta tamo znači.',
   'Short exercises after each word: choose the meaning, find the word in a new verse, complete the verse, find the pairs.': 'Kratke vježbe: izaberi značenje, pronađi riječ u novom ajetu, dopuni ajet, pronađi parove.',
   'Reviewing': 'Ponavljanje', 'Learned words come back for review – first more often, then less and less. On the start page: “Review words”.': 'Naučene riječi se vraćaju – prvo češće, zatim rjeđe. Na početnoj: „Ponovi riječi“.',
-  'Listen to all your words one after another – also without practising (Profile → My words).': 'Poslušaj sve riječi jednu za drugom – na arapskom i s bosanskim značenjem, i bez vježbanja (Profil → Moje riječi).',
+  'All your learned words with their meaning in one list (Profile → My words).': 'Sve naučene riječi sa značenjem na jednoj listi (Profil → Moje riječi).',
   'Learn by heart': 'Nauči napamet', 'Save verse parts with 📌 and learn them by heart at the rest stops.': 'Spremi dijelove ajeta sa 📌 i nauči ih napamet na odmorištu (+1 biser).',
   'Learn words': 'Uči riječi', 'Each word is one step on your path. The path leads through 20 stages from the valley to the summit.': 'Svaka riječ = jedan korak. 21 etapa, korak po korak kroz Bosnu.',
   'Flags': 'Biseri za lekciju', 'After each lesson you get 1–3 flags: 3 = no mistakes. You can repeat a lesson to get all 3.': '1–3 za svaku lekciju – 3 = (skoro) bez greške. Ponovljena lekcija donosi više.',

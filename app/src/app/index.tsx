@@ -126,7 +126,7 @@ export default function Home() {
               <Btn kind="secondary" icon="refresh" title={tr('Review words ({n})', { n: p.dueLemmas.length })} onPress={() => go('/ponavljanje')} />
             ) : p.weakLemmas.length > 0 ? (
               // Anki: nema ničeg na redu, ali ima riječi koje su često pogrešne
-              // pored: lista slabih riječi za slušanje (kao „Meine Wörter“)
+              // pored: lista težih riječi (kao „Moje riječi“)
               <View style={s.weakRow}>
                 <Btn kind="secondary" icon="barbell" style={{ flex: 1 }} title={tr('Practise weak words ({n})', { n: p.weakLemmas.length })} onPress={() => go('/ponavljanje')} />
                 <Btn kind="secondary" small icon="list" title={tr('List')} onPress={() => go({ pathname: '/napredak', params: { weak: '1' } })} />
