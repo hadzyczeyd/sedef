@@ -13,7 +13,7 @@ SEDEF – riječi Kurana
 Razumij ono što učiš. Uz SEDEF učiš 1.050 najčešćih riječi Kurana na bosanskom jeziku – svaku u pravim ajetima. Zajedno čine skoro dvije trećine cijelog teksta Kurana.
 
 🗺️ PUT KROZ BOSNU I HERCEGOVINU
-Put ima 21 etapu i 6 regija: od Gradačca, preko Krajine, Travnika, Mostara i Višegrada, sve do Baščaršije. Svaka naučena riječ je jedan korak, a na mapi putovanja vidiš dokle je put stigao. Nakon svakih 10 riječi čeka odmorište s pravim imenom: počasti se u Halal kiosku pa ponovi riječi. Na kraju svake etape ponavljaš riječi cijele etape.
+Put ima 21 etapu i 6 regija: od Gradačca, preko Krajine, Travnika, Mostara i Višegrada, sve do Baščaršije. Svaka naučena riječ je jedan korak, a na mapi putovanja vidiš dokle je put stigao. Nakon svakih 10 riječi čeka predah na stvarnom mjestu: počasti se u Halal kiosku pa ponovi riječi. Na kraju svake etape ponavljaš riječi cijele etape.
 
 📖 SVAKA RIJEČ U AJETU
 • Nova riječ: arapski oblik, izgovor i koliko puta se pojavljuje u Kuranu
@@ -27,7 +27,7 @@ Svaku riječ i svaki dio ajeta možeš poslušati – riječ po riječ, jasnim i
 Riječi se vraćaju u pravo vrijeme – prvo češće, zatim sve rjeđe. Teže riječi možeš vježbati posebno. Poslije duže pauze uvijek možeš krenuti ispočetka: biseri, bisage, obuća i spremljeni ajeti ostaju.
 
 📌 UČENJE NAPAMET
-Spremi dijelove ajeta i uči ih napamet na odmorištima: prvo slušaj i čitaj, zatim se sakriva sve više riječi. Spremljene ajete možeš podijeliti i kao PDF.
+Spremi dijelove ajeta i uči ih napamet na predahu: prvo slušaj i čitaj, zatim se sakriva sve više riječi. Spremljene ajete možeš podijeliti i kao PDF.
 
 🦪 BISERI, SEHARA I OBUĆA
 Svaka lekcija donosi 1–3 bisera. U „Mojoj sehari“ se skupljaju darovi s cilja svake etape i trofeji regija: mestve, nanule, kundure, opanci i jemenije. Bez kazni i bez pritiska.
