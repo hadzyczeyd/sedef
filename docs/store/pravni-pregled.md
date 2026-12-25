@@ -12,6 +12,7 @@
 | Quranic Arabic Corpus (GPL) | izvor i napomena su u aplikaciji | GPL traži da izvedeni podaci budu dostupni; najsigurnije je pitati corpus.quran.com |
 | Rowwad / QuranEnc | navedeni izvor i verzija; uklonjene samo bilješke lektora, dupli tekst i prelomi reda | javiti QuranEnc-u listu iz `docs/greske-u-prijevodu-bs.md` i pitati za dobrovoljnu podršku u aplikaciji |
 | Snimci „muallim“ (Apache 2.0) | tekst licence je u aplikaciji | provjeriti ko je učač i da li dataset smije dati ta prava |
+| Snimci riječi s Quran.com (Quran Foundation) | nisu ugrađeni; uslovi ne odobravaju ugradnju unaprijed | poslati mail za dozvolu (`mail-quran-foundation.md`), ugraditi tek uz pisani pristanak |
 | Podrška preko Google Playa | nalog i platni profil na Emiru Hadzic (Austrija) | prihod prijavljuje ona u Austriji |
 
 ## Zašto je pružateljica u Austriji
