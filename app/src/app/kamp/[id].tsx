@@ -7,7 +7,7 @@ import Animated, { ZoomIn, cancelAnimation, useAnimatedStyle, useSharedValue, wi
 import { ArabicText } from '@/components/ArabicText';
 import { PearlRain } from '@/components/PearlRain';
 import { DonateReminder } from '@/components/Donate';
-import { BootIcon, HikeBadge } from '@/components/EtappeIcon';
+import { BootIcon, HikeBadge } from '@/components/EtapaIcon';
 import { Kiosk } from '@/components/Kiosk';
 import { StationArt } from '@/components/StationArt';
 import { ReviewSession } from '@/components/ReviewSession';
@@ -22,7 +22,7 @@ import { go, goBack, goReplace } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
 import { GEMS, bootName, prizeBoots, regionOf, stationOf } from '@/lib/rewards';
 import { campPairs } from '@/lib/quiz';
-import { C, F, etappeOf, levelColor, restOfCamp } from '@/theme';
+import { C, F, etapaOf, levelColor, restOfCamp } from '@/theme';
 
 /**
  * Odmorište na kraju dionice (10 riječi): odmori se, pa ponovi.
@@ -54,7 +54,7 @@ function CampScreen({ id }: { id: string }) {
   const next = PATH[PATH.indexOf(camp.id) + 1];
   const nextLesson = next && !isCamp(next) ? lessonById(next) : undefined;
   const rest = restOfCamp(camp);
-  // 📌 po izboru: pinovani dijelovi ajeta ove dionice (+ ranije „Noch üben“) za učenje napamet
+  // 📌 po izboru: pinovani dijelovi ajeta ove dionice (+ ranije „Vježbaj dalje“) za učenje napamet
   const memoCount = memoItems(camp.id, p.saved, p.memo).length;
   const learned = p.completed.filter((x) => !isCamp(x)).length;
   const summit = stageEnd && camp.level === LEVELS.length;
@@ -110,11 +110,11 @@ function CampScreen({ id }: { id: string }) {
     );
   }
   return (
-    <ReviewSession items={items} label={`${tr(rest.label)} · ${camp.level}.${camp.k}`} color={color.main} tint={color.soft} etappe={camp.level}
-      // redoslijed: ponavljanje → na kraju pohvala i šta je postignuto (riječi, % Qur'ana, kristali, nagrade)
+    <ReviewSession items={items} label={`${tr(rest.label)} · ${camp.level}.${camp.k}`} color={color.main} tint={color.soft} etapa={camp.level}
+      // redoslijed: ponavljanje → na kraju pohvala i šta je postignuto (riječi, % Qur'ana, biseri, nagrade)
       doneTitle={stageEnd && level ? `${level.done || tr('Stage {n} done!', { n: level.n })} – ${tr('{g} pearls won', { g: stageGems })}` : tr('Words reviewed!')}
       doneSymbol={rest.symbol} reviewHint={stageEnd}
-      doneHero={summit ? <SummitHero /> : stageEnd && level ? <Animated.View entering={ZoomIn.springify().damping(9)}><HikeBadge symbol={etappeOf(level.n).symbol} size={100} /></Animated.View> : undefined}
+      doneHero={summit ? <SummitHero /> : stageEnd && level ? <Animated.View entering={ZoomIn.springify().damping(9)}><HikeBadge symbol={etapaOf(level.n).symbol} size={100} /></Animated.View> : undefined}
       doneText={stageEnd && level?.cheer ? level.cheer : undefined}
       doneNote={stageEnd
         ? `${words >= LESSONS.length ? tr('Bravo! You now know all {n} words in this app.', { n: LESSONS.length }) : tr('Bravo! Words learned so far: {w} of {t}.', { w: words, t: LESSONS.length })} ${coverage}`
@@ -152,7 +152,7 @@ function CampScreen({ id }: { id: string }) {
               <Ionicons name="share-social" size={26} color={C.pri} />
               <View style={{ flex: 1 }}>
                 <Text style={s.tipTitle} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Recommend the app')}</Text>
-                <Text style={s.optional} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Share the link to QuranALP with family and friends.')}</Text>
+                <Text style={s.optional} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Share the link to MERDŽAN with family and friends.')}</Text>
               </View>
               <Ionicons name="chevron-forward" size={20} color={C.inkSoft} />
             </Pressable>
@@ -160,7 +160,7 @@ function CampScreen({ id }: { id: string }) {
           {/* etape 3, 7, 14, 21: podsjetnik na donaciju */}
           {REMINDER_STAGES.has(camp.level) ? <DonateReminder /> : null}
           {/* prelaz u novu etapu: savjet za 📌 spremljene versteile kao PDF */}
-          <Pressable onPress={() => go('/gespeichert')} accessibilityRole="button" style={({ pressed }) => [s.tip, pressed && { opacity: 0.8 }]}>
+          <Pressable onPress={() => go('/spremljeno')} accessibilityRole="button" style={({ pressed }) => [s.tip, pressed && { opacity: 0.8 }]}>
             <Text style={{ fontSize: 26 }}>📌</Text>
             <View style={{ flex: 1 }}>
               <Text style={s.tipTitle} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Tip: your saved verses as a PDF')}</Text>
@@ -177,7 +177,7 @@ function CampScreen({ id }: { id: string }) {
         <>
           {memoCount > 0 ? (
             <Btn kind="secondary" title={`📌 ${tr('Memorise verses')} (${memoCount})`}
-              onPress={() => go({ pathname: '/auswendig', params: { camp: camp.id } })} />
+              onPress={() => go({ pathname: '/napamet', params: { camp: camp.id } })} />
           ) : null}
           {nextLesson ? (
             <Btn title={stageEnd ? tr('To the next stage') : tr(rest.next)} icon="arrow-forward" color={levelColor(nextLesson.level)}
@@ -219,7 +219,7 @@ function SummitHero() {
         <ArabicText size={52} tight>ٱلْحَمْدُ لِلَّهِ</ArabicText>
       </Animated.View>
       <Text style={s.hamd}>Elhamdulillah</Text>
-      <Animated.View entering={ZoomIn.springify().damping(9)}><HikeBadge symbol={etappeOf(LEVELS.length).symbol} size={84} /></Animated.View>
+      <Animated.View entering={ZoomIn.springify().damping(9)}><HikeBadge symbol={etapaOf(LEVELS.length).symbol} size={84} /></Animated.View>
     </View>
   );
 }
@@ -227,7 +227,7 @@ function SummitHero() {
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.kuranrijecporijec.ba'; // = android.package u app.json (potvrđeno 2026-12-08)
 const shareApp = () => {
   // Share otvara izbornik telefona (WhatsApp, SMS …); aplikacija sama ništa ne šalje
-  void Share.share({ message: `${tr('I am learning the most frequent words of the Qur’an with QuranALP – free and without ads:')} ${PLAY_URL}` }).catch(() => {});
+  void Share.share({ message: `${tr('I am learning the most frequent words of the Qur’an with MERDŽAN – free and without ads:')} ${PLAY_URL}` }).catch(() => {});
 };
 
 const s = StyleSheet.create({

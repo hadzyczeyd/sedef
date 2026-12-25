@@ -1,12 +1,12 @@
-// docs/store/datenschutz.md → docs/store/datenschutz.html (samostalna stranica za objavu, npr. GitHub Pages / Google Sites).
+// docs/store/politika-privatnosti.md → docs/store/politika-privatnosti.html (samostalna stranica za objavu, npr. GitHub Pages / Google Sites).
 // Jednostavan pretvarač za ono što ta datoteka koristi: naslovi, odlomci, liste, tabele, **podebljano**, _kurziv_, `kod`, linkovi.
-// Pokretanje (iz korijena projekta):  node content/datenschutz-html.mjs
+// Pokretanje (iz korijena projekta):  node content/privatnost-html.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const md = fs.readFileSync(path.join(ROOT, 'docs', 'store', 'datenschutz.md'), 'utf8').replace(/\r/g, '');
+const md = fs.readFileSync(path.join(ROOT, 'docs', 'store', 'politika-privatnosti.md'), 'utf8').replace(/\r/g, '');
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const inline = (s) => esc(s)
   .replace(/`([^`]+)`/g, '<code>$1</code>')
@@ -36,8 +36,8 @@ for (let i = 0; i < lines.length; i++) {
 }
 
 const html = `<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datenschutzerklärung – QuranALP</title>
+<html lang="bs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politika privatnosti – MERDŽAN</title>
 <style>
 :root{--ink:#14281d;--soft:#4b5d52;--line:#d8e3dc;--pri:#14502E;--bg:#f6f9f7}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -50,5 +50,5 @@ a{color:var(--pri)}
 ${out.join('\n')}
 </main></body></html>
 `;
-fs.writeFileSync(path.join(ROOT, 'docs', 'store', 'datenschutz.html'), html);
-console.log('docs/store/datenschutz.html', Math.round(html.length / 1024), 'KB');
+fs.writeFileSync(path.join(ROOT, 'docs', 'store', 'politika-privatnosti.html'), html);
+console.log('docs/store/politika-privatnosti.html', Math.round(html.length / 1024), 'KB');

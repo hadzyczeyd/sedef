@@ -13,8 +13,8 @@ import { C, F } from '@/theme';
 
 /**
  * „Pokaži zahvalnost“: dobrovoljna podrška projektu preko Google Playa, svaki iznos s kratkom, veselom rečenicom
- * (1, 10, 25 € · „Anderer Betrag“: 50, 100 €). Schaltet nichts frei, keine Zakat/Sadaqa.
- * Google Play erlaubt keinen frei eingegebenen Betrag.
+ * (1, 10, 25 € · „Drugi iznos“: 50, 100 €). Ništa ne otključava; nije zekat ni sadaka.
+ * Google Play ne dozvoljava slobodan unos iznosa.
  */
 export default function Donate() {
   const { state, prices, canGive, give } = useDonate(ALL_DONATION_SKUS);
@@ -36,9 +36,9 @@ export default function Donate() {
     <Screen footer={<Btn kind="secondary" title={tr('Back')} icon="arrow-back" onPress={goBack} />}>
       <View style={s.head}>
         <Ionicons name="heart" size={40} color={C.pri} />
-        <Text style={s.h1}>{tr('Support QuranALP')}</Text>
+        <Text style={s.h1}>{tr('Support MERDŽAN')}</Text>
       </View>
-      <Body>{tr('QuranALP is free and works completely offline – without ads and without a subscription. If you would like to support the project, you can donate any amount you choose.')}</Body>
+      <Body>{tr('MERDŽAN is free and works completely offline – without ads and without a subscription. If you would like to support the project, you can donate any amount you choose.')}</Body>
 
       <View style={{ gap: 10 }}>{DONATION_SKUS.map(row)}</View>
       {more ? <View style={{ gap: 10 }}>{DONATION_MORE_SKUS.map(row)}</View> : (

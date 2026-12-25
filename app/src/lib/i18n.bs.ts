@@ -1,8 +1,6 @@
 /**
  * Bosanski tekst sučelja. Ključ = engleski tekst iz koda (tr('…')), vrijednost = bosanski prijevod.
  * `{n}`, `{name}` … se popunjavaju u tr(). Provjera da nijedan ključ ne nedostaje: `node scripts/check-i18n.mjs`.
- * (29.11.2026: nekorišteni tekstovi starih funkcija — Höhenmeter, Regenjacken, Rückenwind, Wandernadeln, Ränge,
- * Tagesziel, Wandertage — uklonjeni.)
  */
 export const BS: Record<string, string> = {
   // lekcija
@@ -31,18 +29,18 @@ export const BS: Record<string, string> = {
   'Dark green background with light letters – easier on the eyes in the evening.': 'Tamnozelena pozadina i svijetla slova – ugodnije za oči uvečer.',
   'Close the app and open it again – then the change applies.': 'Zatvori aplikaciju i ponovo je otvori – tada promjena vrijedi.',
   'Idea, content and development: {name}': 'Ideja, sadržaj i razvoj: {name}', 'Open-source licences': 'Open-source licence',
-  'QuranALP uses the following content and open-source software. Tap an entry to see its licence text.': 'Sadržaj i open-source softver u aplikaciji „MERDŽAN“. Dodirni stavku za tekst licence.',
+  'MERDŽAN uses the following content and open-source software. Tap an entry to see its licence text.': 'Sadržaj i open-source softver u aplikaciji „MERDŽAN“. Dodirni stavku za tekst licence.',
   // podrška projektu (dobrovoljno, preko Google Playa)
   'Donate': 'Pokaži zahvalnost',
-  'QuranALP is free. You can support the project voluntarily via Google Play (3, 5, 10 or 20 €). A donation unlocks nothing.': 'Sviđa ti se aplikacija? Podrži projekat dobrovoljno preko Google Playa – ništa se time ne otključava.',
-  'Support QuranALP': 'Pokaži zahvalnost', 'Other amount': 'Drugi iznos',
+  'MERDŽAN is free. You can support the project voluntarily via Google Play (3, 5, 10 or 20 €). A donation unlocks nothing.': 'Sviđa ti se aplikacija? Podrži projekat dobrovoljno preko Google Playa – ništa se time ne otključava.',
+  'Support MERDŽAN': 'Pokaži zahvalnost', 'Other amount': 'Drugi iznos',
   // šaljive rečenice uz iznose (tekstovi autorice, 30.11.2026)
   'tip_1': 'Simbolični palac gore',
   'tip_10': 'Kafa za duge noći programiranja',
   'tip_25': 'Da aplikacija ostane u Storeu',
   'tip_50': 'Veliki digitalni high-five',
   'tip_100': 'Službeni VIP sponzor',
-  'QuranALP is free and works completely offline – without ads and without a subscription. If you would like to support the project, you can donate any amount you choose.':
+  'MERDŽAN is free and works completely offline – without ads and without a subscription. If you would like to support the project, you can donate any amount you choose.':
     'Sviđa ti se aplikacija? „MERDŽAN“ je besplatna, radi bez interneta i bez reklama. Podrži projekat dobrovoljnom napojnicom.',
   'Thank you for your support! May Allah reward you with good.': 'Hvala ti na podršci! Neka te Allah nagradi dobrom.',
   'Connecting to Google Play …': 'Povezivanje s Google Playom …',
@@ -81,7 +79,7 @@ export const BS: Record<string, string> = {
   // početna
   'Open profile': 'Otvori profil', '{n} gems, open shop': 'Biseri: {n}, otvori „Kako ovo radi“',
   'Review words ({n})': 'Ponovi riječi ({n})',
-'{a} of {b} words in this level': '{a} od {b} riječi u ovoj etapi',
+  '{a} of {b} words in this level': '{a} od {b} riječi u ovoj etapi',
   'Continue learning': 'Nastavi učiti', 'Start learning': 'Kreni na put', 'START': 'START',
   'GOAL': 'CILJ', 'GOAL REACHED': 'CILJ DOSTIGNUT',
   'The {n} most frequent words of the Qur’an': '{n} najčešćih riječi Kurana', 'Level {n}': 'Etapa {n}',
@@ -123,12 +121,11 @@ export const BS: Record<string, string> = {
   'Avatar {n}': 'Avatar {n}', 'Colour {n}': 'Boja {n}',
   'Type a name to continue.': 'Upiši ime da nastaviš.',
   'Recommend the app': 'Preporuči aplikaciju',
-  'Share the link to QuranALP with family and friends.': 'Podijeli link aplikacije „MERDŽAN“ s porodicom i prijateljima.',
-  'I am learning the most frequent words of the Qur’an with QuranALP – free and without ads:': 'Učim najčešće riječi Kurana uz aplikaciju „MERDŽAN“ – besplatno i bez reklama:',
+  'Share the link to MERDŽAN with family and friends.': 'Podijeli link aplikacije „MERDŽAN“ s porodicom i prijateljima.',
+  'I am learning the most frequent words of the Qur’an with MERDŽAN – free and without ads:': 'Učim najčešće riječi Kurana uz aplikaciju „MERDŽAN“ – besplatno i bez reklama:',
   'Learn {n} of the most frequent words of the Qur’an in their context.': 'Nauči {n} najčešćih riječi Kurana u njihovom kontekstu.',
   'Put the ayah you want to learn by heart on your PDF list. You find the list of your learned words in “My words”.':
     'Stavi ajet koji želiš naučiti napamet na svoju PDF listu. Listu naučenih riječi naći ćeš u „Moje riječi“.',
-  // podnaslov aplikacije, kao na splash slici
   // doslovni izvod iz Rowwada (bs) za 58:11 (ne prepričavati)
   '“Allah will raise those who have believed among you and those who were given knowledge, by degrees.” (58:11)':
     '„Allah će na visoke stepene uzdignuti one među vama koji vjeruju i kojima je dato znanje.“ (58:11)',

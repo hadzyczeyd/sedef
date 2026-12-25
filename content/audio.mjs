@@ -15,10 +15,10 @@
 // 2. dekodiraj u PCM 16 kHz mono (keš: content/cache/pcm)
 // 3. spoji riječi svakog dijela ajeta i kodiraj u .webm (Opus)
 //
-// Ulaz:  app/src/content/lessons.json (pravi ga build.mjs)
+// Ulaz:  app/src/content/lessons.json (isti oblici i primjeri u svim etapama)
 // Izlaz: app/assets/audio/v/<hash>.webm  +  app/src/content/wordAudio.ts
 //
-// Njemačka verzija koristi iste primjere kao engleska, pa su fajlovi kopirani iz "C:\arabic app" (ne treba ih praviti ponovo).
+// Snimci su gotovi i u gitu; ponovo se prave samo ako se promijene primjeri.
 // Pokretanje (iz korijena projekta):  node content/audio.mjs
 
 import { execFile, spawn } from 'node:child_process';

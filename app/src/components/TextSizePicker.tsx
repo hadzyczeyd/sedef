@@ -6,7 +6,7 @@ import { tr } from '@/lib/i18n';
 import { useProgress } from '@/lib/progress';
 import { C, F, FONT_SCALES } from '@/theme';
 
-/** Izbor veličine teksta (Profil iznad „Meine Wörter“ i Einstellungen) — odmah vidljivo za one kojima treba veći font. */
+/** Izbor veličine teksta (Profil iznad „Moje riječi“ i Postavke) — odmah vidljivo za one kojima treba veći font. */
 export function TextSizePicker({ compact }: { compact?: boolean }) {
   const p = useProgress();
   return (

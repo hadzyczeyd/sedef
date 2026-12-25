@@ -46,7 +46,7 @@ function draw(files, n, k, { text = false, bg, pearl = false } = {}) {
 try {
   draw(['logo-lockup.png'], 900, 1, { text: true });
   draw(['splash-icon.png'], 1024, 0.9, { text: true });
-  draw(['logo-app.png', 'icon.png'], 1024, 0.9, { bg: '#FFFFFF' });
+  draw(['logo-app.png'], 1024, 0.9, { bg: '#FFFFFF' });
   draw(['android-icon-foreground.png'], 512, 0.62);
   draw(['pearl.png'], 160, 1, { pearl: true });
 } finally { try { rmSync(tmp, { recursive: true, force: true }); } catch { /* Edge još drži folder */ } }

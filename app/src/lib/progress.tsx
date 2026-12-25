@@ -29,11 +29,11 @@ interface Saved {
   /** verzija redoslijeda lekcija; kad se promijeni, napredak se prevodi preko lema */
   contentVersion?: number;
   gems: number;
-  /** 📌 gespeicherte Versteile (ID-jevi primjera), najnoviji prvi — za učenje napamet i PDF */
+  /** 📌 spremljeni dijelovi ajeta (ID-jevi primjera), najnoviji prvi — za učenje napamet i PDF */
   saved: string[];
-  /** učenje napamet (odmorište): 'ok' = „Kann ich“, 'again' = „Noch üben“ (ID primjera) */
+  /** učenje napamet (odmorište): 'ok' = „Znam“, 'again' = „Vježbaj dalje“ (ID primjera) */
   memo: Record<string, 'ok' | 'again'>;
-  /** okrijepa na odmorištu: šta je učenik uzeo (id „riječ-mjesto“ -> broj) — „Moj ruksak“ */
+  /** okrijepa na odmorištu: šta je učenik uzeo (id „riječ-mjesto“ -> broj) — „Moje bisage“ */
   rucksack: Record<string, number>;
   /** obuća na stazi i osvojena obuća (jednostavna + trofeji regija, vidi BOOTS) */
   boots: string;
@@ -47,7 +47,7 @@ interface Saved {
 }
 export interface Profile { id: string; name: string; avatar: string; color: string; createdAt: string }
 
-// 4 = 975 OBLIKA riječi (QAC Forms/Formen), 20 nivoa s kampovima; lekcije po lemama (verzija 3) se ne mogu prevesti
+// 4 = 975 OBLIKA riječi (QAC Forms), 20 nivoa s kampovima; lekcije po lemama (verzija 3) se ne mogu prevesti
 const CONTENT_VERSION = 4;
 const OLD_KEY = 'razumij-kuran/progress';
 const PROFILES_KEY = 'hd/profiles';
@@ -76,7 +76,7 @@ interface Ctx extends Saved {
   /** kraj lekcije: rezultat 1–3 = isto toliko bisera */
   finishLesson: (id: string, lemmaKey: string, r: { stars: number }, answers: Answer[]) => Reward;
   finishReview: (answers: Answer[]) => Reward;
-  /** kamp (odmorište) na kraju dionice: kratko igranje s njenim riječima; kristali se troše u kiosku */
+  /** kamp (odmorište) na kraju dionice: kratko igranje s njenim riječima; biseri se troše u kiosku */
   finishCamp: (id: string, answers: Answer[]) => Reward;
   /** Halal kiosk: zamijeni bisere za hranu/piće (false = nema dovoljno) */
   buyKiosk: (items: KioskItem[]) => boolean;
@@ -89,7 +89,7 @@ interface Ctx extends Saved {
   toggleSaved: (exampleId: string) => void;
   /** je li ovaj dio ajeta već spremljen (i pod drugim primjerom s istim riječima) */
   isSaved: (exampleId: string) => boolean;
-  /** kraj učenja napamet: ocjene po dijelu ajeta (true = „Kann ich“); +1 💎 za svaki novi „Kann ich“ */
+  /** kraj učenja napamet: ocjene po dijelu ajeta (true = „Znam“); +1 biser za svaki novi „Znam“ */
   finishMemo: (ratings: Record<string, boolean>) => Reward;
   createProfile: (p: Omit<Profile, 'id' | 'createdAt'>) => Promise<void>;
   updateProfile: (p: Partial<Omit<Profile, 'id' | 'createdAt'>>) => void;
@@ -116,7 +116,7 @@ function parse(raw: string | null): Saved {
     const fs = saved.settings?.fontScale;
     saved.settings = { fontScale: fs === 'm' || fs === 'l' || fs === 'xl' ? fs : 'm' };
     if (saved.contentVersion !== CONTENT_VERSION) {
-      // Sadržaj je prešao s lema na oblike riječi: put kreće ispočetka, a kristali ostaju.
+      // Sadržaj je prešao s lema na oblike riječi: put kreće ispočetka, a biseri ostaju.
       saved.completed = [];
       saved.lemmas = {};
       saved.stars = {};

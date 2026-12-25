@@ -7,7 +7,7 @@ import { tr } from '@/lib/i18n';
 import { goBack, goReplace } from '@/lib/nav';
 import { useProgress, type Answer, type Reward } from '@/lib/progress';
 import type { ReviewItem } from '@/lib/quiz';
-import { C, F, scaleOf, type EtappeSymbol } from '@/theme';
+import { C, F, scaleOf, type EtapaSymbol } from '@/theme';
 
 import { Burst, ExerciseView } from './Exercises';
 import { Screen } from './Screen';
@@ -17,7 +17,7 @@ import { Body, Btn, Label, ProgressBar } from './ui';
  * Zajednički tok za ponavljanje i kamp (međukorak): niz vježbi, odgovori se upisuju jednom na kraju,
  * pa ekran s nagradom. `onFinish` upiše napredak i vrati nagradu.
  */
-export function ReviewSession({ items, label, color, tint, etappe, onFinish, doneTitle, doneText, doneNote, doneExtra, doneIcon = 'ribbon', doneSymbol, empty, extraFooter, doneOverlay, doneHero, reviewHint }: {
+export function ReviewSession({ items, label, color, tint, etapa, onFinish, doneTitle, doneText, doneNote, doneExtra, doneIcon = 'ribbon', doneSymbol, empty, extraFooter, doneOverlay, doneHero, reviewHint }: {
   /** kratka rečenica za motivaciju ispod naslova (odmorište) */
   doneText?: string;
   /** dodatni red ispod nje (odmorište: udio riječi Kur'ana) */
@@ -26,14 +26,14 @@ export function ReviewSession({ items, label, color, tint, etappe, onFinish, don
   doneExtra?: ReactNode;
   items: ReviewItem[]; label: string; color: string; tint: string;
   /** etapa čiji se pejzaž blijedo vidi u pozadini */
-  etappe?: number;
-  onFinish: (answers: Answer[]) => Reward; doneTitle: string; doneIcon?: 'ribbon' | 'trophy'; doneSymbol?: EtappeSymbol;
+  etapa?: number;
+  onFinish: (answers: Answer[]) => Reward; doneTitle: string; doneIcon?: 'ribbon' | 'trophy'; doneSymbol?: EtapaSymbol;
   empty?: ReactNode; extraFooter?: ReactNode;
   /** preko cijelog završnog ekrana, ne prima dodire (finale: kiša bisera) */
   doneOverlay?: ReactNode;
   /** umjesto znaka odmorišta na završnom ekranu (kraj etape: značka etape) */
   doneHero?: ReactNode;
-  /** umjesto „Richtig: x von y · +n“ samo napomena o ponavljanju (kraj etape) */
+  /** umjesto „Tačno: x od y · +n“ samo napomena o ponavljanju (kraj etape) */
   reviewHint?: boolean;
 }) {
   const p = useProgress();
@@ -62,7 +62,7 @@ export function ReviewSession({ items, label, color, tint, etappe, onFinish, don
   if (items.length === 0 || i >= items.length) {
     return (
       <>
-      <Screen header={header} tint={tint} etappe={etappe} footer={<>{extraFooter}<Btn kind={extraFooter ? 'secondary' : 'primary'} title={tr('Back to the path')} icon="map" onPress={() => goReplace('/')} /></>}>
+      <Screen header={header} tint={tint} etapa={etapa} footer={<>{extraFooter}<Btn kind={extraFooter ? 'secondary' : 'primary'} title={tr('Back to the path')} icon="map" onPress={() => goReplace('/')} /></>}>
         <View style={{ height: 4 }} />
         {items.length > 0 ? doneHero ? <View style={{ alignSelf: 'center' }}>{doneHero}</View> : <Burst icon={doneIcon} symbol={doneSymbol} color={color} size={88} /> : empty}
         <Text style={[s.h1, { color, textAlign: 'center' }]}>{items.length ? doneTitle : tr('All caught up')}</Text>

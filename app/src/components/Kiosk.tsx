@@ -12,7 +12,7 @@ import { Pearl } from './Pearl';
 
 /**
  * Okrijepa na odmorištu: tri ponude TE stanice (slano, piće, slatko — doslovno iz ruta.csv).
- * Svaka se uzima posebno za bisere; uzeto ide u „Moj ruksak“. Samo za zabavu — ništa se ne otključava.
+ * Svaka se uzima posebno za bisere; uzeto ide u „Moje bisage“. Samo za zabavu — ništa se ne otključava.
  */
 export function Kiosk({ camp }: { camp: string }) {
   const p = useProgress();

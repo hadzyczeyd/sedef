@@ -1,6 +1,6 @@
 /**
  * Puteljak na početnom ekranu: traka pijeska kroz krugove riječi, preko nje tačkice — pređeni dio u boji etape.
- * (Alpski pejzaž iz njemačke verzije uklonjen 8.12.2026.; ćilim-mustra je u krugovima riječi, vidi KilimDisc.)
+ * (Ćilim-mustra je u krugovima riječi, vidi KilimDisc.)
  */
 import { StyleSheet } from 'react-native';
 import Svg, { Path } from 'react-native-svg';

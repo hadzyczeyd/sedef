@@ -11,8 +11,8 @@ import Svg, { Path } from 'react-native-svg';
 
 import { ArabicText } from '@/components/ArabicText';
 import { Avatar } from '@/components/Avatar';
-import { BootIcon, EtappeIcon, SymbolIcon } from '@/components/EtappeIcon';
-import { EtappeMiniSign, EtappeSign, SIGN_H } from '@/components/EtappeSign';
+import { BootIcon, EtapaIcon, SymbolIcon } from '@/components/EtapaIcon';
+import { EtapaMiniSign, EtapaSign, SIGN_H } from '@/components/EtapaSign';
 import { BrandName } from '@/components/Logo';
 import { MAP_REGIONS } from '@/components/BihMap';
 import { Kilim, KilimDisc } from '@/components/Kilim';
@@ -25,7 +25,7 @@ import { go } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
 import { Pearl } from '@/components/Pearl';
 import { bootName, prizeBoots, regionOf } from '@/lib/rewards';
-import { C, F, NERETVA_REGION, NIGHT, PAL, groundOf, journeyLabel, levelColor, regionIdx, restOf, restOfCamp, stageJourneyLabel, type EtappeSymbol, type LevelColor } from '@/theme';
+import { C, F, NERETVA_REGION, NIGHT, PAL, groundOf, journeyLabel, levelColor, regionIdx, restOf, restOfCamp, stageJourneyLabel, type EtapaSymbol, type LevelColor } from '@/theme';
 
 // Staza: svaki čvor ima red fiksne visine; pomak lijevo-desno daje vijugavu stazu.
 const OFFSETS = [0, 56, 88, 56, 0, -56, -88, -56];
@@ -87,8 +87,8 @@ export default function Home() {
         {/* 2. red: etapa i biseri lijevo, mapa i objašnjenje desno */}
         <View style={s.chips}>
           {/* mala tabla etape = trenutna etapa (1–21) */}
-          <EtappeMiniSign n={currentLevel.n} label={tr('Level {n}', { n: currentLevel.n })} />
-          <Pressable onPress={() => go('/regeln')} accessibilityRole="button" accessibilityLabel={tr('{n} gems, open shop', { n: p.gems })}>
+          <EtapaMiniSign n={currentLevel.n} label={tr('Level {n}', { n: currentLevel.n })} />
+          <Pressable onPress={() => go('/kako-radi')} accessibilityRole="button" accessibilityLabel={tr('{n} gems, open shop', { n: p.gems })}>
             <Chip glyph={<Pearl size={24} />} text={p.gems} color={PAL.goldBright} bg={PAL.emeraldDeep} />
           </Pressable>
           <View style={{ flex: 1 }} />
@@ -97,7 +97,7 @@ export default function Home() {
             <View style={s.helpDot}><Ionicons name="map" size={16} color="#FBF7EE" /></View>
           </Pressable>
           {/* kratko objašnjenje nagrada */}
-          <Pressable onPress={() => go('/regeln')} accessibilityRole="button" accessibilityLabel={tr('How it works')} hitSlop={6} style={[s.helpBtn, vw < 350 && s.helpBtnNarrow]}>
+          <Pressable onPress={() => go('/kako-radi')} accessibilityRole="button" accessibilityLabel={tr('How it works')} hitSlop={6} style={[s.helpBtn, vw < 350 && s.helpBtnNarrow]}>
             <View style={s.helpDot}><Text style={s.helpI} maxFontSizeMultiplier={1}>i</Text></View>
           </Pressable>
         </View>
@@ -154,7 +154,7 @@ export default function Home() {
           <LinearGradient colors={[groundOf(LEVELS.length), `${groundOf(LEVELS.length)}00`]} style={s.band} pointerEvents="none" />
           {/* tabla na kraju puta: Baščaršija */}
           <View style={s.summit}>
-            <EtappeSign n={LEVELS.length} title="Baščaršija" ribbon={p.nextLesson ? tr('GOAL') : tr('GOAL REACHED')}
+            <EtapaSign n={LEVELS.length} title="Baščaršija" ribbon={p.nextLesson ? tr('GOAL') : tr('GOAL REACHED')}
               a11y={`Baščaršija. ${tr('The {n} most frequent words of the Qur’an', { n: LESSONS.length })}`} />
           </View>
 
@@ -204,6 +204,7 @@ function CurrentLevelCard({ level }: { level: Level }) {
   const { width, fontScale } = useWindowDimensions();
   const nameW = Math.min(width, 620) - 32 - 36 - 54 - 12;
   const mult = shown(1, fontScale);
+  const kickerSize = fitLine(regionOf(level.n), Math.min(width, 620) - 32 - 36, 16 * mult, true) / mult;
   const titleSize = Math.min(...LEVELS.map((lv) => fitLine(lv.name, nameW, 26 * mult, true))) / mult;
   return (
     <View style={s.levelCard}>
@@ -217,13 +218,11 @@ function CurrentLevelCard({ level }: { level: Level }) {
       <View style={s.bismillahRow} accessible accessibilityLabel="Bismillāhi">
         <ArabicText size={26} tight style={{ color: '#FFFFFF' }}>بِسْمِ ٱللَّٰهِ</ArabicText>
       </View>
-      {/* regija i etapa („Hercegovina · Etapa 13“) */}
-      <Text style={s.levelKicker} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8} maxFontSizeMultiplier={MAX_FONT_MULT}>
-        {regionOf(level.n)} · {tr('Level {n}', { n: level.n })}
-      </Text>
+      {/* regija cijela u jednom redu; broj etape već stoji u zaglavlju */}
+      <Text style={[s.levelKicker, { fontSize: kickerSize }]} numberOfLines={1} maxFontSizeMultiplier={MAX_FONT_MULT}>{regionOf(level.n)}</Text>
       <View style={s.levelCardHead}>
-        <EtappeIcon n={level.n} size={54} ring />
-        {/* naziv etape: ista veličina u svih 20 etapa (koliko stane najduži naziv), uvijek cijela riječ u jednom redu */}
+        <EtapaIcon n={level.n} size={54} ring />
+        {/* naziv etape: ista veličina u svim etapama (koliko stane najduži naziv), uvijek cijela riječ u jednom redu */}
         <Text style={[s.levelTitle, { fontSize: titleSize, flex: 1 }]} numberOfLines={1} maxFontSizeMultiplier={MAX_FONT_MULT}>{level.name}</Text>
       </View>
       <ProgressBar value={lemmas.length ? learned / lemmas.length : 0} color={PAL.goldBright} track="rgba(255,255,255,0.22)" />
@@ -243,8 +242,8 @@ function CurrentLevelCard({ level }: { level: Level }) {
 }
 
 /**
- * Poslije etape 5/10/15/20 (nova etapa još nije počela): treptava kartica s novom obućom
- * → Ausrüstung. Nestane kad se obuku ili čim etapa počne.
+ * Poslije kraja regije (nova etapa još nije počela): treptava kartica s novom obućom
+ * → „Moja sehara“. Nestane kad se obuku ili čim etapa počne.
  */
 function BootsReminder({ level }: { level: Level }) {
   const p = useProgress();
@@ -292,7 +291,7 @@ const LevelSection = memo(function LevelSection({ level, width, completed, next,
   return (
     <View>
       <View style={{ marginTop: SIGN_GAP }}>
-        <EtappeSign n={level.n} title={`${tr('Level {n}', { n: level.n })} · ${level.name}`} subtitle={level.subtitle}
+        <EtapaSign n={level.n} title={`${tr('Level {n}', { n: level.n })} · ${level.name}`} subtitle={level.subtitle}
           alt={stageJourneyLabel(level.n)} ribbon={ribbon} locked={!unlocked}
           a11y={`${tr('Level {n}', { n: level.n })} · ${level.name}. ${level.subtitle}. ${stageJourneyLabel(level.n)}${ribbon ? `. ${ribbon}` : ''}${unlocked ? '' : `, ${tr('locked')}`}`} />
       </View>
@@ -333,9 +332,9 @@ function StartTooltip({ color, top }: { color: string; top: number }) {
   );
 }
 
-/** Čvor puta: riječ (planinarska cipela — blijeda dok nije dostignuta) ili odmorište (znak iz liste etapa, međukorak na kraju dionice). */
+/** Čvor puta: riječ (obuća — blijeda dok nije dostignuta) ili odmorište (znak iz liste etapa, međukorak na kraju dionice). */
 function PathNode({ title, a11y, restSymbol, camp, color, ground, done, current, tagLeft, startTip, boots, onPress }: {
-  title: string; a11y?: string; restSymbol?: EtappeSymbol; camp: boolean; color: LevelColor; done: boolean; current: boolean; tagLeft: boolean;
+  title: string; a11y?: string; restSymbol?: EtapaSymbol; camp: boolean; color: LevelColor; done: boolean; current: boolean; tagLeft: boolean;
   /** boje predjela regije s mape putovanja (BihMap) */
   ground: [string, string];
   /** oznaka „START“ iznad trenutnog čvora (ne na prvom čvoru — tamo je već tabla START; ni na posljednjoj stanici — tamo je cilj) */
@@ -409,7 +408,7 @@ const s = StyleSheet.create({
   cardKilim: { position: 'absolute', left: 0, right: 0, bottom: 0 },
   levelCardHead: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   levelKicker: { fontFamily: F.bold, fontSize: 16, color: 'rgba(255,255,255,0.9)' },
-  bismillahRow: { alignItems: 'center', marginTop: -6, marginBottom: -12 },
+  bismillahRow: { alignItems: 'center', marginTop: -6, marginBottom: -4 },
   levelTitle: { fontFamily: F.bold, fontSize: 26, color: '#fff', marginTop: 2 },
   levelMeta: { fontFamily: F.medium, fontSize: 14, color: 'rgba(255,255,255,0.92)' },
   altitude: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: 6, backgroundColor: 'rgba(0,0,0,0.18)', borderRadius: 14, paddingHorizontal: 10, paddingVertical: 5, maxWidth: '100%' },

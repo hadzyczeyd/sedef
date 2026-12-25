@@ -1,7 +1,7 @@
 /**
- * 📌 Gespeicherte Verse: dijelovi ajeta koje je korisnik spremio u lekciji („📌 Speichern“),
+ * 📌 Spremljeni ajeti: dijelovi ajeta koje je korisnik spremio u lekciji („📌 Spremi“),
  * za učenje napamet — arapski tekst, bosanski prijevod dijela i izvor (sura:ajet).
- * „Als PDF teilen“ napravi PDF na telefonu (bez interneta) i otvori dijeljenje,
+ * „Podijeli kao PDF“ napravi PDF na telefonu (bez interneta) i otvori dijeljenje,
  * pa ga korisnik može npr. poslati sebi na mail.
  */
 import * as Print from 'expo-print';
@@ -28,17 +28,17 @@ const arabicOf = (e: Example) => e.words.map((w) => w.ar).join(' ');
 function Sentence({ e, size }: { e: Example; size: number }) {
   const ctx = e.ctx ?? '';
   const seg = targetSegments(ctx, e.target, e.occ);
-  const st = [s.de, { fontSize: size, lineHeight: size * 1.3 }];
+  const st = [s.bs, { fontSize: size, lineHeight: size * 1.3 }];
   if (!seg) return <Text style={st}>{ctx}</Text>;
-  return <Text style={st}>{seg.map((x, i) => (x.on ? <Text key={i} style={s.deBold}>{x.t}</Text> : x.t))}</Text>;
+  return <Text style={st}>{seg.map((x, i) => (x.on ? <Text key={i} style={s.bsBold}>{x.t}</Text> : x.t))}</Text>;
 }
 
 function pdfHtml(items: Example[], title: string, source: string) {
   const rows = items.map((e) => {
     const ctx = e.ctx ?? '';
     const seg = targetSegments(ctx, e.target, e.occ);
-    const de = seg ? seg.map((x) => (x.on ? `<b>${esc(x.t)}</b>` : esc(x.t))).join('') : esc(ctx);
-    return `<div class="item"><div class="ref">${esc(refLabel(e))}</div><div class="ar" dir="rtl" lang="ar">${esc(arabicOf(e))}</div><div class="de">${de}</div></div>`;
+    const bs = seg ? seg.map((x) => (x.on ? `<b>${esc(x.t)}</b>` : esc(x.t))).join('') : esc(ctx);
+    return `<div class="item"><div class="ref">${esc(refLabel(e))}</div><div class="ar" dir="rtl" lang="ar">${esc(arabicOf(e))}</div><div class="bs">${bs}</div></div>`;
   }).join('');
   return `<!doctype html><html lang="bs"><head><meta charset="utf-8"><title>${esc(title)}</title><style>
     body { font-family: -apple-system, Roboto, 'Segoe UI', Arial, sans-serif; color: #12233A; margin: 28px; }
@@ -46,7 +46,7 @@ function pdfHtml(items: Example[], title: string, source: string) {
     .item { border: 1px solid #DCE4EC; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; page-break-inside: avoid; }
     .ref { color: #5B6B7D; font-size: 12px; font-weight: 700; }
     .ar { font-family: 'Amiri Quran', 'Amiri', 'Noto Naskh Arabic', 'Scheherazade New', 'Traditional Arabic', serif; font-size: 26px; line-height: 1.9; text-align: right; margin: 6px 0; }
-    .de { font-size: 15px; line-height: 1.35; } .de b { color: #0F4A24; } .foot { color: #8A97A6; font-size: 10px; margin-top: 18px; }
+    .bs { font-size: 15px; line-height: 1.35; } .bs b { color: #0F4A24; } .foot { color: #8A97A6; font-size: 10px; margin-top: 18px; }
   </style></head><body><h1>${esc(title)}</h1><div class="sub">${APP_NAME} · ${fmtDate(new Date())}</div>${rows}<div class="foot">${esc(source)}</div></body></html>`;
 }
 
@@ -61,7 +61,7 @@ export default function Saved() {
     setBusy(true);
     try {
       if (Platform.OS === 'web') {
-        // web: lista u novom prozoru → „Drucken / Als PDF speichern“
+        // web: lista u novom prozoru → „Štampaj / Sačuvaj kao PDF“
         const w = window.open('', '_blank');
         if (w) { w.document.write(html); w.document.close(); w.focus(); w.print(); }
         return;
@@ -82,7 +82,7 @@ export default function Saved() {
   return (
     <Screen footer={(
       <>
-        {items.length > 0 && <Btn title={tr('Memorise verses')} icon="school" onPress={() => go('/auswendig')} />}
+        {items.length > 0 && <Btn title={tr('Memorise verses')} icon="school" onPress={() => go('/napamet')} />}
         {items.length > 0 && <Btn kind="secondary" title={busy ? tr('Creating PDF…') : tr('Share as PDF')} icon="document-text" disabled={busy} onPress={() => void share()} />}
         <Btn kind="secondary" title={tr('Back')} icon="arrow-back" onPress={goBack} />
       </>
@@ -118,6 +118,6 @@ const s = StyleSheet.create({
   ref: { fontFamily: F.bold, fontSize: 13, color: C.inkSoft },
   known: { fontFamily: F.bold, fontSize: 13, color: C.ok },
   remove: { fontFamily: F.bold, fontSize: 13, color: C.red },
-  de: { fontFamily: F.text, color: C.ink, textAlign: 'center' },
-  deBold: { fontFamily: F.bold, color: C.pri },
+  bs: { fontFamily: F.text, color: C.ink, textAlign: 'center' },
+  bsBold: { fontFamily: F.bold, color: C.pri },
 });

@@ -9,11 +9,11 @@ import { Kilim } from './Kilim';
 
 /**
  * Screen frame: safe area, scroll, limited width on large screens, fixed footer.
- * `tint` = boja etape: nježan gradijent neba. `etappe` = broj etape: njen pejzaž, blijedo, u dnu ekrana.
+ * `tint` = boja etape: nježan gradijent neba. `etapa` = broj etape: njen pejzaž, blijedo, u dnu ekrana.
  * `scrollKey`: kad se promijeni (sljedeći korak lekcije, sljedeća vježba), sadržaj se vrati na vrh.
  */
-export function Screen({ children, footer, header, tint, etappe, scrollKey, reading, bg }: {
-  children: ReactNode; footer?: ReactNode; header?: ReactNode; tint?: string; etappe?: number; scrollKey?: string | number;
+export function Screen({ children, footer, header, tint, etapa, scrollKey, reading, bg }: {
+  children: ReactNode; footer?: ReactNode; header?: ReactNode; tint?: string; etapa?: number; scrollKey?: string | number;
   /**
    * Ekran učenja (riječi i ajeti): čisti pergament bez šarenila iza slova (bez neba i pejzaža),
    * samo uz gornju ivicu tanka, skoro prozirna traka ćilima (7 %).

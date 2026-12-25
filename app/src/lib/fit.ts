@@ -1,20 +1,20 @@
 /**
- * Njemačke riječi se ne smiju sjeći usred riječi („erschaffe|n“, „herabk|ommen“): Android lomi riječ bilo gdje
+ * Duge riječi se ne smiju sjeći usred riječi („pokajni|ci“): Android lomi riječ bilo gdje
  * kad ne stane u red. Zato: (1) procijeni širinu najduže riječi (Montserrat) i (2) smanji slova ili proširi
  * pločicu dok cijela riječ ne stane. Prelom je onda samo između riječi.
  */
 
 // približne širine slova Montserrat (u em), malo veće da procjena ne bude preoptimistična
 const NARROW = new Set([...'iljtfrI.,;:!|\'’()[]']);
-const WIDE = new Set([...'mwMWÄÖÜ']);
+const WIDE = new Set([...'mwMWĐ']);
 // (provjereno u pregledniku 27.11.2026: procjena odstupa do ±3 % od stvarne širine Montserrata, zato još +6 % rezerve)
 const SAFE = 1.06;
 const charW = (ch: string) => SAFE *
-  (NARROW.has(ch) ? 0.34 : WIDE.has(ch) ? 0.9 : ch >= 'A' && ch <= 'Z' ? 0.74 : ch === ' ' ? 0.28 : 0.62);
+  (NARROW.has(ch) ? 0.34 : WIDE.has(ch) ? 0.9 : /[A-ZČĆŠŽ]/.test(ch) ? 0.74 : ch === ' ' ? 0.28 : 0.62);
 
 /**
- * Dozvoli prelom ispred zagrade u „Welten(bewohner)“ (nevidljivi razmak) — inače je to jedna duga riječ.
- * Ne u „erklär(t)en“: tu zagrada stoji usred riječi (iza nje opet slovo).
+ * Dozvoli prelom ispred zagrade u „svjetovi(ma)“ (nevidljivi razmak) — inače je to jedna duga riječ.
+ * Ne u „objasni(l)i“: tu zagrada stoji usred riječi (iza nje opet slovo).
  */
 export const breakable = (s: string) => s.replace(/(\p{L})(\([^()\s]+\))(?!\p{L})/gu, '$1​$2');
 

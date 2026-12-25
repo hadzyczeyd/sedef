@@ -7,9 +7,9 @@
     "icon": "./assets/images/logo-app.png",
     "scheme": "rijecporijec",
     "userInterfaceStyle": "light",
-    "backgroundColor": "#EEF4FA",
+    "backgroundColor": "#FAF6EE",
     "ios": {
-      "icon": "./assets/expo.icon",
+      "icon": "./assets/images/logo-app.png",
       "bundleIdentifier": "app.kuranrijecporijec.ba"
     },
     "android": {

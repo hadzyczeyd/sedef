@@ -1,6 +1,6 @@
 import { StyleSheet, Text, View } from 'react-native';
 
-import { BootIcon } from '@/components/EtappeIcon';
+import { BootIcon } from '@/components/EtapaIcon';
 import { Pearl } from '@/components/Pearl';
 import { Screen } from '@/components/Screen';
 import { Btn, Card, Label } from '@/components/ui';
@@ -11,7 +11,7 @@ import { useProgress } from '@/lib/progress';
 import { C, F, fmtNum } from '@/theme';
 
 /**
- * „So funktioniert's“ (dugme „i“): cilj učenja, kako se uči i sistem nagrada — kratko, u tri dijela.
+ * „Kako ovo radi“ (dugme „i“): cilj učenja, kako se uči i sistem nagrada — kratko, u tri dijela.
  * Brojevi (riječi, % teksta) se računaju iz sadržaja, pa ostaju tačni kad se dodaju riječi.
  */
 type Row = [string, string, string];

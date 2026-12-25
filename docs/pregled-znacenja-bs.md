@@ -1,6 +1,6 @@
 # Pregled bosanskih značenja: nesigurna mjesta
 
-Svih 1.050 oblika i 3.220 primjera prolaze provjeru `node content/bs/check.mjs` (0 grešaka).
+Svih 1.050 oblika i 3.220 primjera su prošli provjeru (0 grešaka).
 Ovdje su mjesta za koja autori nisu bili sigurni, po etapama.
 
 - **„Prazan target“**: Rowwad tu riječ ne prevodi posebno, pa se u rečenici ništa ne ističe, a značenje stoji ispod arapske riječi.
@@ -19,7 +19,7 @@ Ništa od ovoga nije greška u Rowwadu. Greške u samom prijevodu su posebno, u 
   - „glagolski pridjev (trpno)“ (F0432)
   - „pojačavajuća čestica مَا“ (F0889)
   - „glagolska imenica“ (F0762)
-- Vrsta riječi prati njemački izvor i onda kad je po smislu drugačija:
+- Vrsta riječi je na nekim mjestima po smislu drugačija:
   - „imenica“ za F0546 حَيْثُ, F0638 خَبِيرٌ, F0802, F0890 سَبْعَ, F0955, F0972
   - upitne i uslovne riječi su „čestica“ ili „prilog“ (lista nema „upitna riječ“)
   - „kratki oblik“ i „skraćeni oblik“ (F0542)

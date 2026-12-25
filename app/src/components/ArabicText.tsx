@@ -12,7 +12,7 @@ import { F, PAL } from '@/theme';
  * Mjereno za svih 5112 arapskih riječi u aplikaciji (27.11.2026): harakati idu najviše 1,42 em iznad i 0,89 em ispod
  * osnovne linije. Gornjih ~0,44 em Android rezerve je uvijek prazno (zato je prored bio velik) — uklanja se negativnom
  * marginom od 0,34 em; donji dio ostaje cijeli (tanwīn ispod مُّسْتَقِيمٍ) uz dodatnu rezervu za crtanje (vidi niže). Sistemsko povećanje slova ne djeluje na arapski
- * (pločice imaju fiksnu visinu; veličinu bira „Textgröße“ u aplikaciji), inače se kasra odsiječe.
+ * (pločice imaju fiksnu visinu; veličinu bira „Veličina teksta“ u aplikaciji), inače se kasra odsiječe.
  */
 export function ArabicText({ size, children, style, center = true, tight }: {
   size: number; children: ReactNode; style?: StyleProp<TextStyle>; center?: boolean;

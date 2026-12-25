@@ -1,7 +1,7 @@
 /**
  * Tabla etape: drvena tabla na početku svake etape — znak cilja, „Etapa 18 · Knežina“,
- * broj novih riječi i visina etape (sve na jednom mjestu, bez posebne bijele kartice na slici).
- * Posebne trake: „START“ (Tal), „50 % ERREICHT“ (Aussichtspunkt), „ZIEL“ (na vrhu, kraj igre).
+ * broj novih riječi i pređeni put (sve na jednom mjestu, bez posebne bijele kartice na slici).
+ * Posebne trake: „START“ i „CILJ“ / „CILJ DOSTIGNUT“ (Baščaršija).
  * Visina je stalna (SIGN_H), jer lista na početnom ekranu unaprijed računa visinu svake etape.
  */
 import { Ionicons } from '@expo/vector-icons';
@@ -9,7 +9,7 @@ import { StyleSheet, Text, View } from 'react-native';
 
 import { F } from '@/theme';
 
-import { EtappeIcon } from './EtappeIcon';
+import { EtapaIcon } from './EtapaIcon';
 
 export const SIGN_H = 128;
 
@@ -20,11 +20,11 @@ const INK = '#4E3319';
 const BOARD_H = 96; // tabla s podacima etape
 const BOARD_SMALL = 68; // samo naslov (vrh)
 
-export function EtappeSign({ n, title, subtitle, alt, ribbon, locked, a11y }: {
+export function EtapaSign({ n, title, subtitle, alt, ribbon, locked, a11y }: {
   n: number; title: string;
-  /** npr. „48 neue Wörter (820–867)“ */
+  /** npr. „Sjeveroistočna i Sjeverna Bosna“ */
   subtitle?: string;
-  /** visina etape, npr. „8.180 m“ */
+  /** pređeni put, npr. „62 % puta“ */
   alt?: string;
   ribbon?: string; locked?: boolean; a11y?: string;
 }) {
@@ -41,14 +41,14 @@ export function EtappeSign({ n, title, subtitle, alt, ribbon, locked, a11y }: {
         <View style={s.plank} />
         {[{ left: 6, top: 6 }, { right: 6, top: 6 }, { left: 6, bottom: 5 }, { right: 6, bottom: 5 }].map((pos, i) => <View key={i} style={[s.nail, pos]} />)}
         <View>
-          <EtappeIcon n={n} size={full ? 42 : 46} ring locked={locked} />
+          <EtapaIcon n={n} size={full ? 42 : 46} ring locked={locked} />
           {locked ? <View style={s.lock}><Ionicons name="lock-closed" size={10} color="#fff" /></View> : null}
         </View>
         {full ? (
           <View style={s.text}>
-            <Text style={s.titleFull} numberOfLines={2}>{title}</Text>
+            <Text style={s.titleFull} numberOfLines={2} maxFontSizeMultiplier={1.1}>{title}</Text>
             <View style={s.subRow}>
-              <Text style={s.sub} numberOfLines={1}>{subtitle}</Text>
+              <Text style={s.sub} numberOfLines={2} maxFontSizeMultiplier={1.1}>{subtitle}</Text>
               {alt ? <View style={s.alt}><Text style={s.altText}>{alt}</Text></View> : null}
             </View>
           </View>
@@ -56,7 +56,7 @@ export function EtappeSign({ n, title, subtitle, alt, ribbon, locked, a11y }: {
           <Text style={s.title} numberOfLines={1}>{title}</Text>
         )}
       </View>
-      {/* traka (START, 50 % ERREICHT, ZIEL) visi ispod table, između stubova */}
+      {/* traka (START, CILJ) visi ispod table, između stubova */}
       {ribbon ? (
         <View style={[s.ribbon, { top: h - 4 }]}><Text style={s.ribbonText}>{ribbon}</Text></View>
       ) : null}
@@ -65,10 +65,10 @@ export function EtappeSign({ n, title, subtitle, alt, ribbon, locked, a11y }: {
 }
 
 /** Mala drvena tabla za gornju traku početnog ekrana: znak i broj trenutne etape. */
-export function EtappeMiniSign({ n, label }: { n: number; label: string }) {
+export function EtapaMiniSign({ n, label }: { n: number; label: string }) {
   return (
     <View style={s.mini} accessible accessibilityLabel={label}>
-      <EtappeIcon n={n} size={22} ring />
+      <EtapaIcon n={n} size={22} ring />
       <Text style={s.miniText} numberOfLines={1} maxFontSizeMultiplier={1.2}>{label}</Text>
     </View>
   );
@@ -96,7 +96,7 @@ const s = StyleSheet.create({
   text: { flex: 1, gap: 4 },
   titleFull: { fontFamily: F.bold, fontSize: 17, lineHeight: 21, color: INK },
   subRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  sub: { flexShrink: 1, fontFamily: F.medium, fontSize: 13, color: '#6B4A2A' },
+  sub: { flexShrink: 1, fontFamily: F.medium, fontSize: 13, lineHeight: 16, color: '#6B4A2A' },
   alt: { backgroundColor: INK, borderRadius: 9, paddingHorizontal: 7, paddingVertical: 2 },
   altText: { fontFamily: F.bold, fontSize: 11, color: '#FBF7EE' },
   lock: { position: 'absolute', right: -3, bottom: -3, width: 18, height: 18, borderRadius: 9, backgroundColor: '#7A6A58', alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: WOOD },

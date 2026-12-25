@@ -12,7 +12,7 @@ import { C, F } from '@/theme';
 type Item = { n: string; v?: string; l: string; t: string };
 const DATA: Item[] = [...(licenses.content as Item[]), ...(licenses.packages as Item[])];
 
-/** Open-Source-Lizenzen: izvori sadržaja i svi npm paketi s tekstom licence (dodir otvara tekst). */
+/** Open-source licence: izvori sadržaja i svi npm paketi s tekstom licence (dodir otvara tekst). */
 export default function Licenses() {
   const [open, setOpen] = useState<string | null>(null);
   return (
@@ -26,7 +26,7 @@ export default function Licenses() {
           <View style={{ gap: 8, marginBottom: 8 }}>
             {/* naslov uvijek u jednom redu (smanji se ako ne stane) */}
             <Text style={s.h1} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.6} maxFontSizeMultiplier={1.2}>{tr('Open-source licences')}</Text>
-            <Text style={s.small}>{tr('QuranALP uses the following content and open-source software. Tap an entry to see its licence text.')}</Text>
+            <Text style={s.small}>{tr('MERDŽAN uses the following content and open-source software. Tap an entry to see its licence text.')}</Text>
           </View>
         }
         renderItem={({ item }) => {

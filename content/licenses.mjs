@@ -1,5 +1,5 @@
-// Open-Source-Lizenzen: skupi licence svih npm paketa koje aplikacija koristi (produkcijske zavisnosti) i
-// tekstove licenci izvora sadržaja, u app/src/content/licenses.json (ekran „Open-Source-Lizenzen“ u postavkama).
+// Open-source licence: skupi licence svih npm paketa koje aplikacija koristi (produkcijske zavisnosti) i
+// tekstove licenci izvora sadržaja, u app/src/content/licenses.json (ekran „Open-source licence“ u postavkama).
 // MIT/BSD/Apache traže da se uz aplikaciju isporuči napomena o autorskim pravima i tekst licence.
 //
 // Pokretanje (iz korijena projekta):  node content/licenses.mjs

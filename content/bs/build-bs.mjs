@@ -1,5 +1,5 @@
 // Bosanski tekst aplikacije → app/src/content/text/bs.json (+ surahs.json s bosanskim imenima sura).
-// Struktura (lessons.json, levels.json, zvuk) ostaje ista kao u QuranALP; mijenja se samo tekst.
+// Struktura (lessons.json, levels.json, zvuk) je stalna; mijenja se samo tekst.
 // Ulaz: content/bs/authored/etapa-NN.json (značenja i primjeri), data/sources/bs/rowwad-bs-2.0.4.json,
 //       docs/bs/rijec_po_rijec_ruta_bosna.csv (regije, stanice), content/bs/surah-names-bs.json.
 // node content/bs/build-bs.mjs            → STOP ako ijedna etapa fali

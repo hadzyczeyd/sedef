@@ -1,4 +1,4 @@
-// Demo-profil za store screenshote: etape 1–2 gotove, u etapi 3 dvije dionice; nekoliko 📌 i Erfrischungen.
+// Demo-profil za store screenshote: etape 1–2 gotove, u etapi 3 dvije dionice; nekoliko 📌 i okrijepa.
 // node make-state.mjs > state.json
 import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -30,8 +30,8 @@ completed.forEach((id, i) => {
 const saved = lessons.slice(0, 40).map((l) => l.examples?.[0]?.id).filter(Boolean).slice(0, 3);
 const progress = {
   version: 1, completed, current: null, lemmas, settings: { fontScale: 'm' }, stars, contentVersion: 4, gems: 86,
-  saved, memo: {}, rucksack: { tee: 2, banane: 1, kekse: 1 }, boots: 'gruen', ownedBoots: ['orange', 'gruen'], bootsChosen: true,
-  stageBoots: { 1: 'gruen', 2: 'gruen', 3: 'gruen' },
+  saved, memo: {}, rucksack: { '10-0': 1, '20-1': 2, '40-2': 1 }, boots: 'obicna', ownedBoots: ['obicna'], bootsChosen: true,
+  stageBoots: { 1: 'obicna', 2: 'obicna', 3: 'obicna' },
 };
 const profile = { id: 'demo', name: 'Amina', avatar: 'leaf', color: '#13857A', createdAt: ago(20) };
 process.stdout.write(JSON.stringify({ 'hd/profiles': JSON.stringify([profile]), 'hd/active': 'demo', 'hd/progress/demo': JSON.stringify(progress) }));

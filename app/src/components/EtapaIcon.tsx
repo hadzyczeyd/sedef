@@ -7,14 +7,14 @@ import { memo } from 'react';
 import Svg, { Circle, G, Path, Rect } from 'react-native-svg';
 
 import { bootColor } from '@/lib/rewards';
-import { etappeOf, type EtappeSymbol } from '@/theme';
+import { etapaOf, type EtapaSymbol } from '@/theme';
 
 const GREEN = '#2F5E3E';
 const CREAM = '#FBF7EE';
-const LOCKED = '#CDBFA5'; // topli papir (ranije alpsko sivo-plavo)
+const LOCKED = '#CDBFA5'; // topli papir
 
 /** Znak u koordinatama 0–100; `fg` boja znaka, `bg` boja podloge (za izreze: vrata, sočiva, pukotine). */
-function Glyph({ symbol, fg, bg }: { symbol: EtappeSymbol; fg: string; bg: string }) {
+function Glyph({ symbol, fg, bg }: { symbol: EtapaSymbol; fg: string; bg: string }) {
   const line = { stroke: fg, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, fill: 'none' };
   switch (symbol) {
     case 'pin':
@@ -31,7 +31,7 @@ function Glyph({ symbol, fg, bg }: { symbol: EtappeSymbol; fg: string; bg: strin
           <Path d="M30,51 L35,55 L39,50 L44,54 M55,46 L60,50 L64,45 L70,50" stroke={bg} strokeWidth={3} strokeLinecap="round" strokeLinejoin="round" fill="none" />
         </G>
       );
-    case 'bench': // Rastplatz: sitzbank
+    case 'bench': // odmorište: klupa
       return (
         <G fill={fg}>
           <Rect x={20} y={36} width={60} height={8} rx={3} />
@@ -188,19 +188,19 @@ function Glyph({ symbol, fg, bg }: { symbol: EtappeSymbol; fg: string; bg: strin
 }
 
 /** `ring`: bijeli rub (na obojenoj podlozi). `locked`: sivo, dok etapa nije otključana. */
-export const EtappeIcon = memo(function EtappeIcon({ n, size = 40, locked, ring }: { n: number; size?: number; locked?: boolean; ring?: boolean }) {
+export const EtapaIcon = memo(function EtapaIcon({ n, size = 40, locked, ring }: { n: number; size?: number; locked?: boolean; ring?: boolean }) {
   const bg = locked ? LOCKED : GREEN;
   return (
     <Svg width={size} height={size} viewBox="0 0 100 100">
       {ring ? <Circle cx={50} cy={50} r={50} fill={CREAM} /> : null}
       <Circle cx={50} cy={50} r={ring ? 45 : 50} fill={bg} />
-      <G opacity={locked ? 0.9 : 1}><Glyph symbol={etappeOf(n).symbol} fg={CREAM} bg={bg} /></G>
+      <G opacity={locked ? 0.9 : 1}><Glyph symbol={etapaOf(n).symbol} fg={CREAM} bg={bg} /></G>
     </Svg>
   );
 });
 
 /**
- * Planinarska cipela za čvorove riječi na stazi, po predlošku korisnika: narandžasta cipela s debelom
+ * Obuća za čvorove riječi na stazi, po predlošku korisnika: narandžasta cipela s debelom
  * tamnosmeđom konturom, tamnija peta, smeđi đon s rebrima, petlje pertli.
  * `pale`: blijeda, dok čvor nije dostignut; inače pune, tople boje.
  */
@@ -208,8 +208,8 @@ const BOOT = {
   strong: { upper: '#F7A21B', shade: '#F59A1A', heel: '#F37E1F', sole: '#A64B22', line: '#4A2A22' },
   pale: { upper: '#EFDCC2', shade: '#EBD5B8', heel: '#E8CBAE', sole: '#D3BBA8', line: '#B7A493' },
 };
-/** Par cipela kao jedan korak (ALP_korr.docx): zadnja cipela gore lijevo, prednja dolje desno. */
-export const BootIcon = memo(function BootIcon({ size = 40, pale, color }: { size?: number; pale?: boolean; /** id boje iz Ausrüstung (lib/rewards BOOTS) */ color?: string }) {
+/** Par cipela kao jedan korak: zadnja cipela gore lijevo, prednja dolje desno. */
+export const BootIcon = memo(function BootIcon({ size = 40, pale, color }: { size?: number; pale?: boolean; /** id obuće (lib/rewards BOOTS) */ color?: string }) {
   const b = bootColor(color);
   const c = pale ? BOOT.pale : { ...BOOT.strong, upper: b.upper, shade: b.shade, heel: b.heel };
   // početna obuća: jedna niska platnena patika, plava kao zastava BiH, sa žutom zvijezdom, nagnuta kao u koraku
@@ -289,7 +289,7 @@ function Boot({ c }: { c: (typeof BOOT)['strong'] }) {
  * Značka etape (na kraju etape): okrugla značka s dvije trake,
  * u sredini znak etape.
  */
-export const HikeBadge = memo(function HikeBadge({ symbol, size = 120, color = '#C98A1B', dark = '#9A6912' }: { symbol: EtappeSymbol; size?: number; color?: string; dark?: string }) {
+export const HikeBadge = memo(function HikeBadge({ symbol, size = 120, color = '#C98A1B', dark = '#9A6912' }: { symbol: EtapaSymbol; size?: number; color?: string; dark?: string }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 100 100">
       {/* trake */}
@@ -308,7 +308,7 @@ export const HikeBadge = memo(function HikeBadge({ symbol, size = 120, color = '
 });
 
 /** Samo znak, bez kruga: `color` boja znaka, `bg` boja na kojoj stoji. */
-export const SymbolIcon = memo(function SymbolIcon({ symbol, size = 30, color = '#fff', bg }: { symbol: EtappeSymbol; size?: number; color?: string; bg: string }) {
+export const SymbolIcon = memo(function SymbolIcon({ symbol, size = 30, color = '#fff', bg }: { symbol: EtapaSymbol; size?: number; color?: string; bg: string }) {
   return (
     <Svg width={size} height={size} viewBox="16 16 68 68">
       <Glyph symbol={symbol} fg={color} bg={bg} />

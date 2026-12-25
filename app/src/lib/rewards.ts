@@ -3,7 +3,7 @@ import RUTA from '@/content/ruta.json';
 /**
  * Nagrade (put kroz Bosnu, content/bs/ruta.csv):
  *   lekcija → 1–3 bisera (ocjena = valuta); ponavljanje +2, kraj etape +5
- *   biseri → okrijepa na odmorištu (tri jela/pića TE stanice), ide u ruksak
+ *   biseri → okrijepa na odmorištu (tri jela/pića TE stanice), ide u bisage
  *   cilj etape → etapna nagrada u „Moju seharu“ + poruka; kraj regije → trofej obuće
  * Tekstovi stanica (mjesto, jela, nagrade, poruke) su autorovi i prikazuju se doslovno.
  */
@@ -46,7 +46,7 @@ export function kioskOffer(campId: string): KioskItem[] {
   const st = stationOf(campId);
   return (st?.food ?? []).map((name, i) => item(st!.word, i, name));
 }
-/** stvar iz ruksaka po id-u (za „Moj ruksak“) */
+/** stvar iz bisaga po id-u (za „Moje bisage“) */
 export function kioskItem(id: string): KioskItem | undefined {
   const [w, i] = id.split('-').map(Number);
   const st = STATIONS.find((x) => x.word === w);
@@ -73,7 +73,7 @@ const SHOE_COLORS: Record<number, Omit<BootColor, 'id' | 'name' | 'prize'>> = {
   21: { upper: '#C0392B', shade: '#E8B526', heel: '#9A6912' },  // jemenije: crvene sa srmom
 };
 export const BOOTS: BootColor[] = [
-  // početna obuća: niska platnena patika (plava kao zastava BiH, žuta zvijezda — crtež LowSneaker u EtappeIcon)
+  // početna obuća: niska platnena patika (plava kao zastava BiH, žuta zvijezda — crtež LowSneaker u EtapaIcon)
   { id: 'obicna', name: 'Simple shoes', upper: '#002395', shade: '#001A70', heel: '#FECB00' },
   ...STATIONS.filter((st) => st.trophy).map((st) => ({ id: `trofej-${st.level}`, name: st.trophy!, prize: st.level, ...SHOE_COLORS[st.level] })),
 ];

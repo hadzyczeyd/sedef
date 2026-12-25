@@ -7,7 +7,7 @@ import { useProgress } from '@/lib/progress';
 import { C, F } from '@/theme';
 
 /**
- * 📌 Spremi dio ajeta za učenje napamet (lista „Gespeicherte Verse“, PDF).
+ * 📌 Spremi dio ajeta za učenje napamet (lista „Spremljeni ajeti“, PDF).
  * Stoji uz svaki primjer ajeta: u lekciji, u vježbama, na odmorištu i u ponavljanju.
  * Isti dio ajeta se sprema samo jednom, i kad je primjer u više lekcija.
  * `compact`: samo ikona 📌 (u zaglavlju kartice ajeta — manje mjesta); spremljeno = obojena pozadina.

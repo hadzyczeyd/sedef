@@ -81,14 +81,14 @@ export const PAL = {
 export interface LevelColor { main: string; dark: string; soft: string; sky: string }
 
 /** Znakovi: odmorište (klupa), naučena riječ (mushaf), čioda, i znamenitosti ciljeva etapa. */
-export type EtappeSymbol = 'pin' | 'bench' | 'mushaf' | 'peaks'
+export type EtapaSymbol = 'pin' | 'bench' | 'mushaf' | 'peaks'
   | 'kula' | 'tvrdjava' | 'sahat' | 'dzamija' | 'dvorac' | 'vodopad' | 'izvor' | 'vodenica' | 'most' | 'cuprija' | 'fenjer' | 'tabija' | 'sebilj';
 
 /**
- * Znak cilja svake etape (bosanska verzija, odluka autora 8.12.2026.: umjesto planinarskih simbola):
+ * Znak cilja svake etape (bosanska verzija, odluka autora 8.12.2026.):
  * značka u profilu, krug etape na početnoj i tabla etape pokazuju znamenitost cilja iz ruta.csv.
  */
-const GOAL_SYMBOLS: EtappeSymbol[] = [
+const GOAL_SYMBOLS: EtapaSymbol[] = [
   'kula', // 1 Gradačac – Kula Husein-kapetana
   'tvrdjava', // 2 Srebrenik – starogradska tvrđava
   'dzamija', // 3 Tešanj – Gazi Ferhad-begova džamija (sahat-kula s šiljatim krovom podsjećala je na zvonik)
@@ -116,7 +116,7 @@ const GOAL_SYMBOLS: EtappeSymbol[] = [
  * `symbol` je znak stanice (cilj nosi znamenitost svoje etape, vidi restOf), `next` tekst dugmeta koje vodi do nje,
  * `done` naslov kad je završena.
  */
-type Station = { label: string; symbol: EtappeSymbol; next: string; done: string };
+type Station = { label: string; symbol: EtapaSymbol; next: string; done: string };
 const REST: Record<'odmor' | 'cilj' | 'regija' | 'finale', Station> = {
   odmor: { label: 'Rest stop', symbol: 'bench', next: 'Continue the journey', done: 'Rest stop reached!' },
   cilj: { label: 'Stage goal', symbol: 'pin', next: 'Continue the journey', done: 'Stage goal reached!' },
@@ -125,7 +125,7 @@ const REST: Record<'odmor' | 'cilj' | 'regija' | 'finale', Station> = {
 };
 
 /** Etapa `n` (1–21): znak njenog cilja. */
-export const etappeOf = (n: number) => ({ symbol: GOAL_SYMBOLS[Math.min(GOAL_SYMBOLS.length, Math.max(1, n)) - 1] });
+export const etapaOf = (n: number) => ({ symbol: GOAL_SYMBOLS[Math.min(GOAL_SYMBOLS.length, Math.max(1, n)) - 1] });
 
 /**
  * Regije puta (ruta.csv) kao na starinskoj karti: boja etape i boja „zemlje“ na mapi.
@@ -179,7 +179,7 @@ export function restOf(n: number, last = false): Station {
   if (!last) return REST.odmor;
   if (n >= LEVELS.length) return REST.finale;
   // cilj etape i kraj regije nose znamenitost cilja te etape (kula, most, džamija …), ne zastavicu
-  return { ...REST[REGION_END.has(n) ? 'regija' : 'cilj'], symbol: etappeOf(n).symbol };
+  return { ...REST[REGION_END.has(n) ? 'regija' : 'cilj'], symbol: etapaOf(n).symbol };
 }
 /** etape na čijem kraju se završava regija (ruta.csv: Tip_Stanice „Cilj etape / Kraj regije“) */
 const REGION_END = new Set([3, 7, 10, 14, 18]);
@@ -198,9 +198,6 @@ export const journeyPct = (words: number) => Math.round((100 * Math.min(words, T
 export const journeyLabel = (words: number) => `${fmtNum(words)} od ${fmtNum(TOTAL_WORDS)} riječi · ${journeyPct(words)} % puta`;
 /** postotak puta na kraju etape `n` (tabla etape), npr. „62 % puta“ */
 export const stageJourneyLabel = (n: number) => `${journeyPct(LEVELS.slice(0, n).reduce((k, lv) => k + lv.lessons.length, 0))} % puta`;
-const MONTHS = ['januar', 'februar', 'mart', 'april', 'maj', 'juni', 'juli', 'august', 'septembar', 'oktobar', 'novembar', 'decembar'];
-/** "2026-11-09" -> "novembar 2026" */
-export const monthYear = (day: string) => { const [y, m] = day.split('-').map(Number); return `${MONTHS[m - 1]} ${y}`; };
 /** iza „od“ (genitiv): "2026-12-08" -> "decembra 2026." */
 const MONTHS_GEN = ['januara', 'februara', 'marta', 'aprila', 'maja', 'juna', 'jula', 'augusta', 'septembra', 'oktobra', 'novembra', 'decembra'];
 export const monthYearSince = (day: string) => { const [y, m] = day.split('-').map(Number); return `${MONTHS_GEN[m - 1] ?? ''} ${y}.`; };

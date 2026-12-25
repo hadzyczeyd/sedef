@@ -5,7 +5,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 
 import { ArabicText } from '@/components/ArabicText';
-import { EtappeMiniSign } from '@/components/EtappeSign';
+import { EtapaMiniSign } from '@/components/EtapaSign';
 import { Burst, ExerciseView, type ExerciseResult } from '@/components/Exercises';
 import { BRAND } from '@/components/Logo';
 import { Pearl } from '@/components/Pearl';
@@ -126,13 +126,13 @@ function LessonScreen({ id }: { id: string }) {
     // Bez animacije pri otvaranju lekcije (na zahtjev korisnika).
     body = (
       <View style={{ gap: 14 }}>
-        {/* „Neues Wort · #52“ i desno ista mala tabla etape kao na početnoj strani */}
+        {/* „Nova riječ · #52“ i desno ista mala tabla etape kao na početnoj strani */}
         <View style={s.kickerRow}>
           <View style={[s.kicker, { backgroundColor: color.soft }]}>
             <Ionicons name="sparkles" size={16} color={color.dark} />
             <Text style={[s.kickerText, { color: color.dark }]}>{tr(STEPS[0])} · #{LESSONS.indexOf(lesson) + 1}</Text>
           </View>
-          <EtappeMiniSign n={lesson.level} label={tr('Level {n}', { n: lesson.level })} />
+          <EtapaMiniSign n={lesson.level} label={tr('Level {n}', { n: lesson.level })} />
         </View>
         {/* kompaktno: zvuk i riječ u istom redu (manje skrolanja) */}
         {/* učestalost i vrsta riječi: sitno, u kartici ispod riječi (jedan red manje za skrolanje) */}
@@ -155,7 +155,7 @@ function LessonScreen({ id }: { id: string }) {
           </View>
         </View>
         {/* riječ i ajeti na jednom ekranu — nalog „Dodirni riječ …“ stoji samo na zelenom dugmetu dolje */}
-        {/* 📌 se ne objašnjava u svakoj lekciji: dovoljan je znak kod ajeta (objašnjenje: Info i „Gespeicherte Verse“) */}
+        {/* 📌 se ne objašnjava u svakoj lekciji: dovoljan je znak kod ajeta (objašnjenje: Info i „Spremljeni ajeti“) */}
         {contextExamples.map((e, i) => (
           <ContextCard key={e.ref} example={e} index={i} color={color} scale={scale} known={knownBefore} lemma={lesson.lemma}
             onOpen={() => setOpened((o) => new Set(o).add(e.ref))} play={(loc) => sound.word(loc, locsOf(e))}
@@ -187,13 +187,13 @@ function LessonScreen({ id }: { id: string }) {
       <View style={{ gap: 12 }}>
         {/* redoslijed (želja autorice): 1. naučena riječ i njena značenja u ajetima (gore),
             2. pohvala i sažetak (koliko riječi naučeno, % Qur'ana), 3. osvojeni biseri (1–3).
-            I zadnja riječ etape završava ovako: „Etappe geschafft“ dolazi tek na odmorištu, POSLIJE ponavljanja cijele etape. */}
+            I zadnja riječ etape završava ovako: „Etapa je završena“ dolazi tek na odmorištu, POSLIJE ponavljanja cijele etape. */}
         <Animated.View entering={FadeInDown.delay(150)}>
           {/* kompaktno: značenje sitnije, manji razmaci (manje skrolanja) */}
           <Card style={{ gap: 2, alignItems: 'center', paddingVertical: 10 }}>
             <ArabicText size={34 * scale} tight>{info?.ar ?? lesson.title}</ArabicText>
             {info?.meaning ? <Text style={[s.meaningAll, { fontSize: 15 * scale, lineHeight: 20 * scale }]} maxFontSizeMultiplier={MAX_FONT_MULT}>{info.meaning}</Text> : null}
-            {/* bez duplih podataka: dijelovi gramatike koji već stoje u značenju („männlich Mehrzahl“) se ne ponavljaju */}
+            {/* bez duplih podataka: dijelovi gramatike koji već stoje u značenju („muški rod množina“) se ne ponavljaju */}
             {grammarShown ? <Text style={s.grammar} maxFontSizeMultiplier={MAX_FONT_MULT}>{grammarShown}</Text> : null}
             <Label style={{ marginTop: 4 }}>{tr('Meaning in these verses')}</Label>
             {lesson.examples.map((e) => {
@@ -223,7 +223,7 @@ function LessonScreen({ id }: { id: string }) {
         <Animated.View entering={FadeInDown.delay(300)} style={s.rewardLine}>
           <View style={s.rewardVal}>
             <Pearl size={36} />
-            <Text style={[s.rewardNum, { color: BRAND.navy }]}>+{reward?.gems ?? 0}</Text>
+            <Text style={[s.rewardNum, { color: BRAND.ink }]}>+{reward?.gems ?? 0}</Text>
           </View>
         </Animated.View>
         {/* objašnjenja samo na početku puta (prvih 5 riječi), poslije ih učenik zna */}
@@ -234,7 +234,7 @@ function LessonScreen({ id }: { id: string }) {
     footer = (
       // oba dugmeta u jednom redu (manje mjesta u podnožju → lista značenja ostaje vidljiva)
       <View style={{ flexDirection: 'row', gap: 8, alignItems: 'stretch' }}>
-        {/* „Pfad“ uvijek u jednom redu (small: manja slova, smanje se ako ne stanu) */}
+        {/* „Put“ uvijek u jednom redu (small: manja slova, smanje se ako ne stanu) */}
         <Btn kind="secondary" small title={tr('Path')} icon="map" onPress={() => goReplace('/')} style={nextItem ? { flexGrow: 0, flexBasis: '34%' } : { flex: 1 }} />
         {nextItem ? (
           <Btn small title={nextRest ? tr('Take a break') : tr('Next word')} icon="arrow-forward" symbol={nextRest?.symbol}

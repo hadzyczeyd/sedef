@@ -1,6 +1,6 @@
-// Store-Grafiken pravi bez dodatnih paketa: Edge (headless) + Chrome DevTools Protocol preko ugrađenog WebSocketa (Node ≥ 22).
+// Slike za Google Play, bez dodatnih paketa: Edge (headless) + Chrome DevTools Protocol preko ugrađenog WebSocketa (Node ≥ 22).
 // Upotreba:  node shoot.mjs graphics            → ikonica-512.png, feature-1024x500.png
-//            node shoot.mjs screens <state.json> → screen-*.png (1080×1920) iz web verzije na http://localhost:8082
+//            node shoot.mjs screens <state.json> → screen-*.png (1080×1920) iz web verzije na http://localhost:8083
 import { spawn } from 'node:child_process';
 import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -14,7 +14,7 @@ const PORT = 9333;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function launch() {
-  const prof = mkdtempSync(join(tmpdir(), 'qalp-edge-'));
+  const prof = mkdtempSync(join(tmpdir(), 'merdzan-edge-'));
   const proc = spawn(EDGE, ['--headless=new', `--remote-debugging-port=${PORT}`, `--user-data-dir=${prof}`, '--no-first-run',
     '--allow-file-access-from-files', '--hide-scrollbars', 'about:blank'], { stdio: 'ignore' });
   let target;
@@ -67,15 +67,15 @@ async function screens(stateFile) {
   try {
     await send('Page.enable');
     await send('Emulation.setDeviceMetricsOverride', { width: W, height: H, deviceScaleFactor: DPR, mobile: true });
-    await send('Page.navigate', { url: 'http://localhost:8082/' });
+    await send('Page.navigate', { url: 'http://localhost:8083/' });
     await sleep(4000);
     await evaluate(send, `(() => { localStorage.clear(); for (const [k, v] of Object.entries(${JSON.stringify(state)})) localStorage.setItem(k, typeof v === 'string' ? v : JSON.stringify(v)); return true; })()`);
     for (const s of plan) {
-      await send('Page.navigate', { url: `http://localhost:8082${s.path}` });
-      // čeka dok ekran za učitavanje (slika „QuranALP – …“) ne nestane
+      await send('Page.navigate', { url: `http://localhost:8083${s.path}` });
+      // čeka dok ekran za učitavanje (slika „MERDŽAN“) ne nestane
       for (let i = 0; i < 60; i++) {
         await sleep(500);
-        const ready = await evaluate(send, `!document.querySelector('[aria-label^="QuranALP – "]') && document.body.innerText.length > 40`);
+        const ready = await evaluate(send, `!document.querySelector('[aria-label="MERDŽAN"]') && document.body.innerText.length > 40`);
         if (ready) break;
       }
       await sleep(s.wait ?? 1500);

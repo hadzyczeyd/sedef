@@ -8,10 +8,10 @@ import { buzz } from '@/lib/feedback';
 import { MAX_FONT_MULT, breakable, fitFont, shown } from '@/lib/fit';
 import { tr } from '@/lib/i18n';
 import { isFindCorrect, isSpotCorrect, sameForm, shuffle, type Exercise, type Pair } from '@/lib/quiz';
-import { C, F, type EtappeSymbol } from '@/theme';
+import { C, F, type EtapaSymbol } from '@/theme';
 
 import { ArabicText } from './ArabicText';
-import { SymbolIcon } from './EtappeIcon';
+import { SymbolIcon } from './EtapaIcon';
 import { ArabicLine, Translation, type WordMark } from './Fragment';
 import { PinButton } from './PinButton';
 import { Btn, Card } from './ui';
@@ -23,7 +23,7 @@ export type ExerciseResult = { lemmas: string[]; correct: boolean }[];
 
 /** Bottom feedback panel (game style), never punishing. */
 function FeedbackBar({ correct, text, onNext }: { correct: boolean; text?: string; onNext: () => void }) {
-  // arapska pohvala je samo na kraju lekcije (uz Edelweiss), ovdje kratko „Richtig!“
+  // arapska pohvala je samo na kraju lekcije (uz bisere), ovdje kratko „Tačno!“
   return (
     <Animated.View entering={FadeInDown.duration(250)} style={[s.feedback, { backgroundColor: correct ? C.okSoft : C.goldSoft }]}>
       <View style={s.fbHead}>
@@ -95,7 +95,7 @@ function SingleQuestion({ q, scale, onDone }: {
           })}
         </View>
       )}
-      {/* prvo prijevod ajeta (da se pročita), a „Richtig! / Weiter“ na dnu */}
+      {/* prvo prijevod ajeta (da se pročita), a „Tačno! / Dalje“ na dnu */}
       {done && (
         <Card style={{ gap: 4, padding: 12 }}>
           <View style={s.refRow}>
@@ -236,7 +236,7 @@ export function ExerciseView({ ex, scale, onDone }: { ex: Exercise; scale: numbe
 }
 
 /** Big flag/trophy for celebrations; `symbol` = znak odmorišta umjesto ikone. */
-export function Burst({ icon = 'flag', symbol, color = C.gold, size = 120 }: { icon?: 'flag' | 'trophy' | 'ribbon'; symbol?: EtappeSymbol; color?: string; size?: number }) {
+export function Burst({ icon = 'flag', symbol, color = C.gold, size = 120 }: { icon?: 'flag' | 'trophy' | 'ribbon'; symbol?: EtapaSymbol; color?: string; size?: number }) {
   const k = size / 120;
   return (
     <Animated.View entering={ZoomIn.springify().damping(9)} style={[s.burst, { backgroundColor: color, width: size, height: size, borderRadius: size / 2 }]}>

@@ -1,17 +1,17 @@
 /**
- * Sadržaj lekcija, generiše ga `content/build.mjs` — JSON se ne uređuje ručno.
+ * Sadržaj lekcija, tekstove upisuje `content/bs/build-bs.mjs` — JSON se ne uređuje ručno.
  *
- * Model: jedna lekcija = jedan OBLIK riječi (QAC Forms / QAC-Formen, 975 oblika), redom po učestalosti.
- * 20 nivoa (grupe G01–G20), svaki podijeljen na dionice od 10 oblika s kampom (međukorakom) iza svake.
+ * Model: jedna lekcija = jedan OBLIK riječi (QAC Forms, 1.050 oblika), redom po učestalosti.
+ * 21 etapa (grupe G01–G21), svaki podijeljen na dionice od 10 oblika s kampom (međukorakom) iza svake.
  * Uz oblik idu ajeti u kojima se javlja: El-Fatiha, zatim od sure 114 unazad.
  *
  * Tekstovi (značenja, rečenice primjera, prijevod cijelog ajeta, nazivi etapa) su u text/bs.json;
- * `setLanguage('de')` ih upiše u objekte lekcija pri pokretanju.
+ * `setLanguage('bs')` ih upiše u objekte lekcija pri pokretanju.
  *
  * Izvori: Tanzil (arapski), Quranic Arabic Corpus (oblici, raspored riječi),
  * autorski bosanski tekst (content/bs/authored: značenja i rečenice),
  * Rowwad Translation Center (cijeli ajet, QuranEnc.com bosnian_rwwad, bez izmjena teksta).
- * Njemački paket daje značenje samo ciljnoj riječi; ostale riječi ajeta nemaju glosu.
+ * Značenje ima samo ciljna riječ; ostale riječi ajeta nemaju glosu.
  */
 import lessonsJson from './lessons.json';
 import levelsJson from './levels.json';
@@ -42,13 +42,11 @@ export interface Fragment {
   verse: string;
   /**
    * rečenica primjera i istaknuti dio u njoj (`target` je cijela riječ/riječi iz `ctx`, `occ`-to pojavljivanje;
-   * prazno ako rečenica tu riječ ne prevodi posebno, npr. أَنْ bez „dass“)
+   * prazno ako rečenica tu riječ ne prevodi posebno, npr. أَنْ bez „da“)
    */
   ctx?: string;
   target?: string;
   occ?: number;
-  /** rečenica primjera je radni prijevod „formulisan po Rowwadu“, nije doslovni Rowwad tekst */
-  arbeits?: boolean;
 }
 /** Primjer za oblik; `focus` je mjesto ciljne riječi. */
 export interface Example extends Fragment { id: string; focus: string }
@@ -70,7 +68,7 @@ export interface Level { n: number; group: string; name: string; subtitle: strin
 interface Text {
   levels: { name: string; subtitle: string; done?: string; cheer?: string }[];
   forms: Record<string, { meaning: string; short: string; pos: string; grammar: string; root?: string }>;
-  /** [rečenica primjera, istaknuti dio, 1 = Arbeitsübersetzung, značenje ispod riječi?, pojavljivanje?] */
+  /** [rečenica primjera, istaknuti dio, ne koristi se (uvijek 0), značenje ispod riječi?, pojavljivanje?] */
   ex: Record<string, [string, string, 0 | 1, string?, number?]>;
   verses: Record<string, string>;
 }
@@ -137,13 +135,12 @@ export function setLanguage(next: Lang) {
   const T: Text = require('./text/bs.json');
   for (const l of LESSONS) {
     for (const e of l.examples) {
-      // [rečenica, istaknuti dio, radni prijevod, značenje ispod riječi (ako se razlikuje od istaknutog), pojavljivanje]
-      const [ctx, target, arbeits, gloss, occ] = T.ex[e.id] ?? ['', '', 0];
+      // [rečenica, istaknuti dio, 0, značenje ispod riječi (ako se razlikuje od istaknutog), pojavljivanje]
+      const [ctx, target, , gloss, occ] = T.ex[e.id] ?? ['', '', 0];
       e.verse = T.verses[e.ref] ?? '';
       e.ctx = ctx;
       e.target = target;
       e.occ = occ || 1;
-      e.arbeits = arbeits === 1;
       // samo ciljna riječ ima značenje (ostale riječi nemaju značenje)
       for (const w of e.words) w.gloss = w.loc === e.focus ? gloss || target : '';
     }

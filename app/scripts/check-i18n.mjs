@@ -15,9 +15,9 @@ const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(APP, 'src');
 
 // ---------- rječnik ----------
-const deSrc = fs.readFileSync(path.join(SRC, 'lib', 'i18n.bs.ts'), 'utf8');
-const objText = deSrc.slice(deSrc.indexOf('= {') + 2, deSrc.lastIndexOf('}') + 1);
-const DE = new Function(`return ${objText}`)();
+const bsSrc = fs.readFileSync(path.join(SRC, 'lib', 'i18n.bs.ts'), 'utf8');
+const objText = bsSrc.slice(bsSrc.indexOf('= {') + 2, bsSrc.lastIndexOf('}') + 1);
+const BS = new Function(`return ${objText}`)();
 
 // ---------- izvorni kod ----------
 const files = [];
@@ -25,7 +25,7 @@ const files = [];
   for (const f of fs.readdirSync(d, { withFileTypes: true })) {
     const p = path.join(d, f.name);
     if (f.isDirectory()) walk(p);
-    else if (/\.(ts|tsx)$/.test(f.name) && !/i18n\.de\.ts$|wordAudio\.ts$/.test(f.name)) files.push(p);
+    else if (/\.(ts|tsx)$/.test(f.name) && !/i18n\.bs\.ts$|wordAudio\.ts$/.test(f.name)) files.push(p);
   }
 })(SRC);
 
@@ -70,19 +70,19 @@ for (const f of files) {
     for (const m of src.matchAll(/>([^<>{}\n]*[A-Za-z]{2,}[^<>{}\n]*)<\//g)) {
       const t = m[1].trim();
       // namjerno bez prijevoda: ime aplikacije, arapske pohvale i selam (ostaju takvi u bosanskom)
-      if (!t || /^(Quran|ALP|riječ po riječ|Elhamdulillah|Es-Selamu alejkum!)$/.test(t) || /=>|&&|\|\||\(\)/.test(t)) continue;
+      if (!t || /^(Elhamdulillah|Es-Selamu alejkum!)$/.test(t) || /=>|&&|\|\||\(\)/.test(t)) continue;
       jsxWarnings.push(`${rel}:${lineOf(m.index)} "${t}"`);
     }
   }
 }
 
 // ---------- rezultat ----------
-const missing = [...keys].filter(([k]) => DE[k] === undefined);
+const missing = [...keys].filter(([k]) => BS[k] === undefined);
 const vars = (s) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort().join(',');
-const badVars = [...keys.keys()].filter((k) => DE[k] !== undefined && vars(k) !== vars(DE[k]));
-const unused = Object.keys(DE).filter((k) => !keys.has(k));
+const badVars = [...keys.keys()].filter((k) => BS[k] !== undefined && vars(k) !== vars(BS[k]));
+const unused = Object.keys(BS).filter((k) => !keys.has(k));
 
-console.log(`Ključeva u kodu: ${keys.size}; u rječniku: ${Object.keys(DE).length}`);
+console.log(`Ključeva u kodu: ${keys.size}; u rječniku: ${Object.keys(BS).length}`);
 if (dynamic.length) console.log(`\nPosredni pozivi tr() (ključevi iz tabela):\n  ${dynamic.join('\n  ')}`);
 if (unused.length) console.log(`\nNeiskorišteni ključevi u rječniku (${unused.length}):\n  ${unused.join('\n  ')}`);
 if (jsxWarnings.length) console.log(`\nJSX tekst bez tr() — provjeri ručno:\n  ${jsxWarnings.join('\n  ')}`);

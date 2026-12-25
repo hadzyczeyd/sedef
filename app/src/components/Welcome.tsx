@@ -30,7 +30,7 @@ export function Welcome() {
           <View style={{ alignItems: 'center', gap: 6 }}>
             <BrandLockup size={190} />
             <Text style={s.h1}>Es-Selamu alejkum!</Text>
-            {/* najvažnije odmah: šta se uči, pa PDF lista i „Meine Wörter“ */}
+            {/* najvažnije odmah: šta se uči, pa PDF lista i „Moje riječi“ */}
             <Text style={s.goal}>{tr('Learn {n} of the most frequent words of the Qur’an in their context.', { n: fmtNum(LESSONS.length) })}</Text>
             <Text style={s.hint}>{tr('Put the ayah you want to learn by heart on your PDF list. You find the list of your learned words in “My words”.')}</Text>
             <Text style={s.sub}>{tr('“Allah will raise those who have believed among you and those who were given knowledge, by degrees.” (58:11)')}</Text>

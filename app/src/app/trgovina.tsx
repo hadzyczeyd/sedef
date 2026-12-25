@@ -2,7 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 
-import { BootIcon } from '@/components/EtappeIcon';
+import { BootIcon } from '@/components/EtapaIcon';
 import { Screen } from '@/components/Screen';
 import { WoodBackdrop } from '@/components/Wood';
 import { Btn, Card, Label } from '@/components/ui';
@@ -17,7 +17,7 @@ import { C, F, PAL } from '@/theme';
 /**
  * „Moja sehara“: etapne nagrade (21, s cilja svake etape) i trofeji obuće (kraj regija i finale), s mjestom
  * gdje su osvojeni — neosvojeno je sivo s lokotom. Obuća se ovdje i bira (vrijedi od sljedeće etape).
- * Ispod je ruksak s okrijepama s odmorišta. Nazivi i mjesta su doslovno iz ruta.csv.
+ * Ispod su bisage s okrijepama s odmorišta. Nazivi i mjesta su doslovno iz ruta.csv.
  */
 export default function Sehara() {
   const p = useProgress();
@@ -51,7 +51,7 @@ export default function Sehara() {
                 onPress={() => { if (p.wearBoots(b.id)) { buzz.ok(); setMsg(tr('You are now wearing: {x}', { x: name })); } }}
                 style={({ pressed }) => [s.boot, worn && s.bootOn, !owned && s.locked, pressed && { transform: [{ translateY: 2 }] }]}>
                 {owned ? <BootIcon size={50} color={b.id} /> : <View style={s.lock}><Ionicons name="lock-closed" size={26} color={C.inkSoft} /></View>}
-                <Text style={s.bootName} numberOfLines={3} maxFontSizeMultiplier={MAX_FONT_MULT}>{name}</Text>
+                <Text style={s.bootName} numberOfLines={4} maxFontSizeMultiplier={MAX_FONT_MULT}>{name}</Text>
                 {worn ? <Text style={s.worn} maxFontSizeMultiplier={MAX_FONT_MULT}>✓ {tr('wearing')}</Text>
                   : owned ? <Text style={s.owned} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('put on')}</Text>
                     : <Text style={s.prizeText} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('after stage {n}', { n: b.prize ?? 0 })}</Text>}
@@ -104,7 +104,7 @@ const s = StyleSheet.create({
   card: { gap: 8, padding: 12, backgroundColor: C.bg, borderColor: C.gold },
   small: { fontFamily: F.text, fontSize: 13, color: C.inkSoft, lineHeight: 18 },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  boot: { width: '31%', flexGrow: 1, backgroundColor: C.card, borderRadius: 14, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, alignItems: 'center', paddingVertical: 8, paddingHorizontal: 4, gap: 2 },
+  boot: { width: '47%', flexGrow: 1, backgroundColor: C.card, borderRadius: 14, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, alignItems: 'center', paddingVertical: 8, paddingHorizontal: 4, gap: 2 },
   bootOn: { borderColor: C.ok, backgroundColor: C.okSoft },
   locked: { opacity: 0.5 },
   lock: { width: 50, height: 50, alignItems: 'center', justifyContent: 'center' },

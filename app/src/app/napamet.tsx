@@ -21,9 +21,9 @@ import { C, F, levelColor, restOfCamp, scaleOf } from '@/theme';
 const GAP = 'ـــــ';
 
 /**
- * Auswendiglernen — 📌 dijelovi ajeta, po izboru (sa odmorišta ili iz liste „Gespeicherte Verse“).
+ * Učenje napamet — 📌 dijelovi ajeta, po izboru (sa odmorišta ili iz liste „Spremljeni ajeti“).
  * Za svaki dio: 1) slušaj i čitaj, 2)–3) sve više riječi se sakrije, 4) napamet (vidi se samo prijevod) → Aufdecken
- * → „Kann ich“ / „Noch üben“. „Noch üben“ se vraća na sljedećem odmorištu.
+ * → „Znam“ / „Vježbaj dalje“. „Vježbaj dalje“ se vraća na sljedećem odmorištu.
  */
 export default function MemoRoute() {
   const { camp } = useLocalSearchParams<{ camp?: string }>();
@@ -75,7 +75,7 @@ function MemoScreen({ campId }: { campId: string | null }) {
   if (items.length === 0 || i >= items.length) {
     const ok = Object.values(ratings).filter(Boolean).length;
     return (
-      <Screen header={header} tint={color.soft} etappe={camp?.level} footer={<Btn title={tr('Back')} icon="arrow-back" onPress={goBack} />}>
+      <Screen header={header} tint={color.soft} etapa={camp?.level} footer={<Btn title={tr('Back')} icon="arrow-back" onPress={goBack} />}>
         <View style={{ height: 24 }} />
         {items.length > 0 ? <Burst symbol={camp ? restOfCamp(camp).symbol : 'pin'} color={color.main} /> : null}
         <Text style={[s.h1, { color: color.main, textAlign: 'center' }]}>{items.length ? tr('Well memorised!') : tr('Nothing to memorise here')}</Text>

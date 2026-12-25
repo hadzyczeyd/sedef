@@ -3,8 +3,8 @@ import { LESSON_OF_EXAMPLE, PATH, campById } from '@/content';
 /**
  * Koji 📌 dijelovi ajeta se uče napamet.
  * - Na odmorištu (`campId`): svi pinovani iz te dionice (10 riječi prije odmorišta),
- *   plus raniji koji su ocijenjeni „Noch üben“.
- * - Iz liste „Gespeicherte Verse“ (bez odmorišta): svi koji još nisu „Kann ich“ (ako su svi naučeni — svi).
+ *   plus raniji koji su ocijenjeni „Vježbaj dalje“.
+ * - Iz liste „Spremljeni ajeti“ (bez odmorišta): svi koji još nisu „Znam“ (ako su svi naučeni — svi).
  */
 export function memoItems(campId: string | null, saved: string[], memo: Record<string, 'ok' | 'again'>): string[] {
   if (!campId) {

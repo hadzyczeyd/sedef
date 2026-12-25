@@ -113,6 +113,5 @@ export const KilimDiamond = memo(function KilimDiamond({ size, fill, star }: { s
   );
 });
 
-export const KILIM_H = H;
 /** oblici motiva (za pločicu mustre na mapi putovanja) */
 export const KILIM_SHAPES = { VB, HOOKS, BODY, DIAMOND, STAR };

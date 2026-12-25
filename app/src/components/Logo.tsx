@@ -8,9 +8,8 @@ import { F, NIGHT } from '@/theme';
  * `content/bs/logo-merdzan.mjs`: `logo-mark.png` = samo karta, `logo-lockup.png` = karta s nazivom.
  * Boje iz logotipa se koriste za natpise.
  */
-// logo je od 8.12.2026. tamni smaragd (content/bs/logo-green.mjs); ključ `navy` ostaje radi postojećeg koda.
 // Noću se natpis u boji loga ne bi vidio na tamnoj podlozi, pa je bijel.
-export const BRAND = { navy: NIGHT ? '#FFFFFF' : '#134E3A', gold: '#E8B526', pearl: '#F4F2EE' };
+export const BRAND = { ink: NIGHT ? '#FFFFFF' : '#134E3A', gold: '#E8B526', pearl: '#F4F2EE' };
 
 /** naziv aplikacije */
 export const APP_NAME = 'MERDŽAN';

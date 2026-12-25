@@ -65,7 +65,7 @@ export function ArabicLine({ words, marks = {}, onPress, scale = 1, blank, blank
 }
 
 /**
- * Gdje u rečenici stoji značenje ciljne riječi: samo kao cijela riječ (nikad usred druge riječi, npr. „in“ u „bringen“),
+ * Gdje u rečenici stoji značenje ciljne riječi: samo kao cijela riječ (nikad usred druge riječi, npr. „in“ u „donijeti“),
  * `occ`-to pojavljivanje (1 = prvo). -1 ako ga nema.
  */
 export function findWhole(ctx: string, target: string, occ = 1): number {
@@ -118,7 +118,7 @@ function Context({ ctx, target, occ, size, hideTarget }: { ctx: string; target?:
 
 /**
  * Prijevod primjera: rečenica primjera (cilj podebljan), ispod cijeli ajet (Rowwad, bez izmjena teksta), sitnije.
- * Izvor (Rowwad, QuranEnc.com, i napomena o radnim prijevodima) se navodi samo jednom, u Quellen (postavke),
+ * Izvor (Rowwad, QuranEnc.com, i napomena o radnim prijevodima) se navodi samo jednom, u Izvorima (postavke),
  * nikad kod ajeta.
  */
 export function Translation({ fragment, scale = 1, hideTarget, fullVerse = false }: {

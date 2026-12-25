@@ -43,7 +43,7 @@ const PRIVACY = [
   'Aplikacija „MERDŽAN“ radi potpuno bez interneta. Nema pristup internetu, nema reklama, nema analitike ni praćenja i nema korisničkog naloga.',
   'Ime profila, napredak, sačuvani ajeti i postavke čuvaju se samo na ovom uređaju i ne šalju se nama ni trećim stranama. Nema automatske rezervne kopije u oblak.',
   'Podrška projektu (dobrovoljno): kad pod „Pokaži zahvalnost“ izabereš iznos, plaćanje obavlja Google Play. Mi ne dobijamo podatke o plaćanju; vrijede pravila privatnosti Googlea.',
-  'Samo kad sam izabereš „Podijeli kao PDF“, pravi se PDF fajl i predaje aplikaciji koju izabereš.',
+  'Samo kad izabereš „Podijeli kao PDF“, pravi se PDF fajl i predaje aplikaciji koju izabereš.',
   'Brisanjem profila ili aplikacije brišu se svi podaci na uređaju.',
 ];
 
@@ -53,11 +53,11 @@ export default function Settings() {
       <Text style={s.h1}>{tr('Settings')}</Text>
       <TextSizePicker />
       <NightCard />
-      {/* jedini način podrške: ekran „Wertschätzung zeigen“ (Google Play) */}
+      {/* jedini način podrške: ekran „Pokaži zahvalnost“ (Google Play) */}
       <Card style={{ gap: 8 }}>
         <Label>{tr('Donate')}</Label>
-        <Text style={s.src}>{tr('QuranALP is free. You can support the project voluntarily via Google Play (3, 5, 10 or 20 €). A donation unlocks nothing.')}</Text>
-        <Btn kind="secondary" icon="heart" title={tr('Donate')} onPress={() => go('/spenden')} />
+        <Text style={s.src}>{tr('MERDŽAN is free. You can support the project voluntarily via Google Play (3, 5, 10 or 20 €). A donation unlocks nothing.')}</Text>
+        <Btn kind="secondary" icon="heart" title={tr('Donate')} onPress={() => go('/zahvalnost')} />
       </Card>
       {/* dugi pravni tekstovi: zatvoreni, jedan dodir otvara (manje skrolanja; Impressum ostaje direktno dostupan) */}
       <Card style={{ gap: 0, paddingVertical: 4 }}>
@@ -78,7 +78,7 @@ export default function Settings() {
         </Section>
         <Section title={tr('Copyright')} last>
           <Text style={s.src}>{COPYRIGHT}</Text>
-          <Btn kind="secondary" small icon="document-text" title={tr('Open-source licences')} onPress={() => go('/lizenzen')} />
+          <Btn kind="secondary" small icon="document-text" title={tr('Open-source licences')} onPress={() => go('/licence')} />
         </Section>
       </Card>
     </Screen>

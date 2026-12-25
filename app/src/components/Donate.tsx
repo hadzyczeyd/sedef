@@ -19,15 +19,15 @@ export function DonateStatus({ state }: { state: DonateState }) {
 
 /**
  * Podsjetnik na kraju etapa 3, 7, 14 i 21 (REMINDER_STAGES). Ne naplaćuje ništa sam:
- * dugme vodi na jedini način podrške, ekran „Wertschätzung zeigen“ (Google Play).
+ * dugme vodi na jedini način podrške, ekran „Pokaži zahvalnost“ (Google Play).
  */
 export function DonateReminder() {
   return (
-    <Pressable onPress={() => go('/spenden')} accessibilityRole="button" accessibilityLabel={tr('Donate')}
+    <Pressable onPress={() => go('/zahvalnost')} accessibilityRole="button" accessibilityLabel={tr('Donate')}
       style={({ pressed }) => [s.card, pressed && { transform: [{ translateY: 2 }] }]}>
       <Ionicons name="heart" size={26} color={C.pri} />
       <View style={{ flex: 1 }}>
-        <Text style={s.title}>{tr('Support QuranALP')}</Text>
+        <Text style={s.title}>{tr('Support MERDŽAN')}</Text>
         <Text style={s.sub}>{tr('Voluntary, from 3 € via Google Play. Unlocks nothing; not Zakat or Sadaqa.')}</Text>
       </View>
       <Ionicons name="chevron-forward" size={22} color={C.inkSoft} />

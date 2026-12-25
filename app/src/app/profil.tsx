@@ -4,7 +4,7 @@ import type { ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 
 import { Avatar } from '@/components/Avatar';
-import { BootIcon, EtappeIcon } from '@/components/EtappeIcon';
+import { BootIcon, EtapaIcon } from '@/components/EtapaIcon';
 import { Pearl } from '@/components/Pearl';
 import { Screen } from '@/components/Screen';
 import { TextSizePicker } from '@/components/TextSizePicker';
@@ -32,8 +32,8 @@ export default function ProfileScreen() {
     ['map', tr('Journey map'), '/mapa'],
     ['list', tr('My words'), '/napredak'],
     ['bag-handle', tr('My sehara'), '/trgovina'],
-    ['bookmark', `${tr('Saved verses')} (${p.saved.length})`, '/gespeichert'],
-    ['information-circle', tr('How it works'), '/regeln'],
+    ['bookmark', `${tr('Saved verses')} (${p.saved.length})`, '/spremljeno'],
+    ['information-circle', tr('How it works'), '/kako-radi'],
     ['settings', tr('Settings'), '/postavke'],
   ] as const;
   // svi redovi menija iste veličine slova, koliko stane najduži naziv (ekran − 2×16 − kartica 2×20 − ikone i razmaci 62)
@@ -58,14 +58,14 @@ export default function ProfileScreen() {
 
       {/* uski telefon: 2 kolone (inače 3), da se oznake ne lome usred riječi */}
       <View style={s.stats}>
-        {/* Lektionen = gelernte Wörter, zato samo jedna kartica */}
+        {/* broj lekcija = broj naučenih riječi, zato samo jedna kartica */}
         <Stat narrow={narrow} icon="book" color={C.pri} n={words} of={LESSONS.length} label={tr('words learned')} />
         <Stat narrow={narrow} icon="sparkles" color={C.gold} n={flags} label={tr('flags')} />
-        <Stat narrow={narrow} glyph={<Pearl size={20} />} color={C.ink} n={p.gems} label={tr('crystals')} onPress={() => go('/regeln')} />
+        <Stat narrow={narrow} glyph={<Pearl size={20} />} color={C.ink} n={p.gems} label={tr('crystals')} onPress={() => go('/kako-radi')} />
         <Stat narrow={narrow} icon="ribbon" color={C.goldDark} n={stagesDone.length} of={LEVELS.length} label={tr('stages')} />
       </View>
 
-      {/* veličina teksta odmah iznad „Meine Wörter“ — vidljivo bez traženja u Einstellungen */}
+      {/* veličina teksta odmah iznad „Moje riječi“ — vidljivo bez traženja u Postavkama */}
       <TextSizePicker compact />
 
       {/* meni odmah ispod brojki: jedan red po stavci (ništa se ne skraćuje, manje mjesta nego dugmad) */}
@@ -81,7 +81,7 @@ export default function ProfileScreen() {
         ))}
       </Card>
 
-      {/* Meine Erfrischungen: šta je učenik kupio i pojeo na odmoru u Halal-Kiosku */}
+      {/* „Moje bisage“: šta je uzeto na odmoru u Halal kiosku */}
       <Card style={{ gap: 8, padding: 12 }}>
         <Label>{tr('My rucksack')}</Label>
         {pack.length ? (
@@ -104,8 +104,8 @@ export default function ProfileScreen() {
             const got = stagesDone.includes(lv);
             return (
               <View key={lv.n} style={s.badge} accessibilityLabel={`${tr('Level {n}', { n: lv.n })} · ${lv.name}${got ? '' : `, ${tr('not yet')}`}`}>
-                <EtappeIcon n={lv.n} size={40} locked={!got} />
-                <Text style={[s.badgeName, !got && { color: C.inkSoft }]} numberOfLines={1}>{lv.name}</Text>
+                <EtapaIcon n={lv.n} size={40} locked={!got} />
+                <Text style={[s.badgeName, !got && { color: C.inkSoft }]} numberOfLines={2} maxFontSizeMultiplier={1.2}>{lv.name}</Text>
               </View>
             );
           })}
@@ -149,7 +149,7 @@ const s = StyleSheet.create({
   packEmoji: { fontSize: 22 },
   packN: { fontFamily: F.bold, fontSize: 14, color: C.ink },
   badges: { flexDirection: 'row', flexWrap: 'wrap', rowGap: 10 },
-  badge: { width: '20%', alignItems: 'center', gap: 2 },
+  badge: { width: '25%', alignItems: 'center', gap: 2 },
   badgeName: { fontFamily: F.medium, fontSize: 10, color: C.ink, textAlign: 'center' },
   menuRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 13 },
   menuLine: { borderBottomWidth: 1, borderBottomColor: C.line },

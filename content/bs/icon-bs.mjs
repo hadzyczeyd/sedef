@@ -75,7 +75,6 @@ const PAGE = (plain, text) => `(async () => {
     size: { mark: [mark.width, mark.height], lock: [lock.width, lock.height] },
     'logo-mark.png': await toUrl(fit(mark, 900)),
     'logo-lockup.png': await toUrl(fit(lock, 900)),
-    'logo-original.png': await toUrl(fit(lock, 1254)),
     'splash-icon.png': await toUrl(square(lock, 1024, 0.9)),
     'logo-app.png': await toUrl(square(lock, 1024, 0.9, '#FFFFFF')),
     'icon.png': await toUrl(square(lock, 1024, 0.9, '#FFFFFF')),

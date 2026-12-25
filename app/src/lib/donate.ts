@@ -3,8 +3,8 @@ import { useEffect, useRef, useState } from 'react';
 import { Platform } from 'react-native';
 
 /**
- * Freiwillige Projektunterstützung über Google Play Billing (expo-iap). Keine Paywall: es schaltet nichts frei.
- * Iznosi su potrošni proizvodi („Verbrauchbar“) koje autorica kreira u Play Console s tačno ovim ID-jevima;
+ * Dobrovoljna podrška projektu preko Google Play Billinga (expo-iap). Ništa se time ne otključava.
+ * Iznosi su potrošni proizvodi (consumable) koje autorica kreira u Play Console s tačno ovim ID-jevima;
  * svaki se može kupiti više puta (finishTransaction s isConsumable).
  *
  * expo-iap je nativni modul: nema ga na webu ni u Expo Go, pa se učitava tek ovdje i samo na Androidu —
@@ -12,14 +12,14 @@ import { Platform } from 'react-native';
  * Aplikacija i dalje nema dozvolu INTERNET: plaćanje obavlja aplikacija Google Play (dozvola com.android.vending.BILLING).
  */
 /**
- * Projektunterstützung (odluka autorice 30.11.2026): 1, 10, 25 € + „Anderer Betrag“ (50, 100 €), svaki s veselim opisom.
+ * Iznosi (odluka autorice 30.11.2026): 1, 10, 25 € + „Drugi iznos“ (50, 100 €), svaki s veselim opisom.
  * Google Play ne dozvoljava slobodan unos iznosa — svaki iznos je poseban proizvod u Play Console.
  */
 export const DONATION_SKUS = ['napojnica_1', 'napojnica_10', 'napojnica_25'] as const;
 export const DONATION_MORE_SKUS = ['napojnica_50', 'napojnica_100'] as const;
 export const ALL_DONATION_SKUS = [...DONATION_SKUS, ...DONATION_MORE_SKUS];
 /** etape na čijem kraju se pokaže podsjetnik na donaciju (odluka autorice: 4 puta kroz cijeli put) */
-export const REMINDER_STAGES = new Set([3, 7, 14, 21]); // 21 = zadnja etapa (vrh, od 27.11.2026)
+export const REMINDER_STAGES = new Set([3, 7, 14, 21]); // 21 = zadnja etapa (Baščaršija)
 /** prikaz dok se cijene iz Google Play ne učitaju (Play pokaže pravu cijenu u lokalnoj valuti) */
 export const DONATION_LABELS: Record<string, string> = {
   napojnica_1: '1 €', napojnica_10: '10 €', napojnica_25: '25 €', napojnica_50: '50 €', napojnica_100: '100 €',
