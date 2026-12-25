@@ -2,7 +2,7 @@
   "expo": {
     "name": "SEDEF",
     "slug": "rijec-po-rijec-bs",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/images/logo-app.png",
     "scheme": "rijecporijec",
@@ -14,7 +14,7 @@
     },
     "android": {
       "package": "app.kuranrijecporijec.ba",
-      "versionCode": 2,
+      "versionCode": 3,
       "adaptiveIcon": {
         "backgroundColor": "#FFFFFF",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
