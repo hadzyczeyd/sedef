@@ -85,7 +85,7 @@ export function Chip({ icon, glyph, text, color, bg, label }: { icon?: IconName;
   return (
     <View style={[s.chip, { backgroundColor: bg }]} accessibilityLabel={label}>
       {glyph ?? (icon ? <Ionicons name={icon} size={18} color={color} /> : null)}
-      <Text style={[s.chipText, { color }]}>{text}</Text>
+      <Text style={[s.chipText, { color }]} numberOfLines={1} maxFontSizeMultiplier={1.2}>{text}</Text>
     </View>
   );
 }

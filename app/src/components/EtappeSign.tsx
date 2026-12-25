@@ -69,7 +69,7 @@ export function EtappeMiniSign({ n, label }: { n: number; label: string }) {
   return (
     <View style={s.mini} accessible accessibilityLabel={label}>
       <EtappeIcon n={n} size={22} ring />
-      <Text style={s.miniText}>{label}</Text>
+      <Text style={s.miniText} numberOfLines={1} maxFontSizeMultiplier={1.2}>{label}</Text>
     </View>
   );
 }

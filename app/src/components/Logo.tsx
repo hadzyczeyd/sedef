@@ -1,29 +1,29 @@
-import { Image, StyleSheet, Text } from 'react-native';
+import { Image, StyleSheet, Text, useWindowDimensions } from 'react-native';
 
+import { MAX_FONT_MULT, fitLine, shown } from '@/lib/fit';
 import { F, NIGHT } from '@/theme';
 
 /**
  * Logo „Riječ po riječ kroz Kuran“ — korisnikova slika (karta BiH s biserima), bez izmjena crteža;
- * `content/bs/icon-bs.mjs` ukloni bijelu pozadinu: `logo-mark.png` = karta bez teksta, `logo-lockup.png` = s tekstom „KURAN riječ po riječ“.
+ * `content/bs/icon-bs.mjs` ukloni bijelu pozadinu: `logo-lockup.png` = s tekstom „KURAN riječ po riječ“.
  * Boje iz logotipa se koriste za natpise.
  */
 // logo je od 8.12.2026. tamni smaragd (content/bs/logo-green.mjs); ključ `navy` ostaje radi postojećeg koda.
 // Noću se natpis u boji loga ne bi vidio na tamnoj podlozi, pa je bijel.
 export const BRAND = { navy: NIGHT ? '#FFFFFF' : '#134E3A', gold: '#E8B526', pearl: '#F4F2EE' };
 
-const MARK = require('../../assets/images/logo-mark.png');
 const LOCKUP = require('../../assets/images/logo-lockup.png');
 
-/** Samo karta s biserima (bez teksta); `size` = širina (slika je kvadratna). */
-export function Logo({ size = 120 }: { size?: number }) {
-  return <Image source={MARK} style={{ width: size, height: size }} resizeMode="contain" accessibilityIgnoresInvertColors />;
-}
-
-/** Ime aplikacije tekstom, u bojama logotipa: „Kuran“ tamnoplavo, „riječ po riječ“ zlatno. */
-export function BrandName({ size = 30, style, light }: { size?: number; style?: object; /** na tamnoj (smaragdnoj) podlozi */ light?: boolean }) {
+/**
+ * Naslov „Kur’an riječ po riječ“ na smaragdnoj traci. Uvijek cijeli, u jednom redu: slova su najviše `size`,
+ * a na uskom ekranu ili uz povećan sistemski font se smanje koliko treba da stane u `width`.
+ */
+export function BrandName({ width, size = 26 }: { width: number; size?: number }) {
+  const mult = shown(1, useWindowDimensions().fontScale);
+  const fontSize = fitLine('Kur’an riječ po riječ', width, size * mult, true) / mult;
   return (
-    <Text style={[s.name, { fontSize: size }, light && { color: '#FAF6EE' }, style]} accessibilityRole="header" numberOfLines={1}>
-      Kuran <Text style={{ color: light ? '#D4AF37' : BRAND.gold }}>riječ po riječ</Text>
+    <Text style={[s.name, { fontSize }]} accessibilityRole="header" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7} maxFontSizeMultiplier={MAX_FONT_MULT}>
+      Kur’an <Text style={{ color: '#D4AF37' }}>riječ po riječ</Text>
     </Text>
   );
 }
@@ -37,5 +37,5 @@ export function BrandLockup({ size = 200 }: { size?: number }) {
 }
 
 const s = StyleSheet.create({
-  name: { fontFamily: F.bold, color: BRAND.navy, letterSpacing: 0.2 },
+  name: { fontFamily: F.bold, color: '#FAF6EE' },
 });

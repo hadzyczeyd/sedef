@@ -13,7 +13,7 @@ import { ArabicText } from '@/components/ArabicText';
 import { Avatar } from '@/components/Avatar';
 import { BootIcon, EtappeIcon, SymbolIcon } from '@/components/EtappeIcon';
 import { EtappeMiniSign, EtappeSign, SIGN_H } from '@/components/EtappeSign';
-import { BrandName, Logo } from '@/components/Logo';
+import { BrandName } from '@/components/Logo';
 import { MAP_REGIONS } from '@/components/BihMap';
 import { Kilim, KilimDisc } from '@/components/Kilim';
 import { Trail } from '@/components/Scenery';
@@ -76,31 +76,31 @@ export default function Home() {
     <SafeAreaView style={s.safe} edges={['top']}>
       {/* Gornja traka (smaragd sa zlatom): profil, ime, etapa, biseri */}
       <View style={s.topBar}>
-        <Pressable onPress={() => go('/profil')} accessibilityRole="button" accessibilityLabel={tr('Open profile')} hitSlop={6}
-          style={({ pressed }) => ({ transform: [{ scale: pressed ? 0.94 : 1 }] })}>
-          {p.profile && <Avatar icon={p.profile.avatar} color={p.profile.color} size={42} ring={PAL.goldBright} />}
-        </Pressable>
-        <View style={{ flex: 1, gap: 4 }}>
-          <View style={s.brandRow}>
-            <View style={s.logoBadge}><Logo size={44} /></View>
-            <BrandName size={20} light />
-          </View>
-          <View style={s.chips}>
-            {/* mala tabla etape = trenutna etapa (1–20) */}
-            <EtappeMiniSign n={currentLevel.n} label={tr('Level {n}', { n: currentLevel.n })} />
-            <Pressable onPress={() => go('/regeln')} accessibilityRole="button" accessibilityLabel={tr('{n} gems, open shop', { n: p.gems })}>
-              <Chip glyph={<Pearl size={18} />} text={p.gems} color={PAL.goldBright} bg={PAL.emeraldDeep} />
-            </Pressable>
-          </View>
+        {/* 1. red: profil i naslov (cijela širina, pa se naslov nikad ne skraćuje) */}
+        <View style={s.brandRow}>
+          <Pressable onPress={() => go('/profil')} accessibilityRole="button" accessibilityLabel={tr('Open profile')} hitSlop={6}
+            style={({ pressed }) => ({ transform: [{ scale: pressed ? 0.94 : 1 }] })}>
+            {p.profile && <Avatar icon={p.profile.avatar} color={p.profile.color} size={42} ring={PAL.goldBright} />}
+          </Pressable>
+          <View style={{ flex: 1 }}><BrandName width={vw - 32 - 42 - 12} /></View>
         </View>
-        {/* mapa putovanja: karta BiH s ćilimom */}
-        <Pressable onPress={() => go('/mapa')} accessibilityRole="button" accessibilityLabel={tr('Journey map')} hitSlop={8} style={s.helpBtn}>
-          <View style={s.helpDot}><Ionicons name="map" size={16} color="#FBF7EE" /></View>
-        </Pressable>
-        {/* „So funktioniert's“: kratko objašnjenje nagrada */}
-        <Pressable onPress={() => go('/regeln')} accessibilityRole="button" accessibilityLabel={tr('How it works')} hitSlop={8} style={s.helpBtn}>
-          <View style={s.helpDot}><Text style={s.helpI}>i</Text></View>
-        </Pressable>
+        {/* 2. red: etapa i biseri lijevo, mapa i objašnjenje desno */}
+        <View style={s.chips}>
+          {/* mala tabla etape = trenutna etapa (1–21) */}
+          <EtappeMiniSign n={currentLevel.n} label={tr('Level {n}', { n: currentLevel.n })} />
+          <Pressable onPress={() => go('/regeln')} accessibilityRole="button" accessibilityLabel={tr('{n} gems, open shop', { n: p.gems })}>
+            <Chip glyph={<Pearl size={18} />} text={p.gems} color={PAL.goldBright} bg={PAL.emeraldDeep} />
+          </Pressable>
+          <View style={{ flex: 1 }} />
+          {/* mapa putovanja: karta BiH s ćilimom */}
+          <Pressable onPress={() => go('/mapa')} accessibilityRole="button" accessibilityLabel={tr('Journey map')} hitSlop={6} style={[s.helpBtn, vw < 350 && s.helpBtnNarrow]}>
+            <View style={s.helpDot}><Ionicons name="map" size={16} color="#FBF7EE" /></View>
+          </Pressable>
+          {/* kratko objašnjenje nagrada */}
+          <Pressable onPress={() => go('/regeln')} accessibilityRole="button" accessibilityLabel={tr('How it works')} hitSlop={6} style={[s.helpBtn, vw < 350 && s.helpBtnNarrow]}>
+            <View style={s.helpDot}><Text style={s.helpI} maxFontSizeMultiplier={1}>i</Text></View>
+          </Pressable>
+        </View>
       </View>
 
       <View style={{ flex: 1 }}>
@@ -388,15 +388,14 @@ const s = StyleSheet.create({
   // gore (ispod statusne trake) smaragd kao gornja traka
   safe: { flex: 1, backgroundColor: PAL.emerald },
   topBar: {
-    paddingHorizontal: 16, paddingTop: 6, paddingBottom: 10, gap: 12, flexDirection: 'row', alignItems: 'center',
+    paddingHorizontal: 16, paddingTop: 6, paddingBottom: 8, gap: 6,
     borderBottomWidth: 2, borderBottomColor: PAL.goldBright, backgroundColor: PAL.emerald,
   },
-  brandRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  // originalni logo ima bijelu pozadinu: mala bijela pločica, da se ne vidi ivica slike
-  logoBadge: { backgroundColor: '#fff', borderRadius: 8, paddingHorizontal: 3, paddingVertical: 2 },
+  brandRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   chips: { flexDirection: 'row', gap: 6, alignItems: 'center' },
   // drvena info-tabla (kao tabla etape) s bijelim „i“ u zelenom krugu
   helpBtn: { width: 44, height: 44, borderRadius: 10, backgroundColor: '#E8C994', borderWidth: 1.5, borderBottomWidth: 4, borderColor: '#BE9059', alignItems: 'center', justifyContent: 'center' },
+  helpBtnNarrow: { width: 38 },
   helpDot: { width: 28, height: 28, borderRadius: 14, backgroundColor: '#2F5E3E', alignItems: 'center', justifyContent: 'center' },
   helpI: { fontFamily: F.bold, fontSize: 19, lineHeight: 22, color: '#FBF7EE' },
   scroll: { paddingTop: PAD, paddingBottom: 40 },
