@@ -85,9 +85,14 @@ function CampScreen({ id }: { id: string }) {
             nagrada i poruka dolaze na kraju, poslije ponavljanja */}
         <View style={s.stationCard}>
           <StationArt place={station?.place ?? ''} />
-          <Text style={s.stationKicker} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr(rest.done)} · {regionOf(camp.level)}</Text>
+          <Text style={s.stationKicker} maxFontSizeMultiplier={MAX_FONT_MULT}>{station?.kind ?? tr(rest.done)} · {regionOf(camp.level)}</Text>
           {station ? <Text style={s.stationPlace} maxFontSizeMultiplier={MAX_FONT_MULT}>{station.place}</Text> : null}
         </View>
+        {station?.msg ? (
+          <View style={s.msg}>
+            <Text style={s.msgText} maxFontSizeMultiplier={MAX_FONT_MULT}>{station.msg}</Text>
+          </View>
+        ) : null}
         {/* kraj regije i finale: odmah ispod naslova (na telefonu se vidi bez skrolanja) */}
         {prize && !p.ownedBoots.includes(prize.id) ? (
           <View style={s.boots}>
@@ -110,7 +115,7 @@ function CampScreen({ id }: { id: string }) {
     );
   }
   return (
-    <ReviewSession items={items} label={`${tr(rest.label)} · ${camp.level}.${camp.k}`} color={color.main} tint={color.soft} etapa={camp.level}
+    <ReviewSession items={items} label={`${station?.kind ?? tr(rest.label)} · ${camp.level}.${camp.k}`} color={color.main} tint={color.soft} etapa={camp.level}
       // redoslijed: ponavljanje → na kraju pohvala i šta je postignuto (riječi, % Qur'ana, biseri, nagrade)
       doneTitle={stageEnd && level ? `${level.done || tr('Stage {n} done!', { n: level.n })} – ${tr('{g} pearls won', { g: stageGems })}` : tr('Words reviewed!')}
       doneSymbol={rest.symbol} reviewHint={stageEnd}
@@ -236,6 +241,8 @@ const s = StyleSheet.create({
   stationCard: { minHeight: 150, borderRadius: 22, overflow: 'hidden', justifyContent: 'flex-end', padding: 16, gap: 4, borderWidth: 1.5, borderColor: C.gold },
   stationKicker: { fontFamily: F.bold, fontSize: 13, color: '#E9D9A8', textTransform: 'uppercase', letterSpacing: 0.6 },
   stationPlace: { fontFamily: F.bold, fontSize: 23, lineHeight: 29, color: '#FAF6EE' },
+  msg: { borderRadius: 16, paddingVertical: 12, paddingHorizontal: 16, backgroundColor: C.priSoft, borderLeftWidth: 4, borderLeftColor: C.gold },
+  msgText: { fontFamily: F.bold, fontSize: 17, lineHeight: 24, color: C.ink },
   popBack: { flex: 1, backgroundColor: 'rgba(14,36,28,0.6)', alignItems: 'center', justifyContent: 'center', padding: 20 },
   pop: { width: '100%', maxWidth: 440, backgroundColor: C.card, borderRadius: 24, padding: 20, gap: 12, borderWidth: 3, borderColor: '#E8B526' },
   popPrize: { fontFamily: F.bold, fontSize: 18, color: C.pri, textAlign: 'center', lineHeight: 24 },

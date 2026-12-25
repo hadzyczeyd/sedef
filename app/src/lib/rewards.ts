@@ -16,6 +16,8 @@ export interface Station {
   camp: string; word: number; level: number; region: string; type: StationType; place: string;
   /** [slano, piće, slatko] */
   food: string[];
+  /** samo predah: vrsta mjesta (Konak, Han, Musafirhana) i poruka (content/bs/predah.txt) */
+  kind?: string; msg?: string;
   prize?: string; trophy?: string; popup?: string;
 }
 export const STATIONS = RUTA as Station[];
