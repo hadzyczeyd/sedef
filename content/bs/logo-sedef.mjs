@@ -32,7 +32,7 @@ function draw(files, n, k, { text = false, bg, pearl = false } = {}) {
     svg{display:block}</style>
     <svg width="${n}" height="${n}" viewBox="0 0 ${n} ${n}">${pearl ? pearlSvg + '</svg>' : `<g transform="translate(${o} ${o}) scale(${w / 900})">
     <image href="${MARK}" width="900" height="900"/>
-    ${text ? '<text x="556" y="246" font-family="M" font-weight="700" font-size="104" letter-spacing="4" text-anchor="middle" fill="#fff">SEDEF</text>' : ''}
+    ${text ? '<text x="578" y="312" font-family="M" font-weight="700" font-size="104" letter-spacing="4" text-anchor="middle" fill="#fff">SEDEF</text>' : ''}
     </g></svg>`}`;
   const page = path.join(tmp, 'p.html'); const shot = path.join(tmp, 'p.png');
   writeFileSync(page, html);

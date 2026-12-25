@@ -118,7 +118,7 @@ const GOAL_SYMBOLS: EtapaSymbol[] = [
  */
 type Station = { label: string; symbol: EtapaSymbol; next: string; done: string };
 const REST: Record<'odmor' | 'cilj' | 'regija' | 'finale', Station> = {
-  odmor: { label: 'Rest stop', symbol: 'bench', next: 'Continue the journey', done: 'Rest stop reached!' },
+  odmor: { label: 'Rest stop', symbol: 'bench', next: 'Continue the journey', done: 'Rest stop' },
   cilj: { label: 'Stage goal', symbol: 'pin', next: 'Continue the journey', done: 'Stage goal reached!' },
   regija: { label: 'End of region', symbol: 'pin', next: 'Continue the journey', done: 'Region completed!' },
   finale: { label: 'Grand finale', symbol: 'sebilj', next: 'Continue the journey', done: 'Grand finale!' },

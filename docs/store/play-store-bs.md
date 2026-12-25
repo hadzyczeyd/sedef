@@ -13,7 +13,7 @@ SEDEF – riječi Kurana
 Razumij ono što učiš. Uz SEDEF učiš 1.050 najčešćih riječi Kurana na bosanskom jeziku – svaku u pravim ajetima. Zajedno čine skoro dvije trećine cijelog teksta Kurana.
 
 🗺️ PUT KROZ BOSNU I HERCEGOVINU
-Put ima 21 etapu i 6 regija: od Gradačca, preko Krajine, Travnika, Mostara i Višegrada, sve do Baščaršije. Svaka naučena riječ je jedan korak, a na mapi putovanja vidiš dokle je put stigao. Nakon svakih 10 riječi čeka predah na stvarnom mjestu: počasti se u Halal kiosku pa ponovi riječi. Na kraju svake etape ponavljaš riječi cijele etape.
+Put ima 21 etapu i 6 regija: od Gradačca, preko Krajine, Travnika, Mostara i Višegrada, sve do Baščaršije. Svaka naučena riječ je jedan korak, a na mapi putovanja vidiš dokle je put stigao. Nakon svakih 10 riječi čeka predah na stvarnom mjestu: bujrum na sofru u Halal kiosku, pa ponovi riječi. Na kraju svake etape ponavljaš riječi cijele etape.
 
 📖 SVAKA RIJEČ U AJETU
 • Nova riječ: arapski oblik, izgovor i koliko puta se pojavljuje u Kuranu

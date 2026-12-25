@@ -26,7 +26,7 @@ import { C, F, etapaOf, levelColor, restOfCamp } from '@/theme';
 
 /**
  * Odmorište na kraju dionice (10 riječi): odmori se, pa ponovi.
- *  1. dolazak: „Odmorište je dostignuto!“ — okrijepa u Halal kiosku PO IZBORU, „Ponovi riječi“ OBAVEZNO;
+ *  1. dolazak: mjesto i regija — okrijepa u Halal kiosku PO IZBORU, „Ponovi riječi“ OBAVEZNO;
  *  2. ponavljanje („Spoji parove“); tek tada se odmorište računa kao pređeno;
  *  3. „Nastavi put“ → sljedeća riječ (prije ponavljanja sljedeća dionica ostaje zaključana).
  */
