@@ -71,7 +71,7 @@ export const BS: Record<string, string> = {
   'Rest stop': 'Predah', 'To the next stage': 'Na sljedeću etapu',
   '🔁 {n} words come back for review soon.': '🔁 Riječi koje se uskoro opet vježbaju: {n}.', 'All pairs correct!': 'Svi parovi su tačni!',
   // odmorište: odmori se (okrijepa po izboru), pa ponovi (obavezno)
-  'Review words': 'Ponovi riječi', 'Get a refreshment': 'Bujrum na sofru!',
+  'Review words': 'Ponovi riječi', 'Get a refreshment': 'Bujrum za sofru!',
   'Words reviewed!': 'Riječi su ponovljene!', 'Take a break': 'Predahni',
   'Review the words of the whole stage': 'Ponovi riječi cijele etape',
   'Stage {n} done!': 'Etapa {n} je završena!',
@@ -183,7 +183,7 @@ export const BS: Record<string, string> = {
   'Learn words': 'Uči riječi', 'Each word is one step on your path. The path leads through 20 stages from the valley to the summit.': 'Svaka riječ = jedan korak. Put kroz Bosnu ima 21 etapu.',
   'Flags': 'Biseri za lekciju', 'After each lesson you get 1–3 flags: 3 = no mistakes. You can repeat a lesson to get all 3.': '1–3 za svaku lekciju – 3 = (skoro) bez greške. Ponovljena lekcija donosi više.',
   'Crystals': 'Biseri kao valuta', 'Every flag gives you 1 crystal. Reviewing words gives +2.': 'Biseri su tvoja valuta: ponavljanje riječi donosi +2 (kraj etape: +5), a na predahu za njih uzimaš jelo i piće na halal kiosku (1 biser = 1 KM: jelo 10–12 KM, desert 5–7 KM, piće 3–5 KM).',
-  'After every 10 words you reach a rest stop: find the pairs, then get a refreshment at the hut kiosk.': 'Svakih 10 riječi stiže predah na stvarnom mjestu: bujrum na sofru u halal kiosku (za bisere), zatim ponovi riječi (+2) – tek onda se put nastavlja. Na cilju etape: ponovi riječi cijele etape (+5) i dobij dar za seharu.',
+  'After every 10 words you reach a rest stop: find the pairs, then get a refreshment at the hut kiosk.': 'Svakih 10 riječi stiže predah na stvarnom mjestu: bujrum za sofru u halal kiosku (za bisere), zatim ponovi riječi (+2) – tek onda se put nastavlja. Na cilju etape: ponovi riječi cijele etape (+5) i dobij dar za seharu.',
   'Rest stop & hut': 'Predah i cilj etape',
   'Equipment': 'Sehara i obuća', 'Buy new hiking boots with crystals – you wear them from the next stage.': 'Na kraju svake regije osvajaš trofej obuće: mestve, nanule, kundure, opanke i carske kundure – a na finalu sarajevske jemenije. Nosiš ih od sljedeće etape; sve je u „Mojoj sehari“.',
   'Stage': 'Etapa', 'The small sign at the top shows which stage you are on (1–20).': 'Mala tabla gore pokazuje tvoju etapu.',

@@ -2,6 +2,7 @@
 // PRIJEDLOG, čeka pregled korisnika; u aplikaciju još nije ugrađeno.
 // Pokretanje (iz korijena projekta):  node content/bs/stare-rijeci.mjs  → docs/bs/stare-rijeci-prijedlog.md
 // '+' na početku = novi prijedlog poslije korisnikovih ispravki (Word, 25.12.2026), čeka potvrdu.
+// Četvrto polje = izvor: poruka je stara poslovica u kojoj se koristi ta riječ (Ljubušak: „Narodno blago“, archive.org/details/narodnoblagosaku00kape).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -17,31 +18,31 @@ export const RIJECI = [
   ['Zahmetli', 'teško, naporno', 'Uzbrdo je zahmetli, ali se s vrha dalje vidi.'],
   ['Nije hića', 'nije žurba', 'Nije hića. Bolje polahko al’ sigurno.'],
   ['Sabur', 'strpljenje', 'Rijeka kamen oblikuje saburom. Tako se i riječi uče.'],
-  ['+Bujrum', 'poziv gostu, dobrodošlica', 'Bujrum! Ima mjesta za sve.'],
-  ['+Taze', 'svježe', 'Pastrmka taze, pravo sa žara!'],
+  ['+Hatar', 'obzir, naklonost prema nekome', 'Teži hatar nego sila.', 'Ljubušak 1887, str. 167'],
+  ['+Jorgan', 'pokrivač za spavanje', 'Pruži se koliko ti je jorgan dug.', 'E. Spahić, Paremia 22/2013'],
   ['Konak', 'prenoćište', 'Ovdje konak, sutra put pod noge.'],
   ['+Zeman', 'vrijeme', 'Uči, zeman ističe!'],
-  ['+Ikram', 'gošćenje, počast gostu', 'Sve na sofri je ikram za tebe. Počasti se!'],
+  ['+Bujrum', 'poziv gostu, izvoli', '„Bujrum, Musa, kupusa!“ – „Mogu, amidža, i mesa!“', 'Ljubušak 1887, str. 361'],
   ['Nimet', 'blagodat', 'I gutljaj izvorske vode je nimet. Elhamdulillah!'],
   ['Ne bendati', 'ne obazirati se', 'Kanjon je tijesan, ali moreš proći. Ne bendaj grešku, probaj ponovo.'],
-  ['+Fildžan', 'šoljica za kahvu', 'Još jedan fildžan kahve, pa krećemo.'],
+  ['+Fildžan', 'šoljica za kahvu', 'Otvori oči k’o fildžane: nova riječ te čeka!', 'E. Spahić, Paremia 22/2013 (izraz „oči kao fildžani“)'],
   ['Hajmo', 'poziv na zajednički polazak', 'Hajmo! Još deset riječi do cilja etape.'],
   ['Čaršija', 'trgovačko središte grada', 'U čaršiji se trguje, a ovdje se skupljaju biseri.'],
   ['Ćuprija', 'most', 'Svaka riječ je ćuprija od slova do značenja.'],
   ['Kapija', 'velika ulazna vrata', 'U tvrđavu se ulazi kroz kapiju, a u ajet kroz riječ koju poznaješ.'],
   ['Gajret', 'trud, zalaganje', 'Još malo gajreta, pa je Velika Kladuša pred tobom!'],
-  ['+Mahala', 'gradska četvrt, susjedstvo', 'U mahali se svi poznaju. Nazovi selam, pa sjedi.'],
+  ['+Mahala', 'gradska četvrt, susjedstvo', 'Od hrđavog komšije i u trećoj mahali zarar ima.', 'Ljubušak 1887, str. 342'],
   ['Behar', 'cvijet voćke', 'Prvo behar, pa plod. Riječ koju danas ponoviš sutra prepoznaš u ajetu.'],
   ['Derman', 'lijek, pomoć', 'Za zaborav ima derman: ponavljanje.'],
   ['Mašala', 'izraz divljenja', 'MašaAllah, kakav pogled! MašaAllah i na tvom trudu.'],
-  ['+Avlija', 'kućno dvorište', 'Hlad u avliji i hladna boza. Sjedi i predahni.'],
+  ['+Avlija', 'kućno dvorište', 'Počisti prvo svoju avliju!', 'E. Spahić, Paremia 22/2013'],
   ['Bereket', 'blagoslov, obilje dobra', 'Malo, ali redovno: u tome je bereket.'],
   ['Merhaba', 'pozdrav', 'Merhaba!'],
   ['+Bezbeli', 'naravno, dabome', 'Idemo li dalje? Bezbeli!'],
-  ['+Ćejf', 'užitak, zadovoljstvo', 'Limunada s medom uz jezero: sve po ćejfu.'],
+  ['+Ćejf', 'užitak, zadovoljstvo', 'Nijedan ćejf nije skup.', 'E. Spahić, Paremia 22/2013'],
   ['Nafaka', 'opskrba', 'I znanje je nafaka.'],
   ['+Seir', 'gledanje iz užitka', 'Sjedi i seiri: vodopad nasred grada!'],
-  ['+Selamet', 'sigurnost, spokoj', 'S Vlašića siđi u selametu.'],
+  ['+Selamet', 'sigurnost, spokoj', 'Sabur – selamet. Strpljen – spašen.', 'Wikicitat, Bosanske poslovice'],
   ['Muhabet', 'razgovor u prisnom društvu', 'Kahva uz Plavu vodu se ćejfi, radi muhabeta.'],
   ['Vakat', 'vrijeme', 'Sahat-kula podsjeća: vakat prođe, a naučeno ostaje.'],
   ['Ibret', 'pouka', 'Stari grad je ibret: i kamen se kruni, a znanje se prenosi.'],
@@ -74,10 +75,10 @@ export const RIJECI = [
   ['Sijelo', 'večernje druženje', 'Uštipci su gotovi, sijelo može početi. Preporuči aplikaciju drugima!'],
   ['Insan', 'čovjek', 'Insan uči dok je živ.'],
   ['Džezva', 'posuda za kuhanje kahve', 'Džezva traži strpljenje, a dobra kahva ga vrijedi.'],
-  ['+Sevap', 'dobro djelo', 'Pomozi nekom da uči. Sevap je!'],
+  ['+Sevap', 'dobro djelo', 'I jedan grijeh mnogo je, a hiljadu sevapa malo je!', 'Ljubušak 1887, str. 215'],
   ['Čikma', 'slijepa uličica', 'Kad zapne, nije čikma. Vrati se korak i ponovi riječ.'],
   ['Mahsuz', 'posebno, namjenski', 'Do Kušlata se ne ide usput, nego mahsuz. Mahsuz i ti nekom u zijaret otiđi!'],
-  ['+Pendžer', 'prozor', 'Otvori pendžer: Drina k’o na dlanu!'],
+  ['+Veresija', 'kupovina na dug', 'Od gotovine nikad veresiju ne gradi.', 'Ljubušak 1887, str. 370'],
   ['+Sač', 'metalni poklopac pod kojim se peče', 'Sirnica ispod sača. Kad zamiriše, nema čekanja!'],
   ['+Merdžan', 'koralj', 'Čuvaj naučeno k’o merdžan.'],
   ['Zijaret', 'posjeta', 'Lijep je zijaret vodopadu, a još ljepši rodbini. Kome ćeš ti?'],
@@ -88,7 +89,7 @@ export const RIJECI = [
   ['+Teferič', 'izlet i druženje u prirodi', 'Teferič na Trebeviću: salep, uštipci i Sarajevo pod nogama.'],
   ['Bašča', 'vrt', 'Znanje je kao bašča: traži da se zalijeva. Zato ponavljamo.'],
   ['Divan', 'razgovor, sijelo', 'Na ćupriji se zastane radi divana, pa se ide dalje.'],
-  ['+Ćepenak', 'drveni kapak na starom dućanu', 'Ćepenci su podignuti, čaršija radi. Bujrum!'],
+  ['+Zanat', 'ručni posao koji se uči', 'Čovjek bez zanata kao kuća bez hajata.', 'Ljubušak 1887, str. 198'],
   ['Han', 'svratište za putnike', 'U Morića han su stizali putnici i karavane. Danas stižeš i ti!'],
   ['Kaldrma', 'ulica popločana kamenom', 'Kaldrma se slaže kamen do kamena. Iza tebe je već preko hiljadu riječi!'],
   ['+Medresa', 'islamska škola', 'Kuršumlija medresa je iz 1537. godine.'],
@@ -109,7 +110,7 @@ RIJECI.forEach(([w, m, t], i) => {
 });
 if (err.length) { console.log(err.map((e) => `STOP: ${e}`).join('\n')); process.exit(1); }
 
-const rows = RIJECI.map(([w, m, t], i) => `| ${i + 1} | ${VRSTE[i % 3]} · ${rest[i].place} | **${w.replace('+', '')}**${w[0] === '+' ? ' *' : ''} | ${m} | ${t} |`);
+const rows = RIJECI.map(([w, m, t], i) => `| ${i + 1} | ${VRSTE[i % 3]} · ${rest[i].place} | **${w.replace('+', '')}**${w[0] === '+' ? ' *' : ''} | ${m} | ${t}${RIJECI[i][3] ? ` (${RIJECI[i][3]})` : ''} |`);
 fs.writeFileSync(path.join(ROOT, 'docs/bs/stare-rijeci-prijedlog.md'), `# Stare riječi na predahu – prijedlog (84)
 
 Riječi označene sa * imaju nov prijedlog poslije korisnikovih ispravki; ostalo je potvrđeno.

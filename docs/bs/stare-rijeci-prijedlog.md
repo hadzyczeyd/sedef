@@ -11,31 +11,31 @@ Riječi označene sa * imaju nov prijedlog poslije korisnikovih ispravki; ostalo
 | 5 | Han · Planina Majevica (vrh Okresanica) | **Zahmetli** | teško, naporno | Uzbrdo je zahmetli, ali se s vrha dalje vidi. |
 | 6 | Musafirhana · Džamija u Priluku | **Nije hića** | nije žurba | Nije hića. Bolje polahko al’ sigurno. |
 | 7 | Konak · Zaštićeni pejzaž Konjuh (rijeka Oskova) | **Sabur** | strpljenje | Rijeka kamen oblikuje saburom. Tako se i riječi uče. |
-| 8 | Han · Djevojačka pećina kod Kladnja | **Bujrum** * | poziv gostu, dobrodošlica | Bujrum! Ima mjesta za sve. |
-| 9 | Musafirhana · Kanjon rijeke Gostelje | **Taze** * | svježe | Pastrmka taze, pravo sa žara! |
+| 8 | Han · Djevojačka pećina kod Kladnja | **Hatar** * | obzir, naklonost prema nekome | Teži hatar nego sila. (Ljubušak 1887, str. 167) |
+| 9 | Musafirhana · Kanjon rijeke Gostelje | **Jorgan** * | pokrivač za spavanje | Pruži se koliko ti je jorgan dug. (E. Spahić, Paremia 22/2013) |
 | 10 | Konak · Eminagića konak, Tešanj | **Konak** | prenoćište | Ovdje konak, sutra put pod noge. |
 | 11 | Han · Tešanjska sahat-kula | **Zeman** * | vrijeme | Uči, zeman ističe! |
-| 12 | Musafirhana · Azizija džamija, Bosanski Šamac / Orašje | **Ikram** * | gošćenje, počast gostu | Sve na sofri je ikram za tebe. Počasti se! |
+| 12 | Musafirhana · Azizija džamija, Bosanski Šamac / Orašje | **Bujrum** * | poziv gostu, izvoli | „Bujrum, Musa, kupusa!“ – „Mogu, amidža, i mesa!“ (Ljubušak 1887, str. 361) |
 | 13 | Konak · Vodopad Skakavac kod Kotor Varoši | **Nimet** | blagodat | I gutljaj izvorske vode je nimet. Elhamdulillah! |
 | 14 | Han · Kanjon rijeke Vrbas (Tijesno) | **Ne bendati** | ne obazirati se | Kanjon je tijesan, ali moreš proći. Ne bendaj grešku, probaj ponovo. |
-| 15 | Musafirhana · Arnaudija džamija, Banja Luka | **Fildžan** * | šoljica za kahvu | Još jedan fildžan kahve, pa krećemo. |
+| 15 | Musafirhana · Arnaudija džamija, Banja Luka | **Fildžan** * | šoljica za kahvu | Otvori oči k’o fildžane: nova riječ te čeka! (E. Spahić, Paremia 22/2013 (izraz „oči kao fildžani“)) |
 | 16 | Konak · Safikadin kamen i obala Vrbasa | **Hajmo** | poziv na zajednički polazak | Hajmo! Još deset riječi do cilja etape. |
 | 17 | Han · Čaršijska džamija, Prijedor | **Čaršija** | trgovačko središte grada | U čaršiji se trguje, a ovdje se skupljaju biseri. |
 | 18 | Musafirhana · Rijeka Sana i stari kameni most, Ključ | **Ćuprija** | most | Svaka riječ je ćuprija od slova do značenja. |
 | 19 | Konak · Tvrđava Pećigrad | **Kapija** | velika ulazna vrata | U tvrđavu se ulazi kroz kapiju, a u ajet kroz riječ koju poznaješ. |
 | 20 | Han · Stari grad Podzvizd | **Gajret** | trud, zalaganje | Još malo gajreta, pa je Velika Kladuša pred tobom! |
-| 21 | Musafirhana · Gradska džamija, Cazin | **Mahala** * | gradska četvrt, susjedstvo | U mahali se svi poznaju. Nazovi selam, pa sjedi. |
+| 21 | Musafirhana · Gradska džamija, Cazin | **Mahala** * | gradska četvrt, susjedstvo | Od hrđavog komšije i u trećoj mahali zarar ima. (Ljubušak 1887, str. 342) |
 | 22 | Konak · Japodski otoci na rijeci Uni | **Behar** | cvijet voćke | Prvo behar, pa plod. Riječ koju danas ponoviš sutra prepoznaš u ajetu. |
 | 23 | Han · Kanjon rijeke Une | **Derman** | lijek, pomoć | Za zaborav ima derman: ponavljanje. |
 | 24 | Musafirhana · Nacionalni park Una – Vodopad Štrbački buk | **Mašala** | izraz divljenja | MašaAllah, kakav pogled! MašaAllah i na tvom trudu. |
-| 25 | Konak · Gradska otoka na Uni, Bihać | **Avlija** * | kućno dvorište | Hlad u avliji i hladna boza. Sjedi i predahni. |
+| 25 | Konak · Gradska otoka na Uni, Bihać | **Avlija** * | kućno dvorište | Počisti prvo svoju avliju! (E. Spahić, Paremia 22/2013) |
 | 26 | Han · Vodopad Blihe kod Sanskog Mosta | **Bereket** | blagoslov, obilje dobra | Malo, ali redovno: u tome je bereket. |
 | 27 | Musafirhana · Dabarska pećina i izvor rijeke Dabar | **Merhaba** | pozdrav | Merhaba! |
 | 28 | Konak · Hamza-begova džamija, Sanski Most | **Bezbeli** * | naravno, dabome | Idemo li dalje? Bezbeli! |
-| 29 | Han · Veliko i Malo Plivsko jezero | **Ćejf** * | užitak, zadovoljstvo | Limunada s medom uz jezero: sve po ćejfu. |
+| 29 | Han · Veliko i Malo Plivsko jezero | **Ćejf** * | užitak, zadovoljstvo | Nijedan ćejf nije skup. (E. Spahić, Paremia 22/2013) |
 | 30 | Musafirhana · Mlinčići na Plivi | **Nafaka** | opskrba | I znanje je nafaka. |
 | 31 | Konak · Vodopad rijeke Plive, Jajce | **Seir** * | gledanje iz užitka | Sjedi i seiri: vodopad nasred grada! |
-| 32 | Han · Planina Vlašić (stijena Galica) | **Selamet** * | sigurnost, spokoj | S Vlašića siđi u selametu. |
+| 32 | Han · Planina Vlašić (stijena Galica) | **Selamet** * | sigurnost, spokoj | Sabur – selamet. Strpljen – spašen. (Wikicitat, Bosanske poslovice) |
 | 33 | Musafirhana · Izvor Plava voda, Travnik | **Muhabet** | razgovor u prisnom društvu | Kahva uz Plavu vodu se ćejfi, radi muhabeta. |
 | 34 | Konak · Vezirska turbeta i Travnička sahat-kula | **Vakat** | vrijeme | Sahat-kula podsjeća: vakat prođe, a naučeno ostaje. |
 | 35 | Han · Handanagina džamija i Stari grad Prusac | **Ibret** | pouka | Stari grad je ibret: i kamen se kruni, a znanje se prenosi. |
@@ -68,10 +68,10 @@ Riječi označene sa * imaju nov prijedlog poslije korisnikovih ispravki; ostalo
 | 62 | Han · Pješčane piramide kod Foče | **Sijelo** | večernje druženje | Uštipci su gotovi, sijelo može početi. Preporuči aplikaciju drugima! |
 | 63 | Musafirhana · Careva džamija, Foča | **Insan** | čovjek | Insan uči dok je živ. |
 | 64 | Konak · Turhan Emin-begova džamija, Ustikolina | **Džezva** | posuda za kuhanje kahve | Džezva traži strpljenje, a dobra kahva ga vrijedi. |
-| 65 | Han · Rijeka Žepa i kameni most na Žepi | **Sevap** * | dobro djelo | Pomozi nekom da uči. Sevap je! |
+| 65 | Han · Rijeka Žepa i kameni most na Žepi | **Sevap** * | dobro djelo | I jedan grijeh mnogo je, a hiljadu sevapa malo je! (Ljubušak 1887, str. 215) |
 | 66 | Musafirhana · Kanjon rijeke Drine | **Čikma** | slijepa uličica | Kad zapne, nije čikma. Vrati se korak i ponovi riječ. |
 | 67 | Konak · Džamija Kušlat na stijeni | **Mahsuz** | posebno, namjenski | Do Kušlata se ne ide usput, nego mahsuz. Mahsuz i ti nekom u zijaret otiđi! |
-| 68 | Han · Zvornička tvrđava (Kula grad) | **Pendžer** * | prozor | Otvori pendžer: Drina k’o na dlanu! |
+| 68 | Han · Zvornička tvrđava (Kula grad) | **Veresija** * | kupovina na dug | Od gotovine nikad veresiju ne gradi. (Ljubušak 1887, str. 370) |
 | 69 | Musafirhana · Izvor rijeke Bioštice | **Sač** * | metalni poklopac pod kojim se peče | Sirnica ispod sača. Kad zamiriše, nema čekanja! |
 | 70 | Konak · Zaštićeni pejzaž Bijambare | **Merdžan** * | koralj | Čuvaj naučeno k’o merdžan. |
 | 71 | Han · Vodopad Skakavac kod Sarajeva | **Zijaret** | posjeta | Lijep je zijaret vodopadu, a još ljepši rodbini. Kome ćeš ti? |
@@ -82,7 +82,7 @@ Riječi označene sa * imaju nov prijedlog poslije korisnikovih ispravki; ostalo
 | 76 | Konak · Planina Trebević | **Teferič** * | izlet i druženje u prirodi | Teferič na Trebeviću: salep, uštipci i Sarajevo pod nogama. |
 | 77 | Han · Ali-pašina džamija | **Bašča** | vrt | Znanje je kao bašča: traži da se zalijeva. Zato ponavljamo. |
 | 78 | Musafirhana · Careva ćuprija | **Divan** | razgovor, sijelo | Na ćupriji se zastane radi divana, pa se ide dalje. |
-| 79 | Konak · Brusa bezistan i Kazandžiluk | **Ćepenak** * | drveni kapak na starom dućanu | Ćepenci su podignuti, čaršija radi. Bujrum! |
+| 79 | Konak · Brusa bezistan i Kazandžiluk | **Zanat** * | ručni posao koji se uči | Čovjek bez zanata kao kuća bez hajata. (Ljubušak 1887, str. 198) |
 | 80 | Han · Morića han | **Han** | svratište za putnike | U Morića han su stizali putnici i karavane. Danas stižeš i ti! |
 | 81 | Musafirhana · Ferhadija džamija, Sarajevo | **Kaldrma** | ulica popločana kamenom | Kaldrma se slaže kamen do kamena. Iza tebe je već preko hiljadu riječi! |
 | 82 | Konak · Kuršumlija medresa | **Medresa** * | islamska škola | Kuršumlija medresa je iz 1537. godine. |

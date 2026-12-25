@@ -13,11 +13,10 @@
 | **Bereket** | blagoslov, obilje dobra |
 | **Bezbeli** | naravno, dabome |
 | **Bisage** | dvostruka torba za put, preko sedla ili ramena |
-| **Bujrum** | poziv gostu, dobrodošlica |
+| **Bujrum** | poziv gostu, izvoli |
 | **Čaršija** | trgovačko središte grada |
 | **Čikma** | slijepa uličica |
 | **Ćejf** | užitak, zadovoljstvo |
-| **Ćepenak** | drveni kapak na starom dućanu |
 | **Ćilim** | tkani prostirač |
 | **Ćuprija** | most |
 | **Defter** | bilježnica |
@@ -36,15 +35,16 @@
 | **Hajr** | dobro |
 | **Han** | svratište za putnike |
 | **Harf** | slovo |
+| **Hatar** | obzir, naklonost prema nekome |
 | **Hedija** | dar, poklon |
 | **Ibret** | pouka |
 | **Ibrik** | bakrena posuda za vodu |
-| **Ikram** | gošćenje, počast gostu |
 | **Ilum** | znanje |
 | **Insan** | čovjek |
 | **InšAllah** | ako Bog da |
 | **Izun** | dozvola |
 | **Jazuk** | šteta, grehota |
+| **Jorgan** | pokrivač za spavanje |
 | **Kaldrma** | ulica popločana kamenom |
 | **Kapija** | velika ulazna vrata |
 | **Kelime** | riječ |
@@ -64,7 +64,6 @@
 | **Ne bendati** | ne obazirati se |
 | **Nije hića** | nije žurba |
 | **Nimet** | blagodat |
-| **Pendžer** | prozor |
 | **Rahat** | miran, bezbrižan |
 | **Rahatluk** | spokojstvo, ugodnost |
 | **Sabah** | zora |
@@ -82,9 +81,10 @@
 | **Sokak** | uska ulica |
 | **Šadrvan** | ukrasna česma, vodoskok |
 | **Šeher** | grad |
-| **Taze** | svježe |
 | **Teferič** | izlet i druženje u prirodi |
 | **Vakat** | vrijeme |
+| **Veresija** | kupovina na dug |
 | **Zahmetli** | teško, naporno |
+| **Zanat** | ručni posao koji se uči |
 | **Zeman** | vrijeme |
 | **Zijaret** | posjeta |
