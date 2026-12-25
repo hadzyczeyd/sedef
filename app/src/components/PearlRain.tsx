@@ -17,7 +17,7 @@ export function PearlRain({ count, startDelay = 0, times = 3 }: {
 }) {
   const { width, height } = useWindowDimensions();
   const [drops] = useState(() => Array.from({ length: Math.max(0, Math.min(60, count)) }, () => ({
-    x: Math.random(), delay: startDelay + Math.random() * 2500, duration: 2200 + Math.random() * 1800, size: 14 + Math.random() * 14, times,
+    x: Math.random(), delay: startDelay + Math.random() * 2500, duration: 2200 + Math.random() * 1800, size: 20 + Math.random() * 18, times,
   })));
   if (!drops.length) return null;
   return (

@@ -1,7 +1,7 @@
 import RUTA from '@/content/ruta.json';
 
 /**
- * Nagrade (koncept „Korak po korak kroz Bosnu“, content/bs/ruta.csv):
+ * Nagrade (put kroz Bosnu, content/bs/ruta.csv):
  *   lekcija → 1–3 bisera (ocjena = valuta); ponavljanje +2, kraj etape +5
  *   biseri → okrijepa na odmorištu (tri jela/pića TE stanice), ide u ruksak
  *   cilj etape → etapna nagrada u „Moju seharu“ + poruka; kraj regije → trofej obuće

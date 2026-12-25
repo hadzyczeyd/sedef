@@ -11,6 +11,7 @@ import { Alert, Platform, Pressable, StyleSheet, Text, View } from 'react-native
 
 import { ArabicText } from '@/components/ArabicText';
 import { targetSegments } from '@/components/Fragment';
+import { APP_NAME } from '@/components/Logo';
 import { Screen } from '@/components/Screen';
 import { Body, Btn, Card } from '@/components/ui';
 import { EXAMPLE_BY_ID, refLabel, type Example } from '@/content';
@@ -39,14 +40,14 @@ function pdfHtml(items: Example[], title: string, source: string) {
     const de = seg ? seg.map((x) => (x.on ? `<b>${esc(x.t)}</b>` : esc(x.t))).join('') : esc(ctx);
     return `<div class="item"><div class="ref">${esc(refLabel(e))}</div><div class="ar" dir="rtl" lang="ar">${esc(arabicOf(e))}</div><div class="de">${de}</div></div>`;
   }).join('');
-  return `<!doctype html><html lang="de"><head><meta charset="utf-8"><title>${esc(title)}</title><style>
+  return `<!doctype html><html lang="bs"><head><meta charset="utf-8"><title>${esc(title)}</title><style>
     body { font-family: -apple-system, Roboto, 'Segoe UI', Arial, sans-serif; color: #12233A; margin: 28px; }
     h1 { color: #0F4A24; font-size: 22px; margin: 0 0 4px; } .sub { color: #5B6B7D; font-size: 12px; margin-bottom: 18px; }
     .item { border: 1px solid #DCE4EC; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; page-break-inside: avoid; }
     .ref { color: #5B6B7D; font-size: 12px; font-weight: 700; }
     .ar { font-family: 'Amiri Quran', 'Amiri', 'Noto Naskh Arabic', 'Scheherazade New', 'Traditional Arabic', serif; font-size: 26px; line-height: 1.9; text-align: right; margin: 6px 0; }
     .de { font-size: 15px; line-height: 1.35; } .de b { color: #0F4A24; } .foot { color: #8A97A6; font-size: 10px; margin-top: 18px; }
-  </style></head><body><h1>${esc(title)}</h1><div class="sub">Riječ po riječ kroz Kuran · ${fmtDate(new Date())}</div>${rows}<div class="foot">${esc(source)}</div></body></html>`;
+  </style></head><body><h1>${esc(title)}</h1><div class="sub">${APP_NAME} · ${fmtDate(new Date())}</div>${rows}<div class="foot">${esc(source)}</div></body></html>`;
 }
 
 export default function Saved() {

@@ -222,7 +222,7 @@ function LessonScreen({ id }: { id: string }) {
         {/* nagrada: 1–3 bisera (ocjena lekcije se računa u pozadini, bez zastavica) */}
         <Animated.View entering={FadeInDown.delay(300)} style={s.rewardLine}>
           <View style={s.rewardVal}>
-            <Pearl size={22} />
+            <Pearl size={36} />
             <Text style={[s.rewardNum, { color: BRAND.navy }]}>+{reward?.gems ?? 0}</Text>
           </View>
         </Animated.View>
@@ -315,6 +315,6 @@ const s = StyleSheet.create({
   rewardLine: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 14, alignSelf: 'center', backgroundColor: C.card, borderRadius: 16, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, paddingVertical: 8, paddingHorizontal: 18 },
   rewardHint: { fontFamily: F.text, fontSize: 12, color: C.inkSoft, textAlign: 'center', marginTop: -6 },
   reviewHint: { fontFamily: F.text, fontSize: 13, color: C.inkSoft, textAlign: 'center' },
-  rewardVal: { flexDirection: 'row', alignItems: 'center', gap: 3 },
+  rewardVal: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   rewardNum: { fontFamily: F.bold, fontSize: 18 },
 });

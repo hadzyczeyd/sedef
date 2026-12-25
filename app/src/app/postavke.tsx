@@ -33,14 +33,14 @@ const IMPRINT = [
   ...(EMAIL ? [`E-mail: ${EMAIL}`] : []),
   '',
   `Ideja, sadržaj i razvoj: ${AUTHOR}`,
-  `Predmet: aplikacija za učenje „Riječ po riječ kroz Kuran“, projekat učenja autora ${AUTHOR}.`,
+  `Predmet: aplikacija za učenje „MERDŽAN“, projekat učenja autora ${AUTHOR}.`,
   'Osnovni smjer (§ 25 st. 4 MedienG): aplikacija za učenje najčešćih riječi Kurana u kontekstu ajeta. Aplikacija ne nudi tumačenje (tefsir).',
 ].join('\n');
 const COPYRIGHT = '© 2026 Zejd Hadzic. Sva prava zadržana. Izgled, programski kod, put učenja, ilustracije i vlastiti tekstovi aplikacije zaštićeni su autorskim pravom. Sadržaj trećih strana (vidi „Izvori“) i open-source softver podliježu svojim licencama.';
 
 // Privatnost (kratko)
 const PRIVACY = [
-  'Aplikacija „Riječ po riječ kroz Kuran“ radi potpuno bez interneta. Nema pristup internetu, nema reklama, nema analitike ni praćenja i nema korisničkog naloga.',
+  'Aplikacija „MERDŽAN“ radi potpuno bez interneta. Nema pristup internetu, nema reklama, nema analitike ni praćenja i nema korisničkog naloga.',
   'Ime profila, napredak, sačuvani ajeti i postavke čuvaju se samo na ovom uređaju i ne šalju se nama ni trećim stranama. Nema automatske rezervne kopije u oblak.',
   'Podrška projektu (dobrovoljno): kad pod „Pokaži zahvalnost“ izabereš iznos, plaćanje obavlja Google Play. Mi ne dobijamo podatke o plaćanju; vrijede pravila privatnosti Googlea.',
   'Samo kad sam izabereš „Podijeli kao PDF“, pravi se PDF fajl i predaje aplikaciji koju izabereš.',

@@ -1,6 +1,7 @@
 import { StyleSheet, Text, View } from 'react-native';
 
 import { BootIcon } from '@/components/EtappeIcon';
+import { Pearl } from '@/components/Pearl';
 import { Screen } from '@/components/Screen';
 import { Btn, Card, Label } from '@/components/ui';
 import { LESSONS, quranCoverage } from '@/content';
@@ -25,7 +26,7 @@ const REWARDS: Row[] = [
   ['boot', 'Learn words', 'Each word is one step on your path. The path leads through 20 stages from the valley to the summit.'],
   ['📍', 'Stage', 'The small sign at the top shows which stage you are on (1–20).'],
   ['✨', 'Flags', 'After each lesson you get 1–3 flags: 3 = no mistakes. You can repeat a lesson to get all 3.'],
-  ['⚪', 'Crystals', 'Every flag gives you 1 crystal. Reviewing words gives +2.'],
+  ['pearl', 'Crystals', 'Every flag gives you 1 crystal. Reviewing words gives +2.'],
   ['🫖', 'Rest stop & hut','After every 10 words you reach a rest stop: find the pairs, then get a refreshment at the hut kiosk.'],
   ['boot', 'Equipment', 'Buy new hiking boots with crystals – you wear them from the next stage.'],
   ['🏅', 'Hiking badge', 'At the end of each stage you receive its badge.'],
@@ -57,7 +58,8 @@ function Section({ title, rows }: { title: string; rows: Row[] }) {
           {/* „boot“ = obuća iz aplikacije (ona koju učenik nosi), ne emoji */}
           {icon === 'boot'
             ? <View style={s.iconBox}><BootIcon size={32} color={p.boots} /></View>
-            : <Text style={s.icon}>{icon}</Text>}
+            : icon === 'pearl' ? <View style={s.iconBox}><Pearl size={30} /></View>
+              : <Text style={s.icon}>{icon}</Text>}
           <View style={{ flex: 1 }}>
             <Text style={s.title}>{tr(name)}</Text>
             <Text style={s.text}>{tr(text)}</Text>

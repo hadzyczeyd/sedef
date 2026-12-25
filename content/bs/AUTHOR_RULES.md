@@ -1,4 +1,4 @@
-# Pravila: bosanska značenja za „Riječ po riječ kroz Kuran“
+# Pravila: bosanska značenja za „MERDŽAN“
 
 Pripremaš sadržaj za bosansku aplikaciju za učenje oblika kur'anskih riječi (za mlade, školski nivo). Radiš samo s fajlovima. Sve što pišeš je na **bosanskom (ijekavica, latinica)**.
 

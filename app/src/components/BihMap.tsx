@@ -7,10 +7,12 @@
  * Zaključane regije su blijedi papir. Obris: content/bs/bih-outline.mjs (iz loga), koordinate 0–900.
  */
 import { memo } from 'react';
-import Svg, { Circle, ClipPath, Defs, G, Mask, Path, Pattern, RadialGradient, Rect, Stop, Text as SvgText } from 'react-native-svg';
+import Svg, { Circle, ClipPath, Defs, G, Mask, Path, Pattern, RadialGradient, Rect, Stop, Text as SvgText, Image as SvgImage } from 'react-native-svg';
 
 import OUTLINE from '@/content/bih-outline.json';
 import { F, NIGHT } from '@/theme';
+
+import { PEARL } from './Pearl';
 
 import { KILIM_SHAPES } from './Kilim';
 
@@ -119,9 +121,10 @@ export const BihMap = memo(function BihMap({ size, open, reached, current, names
         const n = i + 1, now = n === current, got = reached[i];
         return (
           <G key={n} opacity={got || now ? 1 : 0.45}>
-            {now ? <Circle cx={x} cy={y} r={24} fill="none" stroke="#C89D46" strokeWidth={7} /> : null}
-            <Circle cx={x} cy={y} r={now ? 17 : 12} fill={got || now ? '#FBF7EE' : '#ECE6DA'} stroke="rgba(35,31,29,0.6)" strokeWidth={3} />
-            {got || now ? <Circle cx={x - 4} cy={y - 4} r={now ? 5 : 3.5} fill="#fff" /> : null}
+            {now ? <Circle cx={x} cy={y} r={29} fill="none" stroke="#C89D46" strokeWidth={7} /> : null}
+            {got || now
+              ? <SvgImage href={PEARL} x={x - (now ? 24 : 19)} y={y - (now ? 24 : 19)} width={now ? 48 : 38} height={now ? 48 : 38} />
+              : <Circle cx={x} cy={y} r={12} fill="#ECE6DA" stroke="rgba(35,31,29,0.6)" strokeWidth={3} />}
           </G>
         );
       })}

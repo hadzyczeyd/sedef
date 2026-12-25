@@ -13,7 +13,7 @@ import { regionOf } from '@/lib/rewards';
 import { C, F, NIGHT, regionIdx } from '@/theme';
 
 /**
- * Mapa putovanja „Korak po korak kroz Bosnu“: starinska karta BiH s ćilim-mustrom (BihMap, varijanta A).
+ * Mapa putovanja kroz Bosnu: starinska karta BiH s ćilim-mustrom (BihMap, varijanta A).
  * Regija se oboji čim se stigne do njene prve etape; biser na cilju svake završene etape.
  */
 export default function MapScreen() {
@@ -32,7 +32,6 @@ export default function MapScreen() {
     <Screen footer={<Btn kind="secondary" title={tr('Back to the path')} icon="map" onPress={goBack} />}>
       <View style={s.paper}>
         <Text style={s.title} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Bosnia and Herzegovina')}</Text>
-        <Text style={s.kicker} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Step by step through Bosnia')}</Text>
         <BihMap size={size} open={open} reached={reached} current={current} names={LEVELS.map((lv) => lv.name)} />
         <Text style={s.meta} maxFontSizeMultiplier={MAX_FONT_MULT}>
           {tr('Level {n}', { n: current })} · {LEVELS[current - 1]?.name} · {tr('{a} of {b} regions', { a: open.filter(Boolean).length, b: open.length })}
@@ -57,7 +56,6 @@ const s = StyleSheet.create({
     borderWidth: 1.5, borderColor: NIGHT ? '#4A563F' : '#D9C69C', borderCurve: 'continuous',
   },
   title: { fontFamily: F.bold, fontSize: 20, color: MAP_INK, letterSpacing: 0.5, marginTop: 4 },
-  kicker: { fontFamily: F.medium, fontSize: 11, color: MAP_INK, opacity: 0.7, letterSpacing: 2, textTransform: 'uppercase' },
   meta: { fontFamily: F.bold, fontSize: 14, color: MAP_INK, textAlign: 'center', marginBottom: 4 },
   legend: { backgroundColor: C.card, borderRadius: 18, padding: 12, gap: 8, borderWidth: 2, borderColor: C.line },
   legendRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },

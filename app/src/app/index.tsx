@@ -89,7 +89,7 @@ export default function Home() {
           {/* mala tabla etape = trenutna etapa (1–21) */}
           <EtappeMiniSign n={currentLevel.n} label={tr('Level {n}', { n: currentLevel.n })} />
           <Pressable onPress={() => go('/regeln')} accessibilityRole="button" accessibilityLabel={tr('{n} gems, open shop', { n: p.gems })}>
-            <Chip glyph={<Pearl size={18} />} text={p.gems} color={PAL.goldBright} bg={PAL.emeraldDeep} />
+            <Chip glyph={<Pearl size={24} />} text={p.gems} color={PAL.goldBright} bg={PAL.emeraldDeep} />
           </Pressable>
           <View style={{ flex: 1 }} />
           {/* mapa putovanja: karta BiH s ćilimom */}

@@ -27,7 +27,7 @@ export function Kiosk({ camp }: { camp: string }) {
     <View style={s.box}>
       <View style={s.head}>
         <Text style={s.title}>🫖 {tr('Hut kiosk')}</Text>
-        <View style={s.balance}><Pearl size={15} /><Text style={s.balanceN}>{p.gems}</Text></View>
+        <View style={s.balance}><Pearl size={24} /><Text style={s.balanceN}>{p.gems}</Text></View>
       </View>
       <Text style={s.lead} maxFontSizeMultiplier={1.2}>{tr('Treat yourself to something – or save your pearls for later.')}</Text>
       <View style={{ gap: 8 }}>
@@ -41,7 +41,7 @@ export function Kiosk({ camp }: { camp: string }) {
               <Text style={s.emoji}>{it.emoji}</Text>
               <Text style={s.name} maxFontSizeMultiplier={1.2}>{it.name}</Text>
               {isBought ? <Ionicons name="checkmark-circle" size={20} color={C.ok} /> : (
-                <View style={s.price}><Pearl size={13} pale={!afford} /><Text style={[s.priceN, !afford && { color: C.inkSoft }]}>{it.price} KM</Text></View>
+                <View style={s.price}><Pearl size={22} pale={!afford} /><Text style={[s.priceN, !afford && { color: C.inkSoft }]}>{it.price} KM</Text></View>
               )}
             </Pressable>
           );

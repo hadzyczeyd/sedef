@@ -1,9 +1,11 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
+import type { ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 
 import { Avatar } from '@/components/Avatar';
 import { BootIcon, EtappeIcon } from '@/components/EtappeIcon';
+import { Pearl } from '@/components/Pearl';
 import { Screen } from '@/components/Screen';
 import { TextSizePicker } from '@/components/TextSizePicker';
 import { Btn, Card, Label, type IconName } from '@/components/ui';
@@ -59,7 +61,7 @@ export default function ProfileScreen() {
         {/* Lektionen = gelernte Wörter, zato samo jedna kartica */}
         <Stat narrow={narrow} icon="book" color={C.pri} n={words} of={LESSONS.length} label={tr('words learned')} />
         <Stat narrow={narrow} icon="sparkles" color={C.gold} n={flags} label={tr('flags')} />
-        <Stat narrow={narrow} icon="ellipse" color="#B9AE9C" n={p.gems} label={tr('crystals')} onPress={() => go('/regeln')} />
+        <Stat narrow={narrow} glyph={<Pearl size={20} />} color={C.ink} n={p.gems} label={tr('crystals')} onPress={() => go('/regeln')} />
         <Stat narrow={narrow} icon="ribbon" color={C.goldDark} n={stagesDone.length} of={LEVELS.length} label={tr('stages')} />
       </View>
 
@@ -113,12 +115,12 @@ export default function ProfileScreen() {
   );
 }
 
-function Stat({ icon, color, n, of, label, onPress, narrow }: { icon: IconName; color: string; n: number; of?: number; label: string; onPress?: () => void; narrow: boolean }) {
+function Stat({ icon, glyph, color, n, of, label, onPress, narrow }: { icon?: IconName; /** umjesto ikone, npr. <Pearl /> */ glyph?: ReactNode; color: string; n: number; of?: number; label: string; onPress?: () => void; narrow: boolean }) {
   const box = [s.stat, narrow && { flexBasis: '45%' as const }];
   const body = (
     <>
       <View style={s.statTop}>
-        <Ionicons name={icon} size={16} color={color} />
+        {glyph ?? (icon ? <Ionicons name={icon} size={16} color={color} /> : null)}
         {/* uzak ekran ili veliki font: broj i oznaka se smanje umjesto da se riječ prelomi */}
         <Text style={[s.statN, { color, flexShrink: 1 }]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.6}>{n}{of ? <Text style={s.statOf}>/{fmtNum(of)}</Text> : null}</Text>
       </View>

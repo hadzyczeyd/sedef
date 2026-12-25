@@ -8,7 +8,7 @@ import { tr } from '@/lib/i18n';
 import { useProgress } from '@/lib/progress';
 import { C, F, fmtNum } from '@/theme';
 
-import { BRAND, BrandLockup } from './Logo';
+import { BrandLockup } from './Logo';
 import { ProfileForm } from './ProfileForm';
 import { Card, type IconName } from './ui';
 
@@ -28,8 +28,7 @@ export function Welcome() {
       <ScrollView contentContainerStyle={s.scroll} keyboardShouldPersistTaps="handled">
         <View style={s.inner}>
           <View style={{ alignItems: 'center', gap: 6 }}>
-            <BrandLockup size={170} />
-            <Text style={s.tagline}>{tr('Discover the most frequent words of the Qur’an in the context of the verses')}</Text>
+            <BrandLockup size={190} />
             <Text style={s.h1}>Es-Selamu alejkum!</Text>
             {/* najvažnije odmah: šta se uči, pa PDF lista i „Meine Wörter“ */}
             <Text style={s.goal}>{tr('Learn {n} of the most frequent words of the Qur’an in their context.', { n: fmtNum(LESSONS.length) })}</Text>
@@ -58,7 +57,6 @@ const s = StyleSheet.create({
   scroll: { paddingVertical: 24 },
   inner: { width: '100%', maxWidth: 560, alignSelf: 'center', paddingHorizontal: 20, gap: 20 },
   h1: { fontFamily: F.bold, fontSize: 26, color: C.ink, textAlign: 'center', marginTop: 8 },
-  tagline: { fontFamily: F.bold, fontSize: 17, lineHeight: 24, color: BRAND.navy, textAlign: 'center', marginTop: -2 },
   goal: { fontFamily: F.bold, fontSize: 17, lineHeight: 23, color: C.ink, textAlign: 'center' },
   h2: { fontFamily: F.bold, fontSize: 21, color: C.ink },
   hint: { fontFamily: F.medium, fontSize: 15, lineHeight: 21, color: C.ink, textAlign: 'center' },
