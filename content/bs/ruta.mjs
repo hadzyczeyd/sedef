@@ -37,7 +37,7 @@ const typeOf = (t) => {
 };
 
 const errors = [];
-// predah: vrsta mjesta (Konak, Han, Musafirhana) i poruka, redom kojim odmorišta idu u ruta.csv
+// predah: poruka, redom kojim odmorišta idu u ruta.csv
 const PREDAH = fs.readFileSync(path.join(ROOT, 'content/bs/predah.txt'), 'utf8').split(/\r?\n/)
   .filter((l) => l.trim() && !l.startsWith('#')).map((l) => l.split(' | ').map((x) => x.trim()));
 let nr = 0;
@@ -56,11 +56,9 @@ const stations = rows.map((r, i) => {
     ...(t('Popup_Poruka') ? { popup: t('Popup_Poruka') } : {}),
   };
   if (type === 'rest') {
-    const [no, kind, place, msg] = PREDAH[nr++] ?? [];
+    const [no, place, msg] = PREDAH[nr++] ?? [];
     if (Number(no) !== nr || place !== st.place || !msg) errors.push(`predah ${nr}: „${place}“ ne odgovara mjestu „${st.place}“`);
-    if (!['Konak', 'Han', 'Musafirhana'].includes(kind)) errors.push(`predah ${nr}: nepoznata vrsta ${kind}`);
-    if (/džamij/i.test(st.place) && kind !== 'Musafirhana') errors.push(`predah ${nr}: džamija mora biti Musafirhana`);
-    st.kind = kind; st.msg = msg;
+    st.msg = msg;
   }
   if (!levels[level - 1]?.sections[k - 1]) errors.push(`${st.camp}: nema takvog odmorišta u levels.json`);
   if (type === 'rest' && st.food.length !== 3) errors.push(`${st.camp}: odmorište bez tri okrijepe`);

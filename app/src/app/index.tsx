@@ -24,7 +24,7 @@ import { tr } from '@/lib/i18n';
 import { go } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
 import { Pearl } from '@/components/Pearl';
-import { bootName, prizeBoots, regionOf, stationOf } from '@/lib/rewards';
+import { bootName, prizeBoots, regionOf } from '@/lib/rewards';
 import { C, F, NERETVA_REGION, NIGHT, PAL, groundOf, journeyLabel, levelColor, regionIdx, restOf, restOfCamp, stageJourneyLabel, type EtapaSymbol, type LevelColor } from '@/theme';
 
 // Staza: svaki čvor ima red fiksne visine; pomak lijevo-desno daje vijugavu stazu.
@@ -300,7 +300,7 @@ const LevelSection = memo(function LevelSection({ level, width, completed, next,
         {items.map((id, i) => {
           const camp = campById(id);
           const rest = camp ? restOf(level.n, i === items.length - 1) : null;
-          const restName = rest ? stationOf(id)?.kind ?? tr(rest.label) : '';
+          const restName = rest ? tr(rest.label) : '';
           return (
             <View key={id} style={[s.nodeSlot, { top: i * ROW, left: xs[i] - 50 }]}>
               <PathNode title={rest ? restName : lessonById(id)?.title ?? ''} restSymbol={rest?.symbol}

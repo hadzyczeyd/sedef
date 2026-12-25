@@ -26,7 +26,7 @@ import { C, F, etapaOf, levelColor, restOfCamp } from '@/theme';
 
 /**
  * Odmorište na kraju dionice (10 riječi): odmori se, pa ponovi.
- *  1. dolazak: mjesto i regija — okrijepa u Halal kiosku PO IZBORU, „Ponovi riječi“ OBAVEZNO;
+ *  1. dolazak: mjesto i regija — Halal sofra PO IZBORU, „Ponovi riječi“ OBAVEZNO;
  *  2. ponavljanje („Spoji parove“); tek tada se odmorište računa kao pređeno;
  *  3. „Nastavi put“ → sljedeća riječ (prije ponavljanja sljedeća dionica ostaje zaključana).
  */
@@ -85,7 +85,7 @@ function CampScreen({ id }: { id: string }) {
             nagrada i poruka dolaze na kraju, poslije ponavljanja */}
         <View style={s.stationCard}>
           <StationArt place={station?.place ?? ''} />
-          <Text style={s.stationKicker} maxFontSizeMultiplier={MAX_FONT_MULT}>{station?.kind ?? tr(rest.done)} · {regionOf(camp.level)}</Text>
+          <Text style={s.stationKicker} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr(rest.done)} · {regionOf(camp.level)}</Text>
           {station ? <Text style={s.stationPlace} maxFontSizeMultiplier={MAX_FONT_MULT}>{station.place}</Text> : null}
         </View>
         {station?.msg ? (
@@ -101,10 +101,7 @@ function CampScreen({ id }: { id: string }) {
           </View>
         ) : null}
         {food ? (
-          <>
-            <Text style={s.step} maxFontSizeMultiplier={MAX_FONT_MULT}>1. {tr('Get a refreshment')}</Text>
-            <Kiosk camp={camp.id} />
-          </>
+          <Kiosk camp={camp.id} />
         ) : null}
         <Text style={s.step} maxFontSizeMultiplier={MAX_FONT_MULT}>{stepReview}. {tr(stageEnd ? 'Review the words of the whole stage' : 'Review words')} <Text style={[s.optional, { color: color.dark }]}>– {tr(summit ? 'then you reach the goal' : 'then the journey goes on')} (+{tr('{n} pearls', { n: stageEnd ? GEMS.stageReview : GEMS.camp })})</Text></Text>
         {/* 📌 spremljeni dijelovi ajeta: dugme se pojavi poslije ponavljanja — ovdje se najavi */}
@@ -115,7 +112,7 @@ function CampScreen({ id }: { id: string }) {
     );
   }
   return (
-    <ReviewSession items={items} label={`${station?.kind ?? tr(rest.label)} · ${camp.level}.${camp.k}`} color={color.main} tint={color.soft} etapa={camp.level}
+    <ReviewSession items={items} label={`${tr(rest.label)} · ${camp.level}.${camp.k}`} color={color.main} tint={color.soft} etapa={camp.level}
       // redoslijed: ponavljanje → na kraju pohvala i šta je postignuto (riječi, % Qur'ana, biseri, nagrade)
       doneTitle={stageEnd && level ? `${level.done || tr('Stage {n} done!', { n: level.n })} – ${tr('{g} pearls won', { g: stageGems })}` : tr('Words reviewed!')}
       doneSymbol={rest.symbol} reviewHint={stageEnd}

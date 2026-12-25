@@ -24,7 +24,7 @@ function Sahan({ size }: { size: number }) {
   );
 }
 
-/** Znak okrijepe iz Halal kioska: slano = sahan, piće i slatko = emoji. */
+/** Znak okrijepe s Halal sofre: slano = sahan, piće i slatko = emoji. */
 export function KioskIcon({ item, size }: { item: KioskItem; size: number }) {
   return (
     <View style={[s.box, { width: size * 1.45 }]} accessible={false}>

@@ -16,8 +16,8 @@ export interface Station {
   camp: string; word: number; level: number; region: string; type: StationType; place: string;
   /** [slano, piće, slatko] */
   food: string[];
-  /** samo predah: vrsta mjesta (Konak, Han, Musafirhana) i poruka (content/bs/predah.txt) */
-  kind?: string; msg?: string;
+  /** samo predah: poruka (content/bs/predah.txt) */
+  msg?: string;
   prize?: string; trophy?: string; popup?: string;
 }
 export const STATIONS = RUTA as Station[];
@@ -32,7 +32,7 @@ export type KioskKind = 'salty' | 'drink' | 'sweet';
 /** `emoji` za piće i slatko; slano jelo ima crtež sahana (components/KioskIcon) */
 export interface KioskItem { id: string; emoji?: string; name: string; price: number; kind: KioskKind }
 /**
- * Cijene u KM (konvertibilna marka; 1 biser = 1 KM), kao u pravom halal kiosku (odluka autora 8.12.2026.):
+ * Cijene u KM (konvertibilna marka; 1 biser = 1 KM), kao u pravom kiosku (odluka autora 8.12.2026.):
  * slano jelo 10–12 KM, piće 3–5 KM, desert 5–7 KM. Cijena je stalna za svaku stanicu (izvedena iz broja riječi).
  */
 const SLOTS: { kind: KioskKind; emoji?: string; min: number; max: number }[] = [
@@ -44,7 +44,7 @@ const item = (word: number, i: number, name: string): KioskItem => {
   const { kind, emoji, min, max } = SLOTS[i];
   return { id: `${word}-${i}`, name, kind, emoji, price: min + (Math.floor(word / 10) * 7 + i * 3) % (max - min + 1) };
 };
-/** halal kiosk jedne stanice: slano, piće i slatko (id = „riječ-mjesto“, npr. „10-0“) */
+/** halal sofra jedne stanice: slano, piće i slatko (id = „riječ-mjesto“, npr. „10-0“) */
 export function kioskOffer(campId: string): KioskItem[] {
   const st = stationOf(campId);
   return (st?.food ?? []).map((name, i) => item(st!.word, i, name));

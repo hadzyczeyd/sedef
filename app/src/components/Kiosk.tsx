@@ -27,7 +27,7 @@ export function Kiosk({ camp }: { camp: string }) {
   return (
     <View style={s.box}>
       <View style={s.head}>
-        <Text style={s.title}>🫖 {tr('Hut kiosk')}</Text>
+        <Text style={s.title}>1. {tr('Hut kiosk')} 🫖</Text>
         <View style={s.balance}><Pearl size={24} /><Text style={s.balanceN}>{p.gems}</Text></View>
       </View>
       <Text style={s.lead} maxFontSizeMultiplier={1.2}>{tr('Treat yourself to something – or save your pearls for later.')}</Text>
@@ -57,7 +57,7 @@ const s = StyleSheet.create({
   // pješčana kartica odmorišta (#EFE6D5)
   box: { backgroundColor: PAL.sand, borderRadius: 18, padding: 12, gap: 8, borderWidth: 2, borderColor: NIGHT ? C.lineDark : '#DCC9A3' },
   head: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  title: { fontFamily: F.bold, fontSize: 17, color: C.ink },
+  title: { fontFamily: F.bold, fontSize: 18, color: C.ink },
   balance: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: C.card, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4 },
   balanceN: { fontFamily: F.bold, fontSize: 15, color: C.ink },
   lead: { fontFamily: F.text, fontSize: 13, color: C.inkSoft },

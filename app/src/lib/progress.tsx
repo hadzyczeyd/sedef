@@ -12,7 +12,7 @@ import { loadItem, removeItem, saveItem } from './storage';
  * Tokom lekcije se ništa ne upisuje (staza ispod se ne iscrtava ponovo) — sve se upiše odjednom na kraju.
  *
  * Nagrade (jednostavno, vidi lib/rewards.ts): 1–3 bisera po lekciji;
- * biseri se troše u Halal kiosku na odmorištu; obuća se osvaja na kraju regije (vidi BOOTS).
+ * biseri se troše na Halal sofri na odmorištu; obuća se osvaja na kraju regije (vidi BOOTS).
  * (Stara polja xp/xpByDay/shields/shieldDays/boost/badges/reviews/days i postavke showTranslation/dailyGoal
  * se pri učitavanju brišu iz zapisa — 29.11.2026.)
  */
@@ -78,7 +78,7 @@ interface Ctx extends Saved {
   finishReview: (answers: Answer[]) => Reward;
   /** kamp (odmorište) na kraju dionice: kratko igranje s njenim riječima; biseri se troše u kiosku */
   finishCamp: (id: string, answers: Answer[]) => Reward;
-  /** Halal kiosk: zamijeni bisere za hranu/piće (false = nema dovoljno) */
+  /** Halal sofra: zamijeni bisere za hranu/piće (false = nema dovoljno) */
   buyKiosk: (items: KioskItem[]) => boolean;
   /** boja cipela na stazi za etapu n (završene etape zadržavaju svoju boju) */
   bootsOf: (level: number) => string;

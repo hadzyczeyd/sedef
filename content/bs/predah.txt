@@ -1,86 +1,86 @@
-# Predah: vrsta mjesta i poruka za 84 predaha (autorov tekst od 25.12.2026., prenosi se doslovno).
-# Red: broj | vrsta | mjesto (kao u ruta.csv) | poruka. Svaka džamija je Musafirhana (provjerava content/bs/ruta.mjs).
-1 | Musafirhana | Turalibegova (Poljska) džamija, Tuzla | Ko krene putem tražeći na njemu znanje, Allah će mu olakšati put do Dženneta.
-2 | Musafirhana | Atik Behram-begova (Šarena) džamija, Tuzla | Nek ti učenje bude s lijepim nijetom.
-3 | Musafirhana | Džamija Husejnija, Gradačac | Dovi za korisno znanje, hairli ti bilo!
-4 | Konak | Prirodno jezero Hazna | Za ibreta: pametan je onaj koji priznaje svoje neznanje.
-5 | Han | Planina Majevica (vrh Okresanica) | Uzbrdo je zahmetli, ali se s vrha dalje vidi.
-6 | Musafirhana | Džamija u Priluku | Najbolji među vama jesu oni koji uče Kur’an i druge njemu podučavaju.
-7 | Konak | Zaštićeni pejzaž Konjuh (rijeka Oskova) | Bolje polahko, ali sigurno.
-8 | Han | Djevojačka pećina kod Kladnja | Teži hatar nego sila.
-9 | Konak | Kanjon rijeke Gostelje | Malo predaha, pa opet put pod noge!
-10 | Konak | Eminagića konak, Tešanj | Ovdje na konak: Pruži se koliko ti je jorgan dug.
-11 | Han | Tešanjska sahat-kula | Sve u svoj vakat.
-12 | Musafirhana | Azizija džamija, Bosanski Šamac / Orašje | Nije sramota ne znati, sramota je ne htjeti naučiti.
-13 | Konak | Vodopad Skakavac kod Kotor Varoši | I gutljaj izvorske vode je nimet. Elhamdulillah!
-14 | Han | Kanjon rijeke Vrbas (Tijesno) | Nije belaj pogriješiti, belaj je odustati.
-15 | Musafirhana | Arnaudija džamija, Banja Luka | Niko se nije naučen rodio.
-16 | Konak | Safikadin kamen i obala Vrbasa | Još deset riječi do kraja etape! Zastani na ćupriji radi muhabeta.
-17 | Musafirhana | Čaršijska džamija, Prijedor | Jedna naučena riječ danas, jedan jasniji ajet sutra.
-18 | Han | Rijeka Sana i stari kameni most, Ključ | Više valja jedan dram pameti nego stotinu oka snage.
-19 | Konak | Tvrđava Pećigrad | Otvori oči k’o fildžane: nove riječi su pred tobom!
-20 | Han | Stari grad Podzvizd | Bez muke nema nauke!
-21 | Musafirhana | Gradska džamija, Cazin | Put u Džennet saburom je popločan.
-22 | Konak | Japodski otoci na rijeci Uni | Nijedan ćejf nije skup.
-23 | Han | Kanjon rijeke Une | Zaboravu je derman ponavljanje.
-24 | Han | Nacionalni park Una – Vodopad Štrbački buk | Nije put samo da se pređe, nego i da se upamti.
-25 | Konak | Gradska otoka na Uni, Bihać | Što možeš danas, ne ostavljaj za sutra.
-26 | Han | Vodopad Blihe kod Sanskog Mosta | Malo, ali redovno – u tome je bereket.
-27 | Musafirhana | Dabarska pećina i izvor rijeke Dabar | Je li vakat za dalje? Bezbeli!
-28 | Musafirhana | Hamza-begova džamija, Sanski Most | Na hajru ne štedi, ni na lijepoj riječi.
-29 | Han | Veliko i Malo Plivsko jezero | Ko pita, taj ne skita.
-30 | Konak | Mlinčići na Plivi | Zrno po zrno pogača, kamen po kamen palača.
-31 | Konak | Vodopad rijeke Plive, Jajce | Novi dan – nova nafaka.
-32 | Han | Planina Vlašić (stijena Galica) | Sabur – selamet. Strpljen – spašen.
-33 | Musafirhana | Izvor Plava voda, Travnik | Bez razgovora nejma dogovora.
-34 | Konak | Vezirska turbeta i Travnička sahat-kula | Vakat prolazi, znanje ostaje.
-35 | Musafirhana | Handanagina džamija i Stari grad Prusac | Riječ sama malo kaže. U ajetu dobije svoj bejan.
-36 | Han | Prokoško jezero na planini Vranici | Srce bez učenja, zikra i razmišljanja zamire poput ustajale vode.
-37 | Konak | Planina Cincar i divlji livanjski konji | Kome Allah želi dobro, podari mu razumijevanje vjere.
-38 | Han | Ramsko jezero | Riječ po riječ, biser po biser – tako se niže đerdan.
-39 | Musafirhana | Planina Čvrsnica i Hajdučka vrata | S planine se vidi koliko je dunjaluk velik i lijep.
-40 | Konak | Park prirode Blidinje i Blidinjsko jezero | Jazuk je stati na pola puta.
-41 | Han | Vodopad Kravica na rijeci Trebižat | Tiha voda brijege valja.
-42 | Musafirhana | Vodopad Koćuša | Žedan nikad vode ne zaboravlja.
-43 | Konak | Rijeka Bregava i stolačke vodenice | Nema ruže bez bodljike ni insana bez mahane.
-44 | Han | Vodopad Provalije u Stocu | Još deset riječi. Uz malo gajreta, stižeš do cilja!
-45 | Musafirhana | Pećina Vjetrenica u Popovom polju | U mraku je i svjetlost jednog fenjera nimet.
-46 | Konak | Park prirode Hutovo blato | Čim tić okrilati, sam nauči lećeti.
-47 | Han | Bunski kanali | Nije dovoljno ćitab imati, valja ga i čitati.
-48 | Konak | Vrelo rijeke Bune u Blagaju | Predahni kraj vrela. Zasluženo!
-49 | Musafirhana | Koski Mehmed-pašina i Karađoz-begova džamija | Osvježi se abdestom, odmori namazom, pa nastavi.
-50 | Han | Kriva ćuprija na rijeci Radobolji | Sokak se upozna hodajući, a jezik učeći.
-51 | Musafirhana | Park prirode Rujište | Imaš izun da predahneš.
-52 | Konak | Kanjon rijeke Neretve | Znanje je amanet. Čuva se ponavljanjem.
-53 | Han | Planina Prenj (Bosanski Himalaji) | Lijep trenutak da ponoviš riječi.
-54 | Musafirhana | Boračko jezero | Jutro je pametnije od večeri!
-55 | Konak | Glavatičevo i brzaci gornjeg toka Neretve | Jedan čovjek ne može sve znati, a svi ljudi sve znadu.
-56 | Musafirhana | Čaršijska (Junuz-čauševa) džamija, Konjic | Bolje znati nego imati.
-57 | Han | Trnovačko i Orlovačko jezero na Zelengori | Jedan harf može promijeniti značenje. Pažljivo čitaj.
-58 | Konak | Planina Maglić | Maglić je najviši vrh u BiH, a za ilum vrha nema.
-59 | Han | Prašuma Perućica | Neka ti postane adet: svaki dan barem jedna nova riječ.
-60 | Musafirhana | Vodopad Skakavac u Perućici | U šutnji je pola mudrosti.
-61 | Konak | Sastavci rijeka Pive i Tare | S ahbabom je i duži put kraći.
-62 | Han | Pješčane piramide kod Foče | Podijeli aplikaciju, nek i drugima bude od koristi.
-63 | Musafirhana | Careva džamija, Foča | Insan uči dok je živ.
-64 | Musafirhana | Turhan Emin-begova džamija, Ustikolina | I jedan grijeh mnogo je, a hiljadu sevapa malo je!
-65 | Han | Rijeka Žepa i kameni most na Žepi | Prijeko preče, naokolo bliže!
-66 | Konak | Kanjon rijeke Drine | Kad zapneš, vrati se korak. Polahko se i daleko stiže.
-67 | Musafirhana | Džamija Kušlat na stijeni | Do Kušlata se ne ide usput, nego mahsuz.
-68 | Han | Zvornička tvrđava (Kula grad) | Lijepa riječ i gvozdena vrata otvara.
-69 | Konak | Izvor rijeke Bioštice | Ne pravi pitu ko ima, nego ko je naučio.
-70 | Konak | Zaštićeni pejzaž Bijambare | Svuda pođi, svojoj kući dođi.
-71 | Han | Vodopad Skakavac kod Sarajeva | Dobro pazi gostu hator, a nemoj nikome nezvan gost biti.
-72 | Musafirhana | Rijeka Miljacka i Kozija ćuprija | Insan je ćuprija preko koje svašta pređe.
-73 | Konak | Bjelašnica i selo Lukomir | Ćilim nastaje nit po nit, a znanje riječ po riječ.
-74 | Han | Kanjon rijeke Rakitnice i Studeni potok | Nema hiće, samo ne posustaj!
-75 | Musafirhana | Planina Igman (prašuma Ravna vala) | Za sofrom ruku, a među ljudima jezik pokrati.
-76 | Konak | Planina Trebević | Bezbeli da možeš još koju riječ!
-77 | Musafirhana | Ali-pašina džamija | Znanje je kao bašča: traži da se zalijeva, tj. ponavlja.
-78 | Han | Careva ćuprija | Ko iza sebe hajr ostavi, po dobru će se spominjati.
-79 | Konak | Brusa bezistan i Kazandžiluk | Čovjek bez zanata kao kuća bez hajata.
-80 | Han | Morića han | Nije znanje znanje znati, nego je znanje znanje dati!
-81 | Musafirhana | Ferhadija džamija, Sarajevo | Kaldrma se slaže kamen do kamena. Iza tebe je već preko hiljadu riječi!
-82 | Konak | Kuršumlija medresa | Nije bitno koliki ti je defter, nego šta si iz njega naučio.
-83 | Han | Sarajevska sahat-kula | U defteru su već 1.030 riječi! Ostalo je još dvadeset.
-84 | Musafirhana | Sebilj na Baščaršiji | Tvoja sehara znanja skoro je puna. Još deset riječi do velikog cilja! Allah ti dao bereketa u naučenom!
+# Predah: poruka za 84 predaha (autorov tekst od 25.12.2026., prenosi se doslovno).
+# Red: broj | mjesto (kao u ruta.csv) | poruka. Vrste Konak/Han/Musafirhana su izbačene (autor, 26.12.2026.): svuda piše „Predah“.
+1 | Turalibegova (Poljska) džamija, Tuzla | Ko krene putem tražeći na njemu znanje, Allah će mu olakšati put do Dženneta.
+2 | Atik Behram-begova (Šarena) džamija, Tuzla | Nek ti učenje bude s lijepim nijetom.
+3 | Džamija Husejnija, Gradačac | Dovi za korisno znanje, hairli ti bilo!
+4 | Prirodno jezero Hazna | Za ibreta: pametan je onaj koji priznaje svoje neznanje.
+5 | Planina Majevica (vrh Okresanica) | Uzbrdo je zahmetli, ali se s vrha dalje vidi.
+6 | Džamija u Priluku | Najbolji među vama jesu oni koji uče Kur’an i druge njemu podučavaju.
+7 | Zaštićeni pejzaž Konjuh (rijeka Oskova) | Bolje polahko, ali sigurno.
+8 | Djevojačka pećina kod Kladnja | Teži hatar nego sila.
+9 | Kanjon rijeke Gostelje | Malo predaha, pa opet put pod noge!
+10 | Eminagića konak, Tešanj | Ovdje na konak: Pruži se koliko ti je jorgan dug.
+11 | Tešanjska sahat-kula | Sve u svoj vakat.
+12 | Azizija džamija, Bosanski Šamac / Orašje | Nije sramota ne znati, sramota je ne htjeti naučiti.
+13 | Vodopad Skakavac kod Kotor Varoši | I gutljaj izvorske vode je nimet. Elhamdulillah!
+14 | Kanjon rijeke Vrbas (Tijesno) | Nije belaj pogriješiti, belaj je odustati.
+15 | Arnaudija džamija, Banja Luka | Niko se nije naučen rodio.
+16 | Safikadin kamen i obala Vrbasa | Još deset riječi do kraja etape! Zastani na ćupriji radi muhabeta.
+17 | Čaršijska džamija, Prijedor | Jedna naučena riječ danas, jedan jasniji ajet sutra.
+18 | Rijeka Sana i stari kameni most, Ključ | Više valja jedan dram pameti nego stotinu oka snage.
+19 | Tvrđava Pećigrad | Otvori oči k’o fildžane: nove riječi su pred tobom!
+20 | Stari grad Podzvizd | Bez muke nema nauke!
+21 | Gradska džamija, Cazin | Put u Džennet saburom je popločan.
+22 | Japodski otoci na rijeci Uni | Nijedan ćejf nije skup.
+23 | Kanjon rijeke Une | Zaboravu je derman ponavljanje.
+24 | Nacionalni park Una – Vodopad Štrbački buk | Nije put samo da se pređe, nego i da se upamti.
+25 | Gradska otoka na Uni, Bihać | Što možeš danas, ne ostavljaj za sutra.
+26 | Vodopad Blihe kod Sanskog Mosta | Malo, ali redovno – u tome je bereket.
+27 | Dabarska pećina i izvor rijeke Dabar | Je li vakat za dalje? Bezbeli!
+28 | Hamza-begova džamija, Sanski Most | Na hajru ne štedi, ni na lijepoj riječi.
+29 | Veliko i Malo Plivsko jezero | Ko pita, taj ne skita.
+30 | Mlinčići na Plivi | Zrno po zrno pogača, kamen po kamen palača.
+31 | Vodopad rijeke Plive, Jajce | Novi dan – nova nafaka.
+32 | Planina Vlašić (stijena Galica) | Sabur – selamet. Strpljen – spašen.
+33 | Izvor Plava voda, Travnik | Bez razgovora nejma dogovora.
+34 | Vezirska turbeta i Travnička sahat-kula | Vakat prolazi, znanje ostaje.
+35 | Handanagina džamija i Stari grad Prusac | Riječ sama malo kaže. U ajetu dobije svoj bejan.
+36 | Prokoško jezero na planini Vranici | Srce bez učenja, zikra i razmišljanja zamire poput ustajale vode.
+37 | Planina Cincar i divlji livanjski konji | Kome Allah želi dobro, podari mu razumijevanje vjere.
+38 | Ramsko jezero | Riječ po riječ, biser po biser – tako se niže đerdan.
+39 | Planina Čvrsnica i Hajdučka vrata | S planine se vidi koliko je dunjaluk velik i lijep.
+40 | Park prirode Blidinje i Blidinjsko jezero | Jazuk je stati na pola puta.
+41 | Vodopad Kravica na rijeci Trebižat | Tiha voda brijege valja.
+42 | Vodopad Koćuša | Žedan nikad vode ne zaboravlja.
+43 | Rijeka Bregava i stolačke vodenice | Nema ruže bez bodljike ni insana bez mahane.
+44 | Vodopad Provalije u Stocu | Još deset riječi. Uz malo gajreta, stižeš do cilja!
+45 | Pećina Vjetrenica u Popovom polju | U mraku je i svjetlost jednog fenjera nimet.
+46 | Park prirode Hutovo blato | Čim tić okrilati, sam nauči lećeti.
+47 | Bunski kanali | Nije dovoljno ćitab imati, valja ga i čitati.
+48 | Vrelo rijeke Bune u Blagaju | Predahni kraj vrela. Zasluženo!
+49 | Koski Mehmed-pašina i Karađoz-begova džamija | Osvježi se abdestom, odmori namazom, pa nastavi.
+50 | Kriva ćuprija na rijeci Radobolji | Sokak se upozna hodajući, a jezik učeći.
+51 | Park prirode Rujište | Imaš izun da predahneš.
+52 | Kanjon rijeke Neretve | Znanje je amanet. Čuva se ponavljanjem.
+53 | Planina Prenj (Bosanski Himalaji) | Lijep trenutak da ponoviš riječi.
+54 | Boračko jezero | Jutro je pametnije od večeri!
+55 | Glavatičevo i brzaci gornjeg toka Neretve | Jedan čovjek ne može sve znati, a svi ljudi sve znadu.
+56 | Čaršijska (Junuz-čauševa) džamija, Konjic | Bolje znati nego imati.
+57 | Trnovačko i Orlovačko jezero na Zelengori | Jedan harf može promijeniti značenje. Pažljivo čitaj.
+58 | Planina Maglić | Maglić je najviši vrh u BiH, a za ilum vrha nema.
+59 | Prašuma Perućica | Neka ti postane adet: svaki dan barem jedna nova riječ.
+60 | Vodopad Skakavac u Perućici | U šutnji je pola mudrosti.
+61 | Sastavci rijeka Pive i Tare | S ahbabom je i duži put kraći.
+62 | Pješčane piramide kod Foče | Podijeli aplikaciju, nek i drugima bude od koristi.
+63 | Careva džamija, Foča | Insan uči dok je živ.
+64 | Turhan Emin-begova džamija, Ustikolina | I jedan grijeh mnogo je, a hiljadu sevapa malo je!
+65 | Rijeka Žepa i kameni most na Žepi | Prijeko preče, naokolo bliže!
+66 | Kanjon rijeke Drine | Kad zapneš, vrati se korak. Polahko se i daleko stiže.
+67 | Džamija Kušlat na stijeni | Do Kušlata se ne ide usput, nego mahsuz.
+68 | Zvornička tvrđava (Kula grad) | Lijepa riječ i gvozdena vrata otvara.
+69 | Izvor rijeke Bioštice | Ne pravi pitu ko ima, nego ko je naučio.
+70 | Zaštićeni pejzaž Bijambare | Svuda pođi, svojoj kući dođi.
+71 | Vodopad Skakavac kod Sarajeva | Dobro pazi gostu hator, a nemoj nikome nezvan gost biti.
+72 | Rijeka Miljacka i Kozija ćuprija | Insan je ćuprija preko koje svašta pređe.
+73 | Bjelašnica i selo Lukomir | Ćilim nastaje nit po nit, a znanje riječ po riječ.
+74 | Kanjon rijeke Rakitnice i Studeni potok | Nema hiće, samo ne posustaj!
+75 | Planina Igman (prašuma Ravna vala) | Za sofrom ruku, a među ljudima jezik pokrati.
+76 | Planina Trebević | Bezbeli da možeš još koju riječ!
+77 | Ali-pašina džamija | Znanje je kao bašča: traži da se zalijeva, tj. ponavlja.
+78 | Careva ćuprija | Ko iza sebe hajr ostavi, po dobru će se spominjati.
+79 | Brusa bezistan i Kazandžiluk | Čovjek bez zanata kao kuća bez hajata.
+80 | Morića han | Nije znanje znanje znati, nego je znanje znanje dati!
+81 | Ferhadija džamija, Sarajevo | Kaldrma se slaže kamen do kamena. Iza tebe je već preko hiljadu riječi!
+82 | Kuršumlija medresa | Nije bitno koliki ti je defter, nego šta si iz njega naučio.
+83 | Sarajevska sahat-kula | U defteru su već 1.030 riječi! Ostalo je još dvadeset.
+84 | Sebilj na Baščaršiji | Tvoja sehara znanja skoro je puna. Još deset riječi do velikog cilja! Allah ti dao bereketa u naučenom!

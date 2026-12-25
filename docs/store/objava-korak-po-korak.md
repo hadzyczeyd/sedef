@@ -5,7 +5,7 @@ _U zagradama su nazivi iz engleske verzije Play Consolea. Ako developer nalog ve
 
 ## Faza A – Priprema
 
-1. **[Z]** Testiraj APK na telefonu: zvuk, rad bez interneta, kraj etape, kiosk, PDF, postavke.
+1. **[Z]** Testiraj APK na telefonu: zvuk, rad bez interneta, kraj etape, Halal sofra, PDF, postavke.
 2. **[C]** Ispravi greške iz testa.
 3. **[C]** Napravi AAB, ikonicu 512×512, naslovnu sliku 1024×500 i screenshote iz završne verzije.
 4. **[Z]** Objavi `politika-privatnosti.html` na javnoj adresi (npr. GitHub Pages ili Google Sites) i zapiši link.

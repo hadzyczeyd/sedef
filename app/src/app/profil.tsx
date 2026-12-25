@@ -82,7 +82,7 @@ export default function ProfileScreen() {
         ))}
       </Card>
 
-      {/* „Moje bisage“: šta je uzeto na odmoru u Halal kiosku */}
+      {/* „Moje bisage“: šta je uzeto na odmoru s Halal sofre */}
       <Card style={{ gap: 8, padding: 12 }}>
         <Label>{tr('My rucksack')}</Label>
         {pack.length ? (
