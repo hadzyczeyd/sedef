@@ -152,7 +152,7 @@ function CampScreen({ id }: { id: string }) {
               <Ionicons name="share-social" size={26} color={C.pri} />
               <View style={{ flex: 1 }}>
                 <Text style={s.tipTitle} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Recommend the app')}</Text>
-                <Text style={s.optional} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Share the link to MERDŽAN with family and friends.')}</Text>
+                <Text style={s.optional} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('Share the link to SEDEF with family and friends.')}</Text>
               </View>
               <Ionicons name="chevron-forward" size={20} color={C.inkSoft} />
             </Pressable>
@@ -227,7 +227,7 @@ function SummitHero() {
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.kuranrijecporijec.ba'; // = android.package u app.json (potvrđeno 2026-12-08)
 const shareApp = () => {
   // Share otvara izbornik telefona (WhatsApp, SMS …); aplikacija sama ništa ne šalje
-  void Share.share({ message: `${tr('I am learning the most frequent words of the Qur’an with MERDŽAN – free and without ads:')} ${PLAY_URL}` }).catch(() => {});
+  void Share.share({ message: `${tr('I am learning the most frequent words of the Qur’an with SEDEF – free and without ads:')} ${PLAY_URL}` }).catch(() => {});
 };
 
 const s = StyleSheet.create({
@@ -236,9 +236,9 @@ const s = StyleSheet.create({
   stationCard: { minHeight: 150, borderRadius: 22, overflow: 'hidden', justifyContent: 'flex-end', padding: 16, gap: 4, borderWidth: 1.5, borderColor: C.gold },
   stationKicker: { fontFamily: F.bold, fontSize: 13, color: '#E9D9A8', textTransform: 'uppercase', letterSpacing: 0.6 },
   stationPlace: { fontFamily: F.bold, fontSize: 23, lineHeight: 29, color: '#FAF6EE' },
-  popBack: { flex: 1, backgroundColor: 'rgba(11,42,143,0.45)', alignItems: 'center', justifyContent: 'center', padding: 20 },
+  popBack: { flex: 1, backgroundColor: 'rgba(14,36,28,0.6)', alignItems: 'center', justifyContent: 'center', padding: 20 },
   pop: { width: '100%', maxWidth: 440, backgroundColor: C.card, borderRadius: 24, padding: 20, gap: 12, borderWidth: 3, borderColor: '#E8B526' },
-  popPrize: { fontFamily: F.bold, fontSize: 18, color: '#0B2A8F', textAlign: 'center', lineHeight: 24 },
+  popPrize: { fontFamily: F.bold, fontSize: 18, color: C.pri, textAlign: 'center', lineHeight: 24 },
   popText: { fontFamily: F.medium, fontSize: 16, color: C.ink, lineHeight: 24, textAlign: 'center' },
   rain: { fontFamily: F.bold, fontSize: 17, textAlign: 'center', lineHeight: 23 },
   tip: { flexDirection: 'row', alignItems: 'center', gap: 10, borderRadius: 16, padding: 12, backgroundColor: C.priSoft },

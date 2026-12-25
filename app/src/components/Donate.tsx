@@ -27,7 +27,7 @@ export function DonateReminder() {
       style={({ pressed }) => [s.card, pressed && { transform: [{ translateY: 2 }] }]}>
       <Ionicons name="heart" size={26} color={C.pri} />
       <View style={{ flex: 1 }}>
-        <Text style={s.title}>{tr('Support MERDŽAN')}</Text>
+        <Text style={s.title}>{tr('Support SEDEF')}</Text>
         <Text style={s.sub}>{tr('Voluntary, from 3 € via Google Play. Unlocks nothing; not Zakat or Sadaqa.')}</Text>
       </View>
       <Ionicons name="chevron-forward" size={22} color={C.inkSoft} />

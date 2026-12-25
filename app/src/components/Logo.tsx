@@ -4,15 +4,15 @@ import { MAX_FONT_MULT, fitLine, shown } from '@/lib/fit';
 import { F, NIGHT } from '@/theme';
 
 /**
- * Logo „MERDŽAN“ — korisnikova slika (karta BiH s biserima), bez izmjena crteža;
- * `content/bs/logo-merdzan.mjs`: `logo-mark.png` = samo karta, `logo-lockup.png` = karta s nazivom.
+ * Logo „SEDEF“ — korisnikova slika (karta BiH s biserima), bez izmjena crteža;
+ * `content/bs/logo-sedef.mjs`: `logo-mark.png` = samo karta, `logo-lockup.png` = karta s nazivom.
  * Boje iz logotipa se koriste za natpise.
  */
 // Noću se natpis u boji loga ne bi vidio na tamnoj podlozi, pa je bijel.
 export const BRAND = { ink: NIGHT ? '#FFFFFF' : '#134E3A', gold: '#E8B526', pearl: '#F4F2EE' };
 
 /** naziv aplikacije */
-export const APP_NAME = 'MERDŽAN';
+export const APP_NAME = 'SEDEF';
 
 const MARK = require('../../assets/images/logo-mark.png');
 const LOCKUP = require('../../assets/images/logo-lockup.png');

@@ -1,4 +1,4 @@
-# Pravni pregled – MERDŽAN (stanje 25. 12. 2026.)
+# Pravni pregled – SEDEF (stanje 25. 12. 2026.)
 
 > Ovo je pregled za pripremu objave, a ne pravni savjet. Za porez pitaj poreznog savjetnika.
 

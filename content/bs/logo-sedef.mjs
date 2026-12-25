@@ -1,6 +1,6 @@
-// Logo „MERDŽAN“ (naziv aplikacije od 25.12.2026): autorova karta s biserima (logo-mark.png, bez teksta) i naziv
+// Logo „SEDEF“ (naziv aplikacije od 25.12.2026): autorova karta s biserima (logo-mark.png, bez teksta) i naziv
 // upisan na karti. Crtež se ne mijenja. Ikonica na telefonu je samo karta, jer naziv stoji ispod nje.
-// Pokretanje (iz korijena projekta):  node content/bs/logo-merdzan.mjs
+// Pokretanje (iz korijena projekta):  node content/bs/logo-sedef.mjs
 // Ulaz: app/assets/images/logo-mark.png (icon-bs.mjs → logo-green.mjs 2 --apply). Crta Edge (headless), bez dodatnih paketa.
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
@@ -17,7 +17,7 @@ const b64 = (f) => readFileSync(path.join(ROOT, f)).toString('base64');
 const MARK = `data:image/png;base64,${b64('app/assets/images/logo-mark.png')}`;
 const FONT = `data:font/ttf;base64,${b64('app/node_modules/@expo-google-fonts/montserrat/700Bold/Montserrat_700Bold.ttf')}`;
 
-const tmp = mkdtempSync(path.join(tmpdir(), 'merdzan-'));
+const tmp = mkdtempSync(path.join(tmpdir(), 'sedef-'));
 /** kvadrat n×n; karta zauzima udio k; `text` = naziv na karti; `bg` = pozadina (inače providno) */
 function draw(files, n, k, { text = false, bg, pearl = false } = {}) {
   const w = n * k; const o = (n - w) / 2;
@@ -32,7 +32,7 @@ function draw(files, n, k, { text = false, bg, pearl = false } = {}) {
     svg{display:block}</style>
     <svg width="${n}" height="${n}" viewBox="0 0 ${n} ${n}">${pearl ? pearlSvg + '</svg>' : `<g transform="translate(${o} ${o}) scale(${w / 900})">
     <image href="${MARK}" width="900" height="900"/>
-    ${text ? '<text x="556" y="238" font-family="M" font-weight="700" font-size="82" letter-spacing="2" text-anchor="middle" fill="#fff">MERDŽAN</text>' : ''}
+    ${text ? '<text x="556" y="246" font-family="M" font-weight="700" font-size="104" letter-spacing="4" text-anchor="middle" fill="#fff">SEDEF</text>' : ''}
     </g></svg>`}`;
   const page = path.join(tmp, 'p.html'); const shot = path.join(tmp, 'p.png');
   writeFileSync(page, html);

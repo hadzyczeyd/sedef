@@ -27,13 +27,14 @@ export const goalOf = (level: number) => STATIONS.find((st) => st.level === leve
 export const regionOf = (level: number) => goalOf(level)?.region ?? '';
 
 export type KioskKind = 'salty' | 'drink' | 'sweet';
-export interface KioskItem { id: string; emoji: string; name: string; price: number; kind: KioskKind }
+/** `emoji` za piće i slatko; slano jelo ima crtež sahana (components/KioskIcon) */
+export interface KioskItem { id: string; emoji?: string; name: string; price: number; kind: KioskKind }
 /**
  * Cijene u KM (konvertibilna marka; 1 biser = 1 KM), kao u pravom halal kiosku (odluka autora 8.12.2026.):
  * slano jelo 10–12 KM, piće 3–5 KM, desert 5–7 KM. Cijena je stalna za svaku stanicu (izvedena iz broja riječi).
  */
-const SLOTS: { kind: KioskKind; emoji: string; min: number; max: number }[] = [
-  { kind: 'salty', emoji: '🍲', min: 10, max: 12 },
+const SLOTS: { kind: KioskKind; emoji?: string; min: number; max: number }[] = [
+  { kind: 'salty', min: 10, max: 12 },
   { kind: 'drink', emoji: '☕', min: 3, max: 5 },
   { kind: 'sweet', emoji: '🍯', min: 5, max: 7 },
 ];
@@ -65,7 +66,7 @@ export interface BootColor {
  * na finalu (21). Nazivi trofeja su iz ruta.csv. Nova obuća vrijedi od sljedeće etape; u sehari se bira i ranija.
  */
 const SHOE_COLORS: Record<number, Omit<BootColor, 'id' | 'name' | 'prize'>> = {
-  3: { upper: '#8B5A2B', shade: '#7A4E25', heel: '#5E3B1B' },   // mestve: meka smeđa koža
+  3: { upper: '#8B5A2B', shade: '#7A4E25', heel: '#5E3B1B' },   // mestve: mehka smeđa koža
   7: { upper: '#C9A46A', shade: '#B8935B', heel: '#8C6A3A' },   // nanule: drvo sa sedefom
   10: { upper: '#4E3426', shade: '#452E21', heel: '#2E1E15' },  // planinske kundure: tamna koža
   14: { upper: '#B5743A', shade: '#A46733', heel: '#7E4E25' },  // opanci oputari

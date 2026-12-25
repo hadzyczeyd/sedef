@@ -3,11 +3,12 @@ import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 
 import { BootIcon } from '@/components/EtapaIcon';
+import { KioskIcon } from '@/components/KioskIcon';
 import { Screen } from '@/components/Screen';
 import { WoodBackdrop } from '@/components/Wood';
 import { Btn, Card, Label } from '@/components/ui';
 import { buzz } from '@/lib/feedback';
-import { MAX_FONT_MULT } from '@/lib/fit';
+import { MAX_FONT_MULT, fitFont, shown } from '@/lib/fit';
 import { tr } from '@/lib/i18n';
 import { goBack } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
@@ -25,7 +26,11 @@ export default function Sehara() {
   const goals = STATIONS.filter((st) => st.prize);
   const won = new Set(p.sehara);
   const pack = Object.keys(p.rucksack).map((id) => kioskItem(id)).filter((x) => !!x);
-  const { width, height } = useWindowDimensions();
+  const { width, height, fontScale } = useWindowDimensions();
+  // naziv obuće: riječ se nikad ne lomi — ako najduža ne stane u pločicu, slova se smanje
+  // (ekran − 2×16 − kartica 2×14 − razmak 8, na pola, − rub i razmak pločice 12)
+  const mult = shown(1, fontScale);
+  const bootW = (Math.min(width, 620) - 32 - 28 - 8) / 2 - 12;
   return (
     <Screen bg={<WoodBackdrop width={width} height={height} lightY={0.16} />}
       footer={<Btn kind="secondary" title={tr('Back')} icon="arrow-back" onPress={goBack} />}>
@@ -51,7 +56,7 @@ export default function Sehara() {
                 onPress={() => { if (p.wearBoots(b.id)) { buzz.ok(); setMsg(tr('You are now wearing: {x}', { x: name })); } }}
                 style={({ pressed }) => [s.boot, worn && s.bootOn, !owned && s.locked, pressed && { transform: [{ translateY: 2 }] }]}>
                 {owned ? <BootIcon size={50} color={b.id} /> : <View style={s.lock}><Ionicons name="lock-closed" size={26} color={C.inkSoft} /></View>}
-                <Text style={s.bootName} numberOfLines={4} maxFontSizeMultiplier={MAX_FONT_MULT}>{name}</Text>
+                <Text style={[s.bootName, { fontSize: fitFont(name, bootW, 13 * mult, true, 0.5) / mult }]} numberOfLines={4} maxFontSizeMultiplier={MAX_FONT_MULT}>{name}</Text>
                 {worn ? <Text style={s.worn} maxFontSizeMultiplier={MAX_FONT_MULT}>✓ {tr('wearing')}</Text>
                   : owned ? <Text style={s.owned} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('put on')}</Text>
                     : <Text style={s.prizeText} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr('after stage {n}', { n: b.prize ?? 0 })}</Text>}
@@ -84,7 +89,7 @@ export default function Sehara() {
         <Label>{tr('My rucksack')}</Label>
         {pack.length ? pack.map((it) => (
           <View key={it.id} style={s.packRow}>
-            <Text style={{ fontSize: 22 }}>{it.emoji}</Text>
+            <KioskIcon item={it} size={22} />
             <Text style={s.packName} maxFontSizeMultiplier={MAX_FONT_MULT}>{it.name}</Text>
             <Text style={s.packN}>×{p.rucksack[it.id]}</Text>
           </View>

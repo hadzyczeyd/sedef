@@ -1,4 +1,4 @@
-# MERDŽAN
+# SEDEF
 
 Aplikacija za učenje **1.050 najčešćih riječi Kurana** na bosanskom jeziku: riječ po riječ, svaka u stvarnim ajetima,
 na putu od **21 etape kroz Bosnu i Hercegovinu** (Gradačac → Baščaršija, 6 regija). Radi potpuno bez interneta.
@@ -29,7 +29,7 @@ Izvori se drže u `data/sources/` (ne idu u git).
 | `app/` | Expo (React Native) aplikacija, ekrani u `app/src/app/` |
 | `app/src/lib/i18n.bs.ts` | bosanski tekst sučelja (ključ = engleski tekst iz koda, na ekranu se vidi samo bosanski) |
 | `app/scripts/check-i18n.mjs` | provjera da nijedan tekst sučelja nema bez bosanskog prijevoda |
-| `content/bs/` | `build-bs.mjs` pravi `app/src/content/text/bs.json`, `ruta.mjs` rutu, `icon-bs.mjs` / `logo-green.mjs` / `logo-merdzan.mjs` logo i biser |
+| `content/bs/` | `build-bs.mjs` pravi `app/src/content/text/bs.json`, `ruta.mjs` rutu, `icon-bs.mjs` / `logo-green.mjs` / `logo-sedef.mjs` logo i biser |
 | `content/` | `audio.mjs` zvuk, `licenses.mjs` ekran s licencama, `privatnost-html.mjs` politika privatnosti kao web-stranica |
 | `docs/` | ruta, logo, mockupi, pregled značenja, `store/` tekstovi za Google Play |
 

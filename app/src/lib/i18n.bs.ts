@@ -29,19 +29,19 @@ export const BS: Record<string, string> = {
   'Dark green background with light letters – easier on the eyes in the evening.': 'Tamnozelena pozadina i svijetla slova – ugodnije za oči uvečer.',
   'Close the app and open it again – then the change applies.': 'Zatvori aplikaciju i ponovo je otvori – tada promjena vrijedi.',
   'Idea, content and development: {name}': 'Ideja, sadržaj i razvoj: {name}', 'Open-source licences': 'Open-source licence',
-  'MERDŽAN uses the following content and open-source software. Tap an entry to see its licence text.': 'Sadržaj i open-source softver u aplikaciji „MERDŽAN“. Dodirni stavku za tekst licence.',
+  'SEDEF uses the following content and open-source software. Tap an entry to see its licence text.': 'Sadržaj i open-source softver u aplikaciji „SEDEF“. Dodirni stavku za tekst licence.',
   // podrška projektu (dobrovoljno, preko Google Playa)
   'Donate': 'Pokaži zahvalnost',
-  'MERDŽAN is free. You can support the project voluntarily via Google Play (3, 5, 10 or 20 €). A donation unlocks nothing.': 'Sviđa ti se aplikacija? Podrži projekat dobrovoljno preko Google Playa – ništa se time ne otključava.',
-  'Support MERDŽAN': 'Pokaži zahvalnost', 'Other amount': 'Drugi iznos',
+  'SEDEF is free. You can support the project voluntarily via Google Play (3, 5, 10 or 20 €). A donation unlocks nothing.': 'Sviđa ti se aplikacija? Podrži projekat dobrovoljno preko Google Playa – ništa se time ne otključava.',
+  'Support SEDEF': 'Pokaži zahvalnost', 'Other amount': 'Drugi iznos',
   // šaljive rečenice uz iznose (tekstovi autorice, 30.11.2026)
   'tip_1': 'Simbolični palac gore',
   'tip_10': 'Kafa za duge noći programiranja',
   'tip_25': 'Da aplikacija ostane u Storeu',
   'tip_50': 'Veliki digitalni high-five',
   'tip_100': 'Službeni VIP sponzor',
-  'MERDŽAN is free and works completely offline – without ads and without a subscription. If you would like to support the project, you can donate any amount you choose.':
-    'Sviđa ti se aplikacija? „MERDŽAN“ je besplatna, radi bez interneta i bez reklama. Podrži projekat dobrovoljnom napojnicom.',
+  'SEDEF is free and works completely offline – without ads and without a subscription. If you would like to support the project, you can donate any amount you choose.':
+    'Sviđa ti se aplikacija? „SEDEF“ je besplatna, radi bez interneta i bez reklama. Podrži projekat dobrovoljnom napojnicom.',
   'Thank you for your support! May Allah reward you with good.': 'Hvala ti na podršci! Neka te Allah nagradi dobrom.',
   'Connecting to Google Play …': 'Povezivanje s Google Playom …',
   'The payment could not be completed. Nothing was charged. Please try again.': 'Plaćanje nije uspjelo. Ništa nije naplaćeno. Molimo pokušaj ponovo.',
@@ -121,8 +121,8 @@ export const BS: Record<string, string> = {
   'Avatar {n}': 'Avatar {n}', 'Colour {n}': 'Boja {n}',
   'Type a name to continue.': 'Upiši ime da nastaviš.',
   'Recommend the app': 'Preporuči aplikaciju',
-  'Share the link to MERDŽAN with family and friends.': 'Podijeli link aplikacije „MERDŽAN“ s porodicom i prijateljima.',
-  'I am learning the most frequent words of the Qur’an with MERDŽAN – free and without ads:': 'Učim najčešće riječi Kurana uz aplikaciju „MERDŽAN“ – besplatno i bez reklama:',
+  'Share the link to SEDEF with family and friends.': 'Podijeli link aplikacije „SEDEF“ s porodicom i prijateljima.',
+  'I am learning the most frequent words of the Qur’an with SEDEF – free and without ads:': 'Učim najčešće riječi Kurana uz aplikaciju „SEDEF“ – besplatno i bez reklama:',
   'Learn {n} of the most frequent words of the Qur’an in their context.': 'Nauči {n} najčešćih riječi Kurana u njihovom kontekstu.',
   'Put the ayah you want to learn by heart on your PDF list. You find the list of your learned words in “My words”.':
     'Stavi ajet koji želiš naučiti napamet na svoju PDF listu. Listu naučenih riječi naći ćeš u „Moje riječi“.',
@@ -145,7 +145,7 @@ export const BS: Record<string, string> = {
   'You know {ok} of {total} by heart (+{gems} crystals). “Keep practising” comes back at the next rest stop.': '{ok} od {total} napamet (+{gems} bisera). „Vježbaj dalje“ dolazi na sljedećem odmorištu.',
   'How it works': 'Kako ovo radi',
   '1 flag = 1 crystal · spend them at the hut kiosk': '1 lekcija = do 3 bisera · potroši ih u Halal kiosku',
-  'flags': 'osvojeni biseri', 'crystals': 'biseri za kiosk', 'stages': 'etape',
+  'flags': 'osvojeni biseri', 'stages': 'etape',
   'My rucksack': 'Moje bisage',
   'Hiking badges': 'Značke etapa',
   // obuća: jednostavna na početku, trofeji regija (etape 3, 7, 10, 14, 18) i glavni trofej na finalu

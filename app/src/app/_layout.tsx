@@ -14,8 +14,8 @@ import { C } from '@/theme';
 
 SplashScreen.preventAutoHideAsync();
 
-// logo s podnaslovom ostaje dovoljno dugo da se može pročitati (želja korisnika)
-const MIN_LOADING_MS = 6000;
+// logo se kratko vidi (skraćeno sa 6 na 2 s, želja korisnika 25.12.2026)
+const MIN_LOADING_MS = 2000;
 // Android APK ima fontove ugrađene pri buildu (expo-font plugin u app.json) — ne učitavaju se ponovo pri pokretanju.
 // Expo Go, web i iOS ih učitavaju ovdje.
 const FONTS = { AmiriQuran_400Regular, Montserrat_400Regular, Montserrat_600SemiBold, Montserrat_700Bold };

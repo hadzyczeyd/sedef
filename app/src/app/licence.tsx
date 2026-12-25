@@ -26,7 +26,7 @@ export default function Licenses() {
           <View style={{ gap: 8, marginBottom: 8 }}>
             {/* naslov uvijek u jednom redu (smanji se ako ne stane) */}
             <Text style={s.h1} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.6} maxFontSizeMultiplier={1.2}>{tr('Open-source licences')}</Text>
-            <Text style={s.small}>{tr('MERDŽAN uses the following content and open-source software. Tap an entry to see its licence text.')}</Text>
+            <Text style={s.small}>{tr('SEDEF uses the following content and open-source software. Tap an entry to see its licence text.')}</Text>
           </View>
         }
         renderItem={({ item }) => {

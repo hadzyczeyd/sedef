@@ -5,6 +5,7 @@ import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-na
 
 import { Avatar } from '@/components/Avatar';
 import { BootIcon, EtapaIcon } from '@/components/EtapaIcon';
+import { KioskIcon } from '@/components/KioskIcon';
 import { Pearl } from '@/components/Pearl';
 import { Screen } from '@/components/Screen';
 import { TextSizePicker } from '@/components/TextSizePicker';
@@ -23,7 +24,8 @@ export default function ProfileScreen() {
   const { width, fontScale } = useWindowDimensions();
   const profile = p.profile;
   const words = Object.keys(p.lemmas).filter((k) => LEMMA_CONTEXT[k]).length;
-  const flags = Object.values(p.stars).reduce((a, b) => a + b, 0);
+  // svi osvojeni biseri = trenutno stanje + potrošeno u kiosku (nikad manje od broja u zaglavlju)
+  const won = p.gems + Object.entries(p.rucksack).reduce((n, [id, k]) => n + (kioskItem(id)?.price ?? 0) * k, 0);
   const done = new Set(p.completed);
   const stagesDone = LEVELS.filter((lv) => lv.lessons.every((id) => done.has(id)));
   const pack = Object.keys(p.rucksack).map((id) => kioskItem(id)).filter((k) => !!k);
@@ -60,8 +62,7 @@ export default function ProfileScreen() {
       <View style={s.stats}>
         {/* broj lekcija = broj naučenih riječi, zato samo jedna kartica */}
         <Stat narrow={narrow} icon="book" color={C.pri} n={words} of={LESSONS.length} label={tr('words learned')} />
-        <Stat narrow={narrow} icon="sparkles" color={C.gold} n={flags} label={tr('flags')} />
-        <Stat narrow={narrow} glyph={<Pearl size={20} />} color={C.ink} n={p.gems} label={tr('crystals')} onPress={() => go('/kako-radi')} />
+        <Stat narrow={narrow} glyph={<Pearl size={20} />} color={C.ink} n={won} label={tr('flags')} onPress={() => go('/kako-radi')} />
         <Stat narrow={narrow} icon="ribbon" color={C.goldDark} n={stagesDone.length} of={LEVELS.length} label={tr('stages')} />
       </View>
 
@@ -88,7 +89,7 @@ export default function ProfileScreen() {
           <View style={s.pack}>
             {pack.map((k) => (
               <View key={k.id} style={s.packItem}>
-                <Text style={s.packEmoji}>{k.emoji}</Text>
+                <KioskIcon item={k} size={20} />
                 <Text style={s.packN}>×{p.rucksack[k.id]}</Text>
               </View>
             ))}
@@ -146,7 +147,6 @@ const s = StyleSheet.create({
   note: { fontFamily: F.text, fontSize: 13, color: C.inkSoft, textAlign: 'center' },
   pack: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   packItem: { flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: C.goldSoft, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4 },
-  packEmoji: { fontSize: 22 },
   packN: { fontFamily: F.bold, fontSize: 14, color: C.ink },
   badges: { flexDirection: 'row', flexWrap: 'wrap', rowGap: 10 },
   badge: { width: '25%', alignItems: 'center', gap: 2 },

@@ -33,14 +33,14 @@ const IMPRINT = [
   ...(EMAIL ? [`E-mail: ${EMAIL}`] : []),
   '',
   `Ideja, sadržaj i razvoj: ${AUTHOR}`,
-  `Predmet: aplikacija za učenje „MERDŽAN“, projekat učenja autora ${AUTHOR}.`,
+  `Predmet: aplikacija za učenje „SEDEF“, projekat učenja autora ${AUTHOR}.`,
   'Osnovni smjer (§ 25 st. 4 MedienG): aplikacija za učenje najčešćih riječi Kurana u kontekstu ajeta. Aplikacija ne nudi tumačenje (tefsir).',
 ].join('\n');
 const COPYRIGHT = '© 2026 Zejd Hadzic. Sva prava zadržana. Izgled, programski kod, put učenja, ilustracije i vlastiti tekstovi aplikacije zaštićeni su autorskim pravom. Sadržaj trećih strana (vidi „Izvori“) i open-source softver podliježu svojim licencama.';
 
 // Privatnost (kratko)
 const PRIVACY = [
-  'Aplikacija „MERDŽAN“ radi potpuno bez interneta. Nema pristup internetu, nema reklama, nema analitike ni praćenja i nema korisničkog naloga.',
+  'Aplikacija „SEDEF“ radi potpuno bez interneta. Nema pristup internetu, nema reklama, nema analitike ni praćenja i nema korisničkog naloga.',
   'Ime profila, napredak, sačuvani ajeti i postavke čuvaju se samo na ovom uređaju i ne šalju se nama ni trećim stranama. Nema automatske rezervne kopije u oblak.',
   'Podrška projektu (dobrovoljno): kad pod „Pokaži zahvalnost“ izabereš iznos, plaćanje obavlja Google Play. Mi ne dobijamo podatke o plaćanju; vrijede pravila privatnosti Googlea.',
   'Samo kad izabereš „Podijeli kao PDF“, pravi se PDF fajl i predaje aplikaciji koju izabereš.',
@@ -56,7 +56,7 @@ export default function Settings() {
       {/* jedini način podrške: ekran „Pokaži zahvalnost“ (Google Play) */}
       <Card style={{ gap: 8 }}>
         <Label>{tr('Donate')}</Label>
-        <Text style={s.src}>{tr('MERDŽAN is free. You can support the project voluntarily via Google Play (3, 5, 10 or 20 €). A donation unlocks nothing.')}</Text>
+        <Text style={s.src}>{tr('SEDEF is free. You can support the project voluntarily via Google Play (3, 5, 10 or 20 €). A donation unlocks nothing.')}</Text>
         <Btn kind="secondary" icon="heart" title={tr('Donate')} onPress={() => go('/zahvalnost')} />
       </Card>
       {/* dugi pravni tekstovi: zatvoreni, jedan dodir otvara (manje skrolanja; Impressum ostaje direktno dostupan) */}

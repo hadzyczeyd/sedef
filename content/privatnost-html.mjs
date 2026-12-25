@@ -37,7 +37,7 @@ for (let i = 0; i < lines.length; i++) {
 
 const html = `<!doctype html>
 <html lang="bs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Politika privatnosti – MERDŽAN</title>
+<title>Politika privatnosti – SEDEF</title>
 <style>
 :root{--ink:#14281d;--soft:#4b5d52;--line:#d8e3dc;--pri:#14502E;--bg:#f6f9f7}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}

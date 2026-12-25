@@ -8,6 +8,7 @@ import { useProgress } from '@/lib/progress';
 import { kioskOffer, type KioskItem } from '@/lib/rewards';
 import { C, F, NIGHT, PAL } from '@/theme';
 
+import { KioskIcon } from './KioskIcon';
 import { Pearl } from './Pearl';
 
 /**
@@ -38,7 +39,7 @@ export function Kiosk({ camp }: { camp: string }) {
             <Pressable key={it.id} disabled={!afford || isBought} onPress={() => take([it])} accessibilityRole="button"
               accessibilityLabel={`${it.name}, ${it.price} KM`}
               style={({ pressed }) => [s.item, !afford && !isBought && s.itemOff, isBought && s.itemOn, pressed && { transform: [{ translateY: 2 }] }]}>
-              <Text style={s.emoji}>{it.emoji}</Text>
+              <KioskIcon item={it} size={26} />
               <Text style={s.name} maxFontSizeMultiplier={1.2}>{it.name}</Text>
               {isBought ? <Ionicons name="checkmark-circle" size={20} color={C.ok} /> : (
                 <View style={s.price}><Pearl size={22} pale={!afford} /><Text style={[s.priceN, !afford && { color: C.inkSoft }]}>{it.price} KM</Text></View>
@@ -47,7 +48,7 @@ export function Kiosk({ camp }: { camp: string }) {
           );
         })}
       </View>
-      {got.length ? <Text style={s.thanks}>{tr('Bon appétit!')} {got.map((it) => it.emoji).join(' ')}</Text> : null}
+      {got.length ? <View style={s.thanksRow}><Text style={s.thanks}>{tr('Bon appétit!')}</Text>{got.map((it) => <KioskIcon key={it.id} item={it} size={18} />)}</View> : null}
     </View>
   );
 }
@@ -63,7 +64,7 @@ const s = StyleSheet.create({
   item: { flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: C.card, borderRadius: 14, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, paddingVertical: 8, paddingHorizontal: 10 },
   itemOff: { opacity: 0.5 },
   itemOn: { borderColor: C.ok, backgroundColor: C.okSoft },
-  emoji: { fontSize: 26 },
+  thanksRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6 },
   name: { flex: 1, fontFamily: F.bold, fontSize: 14, color: C.ink, lineHeight: 19 },
   price: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   priceN: { fontFamily: F.bold, fontSize: 14, color: C.ink },

@@ -36,9 +36,9 @@ export default function Donate() {
     <Screen footer={<Btn kind="secondary" title={tr('Back')} icon="arrow-back" onPress={goBack} />}>
       <View style={s.head}>
         <Ionicons name="heart" size={40} color={C.pri} />
-        <Text style={s.h1}>{tr('Support MERDŽAN')}</Text>
+        <Text style={s.h1}>{tr('Support SEDEF')}</Text>
       </View>
-      <Body>{tr('MERDŽAN is free and works completely offline – without ads and without a subscription. If you would like to support the project, you can donate any amount you choose.')}</Body>
+      <Body>{tr('SEDEF is free and works completely offline – without ads and without a subscription. If you would like to support the project, you can donate any amount you choose.')}</Body>
 
       <View style={{ gap: 10 }}>{DONATION_SKUS.map(row)}</View>
       {more ? <View style={{ gap: 10 }}>{DONATION_MORE_SKUS.map(row)}</View> : (

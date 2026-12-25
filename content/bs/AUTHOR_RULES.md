@@ -1,4 +1,4 @@
-# Pravila za bosanska značenja – „MERDŽAN“
+# Pravila za bosanska značenja – „SEDEF“
 
 Vrijede za svaku izmjenu u `content/bs/authored/etapa-NN.json` (21 fajl, po 50 oblika). Bosanski, ijekavica, latinica, školski nivo.
 Poslije izmjene: `node content/bs/build-bs.mjs`.

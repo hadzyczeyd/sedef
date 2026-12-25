@@ -1,6 +1,6 @@
-# Politika privatnosti – MERDŽAN
+# Politika privatnosti – SEDEF
 
-_Stanje: 25. decembar 2026. · vrijedi za Android aplikaciju „MERDŽAN“ (paket `app.kuranrijecporijec.ba`)_
+_Stanje: 25. decembar 2026. · vrijedi za Android aplikaciju „SEDEF“ (paket `app.kuranrijecporijec.ba`)_
 
 ## 1. Ko je odgovoran (impresum)
 
@@ -12,14 +12,14 @@ Roesslergasse 11/18
 E-mail: wientuzla@gmail.com
 
 Ideja, sadržaj i razvoj: Zejd Hadzic
-Predmet: aplikacija za učenje MERDŽAN, projekat autora Zejda Hadzica.
+Predmet: aplikacija za učenje SEDEF, projekat autora Zejda Hadzica.
 Osnovni smjer (§ 25 st. 4 MedienG): aplikacija za učenje najčešćih riječi Kurana u kontekstu ajeta. Aplikacija ne nudi tumačenje (tefsir).
 
 © 2026 Zejd Hadzic. Sadržaj trećih strana i open-source softver: u aplikaciji pod Postavke → Izvori i Open-source licence.
 
 ## 2. Ukratko
 
-MERDŽAN radi **potpuno bez interneta**. Aplikacija
+SEDEF radi **potpuno bez interneta**. Aplikacija
 
 - **nema pristup internetu** (dozvola „Internet“ je u aplikaciji blokirana),
 - nema **reklama**, nema **analitike ni praćenja** i **ne šalje izvještaje o greškama**,

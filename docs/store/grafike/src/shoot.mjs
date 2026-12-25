@@ -14,7 +14,7 @@ const PORT = 9333;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function launch() {
-  const prof = mkdtempSync(join(tmpdir(), 'merdzan-edge-'));
+  const prof = mkdtempSync(join(tmpdir(), 'sedef-edge-'));
   const proc = spawn(EDGE, ['--headless=new', `--remote-debugging-port=${PORT}`, `--user-data-dir=${prof}`, '--no-first-run',
     '--allow-file-access-from-files', '--hide-scrollbars', 'about:blank'], { stdio: 'ignore' });
   let target;
@@ -72,10 +72,10 @@ async function screens(stateFile) {
     await evaluate(send, `(() => { localStorage.clear(); for (const [k, v] of Object.entries(${JSON.stringify(state)})) localStorage.setItem(k, typeof v === 'string' ? v : JSON.stringify(v)); return true; })()`);
     for (const s of plan) {
       await send('Page.navigate', { url: `http://localhost:8083${s.path}` });
-      // čeka dok ekran za učitavanje (slika „MERDŽAN“) ne nestane
+      // čeka dok ekran za učitavanje (slika „SEDEF“) ne nestane
       for (let i = 0; i < 60; i++) {
         await sleep(500);
-        const ready = await evaluate(send, `!document.querySelector('[aria-label="MERDŽAN"]') && document.body.innerText.length > 40`);
+        const ready = await evaluate(send, `!document.querySelector('[aria-label="SEDEF"]') && document.body.innerText.length > 40`);
         if (ready) break;
       }
       await sleep(s.wait ?? 1500);

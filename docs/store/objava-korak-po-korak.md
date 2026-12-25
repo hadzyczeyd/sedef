@@ -1,4 +1,4 @@
-# Objava aplikacije MERDŽAN na Google Play – korak po korak
+# Objava aplikacije SEDEF na Google Play – korak po korak
 
 _Stanje: 25. 12. 2026. Ko radi šta: **[Z]** Zejd, **[E]** Emira (vlasnica naloga), **[C]** Claude._
 _U zagradama su nazivi iz engleske verzije Play Consolea. Ako developer nalog već postoji (QuranALP), faza B se preskače._

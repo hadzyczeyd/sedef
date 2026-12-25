@@ -2,7 +2,7 @@
 
 ## Naziv aplikacije (najviše 30 znakova)
 
-MERDŽAN – riječi Kurana
+SEDEF – riječi Kurana
 
 ## Kratki opis (najviše 80 znakova)
 
@@ -10,7 +10,7 @@ MERDŽAN – riječi Kurana
 
 ## Puni opis (najviše 4000 znakova)
 
-Razumij ono što učiš. Uz MERDŽAN učiš 1.050 najčešćih riječi Kurana na bosanskom jeziku – svaku u pravim ajetima. Zajedno čine skoro dvije trećine cijelog teksta Kurana.
+Razumij ono što učiš. Uz SEDEF učiš 1.050 najčešćih riječi Kurana na bosanskom jeziku – svaku u pravim ajetima. Zajedno čine skoro dvije trećine cijelog teksta Kurana.
 
 🗺️ PUT KROZ BOSNU I HERCEGOVINU
 Put ima 21 etapu i 6 regija: od Gradačca, preko Krajine, Travnika, Mostara i Višegrada, sve do Baščaršije. Svaka naučena riječ je jedan korak, a na mapi putovanja vidiš dokle je put stigao. Nakon svakih 10 riječi čeka odmorište s pravim imenom: počasti se u Halal kiosku pa ponovi riječi. Na kraju svake etape ponavljaš riječi cijele etape.

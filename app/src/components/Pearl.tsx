@@ -1,7 +1,7 @@
 import { memo } from 'react';
 import { Image } from 'react-native';
 
-/** Biser s loga (izrezan u content/bs/logo-merdzan.mjs). Isti svuda u aplikaciji. */
+/** Biser s loga (izrezan u content/bs/logo-sedef.mjs). Isti svuda u aplikaciji. */
 export const PEARL = require('../../assets/images/pearl.png');
 
 /** `pale` = nedovoljno bisera (blijed). */
