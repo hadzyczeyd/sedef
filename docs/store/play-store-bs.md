@@ -6,14 +6,11 @@ SEDEF – riječi Kurana
 
 ## Kratki opis (najviše 80 znakova)
 
-1.050 najčešćih riječi Kurana na bosanskom – u pravim ajetima, sa zvukom.
+Nauči 1.050 najčešćih arapskih riječi iz Kurana – sa značenjem i zvukom.
 
 ## Puni opis (najviše 4000 znakova)
 
-Razumij ono što učiš. Uz SEDEF učiš 1.050 najčešćih riječi Kurana na bosanskom jeziku – svaku u pravim ajetima. Zajedno čine skoro dvije trećine cijelog teksta Kurana.
-
-🗺️ PUT KROZ BOSNU I HERCEGOVINU
-Put ima 21 etapu i 6 regija: od Gradačca, preko Krajine, Travnika, Mostara i Višegrada, sve do Baščaršije. Svaka naučena riječ je jedan korak, a na mapi putovanja vidiš dokle je put stigao. Nakon svakih 10 riječi čeka predah na stvarnom mjestu: Halal sofra, pa ponavljanje riječi. Na kraju svake etape ponavljaš riječi cijele etape.
+SEDEF je aplikacija za učenje arapskih riječi iz Kurana. Učiš 1.050 najčešćih riječi i njihovo značenje na bosanskom, uz primjere iz ajeta. Te riječi zajedno čine skoro dvije trećine cijelog teksta Kurana.
 
 📖 SVAKA RIJEČ U AJETU
 • Nova riječ: arapski oblik, zvuk i koliko puta se pojavljuje u Kuranu
@@ -25,6 +22,9 @@ Dodirni riječ i čuj je, ili pusti cijeli dio ajeta, riječ po riječ. Snimke s
 
 🔁 PONAVLJANJE DA OSTANE U PAMĆENJU
 Riječi se vraćaju u pravo vrijeme – prvo češće, zatim sve rjeđe. Teže riječi možeš vježbati posebno. Poslije duže pauze uvijek možeš krenuti ispočetka: biseri, bisage, obuća i spremljeni ajeti ostaju.
+
+🗺️ PUT KROZ BOSNU I HERCEGOVINU
+Put ima 21 etapu i 6 regija: od Gradačca, preko Krajine, Travnika, Mostara i Višegrada, sve do Baščaršije. Svaka naučena riječ je jedan korak, a na mapi putovanja vidiš dokle je put stigao. Nakon svakih 10 riječi čeka predah na stvarnom mjestu: Halal sofra, pa ponavljanje riječi. Na kraju svake etape ponavljaš riječi cijele etape.
 
 📌 UČENJE NAPAMET
 Spremi dijelove ajeta i uči ih napamet na predahu: prvo slušaj i čitaj, zatim se sakriva sve više riječi. Spremljene ajete možeš podijeliti i kao PDF.
@@ -136,9 +136,8 @@ Ponovo: web preview na portu 8083, pa iz `docs/store/grafike/src`: `node make-st
 
 **Release notes** (umetnuti između oznaka jezika koje konzola sama ponudi):
 
-> Es-selamu alejkum! Ovo je prvo izdanje aplikacije SEDEF.
-> • 1.050 najčešćih riječi Kurana na bosanskom, svaka u pravim ajetima
-> • Zvuk za riječi: sve odmah ili etapu po etapu
-> • Put kroz Bosnu i Hercegovinu u 21 etapi, s predahom i Halal sofrom
-> • Kratke vježbe, ponavljanje i učenje ajeta napamet
-> Primjedbe i prijedlozi: wientuzla@gmail.com
+> Prvo izdanje aplikacije SEDEF – za učenje arapskih riječi iz Kurana.
+> • 1.050 najčešćih riječi, zajedno skoro dvije trećine teksta Kurana
+> • Značenje svake riječi na bosanskom, uz primjere iz ajeta
+> • Izgovor svake riječi
+> • Kratke vježbe i ponavljanje, da riječi ostanu u pamćenju
