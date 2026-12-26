@@ -60,7 +60,7 @@ function MemoScreen({ campId }: { campId: string | null }) {
   const [ratings, setRatings] = useState<Record<string, boolean>>({});
   const [reward, setReward] = useState<Reward | null>(null);
 
-  useEffect(() => { void preloadAudio(items.map((e) => e.words.map((w) => w.loc)), []); }, [items]);
+  useEffect(() => { preloadAudio(items.map((e) => e.words.map((w) => w.loc))); }, [items]);
 
   const header = (
     <>
@@ -138,7 +138,7 @@ function MemoScreen({ campId }: { campId: string | null }) {
           </Pressable>
         </View>
         <ArabicLine words={words} marks={marks} scale={scale}
-          onPress={(w) => { buzz.tap(); sound.word(w.loc, locs); if (hidden.has(w.loc)) setPeek((x) => new Set(x).add(w.loc)); }} />
+          onPress={(w) => { buzz.tap(); sound.word(w.loc); if (hidden.has(w.loc)) setPeek((x) => new Set(x).add(w.loc)); }} />
         <Translation fragment={e} scale={scale * 0.95} />
       </Card>
       {p.memo[e.id] ? (

@@ -1,5 +1,5 @@
 import Constants from 'expo-constants';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Platform } from 'react-native';
 
 /**
@@ -9,7 +9,7 @@ import { Platform } from 'react-native';
  *
  * expo-iap je nativni modul: nema ga na webu ni u Expo Go, pa se učitava tek ovdje i samo na Androidu —
  * bez njega ekran pokaže napomenu umjesto da se aplikacija sruši.
- * Aplikacija i dalje nema dozvolu INTERNET: plaćanje obavlja aplikacija Google Play (dozvola com.android.vending.BILLING).
+ * Plaćanje obavlja aplikacija Google Play (dozvola com.android.vending.BILLING).
  */
 /**
  * Iznosi (odluka autorice 30.11.2026): 1, 10, 25 € + „Drugi iznos“ (50, 100 €), svaki s veselim opisom.
@@ -44,62 +44,89 @@ export function iapModule(): Iap | null {
   return cached;
 }
 
-export type DonateState = 'loading' | 'ready' | 'unavailable' | 'busy' | 'thanks' | 'error';
+export type DonateState = 'loading' | 'ready' | 'unavailable' | 'no-products' | 'busy' | 'pending' | 'thanks' | 'error';
+
+interface Offer { price: string; /** samo kad proizvod nema „stari“ način kupovine (Play Billing 8: više opcija kupovine) */ token?: string }
+interface PlayProduct { id: string; displayPrice?: string; discountOffers?: { displayPrice?: string; offerTokenAndroid?: string | null }[] | null }
+
+/** Cijena i ponuda proizvoda. Kad opcija kupovine nije označena kao „kompatibilna unazad“, cijena je samo u `discountOffers`. */
+export function offerOf(pr: PlayProduct): Offer | null {
+  if (pr.displayPrice) return { price: pr.displayPrice };
+  const o = pr.discountOffers?.find((x) => x.displayPrice && x.offerTokenAndroid);
+  return o ? { price: o.displayPrice!, token: o.offerTokenAndroid! } : null;
+}
 
 /**
  * Veza s Google Play dok je ekran otvoren: cijene, kupovina i završetak kupovine (potrošni proizvod).
  * `give(sku)` pokrene plaćanje; odustajanje vraća stanje na 'ready' bez poruke o grešci.
+ * 'unavailable' = nema veze s Google Play; 'no-products' = veza radi, ali u Play Consoleu nema aktivnih proizvoda
+ * s ovim ID-jevima (provjeri: Monetarisieren → Einmalprodukte → svaki mora biti „Aktiv“). `retry` pokuša ponovo.
  */
 export function useDonate(skus: readonly string[]) {
   const [state, setState] = useState<DonateState>(() => (iapModule() ? 'loading' : 'unavailable'));
-  const [prices, setPrices] = useState<Record<string, string>>({});
-  const alive = useRef(true);
+  const [offers, setOffers] = useState<Record<string, Offer>>({});
+  const [attempt, setAttempt] = useState(0);
   const key = skus.join(',');
 
   useEffect(() => {
-    alive.current = true;
     const iap = iapModule();
     if (!iap) return;
+    let alive = true;
+    const ids = key.split(',');
     const subs: { remove: () => void }[] = [];
     (async () => {
       try {
-        await iap.initConnection();
+        // slušaoci prije veze: Play može javiti kupovinu čim se veza uspostavi
         subs.push(iap.purchaseUpdatedListener(async (purchase) => {
+          // plaćanje koje se tek obrađuje (npr. gotovinom) ne smije se završiti dok ga Google ne potvrdi
+          if (purchase.purchaseState === 'pending') { if (alive) setState('pending'); return; }
           try {
             await iap.finishTransaction({ purchase, isConsumable: true });
-            if (alive.current) setState('thanks');
+            if (alive) setState('thanks');
           } catch {
-            if (alive.current) setState('error');
+            // uplata je prošla; završi se pri sljedećem otvaranju ekrana (vidi dolje)
+            if (alive) setState('pending');
           }
         }));
         subs.push(iap.purchaseErrorListener((e) => {
-          if (alive.current) setState(e.code === iap.ErrorCode.UserCancelled ? 'ready' : 'error');
+          if (alive) setState(e.code === iap.ErrorCode.UserCancelled ? 'ready' : 'error');
         }));
-        const products = (await iap.fetchProducts({ skus: key.split(','), type: 'in-app' })) ?? [];
-        const map: Record<string, string> = {};
-        for (const pr of products as { id: string; displayPrice?: string }[]) if (pr?.id && pr.displayPrice) map[pr.id] = pr.displayPrice;
-        if (!alive.current) return;
-        setPrices(map);
-        setState(Object.keys(map).length ? 'ready' : 'unavailable');
+        await iap.initConnection();
+        if (!alive) return;
+        // kupovine koje nisu završene (aplikacija zatvorena usred plaćanja): bez ovoga isti iznos više ne bi mogao da se izabere
+        try {
+          for (const old of (await iap.getAvailablePurchases()) ?? []) {
+            if (ids.includes(old.productId) && old.purchaseState === 'purchased') await iap.finishTransaction({ purchase: old, isConsumable: true });
+          }
+        } catch { /* pokušava se opet sljedeći put */ }
+        const products = ((await iap.fetchProducts({ skus: ids, type: 'in-app' })) ?? []) as PlayProduct[];
+        if (!alive) return;
+        const map: Record<string, Offer> = {};
+        for (const pr of products) { const o = pr?.id ? offerOf(pr) : null; if (o) map[pr.id] = o; }
+        setOffers(map);
+        setState((now) => (now === 'loading' ? (Object.keys(map).length ? 'ready' : 'no-products') : now));
       } catch {
-        if (alive.current) setState('unavailable');
+        if (alive) setState('unavailable');
       }
     })();
     return () => {
-      alive.current = false;
+      alive = false;
       subs.forEach((x) => x.remove());
       void iap.endConnection().catch(() => {});
     };
-  }, [key]);
+  }, [key, attempt]);
 
-  const canGive = (sku: string) => !!prices[sku] && (state === 'ready' || state === 'thanks' || state === 'error');
+  const prices: Record<string, string> = Object.fromEntries(Object.entries(offers).map(([id, o]) => [id, o.price]));
+  const canGive = (sku: string) => !!offers[sku] && state !== 'loading' && state !== 'busy';
   const give = (sku: string) => {
     const iap = iapModule();
     if (!iap || !canGive(sku)) return;
     setState('busy');
-    iap.requestPurchase({ request: { google: { skus: [sku] } }, type: 'in-app' }).catch(() => {
-      if (alive.current) setState('error');
+    const { token } = offers[sku];
+    iap.requestPurchase({ request: { google: { skus: [sku], ...(token ? { offerToken: token } : {}) } }, type: 'in-app' }).catch((e: { code?: string }) => {
+      setState(e?.code === iap.ErrorCode.UserCancelled ? 'ready' : 'error');
     });
   };
-  return { state, prices, canGive, give };
+  const retry = () => { if (iapModule()) { setState('loading'); setAttempt((n) => n + 1); } };
+  return { state, prices, canGive, give, retry };
 }

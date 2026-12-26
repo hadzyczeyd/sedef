@@ -13,9 +13,9 @@ import { PinButton } from '@/components/PinButton';
 import { ArabicLine, Translation, type WordMark } from '@/components/Fragment';
 import { Screen } from '@/components/Screen';
 import { Body, Btn, Card, Label, ProgressBar } from '@/components/ui';
-import { stopSound, useSound, warmUpSound } from '@/components/usePlayer';
+import { stopSound, useSound } from '@/components/usePlayer';
 import { LEMMAS, LESSONS, PATH, campById, focusWord, isCamp, lessonById, levelOfItem, quranCoverage, refLabel, type Example, type Word } from '@/content';
-import { preloadAudio, wordClip } from '@/lib/audio';
+import { preloadAudio } from '@/lib/audio';
 import { buzz } from '@/lib/feedback';
 import { MAX_FONT_MULT } from '@/lib/fit';
 import { tr } from '@/lib/i18n';
@@ -48,7 +48,7 @@ function LessonScreen({ id }: { id: string }) {
     if (!lesson) return;
     // Zvuk se priprema tek kad se ekran otvori (poslije animacije prelaza), da ništa ne koči sam prelaz.
     const t = setTimeout(() => {
-      void preloadAudio(lesson.examples.map(locsOf)).then(() => warmUpSound(wordClip(focusWord(lesson.examples[0]).loc, locsOf(lesson.examples[0]))));
+      preloadAudio(lesson.examples.map(locsOf));
     }, 380);
     return () => {
       clearTimeout(t);
@@ -138,7 +138,7 @@ function LessonScreen({ id }: { id: string }) {
         {/* učestalost i vrsta riječi: sitno, u kartici ispod riječi (jedan red manje za skrolanje) */}
         <View style={[s.wordCard, { borderColor: color.main, borderBottomColor: color.dark }]}>
           <View style={s.wordRow}>
-            <Pressable onPress={() => sound.word(first.loc, locsOf(lesson.examples[0]))} accessibilityRole="button" accessibilityLabel={tr('Listen to the word')}
+            <Pressable onPress={() => sound.word(first.loc)} accessibilityRole="button" accessibilityLabel={tr('Listen to the word')}
               hitSlop={8} style={({ pressed }) => [s.speaker, { backgroundColor: color.main, transform: [{ scale: pressed ? 0.92 : 1 }] }]}>
               <Ionicons name="volume-high" size={22} color="#fff" />
             </Pressable>
@@ -158,7 +158,7 @@ function LessonScreen({ id }: { id: string }) {
         {/* 📌 se ne objašnjava u svakoj lekciji: dovoljan je znak kod ajeta (objašnjenje: Info i „Spremljeni ajeti“) */}
         {contextExamples.map((e, i) => (
           <ContextCard key={e.ref} example={e} index={i} color={color} scale={scale} known={knownBefore} lemma={lesson.lemma}
-            onOpen={() => setOpened((o) => new Set(o).add(e.ref))} play={(loc) => sound.word(loc, locsOf(e))}
+            onOpen={() => setOpened((o) => new Set(o).add(e.ref))} play={(loc) => sound.word(loc)}
             playingLoc={sound.playing?.id === vid(e) ? sound.playing.loc : null}
             onVerse={() => sound.verse(vid(e), locsOf(e))} />
         ))}
@@ -199,7 +199,7 @@ function LessonScreen({ id }: { id: string }) {
             {lesson.examples.map((e) => {
               const w = focusWord(e);
               return (
-                <Pressable key={e.ref} onPress={() => sound.word(w.loc, locsOf(e))} style={s.row} accessibilityRole="button" accessibilityLabel={tr('Listen to {w}', { w: w.ar })}>
+                <Pressable key={e.ref} onPress={() => sound.word(w.loc)} style={s.row} accessibilityRole="button" accessibilityLabel={tr('Listen to {w}', { w: w.ar })}>
                   <ArabicText size={24 * scale} center={false} tight>{w.ar}</ArabicText>
                   <Text style={[s.rowEn, { fontSize: 15 * scale }]} maxFontSizeMultiplier={MAX_FONT_MULT}>„{w.gloss}“</Text>
                   <Text style={s.rowRef}>{e.ref}</Text>

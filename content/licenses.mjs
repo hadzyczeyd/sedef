@@ -42,12 +42,10 @@ for (const { name, version, path: p } of seen.values()) {
 }
 pkgs.sort((a, b) => a.n.localeCompare(b.n));
 
-const APACHE = fs.readFileSync(path.join(ROOT, 'content', 'licenses', 'apache-2.0.txt'), 'utf8').trim();
 // izvori sadržaja (tekst napomene kako ga traže izvori)
 const content = [
   { n: 'Tanzil Quran Text (Uthmani)', l: 'Creative Commons Attribution 3.0 + Tanzil uslovi korištenja', t: fs.readFileSync(path.join(ROOT, 'content', 'licenses', 'tanzil.txt'), 'utf8').trim() },
   { n: 'Quranic Arabic Corpus (oblici riječi, redoslijed riječi)', l: 'GNU GPL', t: fs.readFileSync(path.join(ROOT, 'content', 'licenses', 'qac.txt'), 'utf8').trim() },
-  { n: 'Quranic-Word-By-Word-Audio-Data („muallim“), zaibihassan, Hugging Face', l: 'Apache-2.0', t: APACHE },
 ];
 
 const out = { content, packages: pkgs };

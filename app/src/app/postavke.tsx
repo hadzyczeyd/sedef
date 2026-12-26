@@ -4,6 +4,7 @@ import { useState, type ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { Screen } from '@/components/Screen';
+import { SoundCard } from '@/components/Sound';
 import { TextSizePicker } from '@/components/TextSizePicker';
 import { Body, Btn, Card, Label } from '@/components/ui';
 import { tr } from '@/lib/i18n';
@@ -17,7 +18,7 @@ const SOURCES = [
   'Oblici riječi i redoslijed riječi: Quranic Arabic Corpus, Kais Dukes (corpus.quran.com), GNU General Public License',
   'Lista riječi: najčešći oblici riječi prema Quranic Arabic Corpusu; značenje svake riječi u ajetu usklađeno je riječ po riječ s Quranic Arabic Corpusom',
   'Prijevod značenja: Rowwad Translation Center, QuranEnc.com (bosnian_rwwad v2.0.4-csv.1), bez izmjena',
-  'Svi snimci (riječi i ajeti, jedan glas): „muallim“ poučno učenje, zaibihassan/Quranic-Word-By-Word-Audio-Data na Hugging Faceu (Apache 2.0)',
+  'Snimci riječi: Quran data provided by Quran Foundation (quran.foundation)',
   'Napomena: za učenje u aplikaciji sadržaj je pripremljen – izabrani su odgovarajući dijelovi ajeta, naučena riječ je istaknuta u rečenici, značenja riječi su pojednostavljena i dodani su gramatički podaci. Tekst prijevoda (Rowwad) i arapski tekst (Tanzil) pri tome ostaju neizmijenjeni.',
 ];
 
@@ -40,7 +41,8 @@ const COPYRIGHT = '© 2026 Zejd Hadzic. Sva prava zadržana. Izgled, programski 
 
 // Privatnost (kratko)
 const PRIVACY = [
-  'Aplikacija „SEDEF“ radi potpuno bez interneta. Nema pristup internetu, nema reklama, nema analitike ni praćenja i nema korisničkog naloga.',
+  'Aplikacija „SEDEF“ koristi internet samo da skine snimke riječi. Poslije toga radi bez interneta. Nema reklama, nema analitike ni praćenja i nema korisničkog naloga.',
+  'Snimci riječi: preuzimaju se sa servera Quran Foundation (audio.qurancdn.com) i čuvaju samo u aplikaciji. Server pri tome vidi tvoju IP adresu, vrijeme i koji se snimci preuzimaju, ali ne i ime profila ni napredak. Snimke možeš obrisati u postavkama pod „Zvuk“.',
   'Ime profila, napredak, sačuvani ajeti i postavke čuvaju se samo na ovom uređaju i ne šalju se nama ni trećim stranama. Nema automatske rezervne kopije u oblak.',
   'Podrška projektu (dobrovoljno): kad pod „Pokaži zahvalnost“ izabereš iznos, plaćanje obavlja Google Play. Mi ne dobijamo podatke o plaćanju; vrijede pravila privatnosti Googlea.',
   'Samo kad izabereš „Podijeli kao PDF“, pravi se PDF fajl i predaje aplikaciji koju izabereš.',
@@ -52,6 +54,7 @@ export default function Settings() {
     <Screen footer={<Btn kind="secondary" title={tr('Back')} icon="arrow-back" onPress={goBack} />}>
       <Text style={s.h1}>{tr('Settings')}</Text>
       <TextSizePicker />
+      <SoundCard />
       <NightCard />
       {/* jedini način podrške: ekran „Pokaži zahvalnost“ (Google Play) */}
       <Card style={{ gap: 8 }}>

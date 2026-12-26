@@ -2,7 +2,7 @@
   "expo": {
     "name": "SEDEF",
     "slug": "rijec-po-rijec-bs",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "orientation": "portrait",
     "icon": "./assets/images/logo-app.png",
     "scheme": "rijecporijec",
@@ -14,9 +14,9 @@
     },
     "android": {
       "package": "app.kuranrijecporijec.ba",
-      "versionCode": 3,
+      "versionCode": 4,
       "adaptiveIcon": {
-        "backgroundColor": "#FFFFFF",
+        "backgroundColor": "#0B3526",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -24,11 +24,11 @@
       "predictiveBackGestureEnabled": false,
       "allowBackup": false,
       "permissions": [
+        "android.permission.INTERNET",
         "android.permission.MODIFY_AUDIO_SETTINGS",
         "com.android.vending.BILLING"
       ],
       "blockedPermissions": [
-        "android.permission.INTERNET",
         "android.permission.SYSTEM_ALERT_WINDOW",
         "android.permission.RECORD_AUDIO",
         "android.permission.READ_EXTERNAL_STORAGE",

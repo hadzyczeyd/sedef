@@ -1,5 +1,5 @@
 // Logo „SEDEF“ (naziv aplikacije od 25.12.2026): autorova karta s biserima (logo-mark.png, bez teksta) i naziv
-// upisan na karti. Crtež se ne mijenja. Ikonica na telefonu je samo karta, jer naziv stoji ispod nje.
+// upisan na karti. Crtež se ne mijenja. Ikonicu aplikacije pravi ikonica.mjs.
 // Pokretanje (iz korijena projekta):  node content/bs/logo-sedef.mjs
 // Ulaz: app/assets/images/logo-mark.png (icon-bs.mjs → logo-green.mjs 2 --apply). Crta Edge (headless), bez dodatnih paketa.
 import { execFileSync } from 'node:child_process';
@@ -46,7 +46,5 @@ function draw(files, n, k, { text = false, bg, pearl = false } = {}) {
 try {
   draw(['logo-lockup.png'], 900, 1, { text: true });
   draw(['splash-icon.png'], 1024, 0.9, { text: true });
-  draw(['logo-app.png'], 1024, 0.9, { bg: '#FFFFFF' });
-  draw(['android-icon-foreground.png'], 512, 0.62);
   draw(['pearl.png'], 160, 1, { pearl: true });
 } finally { try { rmSync(tmp, { recursive: true, force: true }); } catch { /* Edge još drži folder */ } }

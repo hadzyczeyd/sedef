@@ -6,7 +6,7 @@ import { Screen } from '@/components/Screen';
 import { Btn, Card, Label } from '@/components/ui';
 import { LESSONS, quranCoverage } from '@/content';
 import { tr } from '@/lib/i18n';
-import { goBack } from '@/lib/nav';
+import { go, goBack } from '@/lib/nav';
 import { useProgress } from '@/lib/progress';
 import { C, F, fmtNum } from '@/theme';
 
@@ -42,6 +42,7 @@ export default function Rules() {
         <Label>{tr('Goal')}</Label>
         <Text style={s.goal}>{tr('You learn {n} important words of the Qur’an – each one in real verses. Together they make up about {p}% of the Qur’an text.', { n: fmtNum(LESSONS.length), p: all })}</Text>
       </Card>
+      <Btn kind="secondary" icon="play-circle" title={tr('Show the guide again')} onPress={() => go('/vodic')} />
       <Section title={tr('How you learn')} rows={LEARN} />
       <Section title={tr('Rewards')} rows={REWARDS} />
     </Screen>

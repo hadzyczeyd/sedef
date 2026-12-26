@@ -46,10 +46,9 @@ function SingleQuestion({ q, scale, onDone }: {
 }) {
   const fragment = q.fragment;
   const sound = useSound();
-  const fl = fragment.words.map((w) => w.loc);
   const [picked, setPicked] = useState<string | null>(null);
   const [tapped, setTapped] = useState<Word | null>(null);
-  useEffect(() => { if (q.kind === 'listen') sound.word(q.word.loc, fl); }, [q]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (q.kind === 'listen') sound.word(q.word.loc); }, [q]); // eslint-disable-line react-hooks/exhaustive-deps
 
   let correct: boolean | null = null;
   if (q.kind === 'meaning' && picked) correct = picked === q.answer;
@@ -79,9 +78,9 @@ function SingleQuestion({ q, scale, onDone }: {
       {q.kind === 'spot' && <ArabicText size={32 * scale} tight style={{ color: C.pri }}>{q.lemmaAr}</ArabicText>}
       <Card style={{ padding: 12 }}>
         <ArabicLine words={fragment.words} marks={marks} scale={scale} glosses={done ? new Set([shownLoc]) : undefined}
-          onPress={q.kind !== 'meaning' && !done ? (w) => { setTapped(w); sound.word(w.loc, fl); } : undefined} />
+          onPress={q.kind !== 'meaning' && !done ? (w) => { setTapped(w); sound.word(w.loc); } : undefined} />
       </Card>
-      {q.kind === 'listen' && !done && <Btn kind="secondary" icon="volume-high" title={tr('Listen again')} onPress={() => sound.word(q.word.loc, fl)} />}
+      {q.kind === 'listen' && !done && <Btn kind="secondary" icon="volume-high" title={tr('Listen again')} onPress={() => sound.word(q.word.loc)} />}
       {q.kind === 'meaning' && (
         <View style={{ gap: 10 }}>
           {q.options.map((o) => {
@@ -196,7 +195,6 @@ function Cloze({ q, scale, onDone }: {
 }) {
   const fragment = q.fragment;
   const sound = useSound();
-  const fl = fragment.words.map((w) => w.loc);
   const [pick, setPick] = useState<{ ar: string; loc: string } | null>(null);
   const correct = pick ? pick.loc === q.word.loc : null;
   return (
@@ -211,7 +209,7 @@ function Cloze({ q, scale, onDone }: {
       <View style={s.clozeRow}>
         {q.options.map((o) => (
           <Pressable key={o.loc} disabled={!!pick} accessibilityRole="button" accessibilityLabel={o.ar}
-            onPress={() => { const ok = o.loc === q.word.loc; (ok ? buzz.ok : buzz.wrong)(); setPick(o); sound.word(q.word.loc, fl); }}
+            onPress={() => { const ok = o.loc === q.word.loc; (ok ? buzz.ok : buzz.wrong)(); setPick(o); sound.word(q.word.loc); }}
             style={({ pressed }) => [s.clozeTile, pick?.loc === o.loc && (correct ? s.optRight : s.optWrong), pressed && s.pressed]}>
             <ArabicText size={26 * scale} tight>{o.ar}</ArabicText>
           </Pressable>

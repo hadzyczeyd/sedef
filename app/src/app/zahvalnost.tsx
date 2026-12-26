@@ -17,7 +17,7 @@ import { C, F } from '@/theme';
  * Google Play ne dozvoljava slobodan unos iznosa.
  */
 export default function Donate() {
-  const { state, prices, canGive, give } = useDonate(ALL_DONATION_SKUS);
+  const { state, prices, canGive, give, retry } = useDonate(ALL_DONATION_SKUS);
   const [more, setMore] = useState(false);
   const row = (sku: string) => {
     const off = !canGive(sku);
@@ -45,7 +45,7 @@ export default function Donate() {
         <Btn kind="secondary" small title={tr('Other amount')} onPress={() => setMore(true)} />
       )}
 
-      <DonateStatus state={state} />
+      <DonateStatus state={state} onRetry={retry} />
 
       <Card style={{ gap: 8 }}>
         <Text style={s.label}>{tr('Important note')}</Text>

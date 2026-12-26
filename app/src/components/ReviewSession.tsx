@@ -40,7 +40,7 @@ export function ReviewSession({ items, label, color, tint, etapa, onFinish, done
   const scale = scaleOf(p.settings.fontScale);
   // snimci se pripreme odmah, da dodir zasvira bez čekanja
   useEffect(() => {
-    void preloadAudio(
+    preloadAudio(
       items.flatMap((it) => ('fragment' in it.ex ? [it.ex.fragment.words.map((w) => w.loc)] : [])),
       items.flatMap((it) => (it.ex.kind === 'match' ? it.ex.pairs.map((x) => x.loc) : [])));
   }, [items]);
