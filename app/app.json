@@ -5,15 +5,15 @@
     "version": "1.0.3",
     "orientation": "portrait",
     "icon": "./assets/images/logo-app.png",
-    "scheme": "rijecporijec",
+    "scheme": "sedef",
     "userInterfaceStyle": "light",
     "backgroundColor": "#FAF6EE",
     "ios": {
       "icon": "./assets/images/logo-app.png",
-      "bundleIdentifier": "app.kuranrijecporijec.ba"
+      "bundleIdentifier": "app.sedef.ba"
     },
     "android": {
-      "package": "app.kuranrijecporijec.ba",
+      "package": "app.sedef.ba",
       "versionCode": 4,
       "adaptiveIcon": {
         "backgroundColor": "#0B3526",

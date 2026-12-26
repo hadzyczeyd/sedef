@@ -2,7 +2,7 @@
 
 Aplikacija za učenje **1.050 najčešćih riječi Kurana** na bosanskom jeziku: riječ po riječ, svaka u stvarnim ajetima,
 na putu od **21 etape kroz Bosnu i Hercegovinu** (Gradačac → Baščaršija, 6 regija). Internet treba samo za skidanje snimaka riječi.
-Android package `app.kuranrijecporijec.ba`.
+Android package `app.sedef.ba`.
 
 Lekcija: **nova riječ** → **riječ u ajetima** (dodir na označenu riječ pokazuje njeno značenje u tom ajetu) →
 **vježbe** (pronađi riječ u novom ajetu · značenje · dopuni ajet · spoji parove). Svakih 10 riječi je **predah**

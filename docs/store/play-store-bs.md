@@ -59,7 +59,7 @@ Ideja, sadržaj i razvoj: Zejd Hadzic
 | Osnovni jezik | bosanski, ako ga Play Console nudi; inače hrvatski s istim tekstom |
 | Ime developera (javno) | Zejd Hadzic |
 | Vlasnica naloga i platnog profila | Emira Hadzic, Roesslergasse 11/18, 1230 Wien (Google ovu adresu javno prikazuje kod aplikacija s kupovinama) |
-| Package | `app.kuranrijecporijec.ba` |
+| Package | `app.sedef.ba` |
 | Kategorija | Obrazovanje (Education) |
 | Kontakt e-mail | wientuzla@gmail.com |
 | Politika privatnosti | https://hadzyczeyd.github.io/sedef-privatnost/ |

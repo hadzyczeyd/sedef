@@ -226,7 +226,7 @@ function SummitHero() {
   );
 }
 
-const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.kuranrijecporijec.ba'; // = android.package u app.json (potvrđeno 2026-12-08)
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=app.sedef.ba'; // = android.package u app.json (promijenjeno 2026-12-26)
 const shareApp = () => {
   // Share otvara izbornik telefona (WhatsApp, SMS …); aplikacija sama ništa ne šalje
   void Share.share({ message: `${tr('I am learning the most frequent words of the Qur’an with SEDEF – free and without ads:')} ${PLAY_URL}` }).catch(() => {});

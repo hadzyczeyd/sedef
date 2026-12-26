@@ -1,6 +1,6 @@
 # Politika privatnosti – SEDEF
 
-_Stanje: 26. decembar 2026. · vrijedi za Android aplikaciju „SEDEF“ (paket `app.kuranrijecporijec.ba`)_
+_Stanje: 26. decembar 2026. · vrijedi za Android aplikaciju „SEDEF“ (paket `app.sedef.ba`)_
 
 ## 1. Ko je odgovoran (impresum)
 
