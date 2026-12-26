@@ -15,9 +15,9 @@ import { C, F, fmtNum } from '@/theme';
 import { Btn, Card, Label, ProgressBar } from './ui';
 import { useSoundNote } from './usePlayer';
 
-/** sve riječi svih primjera; veličine su izmjerene na serveru (vidi docs/ZVUK.md) */
+/** sve riječi svih primjera; veličine su izmjerene na serveru (prosjek oko 50 KB po riječi) */
 const ALL = new Set(LESSONS.flatMap((l) => l.examples.flatMap((e) => e.words.map((w) => w.loc)))).size;
-const SIZE = { all: 750, stage: 40, allMin: 60 };
+const SIZE = { all: 760, stage: 40, allMin: 60 };
 
 /** Drži red za preuzimanje usklađen s mjestom na putu (nova dionica, drugi profil, promjena izbora). */
 export function SoundSync() {

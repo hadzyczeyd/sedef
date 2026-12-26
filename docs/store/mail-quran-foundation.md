@@ -1,6 +1,6 @@
 # Mail za Quran Foundation: snimci pojedinačnih riječi
 
-Stanje 25. 12. 2026.: **još nije poslano.** Dok ne stigne pisana dozvola, u aplikaciji ostaju snimci „muallim“.
+Stanje 26. 12. 2026.: **dozvola je stigla**, uslovi su u `pravni-pregled.md`. Od verzije 1.0.3 to je jedini zvuk u aplikaciji. Ispod je mail kako je napisan.
 
 **Prima:** developers@quran.com
 

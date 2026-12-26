@@ -3,28 +3,23 @@
 <style>
   @font-face { font-family: M; font-weight: 600; src: url('../../../../app/node_modules/@expo-google-fonts/montserrat/600SemiBold/Montserrat_600SemiBold.ttf'); }
   @font-face { font-family: M; font-weight: 700; src: url('../../../../app/node_modules/@expo-google-fonts/montserrat/700Bold/Montserrat_700Bold.ttf'); }
-  @font-face { font-family: Amiri; src: url('../../../../app/node_modules/@expo-google-fonts/amiri-quran/400Regular/AmiriQuran_400Regular.ttf'); }
-  html, body { margin: 0; width: 1024px; height: 500px; overflow: hidden; font-family: M, sans-serif; }
-  body { background: #FAF6EE; position: relative; }
-  .hills { position: absolute; left: 0; bottom: 0; }
-  .card { position: absolute; left: 48px; top: 58px; width: 420px; height: 302px; background: #fff; border-radius: 28px;
-    box-shadow: 0 6px 24px rgba(20, 60, 40, .10); display: flex; align-items: center; justify-content: center; }
-  .card img { height: 290px; }
-  .txt { position: absolute; left: 500px; right: 36px; top: 78px; }
-  h1 { margin: 0; font-weight: 700; font-size: 38px; line-height: 1.22; color: #0F4A2A; }
-  .sub { margin-top: 14px; font-weight: 600; font-size: 21px; color: #B8862A; }
-  .pills { margin-top: 22px; display: flex; gap: 12px; }
-  .pill { background: #fff; border: 2px solid #E2EAE3; border-radius: 999px; padding: 9px 18px; font-weight: 600; font-size: 17px; color: #0F4A2A; }
+  html, body { margin: 0; width: 1024px; height: 500px; overflow: hidden; }
+  body { position: relative; font-family: M; background: radial-gradient(90% 130% at 28% 30%, #1C7455 0%, #115039 48%, #092E21 100%); }
+  .logo { position: absolute; left: 52px; top: 42px; width: 230px; }
+  h1 { position: absolute; left: 56px; top: 288px; margin: 0; font-weight: 700; font-size: 45px; line-height: 1.14; color: #FFFDF7; }
+  p { position: absolute; left: 56px; top: 404px; margin: 0; font-weight: 600; font-size: 22px; line-height: 1.35; color: #F0CF7C; }
+  .phone { position: absolute; background: #10231B; border-radius: calc(var(--w) * .105); padding: calc(var(--w) * .024); box-shadow: 0 0 0 3px #C89D46, 0 calc(var(--w) * .05) calc(var(--w) * .13) rgba(0,20,12,.5); }
+  .scr { width: var(--w); border-radius: calc(var(--w) * .083); overflow: hidden; background: var(--bar); }
+  .bar { height: calc(var(--w) * .075); display: flex; align-items: center; justify-content: space-between; padding: 0 calc(var(--w) * .07); font: 600 calc(var(--w) * .034) M; color: var(--ink); position: relative; }
+  .bar i { position: absolute; left: 50%; top: 28%; width: calc(var(--w) * .034); height: calc(var(--w) * .034); margin-left: calc(var(--w) * -.017); border-radius: 50%; background: #0A1510; }
+  .bar b { width: calc(var(--w) * .055); height: calc(var(--w) * .028); border-radius: 4px; background: var(--ink); }
+  .scr img { width: 100%; display: block; }
+  .phone { --w: 236px; }
+  .a { left: 560px; top: 62px; transform: rotate(-7deg); --bar: #115039; --ink: #fff; }
+  .b { left: 756px; top: 34px; transform: rotate(6deg); --bar: #FAF6EE; --ink: #231F1D; }
 </style></head>
-<body>
-  <svg class="hills" width="1024" height="140" viewBox="0 0 1024 140">
-    <path d="M0,70 C180,20 360,20 540,55 C720,90 880,40 1024,30 L1024,140 L0,140 Z" fill="#CFDCC8"/>
-    <path d="M0,110 C200,70 420,95 620,80 C800,66 920,90 1024,78 L1024,140 L0,140 Z" fill="#165B43"/>
-  </svg>
-  <div class="card"><img src="../../../../app/assets/images/logo-lockup.png" alt="SEDEF"></div>
-  <div class="txt">
-    <h1>1.050 najčešćih riječi Kurana – u pravim ajetima</h1>
-    <div class="sub">Put kroz Bosnu i Hercegovinu u 21 etapi</div>
-    <div class="pills"><span class="pill">bez interneta</span><span class="pill">besplatno</span><span class="pill">bez reklama</span></div>
-  </div>
+<body><img class="logo" src="../../../../app/assets/images/logo-lockup.png" alt="SEDEF">
+  <h1>Razumij Kuran,<br>riječ po riječ</h1><p>1.050 riječi na putu kroz Bosnu</p>
+  <div class="phone a"><div class="scr"><div class="bar"><span>9:41</span><i></i><b></b></div><img src="../screen-1-put.png" alt=""></div></div>
+  <div class="phone b"><div class="scr"><div class="bar"><span>9:41</span><i></i><b></b></div><img src="../screen-2-rijec-u-ajetu.png" alt=""></div></div>
 </body></html>

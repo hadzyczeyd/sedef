@@ -4,7 +4,7 @@ import { StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { BihMap, MAP_INK, MAP_PAPER, MAP_REGIONS } from '@/components/BihMap';
 import { Screen } from '@/components/Screen';
 import { Btn } from '@/components/ui';
-import { LEVELS } from '@/content';
+import { LEVELS, levelOfItem } from '@/content';
 import { MAX_FONT_MULT } from '@/lib/fit';
 import { tr } from '@/lib/i18n';
 import { goBack } from '@/lib/nav';
@@ -22,7 +22,8 @@ export default function MapScreen() {
   const done = new Set(p.completed);
   const started = (lv: (typeof LEVELS)[number]) => lv.lessons.some((id) => done.has(id) || id === p.nextLesson);
   const reached = LEVELS.map((lv) => lv.lessons.every((id) => done.has(id)));
-  const curLv = LEVELS.find((lv) => p.nextLesson && lv.lessons.includes(p.nextLesson));
+  // i kad je sljedeći korak predah (inače bi mapa tada pokazala etapu 1)
+  const curLv = p.nextLesson ? levelOfItem(p.nextLesson) : undefined;
   const current = curLv?.n ?? (reached.every(Boolean) ? LEVELS.length : 1);
   const open = MAP_REGIONS.map((_, r) => LEVELS.some((lv) => regionIdx(lv.n) === r && (started(lv) || reached[lv.n - 1])) || (r === 0));
   const regions = MAP_REGIONS.map((_, r) => regionOf(LEVELS.find((lv) => regionIdx(lv.n) === r)?.n ?? 1));

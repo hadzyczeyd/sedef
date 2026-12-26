@@ -2,13 +2,14 @@
 // Upotreba:  node shoot.mjs graphics            → ikonica-512.png, feature-1024x500.png
 //            node shoot.mjs screens <state.json> → screen-*.png (1080×1920) iz web verzije na http://localhost:8083
 import { spawn } from 'node:child_process';
-import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(HERE, '..');
+mkdirSync(OUT, { recursive: true });
 const EDGE = 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
 const PORT = 9333;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -47,9 +48,11 @@ async function graphics() {
   const { send, close } = await launch();
   try {
     await send('Page.enable');
-    for (const [html, file, w, h] of [['icon.html', 'ikonica-512.png', 512, 512], ['feature.html', 'feature-1024x500.png', 1024, 500]]) {
+    const promo = JSON.parse(readFileSync(join(HERE, 'promo.json'), 'utf8')).map((x, i) => [`promo.html?i=${i}`, `play-${i + 1}.png`, 1080, 1920]);
+    for (const [html, file, w, h] of [['icon.html', 'ikonica-512.png', 512, 512], ['feature.html', 'feature-1024x500.png', 1024, 500], ...promo]) {
       await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: false });
-      await send('Page.navigate', { url: pathToFileURL(join(HERE, html)).href });
+      const [name, query] = html.split('?');
+      await send('Page.navigate', { url: pathToFileURL(join(HERE, name)).href + (query ? `?${query}` : '') });
       await sleep(1500);
       await shot(send, file, w, h, 1);
     }
@@ -59,9 +62,10 @@ async function graphics() {
 // klik na zadnje dugme (role=button) čiji tekst sadrži `text`
 const clickJs = (text) => `(() => { const b = [...document.querySelectorAll('[role=button]')].filter(e => e.innerText && e.innerText.includes(${JSON.stringify(text)})); const e = b[b.length - 1]; if (!e) return false; e.click(); return true; })()`;
 
-async function screens(stateFile) {
+async function screens(stateFile, only) {
   const state = JSON.parse(readFileSync(stateFile, 'utf8'));
-  const plan = JSON.parse(readFileSync(join(HERE, 'screens.json'), 'utf8'));
+  // drugi argument: samo slike čije ime sadrži taj tekst
+  const plan = JSON.parse(readFileSync(join(HERE, 'screens.json'), 'utf8')).filter((x) => !only || x.file.includes(only));
   const { send, close } = await launch();
   const W = 360, H = 640, DPR = 3;
   try {
@@ -95,7 +99,7 @@ async function screens(stateFile) {
   } finally { close(); }
 }
 
-const [mode, arg] = process.argv.slice(2);
+const [mode, arg, only] = process.argv.slice(2);
 if (mode === 'graphics') await graphics();
-else if (mode === 'screens') await screens(resolve(arg));
+else if (mode === 'screens') await screens(resolve(arg), only);
 else console.log('node shoot.mjs graphics | screens <state.json>');

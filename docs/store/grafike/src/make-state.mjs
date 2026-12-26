@@ -17,7 +17,8 @@ const ago = (n) => day(new Date(now.getTime() - n * 864e5));
 const ahead = (n) => day(new Date(now.getTime() + n * 864e5));
 
 // do druge dionice etape 3 (camp-3-2 je sljedeći korak)
-const stop = PATH.indexOf('camp-3-2');
+// ili drugo mjesto: node make-state.mjs camp-12-3
+const stop = PATH.indexOf(process.argv[2] ?? 'camp-3-2');
 const completed = PATH.slice(0, stop);
 const lemmas = {}; const stars = {};
 completed.forEach((id, i) => {
@@ -30,8 +31,8 @@ completed.forEach((id, i) => {
 const saved = lessons.slice(0, 40).map((l) => l.examples?.[0]?.id).filter(Boolean).slice(0, 3);
 const progress = {
   version: 1, completed, current: null, lemmas, settings: { fontScale: 'm' }, stars, contentVersion: 4, gems: 86,
-  saved, memo: {}, rucksack: { '10-0': 1, '20-1': 2, '40-2': 1 }, boots: 'obicna', ownedBoots: ['obicna'], bootsChosen: true,
+  saved, memo: {}, sehara: levels.filter((lv) => PATH.indexOf(`camp-${lv.n}-${lv.sections.length}`) < stop).map((lv) => lv.n), rucksack: { '10-0': 1, '20-1': 2, '40-2': 1 }, boots: 'obicna', ownedBoots: ['obicna', ...[3, 7, 10, 14, 18].filter((n) => PATH.indexOf(`camp-${n}-${levels[n - 1].sections.length}`) < stop).map((n) => `trofej-${n}`)], bootsChosen: true,
   stageBoots: { 1: 'obicna', 2: 'obicna', 3: 'obicna' },
 };
 const profile = { id: 'demo', name: 'Amina', avatar: 'leaf', color: '#13857A', createdAt: ago(20) };
-process.stdout.write(JSON.stringify({ 'hd/profiles': JSON.stringify([profile]), 'hd/active': 'demo', 'hd/progress/demo': JSON.stringify(progress) }));
+process.stdout.write(JSON.stringify({ 'hd/qf-audio': 'all', 'hd/vodic': '1', 'hd/profiles': JSON.stringify([profile]), 'hd/active': 'demo', 'hd/progress/demo': JSON.stringify(progress) }));

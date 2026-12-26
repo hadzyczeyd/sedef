@@ -1,13 +1,60 @@
 [
-  { "file": "screen-1-put.png", "path": "/", "wait": 3000, "steps": [
-    { "js": "document.querySelectorAll('div').forEach(d => { if (d.scrollHeight > d.clientHeight + 50 && getComputedStyle(d).overflowY !== 'visible') d.scrollTop = 0; })", "wait": 2500 },
-    { "js": "document.querySelectorAll('div').forEach(d => { if (d.scrollHeight > d.clientHeight + 50 && getComputedStyle(d).overflowY !== 'visible') d.scrollTop = 0; })", "wait": 1500 }
-  ] },
-  { "file": "screen-2-nova-rijec.png", "path": "/lekcija/f-118" },
-  { "file": "screen-3-rijec-u-ajetu.png", "path": "/lekcija/f-118", "steps": [
-    { "at": [300, 347], "wait": 2000 }
-  ] },
-  { "file": "screen-4-odmoriste.png", "path": "/kamp/camp-3-2" },
-  { "file": "screen-5-moje-rijeci.png", "path": "/napredak" },
-  { "file": "screen-6-profil.png", "path": "/profil" }
+ {
+  "file": "screen-1-put.png",
+  "path": "/",
+  "wait": 3000,
+  "steps": [
+   {
+    "js": "document.querySelectorAll('div').forEach(d => { if (d.scrollHeight > d.clientHeight + 50 && getComputedStyle(d).overflowY !== 'visible') d.scrollTop = 0; })",
+    "wait": 2500
+   },
+   {
+    "js": "document.querySelectorAll('div').forEach(d => { if (d.scrollHeight > d.clientHeight + 50 && getComputedStyle(d).overflowY !== 'visible') d.scrollTop = 0; })",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "file": "screen-2-rijec-u-ajetu.png",
+  "path": "/lekcija/f-118",
+  "steps": [
+   {
+    "tap": "[...document.querySelectorAll('[role=button]')].find(e => getComputedStyle(e).borderStyle.includes('dashed'))",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "file": "screen-3-vjezba.png",
+  "path": "/ponavljanje",
+  "wait": 2500
+ },
+ {
+  "file": "screen-4-halal-sofra.png",
+  "path": "/kamp/camp-3-2"
+ },
+ {
+  "file": "screen-5-mapa.png",
+  "path": "/mapa",
+  "wait": 2500
+ },
+ {
+  "file": "screen-6-moje-rijeci.png",
+  "path": "/napredak"
+ },
+ {
+  "file": "screen-7-sehara.png",
+  "path": "/trgovina"
+ },
+ {
+  "file": "screen-8-napamet.png",
+  "path": "/napamet",
+  "wait": 2000,
+  "steps": [
+   {
+    "click": "Sakrij",
+    "wait": 1200
+   }
+  ]
+ }
 ]

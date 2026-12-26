@@ -1,4 +1,4 @@
-# Pravni pregled – SEDEF (stanje 25. 12. 2026.)
+# Pravni pregled – SEDEF (stanje 26. 12. 2026.)
 
 > Ovo je pregled za pripremu objave, a ne pravni savjet. Za porez pitaj poreznog savjetnika.
 
@@ -11,8 +11,7 @@
 | Tanzil (arapski tekst) | izvor i napomena su u aplikaciji, tekst nije mijenjan | – |
 | Quranic Arabic Corpus (GPL) | izvor i napomena su u aplikaciji | GPL traži da izvedeni podaci budu dostupni; najsigurnije je pitati corpus.quran.com |
 | Rowwad / QuranEnc | navedeni izvor i verzija; uklonjene samo bilješke lektora, dupli tekst i prelomi reda | javiti QuranEnc-u listu iz `docs/greske-u-prijevodu-bs.md` i pitati za dobrovoljnu podršku u aplikaciji |
-| Snimci „muallim“ (Apache 2.0) | tekst licence je u aplikaciji | provjeriti ko je učač i da li dataset smije dati ta prava |
-| Snimci riječi s Quran.com (Quran Foundation) | nisu ugrađeni; uslovi ne odobravaju ugradnju unaprijed | poslati mail za dozvolu (`mail-quran-foundation.md`), ugraditi tek uz pisani pristanak |
+| Snimci riječi s Quran.com (Quran Foundation) | pisana dozvola e-mailom (decembar 2026): ne ugrađuju se, skidaju se tek kad korisnik izabere kako, stoje u privatnoj memoriji, mogu se obrisati, navodi se „Quran data provided by Quran Foundation“ | mail čuvati. Ako dozvola prestane: `QF_ALLOWED = false` u `lib/qfAudio.shared.ts` i nova verzija |
 | Podrška preko Google Playa | nalog i platni profil na Emiru Hadzic (Austrija) | prihod prijavljuje ona u Austriji |
 
 ## Zašto je pružateljica u Austriji

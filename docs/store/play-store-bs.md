@@ -6,7 +6,7 @@ SEDEF – riječi Kurana
 
 ## Kratki opis (najviše 80 znakova)
 
-1.050 najčešćih riječi Kurana na bosanskom – u pravim ajetima, bez interneta.
+1.050 najčešćih riječi Kurana na bosanskom – u pravim ajetima, sa zvukom.
 
 ## Puni opis (najviše 4000 znakova)
 
@@ -16,12 +16,12 @@ Razumij ono što učiš. Uz SEDEF učiš 1.050 najčešćih riječi Kurana na bo
 Put ima 21 etapu i 6 regija: od Gradačca, preko Krajine, Travnika, Mostara i Višegrada, sve do Baščaršije. Svaka naučena riječ je jedan korak, a na mapi putovanja vidiš dokle je put stigao. Nakon svakih 10 riječi čeka predah na stvarnom mjestu: Halal sofra, pa ponavljanje riječi. Na kraju svake etape ponavljaš riječi cijele etape.
 
 📖 SVAKA RIJEČ U AJETU
-• Nova riječ: arapski oblik, izgovor i koliko puta se pojavljuje u Kuranu
+• Nova riječ: arapski oblik, zvuk i koliko puta se pojavljuje u Kuranu
 • Riječ u ajetima: dodirni označenu riječ i vidi šta znači baš u tom ajetu
 • Vježbe: pronađi riječ u novom ajetu, izaberi značenje, dopuni ajet, pronađi parove
 
 🔊 SLUŠANJE
-Svaku riječ i svaki dio ajeta možeš poslušati – riječ po riječ, jasnim i sporim učenjem.
+Dodirni riječ i čuj je, ili pusti cijeli dio ajeta, riječ po riječ. Snimke skidaš sve odmah ili etapu po etapu – poslije toga rade i bez interneta.
 
 🔁 PONAVLJANJE DA OSTANE U PAMĆENJU
 Riječi se vraćaju u pravo vrijeme – prvo češće, zatim sve rjeđe. Teže riječi možeš vježbati posebno. Poslije duže pauze uvijek možeš krenuti ispočetka: biseri, bisage, obuća i spremljeni ajeti ostaju.
@@ -35,10 +35,10 @@ Svaka lekcija donosi 1–3 bisera. U „Mojoj sehari“ se skupljaju darovi za s
 👨‍👩‍👧 ZA CIJELU PORODICU
 Više profila na jednom telefonu, svako sa svojim napretkom. Veličina teksta se može povećati, a tu je i noćni režim.
 
-🔒 BEZ INTERNETA I PRIVATNO
-• Aplikacija nema pristup internetu
+🔒 PRIVATNO
+• Internet treba samo za skidanje snimaka riječi
 • Bez reklama, bez praćenja, bez korisničkog naloga
-• Svi podaci ostaju na tvom telefonu
+• Tvoj napredak ostaje na tvom telefonu
 
 💚 BESPLATNO
 Sav sadržaj je besplatan, bez pretplate. Ko želi, može dobrovoljno podržati projekat preko Google Playa (Postavke → „Pokaži zahvalnost“). Time se ništa ne otključava; to nije zekat ni sadaka.
@@ -47,7 +47,7 @@ Sav sadržaj je besplatan, bez pretplate. Ko želi, može dobrovoljno podržati 
 • Arapski tekst: Tanzil Project (tanzil.net), uthmani pismo
 • Oblici i redoslijed riječi: Quranic Arabic Corpus (corpus.quran.com)
 • Prijevod značenja: Rowwad Translation Center, QuranEnc.com
-• Snimci: Quranic Word-By-Word Audio Data (Apache 2.0)
+• Snimci riječi: Quran data provided by Quran Foundation (quran.foundation)
 Aplikacija ne nudi tumačenje (tefsir). Prikazuje originalni tekst, objavljeni prijevod značenja i značenje naučene riječi u njenom ajetu.
 
 Ideja, sadržaj i razvoj: Zejd Hadzic
@@ -62,7 +62,7 @@ Ideja, sadržaj i razvoj: Zejd Hadzic
 | Package | `app.kuranrijecporijec.ba` |
 | Kategorija | Obrazovanje (Education) |
 | Kontakt e-mail | wientuzla@gmail.com |
-| Politika privatnosti | javni link na `politika-privatnosti.html` (još nije objavljena) |
+| Politika privatnosti | javni link (npr. Google Doc „svako s linkom može čitati“) s tekstom iz `politika-privatnosti.html` |
 | Cijena | besplatno |
 | Kupovine u aplikaciji | da – samo dobrovoljna podrška |
 | Reklame | ne |
@@ -83,21 +83,62 @@ Google Play ne dozvoljava slobodan unos iznosa, zato „Drugi iznos“ pokazuje 
 
 Opis za svaki: „Dobrovoljna podrška projektu. Ništa ne otključava; nije zekat ni sadaka.“
 
+Kako se prave (tek kad je AAB učitan bar u interni test):
+
+1. **Monetize with Play → Products → One-time products → Create one-time product**.
+2. ID tačno kao u tabeli, naziv i opis; porez i usklađenost po ponudi konzole.
+3. Purchase option: **Buy** (kupovina, ne Rent), dostupno u svim zemljama, cijena iz tabele. Prva opcija se sama označi kao „backwards compatible“, tako treba i ostati.
+4. **Activate**. Dok je opcija „Draft“, aplikacija proizvod ne vidi i piše „Google Play trenutno ne nudi iznose“.
+5. Platni profil (Payments profile) mora biti potpun, inače se iznosi ne mogu prodavati.
+
 ### Sigurnost podataka (Data safety)
 
-- Prikuplja li aplikacija podatke? **Ne**, sama ništa ne šalje. Podršku obrađuje Google Play; pri popunjavanju provjeriti u Googleovoj pomoći da li se „historija kupovine“ ipak navodi.
-- Dijeli li podatke s trećim stranama? **Ne**
-- Brisanje podataka: u aplikaciji (izbriši profil) ili deinstalacijom
+| Pitanje | Odgovor |
+|---|---|
+| Prikuplja li ili dijeli aplikacija podatke korisnika? | **Ne.** Nama se ništa ne šalje, a IP adresa se ne koristi ni za lokaciju ni za praćenje. |
+| Šta provjeriti | Server Quran Foundation pri skidanju vidi IP adresu. Google traži prijavu ako se iz IP adrese određuje lokacija; to ova aplikacija ne radi. Ako konzola ipak prijavi neslaganje, reci i dopunićemo obrazac. |
+| Je li prenos šifrovan? | **Da** (HTTPS), ako obrazac to pita |
+| Brisanje podataka | u aplikaciji: profil i snimci; ili deinstalacijom |
+| Nalog u aplikaciji | nema naloga |
+
+### Ostale izjave (App content)
+
+| Izjava | Odgovor |
+|---|---|
+| Reklame (Ads) | Ne |
+| Pristup aplikaciji (App access) | sve je dostupno bez prijave i ograničenja |
+| Ciljna grupa | 13–15, 16–17, 18+ ; ne privlači posebno djecu |
+| Advertising ID | Ne koristi |
+| Vijesti, zdravlje, finansije, državna aplikacija | Ne |
+| Tagovi | Education, Books & Reference (ako se nude) |
 
 ### Starosna ocjena (IARC)
 
 Bez nasilja, seksualnog sadržaja, psovki i kockanja; nema komunikacije među korisnicima ni lokacije; digitalne kupovine: da, samo dobrovoljna podrška. Vjerski obrazovni sadržaj.
 
-### Grafike
+### Slike za stranicu aplikacije
 
-Skripta je `docs/store/grafike/src/shoot.mjs`:
+Folder `docs/store/grafike/`:
 
-- ikonica 512 × 512 i naslovna slika 1024 × 500: `node shoot.mjs graphics`
-- 6 screenshota 1080 × 1920: `node make-state.mjs > state.json`, zatim `node shoot.mjs screens state.json` (uz pokrenut web preview na portu 8083)
+| Polje u konzoli | Fajl |
+|---|---|
+| App icon (512 × 512) | `ikonica-512.png` |
+| Feature graphic (1024 × 500) | `feature-1024x500.png` |
+| Phone screenshots (najviše 8, ovim redom) | `play-1.png` … `play-8.png` (dizajnirane, 1080 × 1920) |
+| Zamjena, čisti screenshotovi | `screen-1-put.png` … `screen-8-napamet.png` (1080 × 1920) |
 
-Screenshote napraviti tek iz završne verzije.
+Ponovo: web preview na portu 8083, pa iz `docs/store/grafike/src`: `node make-state.mjs > state.json`,
+`node shoot.mjs screens state.json`, `node shoot.mjs graphics`. Mapa i sehara se slikaju s profilom dalje na putu (`node make-state.mjs camp-12-3`).
+
+### Izdanje
+
+**Release name:** 1.0.3 (4) – Prvo izdanje
+
+**Release notes** (umetnuti između oznaka jezika koje konzola sama ponudi):
+
+> Es-selamu alejkum! Ovo je prvo izdanje aplikacije SEDEF.
+> • 1.050 najčešćih riječi Kurana na bosanskom, svaka u pravim ajetima
+> • Zvuk za riječi: sve odmah ili etapu po etapu
+> • Put kroz Bosnu i Hercegovinu u 21 etapi, s predahom i Halal sofrom
+> • Kratke vježbe, ponavljanje i učenje ajeta napamet
+> Primjedbe i prijedlozi: wientuzla@gmail.com

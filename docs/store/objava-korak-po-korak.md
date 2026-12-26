@@ -1,11 +1,11 @@
 # Objava aplikacije SEDEF na Google Play – korak po korak
 
-_Stanje: 25. 12. 2026. Ko radi šta: **[Z]** Zejd, **[E]** Emira (vlasnica naloga), **[C]** Claude._
+_Stanje: 26. 12. 2026. Ko radi šta: **[Z]** Zejd, **[E]** Emira (vlasnica naloga), **[C]** Claude._
 _U zagradama su nazivi iz engleske verzije Play Consolea. Ako developer nalog već postoji (QuranALP), faza B se preskače._
 
 ## Faza A – Priprema
 
-1. **[Z]** Testiraj APK na telefonu: zvuk, rad bez interneta, kraj etape, Halal sofra, PDF, postavke.
+1. **[Z]** Testiraj APK na telefonu: prvo pokretanje (izbor zvuka, vodič), skidanje zvuka, rad bez interneta poslije skidanja, kraj etape, Halal sofra, PDF, postavke.
 2. **[C]** Ispravi greške iz testa.
 3. **[C]** Napravi AAB, ikonicu 512×512, naslovnu sliku 1024×500 i screenshote iz završne verzije.
 4. **[Z]** Objavi `politika-privatnosti.html` na javnoj adresi (npr. GitHub Pages ili Google Sites) i zapiši link.
@@ -32,14 +32,14 @@ _U zagradama su nazivi iz engleske verzije Play Consolea. Ako developer nalog ve
 ## Faza D – Testovi
 
 14. **[E]** Interni test: učitaj AAB i upiši svoj i Zejdov Gmail kao testere.
-15. **[E]** Napravi 5 proizvoda `napojnica_1`, `_10`, `_25`, `_50`, `_100` (moguće tek kad je AAB učitan). Pod „License testing“ upiši iste Gmail adrese, pa se pri testu ništa ne naplaćuje.
+15. **[E]** Napravi **i aktiviraj** 5 proizvoda `napojnica_1`, `_10`, `_25`, `_50`, `_100` (moguće tek kad je AAB učitan). Pod „License testing“ upiši iste Gmail adrese, pa se pri testu ništa ne naplaćuje.
 16. **[Z]** Instaliraj preko linka za interni test i provjeri „Pokaži zahvalnost“.
 17. **[E]** Zatvoreni test: najmanje 12 testera, 14 dana bez prekida (pravilo za nove lične naloge). Provjeri u Play Consoleu vrijedi li to i za ovu aplikaciju.
 18. **[E]** Nakon 14 dana zatraži pristup produkciji (Apply for production) i kratko odgovori na pitanja o testu.
 
 ## Faza E – Javna objava
 
-19. **[E]** Production → novo izdanje: AAB, napomena „Prvo izdanje“, pošalji na pregled.
+19. **[E]** Production → novo izdanje: AAB, naziv i napomena izdanja iz `play-store-bs.md`, pošalji na pregled.
 20. Google pregleda aplikaciju. Nakon odobrenja je javna.
 
 ## Poslije objave
