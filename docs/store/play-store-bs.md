@@ -62,7 +62,7 @@ Ideja, sadržaj i razvoj: Zejd Hadzic
 | Package | `app.kuranrijecporijec.ba` |
 | Kategorija | Obrazovanje (Education) |
 | Kontakt e-mail | wientuzla@gmail.com |
-| Politika privatnosti | javni link (npr. Google Doc „svako s linkom može čitati“) s tekstom iz `politika-privatnosti.html` |
+| Politika privatnosti | https://hadzyczeyd.github.io/sedef-privatnost/ |
 | Cijena | besplatno |
 | Kupovine u aplikaciji | da – samo dobrovoljna podrška |
 | Reklame | ne |

@@ -1,4 +1,4 @@
-# sirovi izvori se ne commituju (preuzimaju se ponovo; vidi docs/ARHITEKTURA.md)
+# sirovi izvori se ne commituju (repozitorij je javan); cuvaju se samo na racunaru
 data/sources/
 
 # keš podataka iz quran-wbw baze (izvodi se ponovo)
