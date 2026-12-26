@@ -114,12 +114,12 @@ const GOAL_SYMBOLS: EtapaSymbol[] = [
 /**
  * Stanice na putu (ruta.csv): odmorište (riječi 10–40 etape), cilj etape (50), kraj regije, veliko finale.
  * `symbol` je znak stanice (cilj nosi znamenitost svoje etape, vidi restOf), `next` tekst dugmeta koje vodi do nje,
- * `done` naslov kad je završena.
+ * `done` naslov na kartici stanice (kraj etape ga nema: piše samo regija).
  */
 type Station = { label: string; symbol: EtapaSymbol; next: string; done: string };
 const REST: Record<'odmor' | 'cilj' | 'regija' | 'finale', Station> = {
   odmor: { label: 'Rest stop', symbol: 'bench', next: 'Continue the journey', done: 'Rest stop' },
-  cilj: { label: 'Stage goal', symbol: 'pin', next: 'Continue the journey', done: 'Stage goal reached!' },
+  cilj: { label: 'Rest stop', symbol: 'pin', next: 'Continue the journey', done: '' },
   regija: { label: 'End of region', symbol: 'pin', next: 'Continue the journey', done: 'Region completed!' },
   finale: { label: 'Grand finale', symbol: 'sebilj', next: 'Continue the journey', done: 'Grand finale!' },
 };

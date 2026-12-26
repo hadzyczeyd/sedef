@@ -85,7 +85,7 @@ function CampScreen({ id }: { id: string }) {
             nagrada i poruka dolaze na kraju, poslije ponavljanja */}
         <View style={s.stationCard}>
           <StationArt place={station?.place ?? ''} />
-          <Text style={s.stationKicker} maxFontSizeMultiplier={MAX_FONT_MULT}>{tr(rest.done)} · {regionOf(camp.level)}</Text>
+          <Text style={s.stationKicker} maxFontSizeMultiplier={MAX_FONT_MULT}>{rest.done ? `${tr(rest.done)} · ` : ''}{regionOf(camp.level)}</Text>
           {station ? <Text style={s.stationPlace} maxFontSizeMultiplier={MAX_FONT_MULT}>{station.place}</Text> : null}
         </View>
         {station?.msg ? (

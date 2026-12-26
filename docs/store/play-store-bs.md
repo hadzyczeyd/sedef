@@ -30,7 +30,7 @@ Riječi se vraćaju u pravo vrijeme – prvo češće, zatim sve rjeđe. Teže r
 Spremi dijelove ajeta i uči ih napamet na predahu: prvo slušaj i čitaj, zatim se sakriva sve više riječi. Spremljene ajete možeš podijeliti i kao PDF.
 
 🦪 BISERI, SEHARA I OBUĆA
-Svaka lekcija donosi 1–3 bisera. U „Mojoj sehari“ se skupljaju darovi s cilja svake etape i trofeji regija: mestve, nanule, kundure, opanci i jemenije. Bez kazni i bez pritiska.
+Svaka lekcija donosi 1–3 bisera. U „Mojoj sehari“ se skupljaju darovi za svaku etapu i trofeji regija: mestve, nanule, kundure, opanci i jemenije. Bez kazni i bez pritiska.
 
 👨‍👩‍👧 ZA CIJELU PORODICU
 Više profila na jednom telefonu, svako sa svojim napretkom. Veličina teksta se može povećati, a tu je i noćni režim.
