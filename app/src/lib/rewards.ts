@@ -57,32 +57,22 @@ export function kioskItem(id: string): KioskItem | undefined {
   return st && name && SLOTS[i] ? item(w, i, name) : undefined;
 }
 
-export interface BootColor {
+export interface Boots {
+  /** po id-u ide i crtež (lib/shoes) */
   id: string; name: string;
   /** trofej na kraju etape `prize`; bez `prize` = jednostavna obuća s početka */
   prize?: number;
-  upper: string; shade: string; heel: string;
 }
 /**
- * Obuća na stazi: na početku jednostavna obuća, zatim trofeji regija (etape 3, 7, 10, 14, 18) i glavni trofej
+ * Obuća na stazi: na početku niska platnena patika, zatim trofeji regija (etape 3, 7, 10, 14, 18) i glavni trofej
  * na finalu (21). Nazivi trofeja su iz ruta.csv. Nova obuća vrijedi od sljedeće etape; u sehari se bira i ranija.
  */
-const SHOE_COLORS: Record<number, Omit<BootColor, 'id' | 'name' | 'prize'>> = {
-  3: { upper: '#8B5A2B', shade: '#7A4E25', heel: '#5E3B1B' },   // mestve: mehka smeđa koža
-  7: { upper: '#C9A46A', shade: '#B8935B', heel: '#8C6A3A' },   // nanule: drvo sa sedefom
-  10: { upper: '#4E3426', shade: '#452E21', heel: '#2E1E15' },  // planinske kundure: tamna koža
-  14: { upper: '#B5743A', shade: '#A46733', heel: '#7E4E25' },  // opanci oputari
-  18: { upper: '#9E2B2B', shade: '#8C2525', heel: '#C69A2A' },  // carske kundure: crvena i zlato
-  21: { upper: '#C0392B', shade: '#E8B526', heel: '#9A6912' },  // jemenije: crvene sa srmom
-};
-export const BOOTS: BootColor[] = [
-  // početna obuća: niska platnena patika (plava kao zastava BiH, žuta zvijezda — crtež LowSneaker u EtapaIcon)
-  { id: 'obicna', name: 'Simple shoes', upper: '#002395', shade: '#001A70', heel: '#FECB00' },
-  ...STATIONS.filter((st) => st.trophy).map((st) => ({ id: `trofej-${st.level}`, name: st.trophy!, prize: st.level, ...SHOE_COLORS[st.level] })),
+export const BOOTS: Boots[] = [
+  { id: 'obicna', name: 'Simple shoes' },
+  ...STATIONS.filter((st) => st.trophy).map((st) => ({ id: `trofej-${st.level}`, name: st.trophy!, prize: st.level })),
 ];
 export const STARTER_BOOTS = ['obicna'];
-export const bootColor = (id: string | undefined) => BOOTS.find((b) => b.id === id) ?? BOOTS[0];
 /** obuća (trofej) koja se dobije na kraju etape n (ili undefined) */
 export const prizeBoots = (level: number) => BOOTS.find((b) => b.prize === level);
 /** naziv obuće: trofeji su doslovno iz CSV-a, jednostavna obuća ide kroz tr */
-export const bootName = (b: BootColor, tr: (s: string) => string) => (b.prize ? b.name : tr(b.name));
+export const bootName = (b: Boots, tr: (s: string) => string) => (b.prize ? b.name : tr(b.name));

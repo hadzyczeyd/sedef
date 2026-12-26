@@ -6,7 +6,7 @@
 import { memo } from 'react';
 import Svg, { Circle, G, Path, Rect } from 'react-native-svg';
 
-import { bootColor } from '@/lib/rewards';
+import { SHOES, SHOE_DY } from '@/lib/shoes';
 import { etapaOf, type EtapaSymbol } from '@/theme';
 
 const GREEN = '#2F5E3E';
@@ -200,30 +200,18 @@ export const EtapaIcon = memo(function EtapaIcon({ n, size = 40, locked, ring }:
 });
 
 /**
- * Obuća za čvorove riječi na stazi, po predlošku korisnika: narandžasta cipela s debelom
- * tamnosmeđom konturom, tamnija peta, smeđi đon s rebrima, petlje pertli.
- * `pale`: blijeda, dok čvor nije dostignut; inače pune, tople boje.
+ * Obuća koju učenik nosi (staza, sehara, kraj regije): početna patika ili osvojeni trofej — svaki sa svojim crtežom (lib/shoes),
+ * tako da slika odgovara nazivu.
  */
-const BOOT = {
-  strong: { upper: '#F7A21B', shade: '#F59A1A', heel: '#F37E1F', sole: '#A64B22', line: '#4A2A22' },
-  pale: { upper: '#EFDCC2', shade: '#EBD5B8', heel: '#E8CBAE', sole: '#D3BBA8', line: '#B7A493' },
-};
-/** Par cipela kao jedan korak: zadnja cipela gore lijevo, prednja dolje desno. */
-export const BootIcon = memo(function BootIcon({ size = 40, pale, color }: { size?: number; pale?: boolean; /** id obuće (lib/rewards BOOTS) */ color?: string }) {
-  const b = bootColor(color);
-  const c = pale ? BOOT.pale : { ...BOOT.strong, upper: b.upper, shade: b.shade, heel: b.heel };
-  // početna obuća: jedna niska platnena patika, plava kao zastava BiH, sa žutom zvijezdom, nagnuta kao u koraku
-  if (color === 'obicna' && !pale) {
-    return (
-      <Svg width={size} height={size} viewBox="0 0 100 100">
-        <G transform="rotate(24,50,50) translate(50,50) scale(1.1) translate(-52,-53)"><LowSneaker /></G>
-      </Svg>
-    );
-  }
+export const BootIcon = memo(function BootIcon({ size = 40, color }: { size?: number; /** id obuće (lib/rewards BOOTS) */ color?: string }) {
+  const parts = SHOES[color ?? ''];
   return (
     <Svg width={size} height={size} viewBox="0 0 100 100">
-      <G transform="translate(-12,2) scale(0.7)"><Boot c={c} /></G>
-      <G transform="translate(26,36) scale(0.7)"><Boot c={c} /></G>
+      {parts ? (
+        <G transform={`translate(0,${SHOE_DY[color!] ?? 0})`}>
+          {parts.map((p, i) => <Path key={i} d={p.d} fill={p.f ?? 'none'} stroke={p.s} strokeWidth={p.w} strokeLinejoin="round" strokeLinecap="round" />)}
+        </G>
+      ) : <G transform="rotate(24,50,50) translate(50,50) scale(1.1) translate(-52,-53)"><LowSneaker /></G>}
     </Svg>
   );
 });
@@ -265,25 +253,6 @@ function LowSneaker() {
 
 const FLAG_BLUE = '#002395';
 const FLAG_YELLOW = '#FECB00';
-
-function Boot({ c }: { c: (typeof BOOT)['strong'] }) {
-  const line = { stroke: c.line, strokeWidth: 4.4, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };
-  return (
-    <G>
-      {/* đon s rebrima */}
-      <Path d="M26,64 Q60,71 96,60 Q101,62 100,69 Q98,76 91,77 Q88,82 84,78 Q81,82 77,78 Q74,82 70,78 Q66,73 61,74 L52,74 Q48,74 46,79 Q43,83 39,79 Q36,83 32,79 Q29,83 26,79 Q21,78 21,72 L21,68 Q21,64 26,64 Z" fill={c.sole} {...line} />
-      {/* koža */}
-      <Path d="M25,66 Q23,52 30,40 L32,35 L32,14 Q32,8 38,8 L63,8 Q69,8 69,14 L69,22 Q71,37 81,43 Q85,45 88,46 Q96,47 97,57 L97,61 Q70,69 25,66 Z" fill={c.upper} {...line} />
-      {/* blaga sjenka po dijagonali */}
-      <Path d="M34,14 Q50,40 94,60 L97,61 Q70,69 52,67 L52,48 Q49,38 34,36 Z" fill={c.shade} opacity={0.5} />
-      {/* peta */}
-      <Path d="M25,66 Q23,52 30,40 L32,36 Q45,36 48,46 Q50,52 50,66 Z" fill={c.heel} {...line} />
-      {/* petlje pertli */}
-      <Path d="M68,18 Q58,17 58,24 Q58,30 66,28 M70,28 Q62,29 63,35 Q64,40 72,37 M75,37 Q68,40 70,45 Q73,49 79,44" fill="none" {...line} strokeWidth={3} />
-      <Path d="M69,16 L73,16 M72,30 L75,28 M78,40 L81,37" fill="none" {...line} strokeWidth={3} />
-    </G>
-  );
-}
 
 /**
  * Značka etape (na kraju etape): okrugla značka s dvije trake,

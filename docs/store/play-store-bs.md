@@ -130,7 +130,16 @@ Folder `docs/store/grafike/`:
 Ponovo: web preview na portu 8083, pa iz `docs/store/grafike/src`: `node make-state.mjs > state.json`,
 `node shoot.mjs screens state.json`, `node shoot.mjs graphics`. Mapa i sehara se slikaju s profilom dalje na putu (`node make-state.mjs camp-12-3`).
 
-### Izdanje
+### Izdanje 1.0.4
+
+**Release name:** 1.0.4 (5) – Nove sličice obuće
+
+**Release notes:**
+
+> • Svaka obuća koju osvojiš učeći riječi sada izgleda onako kako se zove: mestve, nanule, kundure, opanci, čizme i jemenije
+> • Sitna poboljšanja
+
+### Izdanje 1.0.3 (prvo)
 
 **Release name:** 1.0.3 (4) – Prvo izdanje
 
