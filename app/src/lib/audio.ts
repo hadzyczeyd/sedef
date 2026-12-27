@@ -4,7 +4,7 @@ import type { QfMode } from '@/lib/qfAudio.shared';
 
 /**
  * JEDAN izvor zvuka za cijelu aplikaciju: snimci pojedinačnih riječi (lib/qfAudio), preuzeti na telefon.
- * Ajet se pušta riječ po riječ, istim snimcima (components/usePlayer).
+ * Ajet se pušta istim snimcima (components/usePlayer).
  */
 const locsOf = (ids: string[]) => [...new Set(ids.flatMap((id) => lessonById(id)?.examples.flatMap((e) => e.words.map((w) => w.loc)) ?? []))];
 

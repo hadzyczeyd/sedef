@@ -1,6 +1,6 @@
 # SEDEF
 
-Aplikacija za učenje **1.050 najčešćih riječi Kurana** na bosanskom jeziku: riječ po riječ, svaka u stvarnim ajetima,
+Aplikacija za učenje **1.050 najčešćih riječi Kurana** na bosanskom jeziku, svaka u stvarnim ajetima,
 na putu od **21 etape kroz Bosnu i Hercegovinu** (Gradačac → Baščaršija, 6 regija). Internet treba samo za skidanje snimaka riječi.
 Android package `app.sedef.ba`.
 

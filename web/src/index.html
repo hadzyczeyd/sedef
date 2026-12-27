@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEDEF – nauči arapske riječi iz Kurana</title>
+<meta name="description" content="SEDEF je besplatna Android aplikacija za učenje 1.050 najčešćih arapskih riječi iz Kurana, sa značenjem na bosanskom.">
+<meta name="theme-color" content="#0D3A2B">
+<link rel="canonical" href="https://sedef.z-one.dev/">
+<link rel="icon" href="img/ikonica.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/ikonica-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bs_BA">
+<meta property="og:url" content="https://sedef.z-one.dev/">
+<meta property="og:title" content="SEDEF – Nauči najčešće riječi Kurana">
+<meta property="og:description" content="1.050 arapskih riječi iz Kurana, sa značenjem na bosanskom. Besplatno i bez reklama.">
+<meta property="og:image" content="https://sedef.z-one.dev/img/dijeljenje.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="font/montserrat-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/amiri-quran.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Montserrat;font-weight:500;src:url(font/montserrat-500.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Montserrat;font-weight:700;src:url(font/montserrat-700.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Amiri Quran';src:url(font/amiri-quran.woff2) format('woff2');font-display:swap}
+:root{--deep:#0B3024;--emerald:#134E3A;--hi:#1C634A;--gold:#D9B45F;--gold-ink:#8A611A;--paper:#FAF6EE;--sand:#EFE6D5;--ink:#231F1D;--soft:#5E554C;--cream:#FFFDF7;
+  --pearl:radial-gradient(circle at 36% 30%,#fff 0 9%,#FBF8F2 24%,#EAE3D8 58%,#C9BDAA 88%,#B3A58F 100%)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 1.0625rem/1.6 Montserrat,system-ui,sans-serif;font-variant-ligatures:none;overflow-x:hidden}
+.w{width:min(1160px,100% - 44px);margin-inline:auto}
+h1,h2,h3,p,ul{margin:0}
+h1,h2{font-weight:700;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(2rem,4.6vw,3.25rem);line-height:1.08}
+h3{font-size:1.25rem;line-height:1.3;font-weight:700}
+.lead{font-size:clamp(1.0625rem,1.5vw,1.2rem);max-width:54ch;text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:8px}
+.kilim{height:26px;background:url(img/cilim.svg) center/auto 26px repeat-x}
+
+/* ---------- vrh ---------- */
+.hero{background:radial-gradient(90% 80% at 24% 8%,#1C7455 0%,#134E3A 44%,#0B3024 100%);color:var(--cream);position:relative}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:1.35rem;letter-spacing:.03em}
+.brand img{width:46px}
+.play{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border:1.5px solid var(--gold);border-radius:999px;color:var(--gold);font-weight:700;font-size:.95rem;text-decoration:none;white-space:nowrap}
+a.play{background:var(--gold);color:#1F2A14}
+a.play:hover{background:#E9C877}
+.hero h1{font-size:clamp(2.7rem,8vw,6.1rem);line-height:.99;letter-spacing:-.035em;margin-top:clamp(30px,6vw,76px)}
+.hero .lead{margin-top:24px;color:#E3EDE6}
+.ajet{margin-top:clamp(44px,6vw,80px);padding-bottom:clamp(120px,15vw,196px)}
+.ajet-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;color:var(--gold);font-weight:700}
+.ajet-top span:last-child{color:#BFD3C7;font-weight:500}
+.words{display:flex;flex-direction:row;direction:rtl;justify-content:space-between;list-style:none;padding:0;margin-top:14px;position:relative}
+.words::before{content:"";position:absolute;inset-inline:2%;bottom:84px;height:2px;background:linear-gradient(90deg,transparent,var(--gold) 8% 92%,transparent)}
+.words li{flex:1 1 auto;display:flex}
+.word{flex:1;display:grid;grid-template-rows:auto 60px 56px;justify-items:center;background:none;border:0;padding:0 4px;cursor:pointer;position:relative;min-width:64px}
+.word .ar{font:400 clamp(2.5rem,4.9vw,4.4rem)/2.05 'Amiri Quran',serif;padding-bottom:.22em;transition:color .25s}
+.word:hover .ar{color:#F3DCA2}
+.word i{align-self:center;width:var(--s);height:var(--s);border-radius:50%;background:#0F4131;border:2px solid var(--gold);transition:background .2s,border-color .2s,transform .35s cubic-bezier(.2,1.6,.4,1)}
+.word .bs{direction:ltr;font-weight:700;font-size:1rem;line-height:1.25;text-align:center;opacity:0;transform:translateY(-6px);transition:opacity .25s,transform .25s;max-width:12ch}
+.word[aria-expanded=true] i{background:var(--pearl);border-color:transparent;transform:scale(1.12);box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.word[aria-expanded=true] .ar{color:#F3DCA2}
+.word[aria-expanded=true] .bs{opacity:1;transform:none}
+.word.zovi i{animation:zovi 1.8s ease-in-out infinite}
+@keyframes zovi{50%{box-shadow:0 0 0 10px rgba(217,180,95,.25)}}
+.smisao{min-height:3.4em;margin-top:18px;font-size:clamp(1.15rem,2.1vw,1.55rem);line-height:1.4;font-weight:700;text-wrap:balance}
+.smisao small{display:block;font-size:1rem;font-weight:500;color:#BFD3C7;margin-top:4px}
+
+/* ---------- telefoni ---------- */
+.uci{padding-bottom:clamp(72px,9vw,120px)}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,5vw,72px);margin-top:calc(-1*clamp(84px,10vw,140px));position:relative}
+.phones figure{margin:0}
+.phones figure:nth-child(2){margin-top:64px}
+.phones figure:nth-child(3){margin-top:128px}
+.phones img{filter:drop-shadow(0 22px 28px rgba(35,31,29,.28))}
+.phones figcaption{margin-top:28px}
+.phones p{color:var(--soft);margin-top:6px}
+
+/* ---------- koliko ---------- */
+.kol{background:var(--sand);padding:clamp(72px,9vw,124px) 0}
+.kol-g{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,88px);align-items:center}
+.broj{font-weight:700;font-size:clamp(5.4rem,14vw,10.5rem);line-height:.9;letter-spacing:-.05em;color:var(--emerald)}
+.broj small{font-size:.42em;letter-spacing:0;margin-left:.08em}
+.niz{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(4px,.7vw,9px)}
+.niz b{aspect-ratio:1;border-radius:50%;background:#DDD0B6;transition:background-color .2s}
+.niz b.da{background:var(--pearl);box-shadow:0 1px 3px rgba(60,40,20,.5)}
+.opis{font-weight:700;margin:24px 0 18px;min-height:3.2em}
+.klizac{width:100%;margin:26px 0 0;height:44px;appearance:none;-webkit-appearance:none;background:none;cursor:pointer;display:block}
+.klizac::-webkit-slider-runnable-track{height:8px;border-radius:9px;background:linear-gradient(90deg,var(--emerald) var(--p,5%),#CDBD9C var(--p,5%))}
+.klizac::-moz-range-track{height:8px;border-radius:9px;background:#CDBD9C}
+.klizac::-moz-range-progress{height:8px;border-radius:9px;background:var(--emerald)}
+.klizac::-webkit-slider-thumb{-webkit-appearance:none;width:38px;height:38px;margin-top:-15px;border-radius:50%;background:var(--pearl);border:0;box-shadow:0 0 0 3px var(--emerald),0 5px 12px rgba(35,31,29,.35)}
+.klizac::-moz-range-thumb{width:38px;height:38px;border-radius:50%;background:var(--pearl);border:0;box-shadow:0 0 0 3px var(--emerald),0 5px 12px rgba(35,31,29,.35)}
+.kraj{display:flex;justify-content:space-between;font-size:.92rem;color:var(--soft)}
+.nap{font-size:.875rem;color:var(--soft);margin-top:22px;max-width:56ch}
+
+/* ---------- put ---------- */
+.put{background:radial-gradient(80% 90% at 78% 40%,#1C634A,#134E3A 45%,#0B3024);color:var(--cream);padding:clamp(72px,9vw,124px) 0}
+.put-g{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,80px);align-items:center}
+.put .lead{color:#E3EDE6;margin-top:20px}
+.mapa{position:relative;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+.mapa button{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:0;background:none;padding:0;cursor:pointer}
+.mapa button[aria-pressed=true]{z-index:2;background:var(--pearl);box-shadow:0 0 0 4px #fff,0 0 0 8px #0B3024;transform:scale(.95)}
+.etapa{margin-top:32px;border-top:1px solid rgba(217,180,95,.55);padding-top:22px}
+.etapa .n{color:var(--gold);font-weight:700}
+.etapa h3{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.015em;margin-top:4px;line-height:1.15}
+.etapa p{margin-top:8px;min-height:3.2em}
+.dar{color:#F3DCA2}
+.strelice{display:flex;gap:12px;margin-top:18px}
+.strelice button{min-height:48px;padding:0 20px;border-radius:14px;border:0;background:rgba(255,253,247,.12);font-weight:700;cursor:pointer}
+.strelice button:hover{background:rgba(255,253,247,.2)}
+
+/* ---------- sehara ---------- */
+.sehara{background:#33210F linear-gradient(180deg,#3B2618,#24160D);color:#F5EBDA;padding:clamp(72px,9vw,120px) 0}
+.sehara .lead{margin-top:18px;color:#E5D5BC}
+.obuca{list-style:none;padding:0;margin-top:clamp(36px,5vw,60px);display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.obuca li{text-align:center}
+.obuca div{background:#F6ECD6;border-radius:50%;aspect-ratio:1;display:grid;place-items:center;border:3px solid #C89D46}
+.obuca img{width:66%}
+.obuca b{display:block;margin-top:14px;line-height:1.25}
+.obuca span{display:block;font-size:.9rem;color:#D3BE9D;line-height:1.35;margin-top:4px}
+
+/* ---------- besplatno ---------- */
+.bes{padding:clamp(72px,9vw,120px) 0}
+.bes-g{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,88px)}
+.bes dl{margin:0}
+.bes dl div{display:grid;grid-template-columns:13.5rem 1fr;gap:4px 24px;padding:20px 0;border-top:1px solid #DDD0B6}
+.bes dl div:last-child{border-bottom:1px solid #DDD0B6}
+.bes dt{font-weight:700;color:var(--emerald)}
+.bes dd{margin:0;color:var(--soft)}
+
+/* ---------- kraj ---------- */
+.zadnje{background:radial-gradient(70% 120% at 50% 0%,#1C7455,#134E3A 50%,#0B3024);color:var(--cream);text-align:center;padding:clamp(72px,9vw,116px) 0}
+.zadnje img{width:clamp(170px,22vw,240px);margin:0 auto 30px}
+.zadnje p{margin:16px auto 28px;color:#E3EDE6;max-width:44ch}
+footer{background:#08251B;color:#C3D3CA;font-size:.92rem;padding:44px 0 52px}
+.f{display:grid;grid-template-columns:5fr 7fr;gap:28px 64px}
+footer a{color:#F3DCA2;text-underline-offset:3px}
+footer b{color:var(--cream)}
+
+@media (max-width:860px){
+  .words{flex-wrap:wrap;justify-content:center;row-gap:2px}
+  .words::before{display:none}
+  .words li{flex:1 1 20%}
+  .words li:nth-child(n+5){flex-basis:30%}
+  .word{grid-template-rows:auto 46px 50px;min-width:0;padding:0}
+  .word::before{content:"";position:absolute;inset-inline:0;bottom:72px;height:2px;background:var(--gold);opacity:.75}
+  .word i{position:relative}
+  .word .ar{font-size:clamp(1.7rem,8.6vw,3.8rem);line-height:2;padding-bottom:.3em}
+  .word .bs{font-size:.92rem}
+  .phones{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-22px;padding:0 22px 20px;scrollbar-width:none}
+  .phones::-webkit-scrollbar{display:none}
+  .phones figure,.phones figure:nth-child(n){flex:0 0 min(72vw,300px);scroll-snap-align:center;margin-top:0}
+  .kol-g,.put-g,.bes-g,.f{grid-template-columns:1fr}
+  .put-g .mapa{order:-1}
+  .obuca{grid-template-columns:repeat(3,1fr);gap:26px 14px}
+}
+@media (max-width:480px){
+  .bes dl div{grid-template-columns:1fr}
+  .brand img{width:40px}
+  .play{padding:0 14px;font-size:.86rem;min-height:42px}
+  .niz{gap:5px}
+}
+@media (max-width:360px){.play{padding:0 11px;font-size:.76rem}.brand{font-size:1.1rem;gap:8px}.brand img{width:32px}.top{gap:8px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="w">
+    <div class="top">
+      <div class="brand"><img src="img/znak.webp" width="92" height="92" alt="">SEDEF</div>
+      <span class="play" data-play>Uskoro na Google Playu</span>
+    </div>
+    <h1>Nauči najčešće<br>riječi Kurana</h1>
+    <p class="lead">SEDEF te uči 1.050 arapskih riječi koje se u Kuranu najviše ponavljaju, sa značenjem na bosanskom.</p>
+    <section class="ajet" aria-label="Probaj: dodirni riječ iz Ajetul-kursije">
+      <div class="ajet-top"><span>Probaj: dodirni svaku riječ</span><span>Iz Ajetul-kursije (2:255)</span></div>
+      <ul class="words" id="words">/*WORDS*/</ul>
+      <p class="smisao" id="smisao" aria-live="polite"></p>
+    </section>
+  </div>
+</header>
+
+<main>
+<section class="uci">
+  <div class="w">
+    <div class="phones" tabindex="0" role="group" aria-label="Slike iz aplikacije">
+      <figure><img src="img/telefon-ajet.webp" width="640" height="1149" alt="Ekran aplikacije: riječ rabbena u ajetu, sa značenjem „Gospodaru naš“"><figcaption><h3>Upoznaj riječ u ajetu</h3><p>Vidiš je u pravom ajetu, čuješ izgovor i odmah znaš šta znači.</p></figcaption></figure>
+      <figure><img src="img/telefon-vjezba.webp" width="640" height="1149" alt="Ekran aplikacije: vježba spajanja arapskih riječi i značenja"><figcaption><h3>Provjeri znanje</h3><p>Spoji parove, izaberi značenje, dopuni ajet. Vježbe su kratke.</p></figcaption></figure>
+      <figure><img src="img/telefon-rijeci.webp" width="640" height="1149" alt="Ekran aplikacije: 120 od 1.050 naučenih riječi"><figcaption><h3>Ponovi u pravo vrijeme</h3><p>Naučene riječi se vraćaju da ostanu u pamćenju. Teže vježbaš posebno.</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="kol">
+  <div class="w kol-g">
+    <div>
+      <h2>Malo riječi, velik dio Kurana</h2>
+      <p class="lead" style="margin-top:20px">Iste riječi se u Kuranu stalno ponavljaju. Zato se učenje najčešćih brzo isplati. Pomjeri biser i vidi koliko.</p>
+      <input class="klizac" id="klizac" type="range" min="0" max="21" value="1" aria-label="Broj naučenih riječi">
+      <div class="kraj"><span>0 riječi</span><span>1.050 riječi</span></div>
+    </div>
+    <div>
+      <div class="broj"><span id="posto">32</span><small>%</small></div>
+      <p class="opis" id="opis"></p>
+      <div class="niz" id="niz" aria-hidden="true"></div>
+      <p class="nap">Udio u svim riječima Kurana, zajedno s riječju „Allah“, koju već svi znaju. Računato prema Quranic Arabic Corpusu.</p>
+    </div>
+  </div>
+</section>
+
+<section class="put">
+  <div class="w put-g">
+    <div>
+      <h2>Učiš i putuješ kroz Bosnu i Hercegovinu</h2>
+      <p class="lead">Svaka naučena riječ je jedan korak. Poslije svakih deset čeka te predah i Halal sofra, a na kraju etape dar za tvoju seharu.</p>
+      <div class="etapa" aria-live="polite">
+        <div class="n" id="en"></div><h3 id="ei"></h3><p><span id="em"></span><br><span class="dar" id="ed"></span></p>
+      </div>
+      <div class="strelice"><button type="button" id="nazad">Prethodna</button><button type="button" id="dalje">Sljedeća etapa</button></div>
+    </div>
+    <div class="mapa" id="mapa"><img src="img/mapa.webp" width="1000" height="1000" loading="lazy" alt="Karta Bosne i Hercegovine s ćilimskom mustrom i biserima na mjestu 21 etape"></div>
+  </div>
+</section>
+
+<section class="sehara">
+  <div class="w">
+    <h2>Za svaku regiju nova obuća</h2>
+    <p class="lead">Sa svakom pređenom regijom u sehari te čeka nešto za dalji put.</p>
+    <ul class="obuca">
+      <li><div><img src="img/mestve.svg" width="100" height="100" loading="lazy" alt=""></div><b>Kožne mestve</b><span>Sjeverna Bosna</span></li>
+      <li><div><img src="img/nanule.svg" width="100" height="100" loading="lazy" alt=""></div><b>Nanule sa sedefom</b><span>Bosanska Krajina</span></li>
+      <li><div><img src="img/kundure.svg" width="100" height="100" loading="lazy" alt=""></div><b>Planinske kundure</b><span>Centralna Bosna</span></li>
+      <li><div><img src="img/opanci.svg" width="100" height="100" loading="lazy" alt=""></div><b>Opanci</b><span>Hercegovina</span></li>
+      <li><div><img src="img/cizme.svg" width="100" height="100" loading="lazy" alt=""></div><b>Carske čizme</b><span>Podrinje</span></li>
+      <li><div><img src="img/jemenije.svg" width="100" height="100" loading="lazy" alt=""></div><b>Vezene jemenije</b><span>Sarajevo</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="bes">
+  <div class="w bes-g">
+    <h2>Besplatno i bez reklama</h2>
+    <dl>
+      <div><dt>Bez prijave</dt><dd>Ne treba ti nalog ni e-mail adresa.</dd></div>
+      <div><dt>Radi bez interneta</dt><dd>Internet treba samo da skineš snimke riječi.</dd></div>
+      <div><dt>Za cijelu porodicu</dt><dd>Više profila na jednom telefonu, svako sa svojim napretkom.</dd></div>
+      <div><dt>Privatno</dt><dd>Tvoj napredak ostaje na tvom telefonu.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<div class="kilim" aria-hidden="true"></div>
+<section class="zadnje">
+  <div class="w">
+    <img src="img/logo.webp" width="480" height="480" loading="lazy" alt="Logo SEDEF: karta Bosne i Hercegovine s niskom bisera">
+    <h2 data-kad="SEDEF je na Google Playu">SEDEF uskoro stiže na Google Play</h2>
+    <p data-kad="Preuzmi aplikaciju i nauči prvu riječ.">Aplikacija je u završnom testiranju, za Android telefone.</p>
+    <span class="play" data-play>Uskoro na Google Playu</span>
+  </div>
+</section>
+
+<footer>
+  <div class="w f">
+    <div><b>SEDEF</b><br>Ideja, sadržaj i razvoj: Zejd Hadzic<br><a href="mailto:wientuzla@gmail.com">wientuzla@gmail.com</a><br><a href="https://hadzyczeyd.github.io/sedef-privatnost/">Impresum i politika privatnosti</a></div>
+    <div><b>Izvori</b><br>Arapski tekst: Tanzil Project. Oblici riječi: Quranic Arabic Corpus. Prijevod značenja: Rowwad Translation Center, QuranEnc.com. Snimci riječi u aplikaciji: Quran data provided by Quran Foundation.<br><br>Ova stranica ne koristi kolačiće ni praćenje.</div>
+  </div>
+</footer>
+
+<script>
+// Kad aplikacija bude javna: upiši link između navodnika. Dugmad i tekst na dnu se tada sami promijene.
+// 'https://play.google.com/store/apps/details?id=app.sedef.ba'
+const PLAY = '';
+
+const $ = (id) => document.getElementById(id);
+if (PLAY) {
+  document.querySelectorAll('[data-play]').forEach((e) => { const a = document.createElement('a'); a.className = 'play'; a.href = PLAY; a.textContent = 'Preuzmi na Google Playu'; e.replaceWith(a); });
+  document.querySelectorAll('[data-kad]').forEach((e) => { e.textContent = e.dataset.kad; });
+}
+
+// ---------- riječi ajeta ----------
+const words = [...document.querySelectorAll('.word')];
+const smisao = $('smisao');
+const pokazi = () => {
+  const n = words.filter((w) => w.getAttribute('aria-expanded') === 'true').length;
+  if (n === words.length) smisao.innerHTML = '„Njegovo je ono što je na nebesima i na Zemlji!“<small>Sedam riječi, a samo pet različitih. Svih pet učiš među prvih 54 u SEDEF-u.</small>';
+  else if (n) smisao.innerHTML = '<small>' + n + ' od 7. Otkrij i ostale.</small>';
+};
+words[0].classList.add('zovi');
+words.forEach((w) => w.addEventListener('click', () => { words[0].classList.remove('zovi'); w.setAttribute('aria-expanded', 'true'); pokazi(); }));
+
+// ---------- udio ----------
+const UDIO = /*UDIO*/, ETAPE = /*ETAPE*/;
+$('niz').innerHTML = '<b></b>'.repeat(100);
+const tacke = [...$('niz').children], klizac = $('klizac');
+const udio = () => {
+  const i = +klizac.value, p = Math.round(UDIO[i]), n = (i * 50).toLocaleString('de-DE');
+  klizac.style.setProperty('--p', (i / 21) * 100 + '%');
+  klizac.setAttribute('aria-valuetext', n + ' riječi, ' + p + ' posto teksta Kurana');
+  $('posto').textContent = p;
+  $('opis').textContent = i ? 'Sa ' + n + ' riječi prepoznaješ ' + p + ' od svakih 100 riječi u Kuranu. ' + (i === 21 ? 'To je skoro dvije trećine.' : i === 1 ? 'To je tek prva etapa.' : '') : 'Prije prve lekcije već znaš riječ „Allah“. Kreni dalje.';
+  tacke.forEach((t, k) => t.classList.toggle('da', k < p));
+};
+klizac.addEventListener('input', udio); udio();
+
+// ---------- mapa ----------
+let e = 0; const mapa = $('mapa');
+const pin = ETAPE.map((x, i) => { const b = document.createElement('button'); b.type = 'button'; b.style.left = x.x + '%'; b.style.top = x.y + '%'; b.setAttribute('aria-label', (i + 1) + '. etapa: ' + x.ime); b.addEventListener('click', () => idi(i)); mapa.append(b); return b; });
+function idi(i) {
+  e = (i + 21) % 21; const x = ETAPE[e];
+  $('en').textContent = (e + 1) + '. etapa od 21'; $('ei').textContent = x.ime; $('em').textContent = x.mjesto; $('ed').textContent = 'Dar: ' + x.dar;
+  pin.forEach((b, k) => b.setAttribute('aria-pressed', k === e));
+}
+$('dalje').addEventListener('click', () => idi(e + 1)); $('nazad').addEventListener('click', () => idi(e - 1)); idi(0);
+</script>
+</body>
+</html>

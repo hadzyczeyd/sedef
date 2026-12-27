@@ -2,8 +2,8 @@
 const PROMO = [
  {
   "img": "screen-1-put.png",
-  "title": "Razumij Kuran,\nriječ po riječ",
-  "sub": "1.050 najčešćih riječi u pravim ajetima"
+  "title": "Nauči najčešće\nriječi Kurana",
+  "sub": "1.050 riječi u pravim ajetima"
  },
  {
   "img": "screen-2-rijec-u-ajetu.png",

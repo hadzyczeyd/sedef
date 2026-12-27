@@ -13,7 +13,7 @@ export const BS: Record<string, string> = {
   'No weak words right now. Well done!': 'Trenutno nema težih riječi. Bravo!',
   'List': 'Lista',
   'Tap the word in each verse': 'Dodirni riječ u svakom ajetu', 'Here: “{g}”': 'Ovdje: „{g}“',
-  'part of the verse': 'dio ajeta', 'Listen word by word': 'Slušaj riječ po riječ', 'Stop': 'Stop',
+  'part of the verse': 'dio ajeta', 'Listen word by word': 'Slušaj dio ajeta', 'Stop': 'Stop',
   'Close lesson': 'Zatvori lekciju', 'Close': 'Zatvori', 'Lesson not found.': 'Lekcija nije pronađena.',
   'Bravo! Words learned so far: {w} of {t}.': 'Bravo! Dosad naučene riječi: {w} od {t}.',
   'Bravo! You now know all {n} words in this app.': 'Bravo! Sada znaš svih {n} riječi iz ove aplikacije.',

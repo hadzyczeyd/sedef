@@ -18,7 +18,7 @@ SEDEF je aplikacija za učenje arapskih riječi iz Kurana. Učiš 1.050 najčeš
 • Vježbe: pronađi riječ u novom ajetu, izaberi značenje, dopuni ajet, pronađi parove
 
 🔊 SLUŠANJE
-Dodirni riječ i čuj je, ili pusti cijeli dio ajeta, riječ po riječ. Snimke skidaš sve odmah ili etapu po etapu – poslije toga rade i bez interneta.
+Dodirni riječ i čuj je, ili pusti cijeli dio ajeta. Snimke skidaš sve odmah ili etapu po etapu – poslije toga rade i bez interneta.
 
 🔁 PONAVLJANJE DA OSTANE U PAMĆENJU
 Riječi se vraćaju u pravo vrijeme – prvo češće, zatim sve rjeđe. Teže riječi možeš vježbati posebno. Poslije duže pauze uvijek možeš krenuti ispočetka: biseri, bisage, obuća i spremljeni ajeti ostaju.

@@ -16,7 +16,7 @@ import { C, F, NIGHT } from '@/theme';
 const SOURCES = [
   'Arapski tekst: Tanzil Project (tanzil.net), uthmani pismo, verzija 1.1, Creative Commons Attribution 3.0 – bez izmjena',
   'Oblici riječi i redoslijed riječi: Quranic Arabic Corpus, Kais Dukes (corpus.quran.com), GNU General Public License',
-  'Lista riječi: najčešći oblici riječi prema Quranic Arabic Corpusu; značenje svake riječi u ajetu usklađeno je riječ po riječ s Quranic Arabic Corpusom',
+  'Lista riječi: najčešći oblici riječi prema Quranic Arabic Corpusu; značenje svake riječi u ajetu usklađeno je s Quranic Arabic Corpusom',
   'Prijevod značenja: Rowwad Translation Center, QuranEnc.com (bosnian_rwwad v2.0.4-csv.1), bez izmjena',
   'Snimci riječi: Quran data provided by Quran Foundation (quran.foundation)',
   'Napomena: za učenje u aplikaciji sadržaj je pripremljen – izabrani su odgovarajući dijelovi ajeta, naučena riječ je istaknuta u rečenici, značenja riječi su pojednostavljena i dodani su gramatički podaci. Tekst prijevoda (Rowwad) i arapski tekst (Tanzil) pri tome ostaju neizmijenjeni.',
